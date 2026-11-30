@@ -99,3 +99,29 @@ into gcd(33,40) = 1, so E(Q)_tors is trivial. This confirms the torsion aspect, 
 not improve either rank bound. Some numerical height-pairing reports are not being used
 as rigorous certificates: they do not provide interval error bounds, and the existing
 kernel-checked lower-bound certificate is stronger evidence anyway.
+
+## 9. Rigorous lower-bound verification (Ultramath m2 and m6, checked by the coordinator)
+
+`checks/LowerBoundLocal.lean` is byte-identical to the audit copy compiled at
+`.scratch/m2-lower-bound-audit.lean` (SHA-256
+`8b7d3ca7368f7c58c365682d8ac91e8f28272bf1221c7b1d3f459d1ccf814a19`).
+A direct diff against the merged upstream lower-bound file contains only the local
+curve/discriminant shim and the replacement of `type_of%` by the explicit lower-bound
+proposition; every other proof line is unchanged. The complete compile exited 0 in
+41.13 seconds with maximum resident size 7,765,912 KiB. `#print axioms` for
+`OMA.solution`, `cert28_valid` and `rank28` reports exactly `propext`,
+`Classical.choice` and `Quot.sound` (log: `checks/LowerBoundLocal.log`). The member's
+separate auxiliary log had an `ECCompute.cert28_valid` namespace error; this is
+corrected in our audit by checking the valid global names directly. It is not an
+error in the proof itself. This establishes
+`28 ≤ Module.finrank ℤ elkies28.Point` rigorously, including finite generation,
+without using the upstream `sorry` theorem as an assumption.
+
+Independently, Sage 10.8 ran `checks/F2Independence.sage` in 1.90 seconds. Its original
+submitted output is `checks/F2Independence.txt` (SHA-256
+`437a50efddd03d3533c2659b07989d3c3165e9c6e720242df82a82b33ff93a2c`).
+The reduction homomorphism to `E(F_p)/2E(F_p)` over 23 good primes produces a 28×29
+matrix of rank 28 over F_2. A putative relation with an odd coefficient contradicts
+that rank; when all coefficients are even, divide them by 2 and repeat. Hence the 28
+points are Z-independent, independently of any floating-point height computation.
+The generated output matched the submitted certificate byte for byte.

@@ -8,3 +8,7 @@
 7. PROVED: The Elkies curve has trivial rational torsion: good-prime reductions of orders 33 and 40 at 23 and 29 force the torsion order to divide their gcd, which is 1 — notes.md#8
 8. CHECK #7 [compute]: PASS two residue-by-residue implementations independently computed #E(F_23)=33 and #E(F_29)=40; exact discriminant checks establish good reduction — checks/finite_field_counts.log
 - checkpoint after #8: progress
+9. PROVED: The full self-contained Lean certificate, locally shimmed without axioms and with only the intended differences from the merged upstream lower-bound proof, establishes 28 <= finrank Z elkies28.Point — checks/LowerBoundLocal.lean
+10. CHECK #9 [lean]: PASS the exact persistent source bytes were compared with the successfully compiled audit copy; all three axiom checks returned only propext, Classical.choice and Quot.sound — checks/LowerBoundLocal.log
+11. PROVED: The 28 published points are Z-linearly independent because their reduction images in the product of E(F_p)/2E(F_p) form a full-rank matrix over F_2 — checks/F2Independence.sage
+12. CHECK #11 [model]: PASS independently repeated Sage enumeration obtained a rank-28 matrix over 23 good primes, and the resulting certificate matched byte for byte; the minimal-relation argument was reviewed — checks/F2Independence.txt
