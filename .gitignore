@@ -1,0 +1,6 @@
+.scratch/
+.skill/
+.ultramath/
+*.olean
+*.ilean
+*.trace
