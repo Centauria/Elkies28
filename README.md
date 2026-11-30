@@ -17,6 +17,10 @@ so it does not settle this unconditional statement.
 - `research/elkies28-rank/notes.md`: literature search, mathematical obstruction,
   existing-work screen and verification log.
 - `research/elkies28-rank/checks/StatementAudit.lean`: focused curve and statement audit.
+- `research/elkies28-rank/checks/GroupRankBridge.lean`: independently compiled generic
+  `finrank` bridge supplied by an Ultramath member.
+- `research/elkies28-rank/checks/finite_field_counts.py`: exact small-prime point counts
+  by two implementations.
 - `research/elkies28-rank/ledger.md`: Siege claims ledger, still open.
 
 ## Local audit

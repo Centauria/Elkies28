@@ -79,3 +79,23 @@ This is a faithful focused audit, not compilation of the official import and not
 successful submission check. The attempted Lake build failed because Lake tried to
 reset a read-only shared Mathlib symlink; no source or deliverable file was changed by
 that failure.
+
+## 8. Cross-checks of Ultramath auxiliary findings
+
+Swarm reports are treated as untrusted until checked locally. The generic bridge copied to
+`checks/GroupRankBridge.lean` was compiled directly on 2026-11-30; its discriminant,
+rationalization, additive-equivalence and no-small-2-torsion lemmas all report only
+`propext`, `Classical.choice` and `Quot.sound`. In particular,
+`finrank ℤ A = finrank ℚ (ℚ ⊗[ℤ] A)` holds without a finiteness hypothesis, and an
+additive equivalence with `Fin 28 → ℤ` forces finrank 28. This is useful API, not a rank
+proof.
+
+`checks/finite_field_counts.py` independently implements both the original Weierstrass
+equation and its completed-square form over every residue. It gives counts 33, 40, 40,
+49, 52, 56, 60 at p = 23, 29, 31, 37, 41, 43, 47, and asserts that each prime has good
+reduction using the exact discriminant product. A contradictory list in another member's
+report is therefore not used. The good-prime torsion injection divides the torsion order
+into gcd(33,40) = 1, so E(Q)_tors is trivial. This confirms the torsion aspect, but does
+not improve either rank bound. Some numerical height-pairing reports are not being used
+as rigorous certificates: they do not provide interval error bounds, and the existing
+kernel-checked lower-bound certificate is stronger evidence anyway.
