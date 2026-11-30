@@ -1,0 +1,98 @@
+**Status: NOT YET — no proof or refutation of the exact unconditional Lean target.**
+The ledger gate was run and reports exactly: `NOT YET: the goal #1 is open`.
+
+## Target and conclusion
+
+The requested declaration is `EllipticCurveRank.WeierstrassCurve.rank_elkies28`, i.e.
+`Module.finrank ℤ elkies28.Point = 28`, at FormalConjectures commit
+`9097e2f90e66d2f6244209cb1c07f7120d17ec53`. No `OMA.solution`, `OMA.disproof`,
+proof PR or placeholder submission was produced. The mathematical obstruction is the
+unconditional upper bound `Module.finrank ℤ elkies28.Point ≤ 28`.
+
+## Established results
+
+1. **Rigorous lower bound.** `checks/LowerBoundLocal.lean` preserves the complete
+   public 8,155-line lower-bound proof, replacing only its import by a local
+   curve/discriminant shim and spelling out the final lower-bound statement instead of
+   using `type_of%`. Direct diff showed no other proof changes. The compile took
+   41.13 s and 7,765,912 KiB maximum resident memory, exited 0, and reported exactly
+   `propext`, `Classical.choice` and `Quot.sound` for `OMA.solution`, `cert28_valid`
+   and `rank28`. See `checks/LowerBoundLocal.log`. The upstream theorem containing
+   `sorry` was not used as an assumption.
+2. **Independent point-independence certificate.** Running
+   `checks/F2Independence.sage` under Sage 10.8 took 1.90 seconds and produced the
+   same output byte for byte as `checks/F2Independence.txt`. The reduction
+   homomorphism over 23 good primes produces a 28×29 matrix of rank 28 over F_2.
+   A relation with an odd coefficient is ruled out by that rank; an even relation
+   can be divided by two repeatedly. This proves the 28 points are Z-independent
+   without using numerical heights or GRH.
+3. **Torsion and semantics.** Independent two-method residue enumeration gives
+   `#E(F_23) = 33` and `#E(F_29) = 40`. These are good primes, so torsion order
+   divides their gcd, 1. The discriminant, IsElliptic instance, additive group and
+   Z-module structures were compiled in `checks/StatementAudit.lean` and
+   `checks/GroupRankBridge.lean`. The generic lemmas include
+   `finrank ℤ A = finrank ℚ (ℚ ⊗[ℤ] A)` with no finiteness hypothesis. Ultramath m3's
+   28-point `Nonsingular` and `Nodup` proofs also compiled with only standard axioms.
+4. **Exact conditional obstruction.** Klagsbrun–Sherman–Weigandt's GRH result uses
+   `rank ≤ dim Sel_2 ≤ g + u + n = g + 2 + 6`, where
+   `g = dim_F2 Cl(K28)[2]`. Elkies' points force `g ≥ 20` unconditionally. GRH is
+   needed only for the class-group generating bound yielding `g ≤ 20`. The reduced
+   polynomial in KSW equation (12) has the exact 138-digit field discriminant
+   `306857685279835483763547906751169295699723521438004940739313592138718590279183628405386093894635252000652937961768347407095588228329388184`.
+   The reported GRH factor-base bound is 1,202,639, whereas a Minkowski-scale
+   unconditional generating bound is about 10^68. An analytic-rank computation has a
+   separate GRH dependence, and moving from analytic to algebraic rank would require
+   the rank part of BSD; that is not the mechanism used by KSW for their GRH-only
+   algebraic result.
+
+## Checks performed
+
+- Direct Lean 4.33.1 compiles and axiom checks for the complete local lower-bound
+  certificate, focused statement audit and generic rank bridges.
+- Exact Python and C finite-field enumerations, tested against each other;
+  independent integer verification of the curve equation for all 28 published points.
+- An independent exact Sage F_2 computation, including comparison of the complete
+  certificate output against the submitted version.
+- Exact SymPy discriminant and field-index computations, including the different
+  polynomial normalizations and the 2-adic local reduction confirmed in Sage.
+- Seven independent status assessments accepted only after reading, requested
+  corrections and rerunning substantive checks. Rejected preliminary reports contained
+  erroneous BSD/GRH logic, discriminants, point counts, incomplete numerical-height
+  arguments and/or formalization-status claims; those errors were not adopted.
+- Best-effort existing-work screen: Palomar returned no EllipticCurveRank entries; no
+  exact target proof was found on `lefttosolve2/open-math-agents` main or in the open
+  exact-proof PR search. Open PR 103445 is only a reduction into the same lower and
+  upper bounds; no duplicate reduction was submitted.
+
+## What remains open and what was not checked
+
+No unconditional class-group 2-rank or 2-Selmer upper-bound computation was found or
+completed. GRH was never silently assumed, and no conditional input was promoted to
+an unconditional proof. Numerical height pairings without interval error bounds were
+used only as supplementary evidence, never as a proof.
+
+The official submission checker was not run on the exact target because no candidate
+proof exists. The shared FormalConjectures Lake setup failed while trying to reset its
+read-only dependency symlink; instead, the exact proof content was independently
+compiled with a small, audited local shim. This is meaningful verification of the
+lower-bound proof semantics, but it is not an official submission check or a claim of
+source independence. No assertion is made that the target is independent of ZFC or
+that a future proof is impossible.
+
+After the lower-bound and F_2 checks, a check of the exact goal by another model is
+redundant with the seven accepted assessments and no result was used to close entry
+#1. Remaining searches were stopped at this settled negative assessment rather than
+restarted indefinitely.
+
+## Sources looked up
+
+Palomar query `https://data.palomar-registry.org/api/v1/results?q=EllipticCurveRank`;
+FormalConjectures at the pinned commit; `lefttosolve2/open-math-agents` main files and
+open PR search, especially PR 103445 and the merged lower-bound file;
+Klagsbrun–Sherman–Weigandt, arXiv:1606.07178; Elkies, arXiv:0709.2908;
+Dujella's `rk28.html` and current `rankhist.html`; ICARM curve 11 and related rank
+records; Michael Stoll's EllipticCurves and Mehta's EllipticCurveRank projects.
+
+The desk received the same findings in note #624606 and the lease was released with
+reason `missing_lemma`. The Ultramath board's `solved` label denotes completion of
+its assessment task, not proof of the rank statement.

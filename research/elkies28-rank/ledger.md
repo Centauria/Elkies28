@@ -12,3 +12,4 @@
 10. CHECK #9 [lean]: PASS the exact persistent source bytes were compared with the successfully compiled audit copy; all three axiom checks returned only propext, Classical.choice and Quot.sound — checks/LowerBoundLocal.log
 11. PROVED: The 28 published points are Z-linearly independent because their reduction images in the product of E(F_p)/2E(F_p) form a full-rank matrix over F_2 — checks/F2Independence.sage
 12. CHECK #11 [model]: PASS independently repeated Sage enumeration obtained a rank-28 matrix over 23 good primes, and the resulting certificate matched byte for byte; the minimal-relation argument was reviewed — checks/F2Independence.txt
+13. TRIED #1: Independent status assessments and computation confirmed rigorous lower bounds but no unconditional upper bound: stopped at the exact class-group/2-Selmer gap rather than repeat GRH-dependent routes or unbounded numerical scans

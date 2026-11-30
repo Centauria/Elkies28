@@ -15,6 +15,8 @@ settle this unconditional statement.
 ## Contents
 
 - `research/elkies28-rank/problem.md`: exact target and success conditions.
+- `research/elkies28-rank/proof.md`: final `NOT YET` outcome, exact remaining gap,
+  completed checks and skipped checks.
 - `research/elkies28-rank/notes.md`: literature search, mathematical obstruction,
   existing-work screen and verification log.
 - `research/elkies28-rank/checks/StatementAudit.lean`: focused curve and statement audit.
