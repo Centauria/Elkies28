@@ -1,0 +1,2 @@
+'DKSW.SourceDAG.span_singleton_eq_of_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.SourceDAG.mem_span_singleton_of_components' depends on axioms: [propext, Classical.choice, Quot.sound]

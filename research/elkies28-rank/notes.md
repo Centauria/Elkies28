@@ -1381,3 +1381,36 @@ shared foundations; order 24–62 person-months total, with major variation if
 Gross–Zagier/Iwasawa/Ribet foundations must be reproved. These are planning
 orders of magnitude, not measured benchmarks, and do not include the complete
 Axiom main development or all finite imports. User retained local hold.
+
+### 29.31 DKSW first atomic formalization patch (smx4jco4v)
+
+After two unsuccessful deepseek flash scoped runs, the user explicitly switched
+to `moonshotai/kimi-k3.1-pro`. Three bounded directions were accepted and
+independently compiled/reviewed by the coordinator. No public note, branch
+push or claim of DKSW theorem 1.1/elkies rank was made.
+
+(1) `DKSWLemma29Core.lean`: exact ring reconstruction in source Lemma 2.9,
+with one-sided form, standard axioms. Its existing integrated Fitting usage
+and the already-present `eq_of_character_sums` inventory were checked;
+nothing here justifies another generic Fourier package.
+(2) `DKSWC2Orbit.lean`: a regular two-place module over
+`MonoidAlgebra Q (Multiplicative (ZMod 2))`, with explicit inverse-orbit
+character reading. It invokes p9 only with the same scaled (10) hypotheses,
+gives the output divisor (a-b)P+(b-a)cP, reading (a-b)(1-chi c), hence
+zero/even and doubled/odd readings; sign character nonvacuity is proved.
+It remains formal rational-divisor data, NOT an actual unit/valuation or
+layerEulerReading import.
+(3) Independent adversarial correction: under the original `Algebra Q A` and
+`Module A V`, every finite V is subsingleton; no such Q-module exists on the
+integers. Therefore the earlier rationalized P9 interface cannot by itself
+model integral DKSW class/free divisor groups. `DKSWP9Audit` supplies a
+full-integral-ring replacement p9_main_integral, keeping the (1+c) correction.
+It does not produce the source (9) annihilation, ray-class z,a,
+actual divisor coefficients or L-values. Original P9 comments were corrected;
+rational validity is not conflated with source faithfulness.
+
+Receipts/source: `checks/DKSW/`, including `SOURCE_DAG.md`, `OrbitResult.md`,
+`IntegralInterfaceAudit.md` and all four fresh coordinator build logs.
+The first real remaining arithmetic input is the actual (9)-to-(10) quotient
+and divisor interface, plus unit valuation/character reading, not abstract
+calculus rebranding. Only one bounded algebraic stage is committed here.
