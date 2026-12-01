@@ -271,3 +271,107 @@ dyadic-unit statement, one must still:
 
 This bundle does not assume away those steps, nor confuse the new
 smooth-principal witness with an already constructed dyadic unit.
+
+## R7–R9: ideal/divisor and local-unit interfaces (smx4mikcp)
+
+This retry has all three bounded directions accepted after independent source
+review and fresh compilation. They do not amount to DKSW Theorem 1.1/2.4 or
+to a dyadic-unit producer. The initial DeepSeek retry yielded no accepted
+artifact; the records only support these later Kimi outputs, not a benchmark.
+
+### R7: genuine smooth-unit nonarchimedean congruence
+
+[`SmoothUnitQuotient.lean`](SmoothUnitQuotient.lean) uses the source
+`smoothUnits`, `primeAct`, `unitAct`, and `valuation_primeAct`. For
+`σ : RingAut H`, `z ∈ smoothUnits H T`, and the explicit
+`∀w∈T, primeAct σ⁻¹ w∈T`, it proves
+
+```
+z / unitAct σ z ∈ smoothUnits H T,
+∀w∈T, w.valuation H ((z:H)/σ(z:H) - 1) < 1.
+```
+
+The essential identity is `v_{σw}(σx)=v_w(x)`. Once the transformed unit has
+the same local congruence, the subgroup's division closure gives the desired
+literal statement. Nonzero field elements, not global integral units, are
+used. This neither assumes arbitrary automorphism stability nor proves that
+`T` or `u` is stable at every other prime.
+
+Remaining instantiation: prove the compatibility for a literal base prime `q`
+of a dyadic layer, using its actual conjugation and set of primes above `q`.
+See [local proof report](SmoothUnitQuotientResult.md).
+
+### R8: multiplicative fractional ideals versus signed divisors
+
+[`IdealDivisorBridge.lean`](IdealDivisorBridge.lean) supplies the nontrivial
+facts missing between the earlier abstract quotient-lift and actual ideals:
+
+- `idealDivisorEquiv` is the additive bijection between units of nonzero
+  fractional ideals, under multiplication, and all finitely supported signed
+  integer divisors, using finite factorization and prime-power reconstruction.
+- `idealDivisorOffEquiv` restricts to `FractionalIdealsOff` and the unchanged
+  `New.BrumerStark.divisorsOff`, with no valuation at `T`.
+- `principalIdealOff` takes a smooth unit `z` to the genuine fractional ideal
+  `(z)`, proving that it has zero count at `T`. Its divisor equals
+  `New.BrumerStark.divD` through R6's `count_well_defined` valuation argument.
+- `M := fractionalIdealsOff H T`, `P := principalIdealDivisors H T` is an
+  explicit pullback of the unchanged principal divisor subgroup. Surjectivity
+  onto R5's exact ray-class is proved, including equality by difference in `P`.
+
+The combined correction theorem translates the old abstract R4 computation,
+on an explicitly declared action whose `P` is assumed preserved, to
+
+```
+δ • x = (principalIdealOff z : M) + (1+c) • a
+```
+
+for some smooth field unit `z` and ideal `a`. This is an actual principal
+fractional-ideal equation with the correct congruence predicate—it is not a
+producer of `z`, of Theorem 2.4's annihilation, or of its `T`-stable action or δ.
+
+See [ideal bridge report](IdealDivisorResult.md) and
+`IdealDivisorBridge.replay.log`.
+
+### R9: archimedean norms, ordAt and finite character readout
+
+[`DKSWLocalUnitReadings.lean`](DKSWLocalUnitReadings.lean) closes two distinct
+local gaps:
+
+1. For `c : H ≃+* H` and `u = z / c z`, under the exact
+   `∀φ, φ(c z) = star φz`, it proves `∀φ, ‖φu‖=1`. A unit coerces to a
+   nonzero field element, and z is shown nonzero separately in the
+   element-form lemma. This involves no CM instance or involutivity premise.
+2. The source `ordAt H w` is identified with `-(w.valuation H u).log` through
+   the actual `valuationOfNeZero_eq` and exp/log identities. With R6's true
+   principal factorization of `(u)`, this gives `ordAt H w u = d w`, and hence
+   `∑ g, χ g * (-log(v_g(u))) = ∑ g, χ g * d(v g)`.
+
+These use compatible archimedean inputs and an honest principal factorization,
+not merely pointer renaming. They do **not** construct the required unit,
+annihilation or L-function value. Remaining theta reading can now be stated
+pointwise or as the finite sum
+`∑ g, χ g*d(v g) = ∑ g,χ g*θ(layerPlusEmb …)`. Once supplied, the already
+existing `dyadic_theta_all_complex_readings` evaluates it to
+`layerEulerReading`; that next step is outside R9.
+
+See [readings report](LocalUnitReadingsResult.md). The dyadic trivial-character
+depletion zero is already proved elsewhere (a dyadic place contributes `1−1`),
+not inferred from p9. The `n=1`, `F=Q` base case still cites classical
+Stickelberger in the paper and has not been developed here.
+
+### Residual core after R7–R9
+
+Now the precise remaining mathematics is not generic divisor rounding:
+
+- Theorem 2.4/source (9), generalized Ritter–Weiss, modular forms,
+  Ribet and Fitting proofs in the rest of the 56-page paper;
+- instantiation of its true integral lift and stable action on the exact
+  fractional ideal/ray group, with all T and plus/minus conditions;
+- the actual divisor/Theta-to-layerEulerReading reading, including the
+  remaining finite Fourier summand and base `$n=1$` classical theorem.
+
+All three new modules were built with only standard axioms, with direct source
+dependencies rebuilt where appropriate:
+`SmoothUnitQuotient.replay.log`, `IdealDivisorBridge.replay.log`, and
+`LocalUnitReadings.replay.log`. No full Axiom 4.36 compile, `bnfinit`,
+publication or root-rank result follows.

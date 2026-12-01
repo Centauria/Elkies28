@@ -1438,3 +1438,30 @@ layerEulerReading or field-specific class model is obtained. The fourth
 local-unit direction ended with no accepted proof; it is NOT covered by these
 results. `checks/DKSW/README.md` R4–R6 and its per-component reports/logs
 keep the precise remaining full-ring/stability/δ and unit-local bridges.
+
+### 29.33 Retry local/unit/divisor interfaces (smx4mikcp)
+
+All three retry directions were accepted, after the immediately preceding
+flash run `smx4lvqyz` exhausted with no accepted artifacts. This is a scoped
+process observation, not a model benchmark and not a DKSW proof.
+
+A: actual smoothUnits primeAct invariance proves `z/(σz) ∈ smoothUnits H T`
+when `primeAct σ⁻¹` preserves T, hence literal valuation(z/σz−1)<1 there.
+Base-q instantiation remains missing; no arbitrary T stability assumed.
+B: actual multiplicative fractional ideals and `count` have a signed additive
+equivalence to every finite divisor. The off-T restrictions are also equiv;
+principalIdealOff z maps canonical smooth-field-unit spans to genuine T-coprime
+fractional ideals and exactly to divD. Hence M/I-off, P/pullback-principal and
+their class kernel now fit the earlier quotient-lift with
+M=fractionalIdealsOff and P=pullback-principal. Given explicit stable P
+and earlier annihilation, the principal correction is the actual `(z)`.
+C: for u=z/cz and all compatible complex embeddings, |φ u|=1. Actual ordAt is
+identified ordinals=-log valuation; genuine principal factorization yields
+ordAt=d, and finite character summands equal the signed divisor sums. Unaffected
+deep things: actual source annihilation, δ/stable group action, layerEuler,
+Ritter–Weiss, n=1 classical Stickelberger. No DKSW unit existence yet.
+
+Coordinator rebuilt the modules plus the narrow original needed dependencies,
+with only standard axioms; all result notes remain local. Files
+`checks/DKSW/{SmoothUnitQuotient,IdealDivisorBridge,DKSWLocalUnitReadings}.lean`
+and their three replay/result files are the authoritative new receipts.
