@@ -1,0 +1,25 @@
+research/elkies28-rank/checks/DKSW/ActionIdentity.lean:30:0: warning: automatically included section variable(s) unused in theorem `DKSW.LayerAction.primeAct_ringEquiv_eq_smul`:
+  [NumberField F]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/DKSW/ActionIdentity.lean:36:0: warning: automatically included section variable(s) unused in theorem `DKSW.LayerAction.primeAct_ringEquiv_inv_eq_smul`:
+  [NumberField F]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/DKSW/ActionIdentity.lean:42:0: warning: automatically included section variable(s) unused in theorem `DKSW.LayerAction.primeAct_algEquiv_eq_smul`:
+  [NumberField F]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.LayerAction.primeAct_ringEquiv_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.primeAct_ringEquiv_inv_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.primeAct_algEquiv_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.stablePrimes_of_galois_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

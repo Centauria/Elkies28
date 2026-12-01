@@ -477,3 +477,69 @@ readout exist in compiled form. The next key issues are specifically:
 Ritter–Weiss/generalized Ribet/Fitting/modular-form core work remains largely
 ahead. None of these interfaces substitutes for that core theory or gives an
 Elkies28/rank/Dedekind-ERH conclusion.
+
+## R13: exact coefficient kernels, without hiding the lost scalars
+
+`smx4q9ome/m1` was accepted in the sharply bounded scope of
+[the integral-kernel result](IntegralKernelResult.md), after an independent
+source and proof review. Four new modules were freshly rebuilt serially; the
+coordinator log is `IntegralKernel.replay.log`. All 15 principal declarations
+have only the three standard axioms.
+
+* `DyadicIntegralKernel.lean` proves for every additive commutative group `Q`
+  that `1 ⊗ q = 0` over `ℤ₂` **iff** some integer `m` not divisible by two
+  satisfies `m • q = 0`. Finiteness of `Q` is not needed. The forward proof uses
+  flatness and the equational criterion for tensors; congruence modulo two
+  selects an odd coefficient. The converse uses that `m` is a unit in `ℤ₂`.
+* `AwayTwoIntegralKernel.lean` proves that tensor vanishing over
+  `Localization.Away (2 : ℤ)` yields `(2^N : ℤ) • q = 0`. Clearing finitely many
+  denominators and the Bézout identity recover `q = 0` from both relations.
+* `DyadicMinusIntegral.lean` applies the previous accepted exact quotient/lift
+  relation, preserving the full coefficient ring, actual `MinusClass`, and the
+  separate unquotiented `(1+c)` correction. From both displayed scalar-extension
+  inputs it gives literal integral `(9)` and an equation
+  `δ • x = z + (1+c) • a`, `z ∈ P`. Dyadic vanishing alone still leaves the odd
+  factor, as the earlier `ZMod 3` control predicts.
+* `DyadicRayClassIntegral.lean` applies the same theorem to the unchanged
+  divisor ray class. It returns the actual smooth-unit principal-divisor
+  witness, its `T`-congruences, and its support condition, with the same two
+  precise tensor inputs.
+
+This corrects any simplification of R12 into a tensor no-go: the honest
+quantitative statement is odd-scalar loss, not necessarily total loss.
+Conversely, it does **not** make the existing idelic vanishing an unscaled
+integral equation. Those scalar extensions still have to be connected to the
+same actual class element. The report explicitly retains the actual
+`S₂`-localization/ray-class transport, normalized `Θ/2^(n−1)`, source Fitting,
+away-from-two and `n=1` inputs as open.
+
+## R14: general action compatibility, literal layer still uncompiled
+
+`smx4q9ome/m2` ended without a solution. `ActionIdentity.lean` alone was
+replayed by the coordinator: four general declarations compare `primeAct` with
+a Galois finite-place action satisfying an explicitly assumed ideal
+compatibility, and construct the corresponding `StablePrimes`. Its three
+unused-instance warnings are harmless; all four axiom reports are standard.
+See `ActionIdentity.replay.log`.
+
+The literal `layerPlacesAbove`/`layerConjugation` adapter in
+`.ultramath/smx4q9ome/m2/DyadicLayerInstantiation.lean` **has never compiled**
+and is not a checked theorem. Its real layer dependencies target Lean 4.36 and
+are not available as compatible compiled modules here. A small dependency
+attempt fails in `ContinuousCompletionMap.lean:88` over the 4.33/4.36
+`ramificationIdx` API. This is an elaboration/toolchain boundary, not a
+mathematical counterexample or proof of source consistency. The exact boundary
+is in [the layer audit](LayerInstantiationBoundary.md) and
+`LayerDependencyAudit.txt`; no full Axiom rebuild, toolchain installation or
+unlabelled draft promotion was done.
+
+A further coordinator source check found `RitterWeissRayAction.rayNorm_eq_range`:
+under its specific action compatibility, it identifies `rayNorm` with the
+range of `id + c`. This does not trivialize the residual work: the actual group
+and action still need to be transported to the ideal class module, together
+with `S₂` descent and the normalized scalar input. It does localize the next
+module-transport question and avoids reinventing the norm-range identity.
+
+The overall checkpoint therefore adds real coefficient-level information and a
+small checked compatibility API, **not** literal DKSW annihilation, a constructed
+unit, completed layer instantiation, ERH or an Elkies28 upper bound.

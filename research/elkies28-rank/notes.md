@@ -1492,3 +1492,52 @@ for receiver directories) are all standard. Three new reports and logs are
 `BasePrimeStabilityResult.md`, `FractionalIdealActionResult.md` and
 `DyadicTensorResult.md` under checks/DKSW, with independent replay log files.
 No new theorem about original rank or completed unit production follows.
+
+### 29.35 Exact dyadic/Away(2) integral kernels and layer boundary (smx4q9ome)
+
+Accepted m1 as a **bounded coefficient-level advance**, not a source DKSW
+annihilation. Coordinator freshly rebuilt `DyadicIntegralKernel`,
+`AwayTwoIntegralKernel`, `DyadicRayClassIntegral` and `DyadicMinusIntegral`
+serially under Lean 4.33.1; their 15 principal axiom reports have only
+`propext`, `Classical.choice`, `Quot.sound`. Both direct imported dependency
+sources were compared byte-for-byte with the accepted originals.
+
+The mathematics is an exact characterization, not a categorical conversion:
+`(1:Z2)⊗q=0 ↔ ∃m,2∤m ∧ m•q=0` for every additive group. Flatness and
+`TensorProduct.vanishesTrivially...` provide the family of integer coefficients,
+and reduction `toZMod` rules out all-even. The converse follows from an odd
+integer being a unit in Z2. Over `Localization.Away (2:Z)`, the same criterion
+plus a finite common denominator gives a `(2^N)` annihilator. Bézout therefore
+proves `q=0` from both tensor zeros, without a finiteness assumption.
+
+Applied to the already accepted genuine `MinusClass`, these produce literal
+integral (9) and full-ring (10), retaining `(1+c)a`. Applied to the unchanged
+divisor ray class, they return the original smooth principal divisor and every
+T congruence. Both tensor relations are premises, NOT outputs of the current
+idelic theorem and not replaced by DK13's group-ring/dual Fitting input. The
+actual S2-to-unlocalized ray-class transport, exact idelic/(1+c) module
+transport, normalized Θ/Fitting input, away-from-two relation, Euler reading
+and n=1 theorem remain open. No DKSW unit or rank theorem is claimed.
+
+m2 did not submit a solution and its literal layer adapter has no olean; do not
+count `DyadicLayerInstantiation.lean` as proved. Coordinator separately replayed
+only its four general `ActionIdentity` declarations, all standard axioms. The
+member's source/dependency audit records a 467-module, 278543-line pinned 4.36
+layer closure, and the small Lean 4.33 probe fails first at
+`ContinuousCompletionMap.lean:88` due `ramificationIdx'` versus
+`ramificationIdx (𝓞 K)`. This is a checked compatibility boundary, not a
+mathematical contradiction, proof of literal stability or permission to promote
+its draft. A general action/place adapter alone cannot disguise that gap.
+
+A coordinator source check additionally found
+`RitterWeissRayAction.rayNorm_eq_range`: `rayNorm` equals `id + c` range under
+its expressly stated action compatibility. This was checked in the actual
+retained Lean source (`lines 56–61`), not inferred from naming. It gives a
+useful next target but does not provide the actual equivariant module transport,
+ideal-splitting descent or normalized coefficients on its own.
+
+Sources, retained reports and coordinator logs:
+`checks/DKSW/IntegralKernelResult.md`, `IntegralKernel.replay.log`,
+`LayerInstantiationBoundary.md`, `LayerDependencyAudit.txt`, and
+`ActionIdentity.replay.log`. Root Elkies goal #1 and its unconditional class
+objective #251 remain open, untouched by this auxiliary result.

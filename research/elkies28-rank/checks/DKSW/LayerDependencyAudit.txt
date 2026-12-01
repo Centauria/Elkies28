@@ -1,0 +1,31 @@
+root=3ee3c6618953ad020767a6fae51224e5a0eccf0d
+erh_source=c578e9b1b80b7d649bde82eb8f0ff02d176ae301
+erh_toolchain=leanprover/lean4:v4.36.0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+layer_internal_modules=467
+layer_internal_lines=278543
+layer_internal_bytes=16792990
+adapter_attempt:
+DyadicLayerInstantiation.lean:1:0: error: object file '/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx4q9ome/m2/build/New/Congruences/FirstOrder/RibetLayerMinus.olean' of module New.Congruences.FirstOrder.RibetLayerMinus does not exist
+galois_attempt_first_error:
++ cd /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/literature/erh-totally-real/lean
++ /usr/bin/time -v lean -o /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx4q9ome/m2/build/Lib/Tate/SemilocalAlgebras/ContinuousCompletionMap.olean Lib/Tate/SemilocalAlgebras/ContinuousCompletionMap.lean
+Lib/Tate/SemilocalAlgebras/ContinuousCompletionMap.lean:88:4: error: Type mismatch: After simplification, term
+  Eq.symm (HeightOneSpectrum.valuation_liesOver L v w k)
+ has type
+  (HeightOneSpectrum.valuation L w) ((algebraMap K L) k) =
+    (HeightOneSpectrum.valuation K v) k ^ v.asIdeal.ramificationIdx' w.asIdeal
+but is expected to have type
+  (HeightOneSpectrum.valuation L w) ((algebraMap K L) k) =
+    (HeightOneSpectrum.valuation K v) k ^ w.asIdeal.ramificationIdx (𝓞 K)
+Command exited with non-zero status 1
+	Command being timed: "lean -o /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx4q9ome/m2/build/Lib/Tate/SemilocalAlgebras/ContinuousCompletionMap.olean Lib/Tate/SemilocalAlgebras/ContinuousCompletionMap.lean"
+	User time (seconds): 2.68
+	System time (seconds): 0.82
+	Percent of CPU this job got: 110%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+8f43b9b4d382ff0ea4e11b82309dc63554b70a9e95336116587fce149524c565  ActionIdentity.lean
+b058ad582259d765330af3289f5a5388a9e859106c6776e4e4d127075aaf2d90  DyadicLayerInstantiation.lean
+813e3d03cf5e7cd291a098fb865c40c898f44f2415fa05cb9723c5c00bdcc1eb  SmoothUnitQuotient.lean
