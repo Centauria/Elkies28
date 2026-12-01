@@ -1,0 +1,2 @@
+'Elkies28.PrimeAbove26.ncard_primesAbove_eq_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+2.20 sec 6822276 KiB
