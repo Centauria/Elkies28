@@ -1414,3 +1414,27 @@ Receipts/source: `checks/DKSW/`, including `SOURCE_DAG.md`, `OrbitResult.md`,
 The first real remaining arithmetic input is the actual (9)-to-(10) quotient
 and divisor interface, plus unit valuation/character reading, not abstract
 calculus rebranding. Only one bounded algebraic stage is committed here.
+
+### 29.32 DKSW quotient/lift, real ray class, and actual valuation interfaces
+
+`smx4k3onp` ended with three accepted directions and one explicitly open
+local-unit direction. Coordinator replays and source review verify:
+(1) generic M/P and correction-minus lifting gives actual full-ring
+δ•x=z+(1+c)•a, z∈P, feeding p9_main_integral, with nonzero integral C2
+control and proof minus quotient can not compatibly act on the full module.
+(2) Unmodified source smoothUnits/divD/divisorsOff/principalDivisors yield
+DivisorRayClass surjection and exact principal/smooth kernel; witness retains
+valuation_w(α−1)<1 and d_w=0 for all w∈T. The dual scalar minus-ring is not
+identified with the additive class-minus relation or P.
+(3) For an honest (11) relation spanSingleton u=d.prod ideals^exponents, the
+fractional count comparison gives neg-log valuation=d and valuation=exp(−d);
+outside support valuation=1. Genuine rationals (2)/(3) are a positive/off-
+orbit control. It addresses actual normalized finite-place data, not a
+Fourier placeholder.
+
+All new modules plus original four ray-dependencies built under Lean 4.33.1
+with only standard axioms. No actual DKS annihilation, unit construction,
+layerEulerReading or field-specific class model is obtained. The fourth
+local-unit direction ended with no accepted proof; it is NOT covered by these
+results. `checks/DKSW/README.md` R4–R6 and its per-component reports/logs
+keep the precise remaining full-ring/stability/δ and unit-local bridges.

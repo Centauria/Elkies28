@@ -1,0 +1,3 @@
+'DKSW.PrincipalDivisor.RationalControl.span_two_eq_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PrincipalDivisor.RationalControl.order_at_P2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PrincipalDivisor.RationalControl.valuation_at_P3' depends on axioms: [propext, Classical.choice, Quot.sound]

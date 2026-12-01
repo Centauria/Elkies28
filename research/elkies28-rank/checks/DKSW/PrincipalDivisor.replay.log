@@ -1,0 +1,29 @@
+research/elkies28-rank/checks/DKSW/DKSWPrincipalDivisor.lean:105:8: warning: automatically included section variable(s) unused in theorem `DKSW.PrincipalDivisor.twoPrimeDivisor_left`:
+  [IsDedekindDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/DKSW/DKSWPrincipalDivisor.lean:108:8: warning: automatically included section variable(s) unused in theorem `DKSW.PrincipalDivisor.twoPrimeDivisor_right`:
+  [IsDedekindDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/DKSW/DKSWPrincipalDivisor.lean:111:8: warning: automatically included section variable(s) unused in theorem `DKSW.PrincipalDivisor.twoPrimeDivisor_off`:
+  [IsDedekindDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.PrincipalDivisor.valuation_inv_eq_exp_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PrincipalDivisor.neg_log_valuation_eq_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PrincipalDivisor.neg_log_valuation_eq_of_principal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PrincipalDivisor.valuation_eq_exp_neg_of_principal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PrincipalDivisor.valuation_eq_one_of_principal_eq_of_notMem_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.PrincipalDivisor.neg_log_at_first_of_principal_eq_twoPrime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.PrincipalDivisor.valuation_eq_one_off_twoPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -144,3 +144,130 @@ The recent p9 documentation correction changes comments only, not any proof
 terms; the above commands replay the actual retained versions. A `Q`-algebra
 module cannot be silently treated as an integral DKSW coefficient/action
 interface just because its elaboration succeeds.
+
+## R4–R6: accepted second bundle (smx4k3onp)
+
+The next split had three accepted results; its fourth direction,
+nonarchimedean literal unit-locality, ended without an accepted solution.
+The added sources below have all been replayed by the coordinator. Their
+scope is a part of (9)–(11), not a complete DKSW unit construction.
+
+### R4: quotient/lift algebra with the right two-stage structure
+
+[`DKSWQuotientLift.lean`](DKSWQuotientLift.lean) uses a full commutative ring
+`R` and a class module `M/P`, then takes its correction quotient by `(1+c)`.
+`minus_annihilation_iff` gives a genuine lift `a` with `δ•x=(1+c)•a`.
+`exists_principal_correction_of_minus_annihilation` next extracts class
+membership:
+
+```
+∃z∈P, ∃a, δ•x = z + (1+c)•a.
+```
+
+`p9_integral_of_minus_annihilation` applies the already checked integral P9
+step to that exact, un-rationalized equation. Multiplication by `1-c` gives
+the (11)-shaped identity in the full module, lying in `P`.
+
+The companion [`DKSWC2IntegralLift.lean`](DKSWC2IntegralLift.lean) makes an
+integral, nontrivial control with the regular group ring acting on ℤ through
+the trivial character. It proves nonzero correction, nonzero scalar and
+quotient generator, actual quotient annihilation, and incompatibility of a
+would-be minus-ring action with the full original action. An explicitly
+abstract `P=⊥` test also runs the entire generic composition. Neither test
+pretends to be a finite number-field class group or a unit existence proof.
+
+See [the quotient/lift report](QuotientLiftResult.md) and fresh replay logs
+`QuotientLift.replay.log`, `C2IntegralLift.replay.log`.
+
+### R5: actual ray-class/smooth-principal kernel
+
+[`RayClassObjectInterface.lean`](RayClassObjectInterface.lean) uses the
+**unchanged** source `smoothUnits`, `divMap`, `divisorsOff`, `divD`, and
+`principalDivisors`. Its `DivisorRayClass` is the literal
+`divisorsOff H T ⧸ principalDivisors H T`, of the form abbreviated by
+`DKRayClass`. It proves the canonical surjection, kernel, equality criterion
+and smooth-unit generator criterion. The packaged witness provides
+
+```
+valuation_w(α - 1) < 1   and   (d_w = 0)    for every w∈T.
+```
+
+This supplies the `T`-principal correction with the correct nonzero field
+element and congruence, not a global integral-unit assumption. Equality of
+classes is exactly principality of their difference.
+
+See [ray-class report](RayClassObjectResult.md). It distinguishes this
+principal kernel from additive class-minus relations and the scalar
+`minusGroupRing O[G]/(1+c)`. The source `LayerClassDuality` action additionally
+requires `T`-stability; no undocumented DKLayerDual name is invented.
+The group above remains a finitely supported integer divisor quotient, not
+yet the source's full coprime-to-T fractional ideal equation.
+
+For verification, the coordinator compiled the original narrow dependencies
+directly from `.scratch/literature/erh-totally-real/lean/New/...`:
+SelmerModule → ExtDual → RayClassDivisors → BurnsSequence, followed by the
+new module. `RayClassObject.replay.log` records its standard-only axioms.
+
+### R6: principal ideal to signed valuations and off-orbit zero
+
+[`DKSWPrincipalDivisor.lean`](DKSWPrincipalDivisor.lean) applies to a Dedekind
+domain `R`, fraction field `K`, a nonzero element `u`, and an honest assumed
+relation
+
+```
+spanSingleton R⁰ u = d.prod (fun v n => (v.asIdeal : FractionalIdeal R⁰ K)^n).
+```
+
+It proves
+
+```
+-(v.valuation K u).log = d v,
+v.valuation K u = exp (-(d v)).
+```
+
+The first proof actually compares a generator `a/b` using
+`count_well_defined`, valuations at `a,b`, and
+`FractionalIdeal.count_finsuppProd`, rather than equating abstract
+coefficients without reasons. Off the support, the actual finite-place
+multiplicative valuation is `1` (normalized additive order zero). Its
+regular two-prime divisor recovers both chosen coefficients and all outside
+orders.
+
+[`DKSWPrincipalDivisorControls.lean`](DKSWPrincipalDivisorControls.lean)
+constructs the true height-one primes `(2),(3)` and proves an honest factorization
+of `(2 : Q)`: it gives normalized order one at `(2)` and actual valuation one
+at `(3)`. These are positive/off-orbit numerical controls, not abstract
+names introduced to hide an impossible DKSW hypothesis.
+
+See [principal-divisor report](PrincipalDivisorResult.md) and
+`PrincipalDivisor.replay.log`, `PrincipalDivisorControls.replay.log`.
+The actual `FinPlace` abbreviation and source `ordAt` mapping have been
+checked against this normalization.
+
+### Precise remaining dependency after this bundle
+
+The component chain is coherent only under its explicitly required source
+relation:
+
+```
+(9) --quotient lift--> (10) --integral P9--> (11)
+    --honest principal divisor--> coefficient valuation
+    --off support--> valuation=1.
+```
+
+It is **not** a construction of DKSW's theorem. Before advertising a completed
+dyadic-unit statement, one must still:
+
+* instantiate this on the correct full-ring ideal/divisor group with its
+  T-stable action and retain the required exact δ, not use the abstract C2
+  control as a substitute;
+* supply the genuine source annihilation and any missing class-level
+  stickelberger/compatibility data;
+* join rational C2's *formal* orbit readings to genuine integer orbit
+  valuations and then `layerEulerReading`, including the correct dyadic
+  depletion zero;
+* finish archimedean compatibility and nonarchimedean unit-locality. The
+  dedicated local-unit direction did not close these points.
+
+This bundle does not assume away those steps, nor confuse the new
+smooth-principal witness with an already constructed dyadic unit.
