@@ -1,0 +1,36 @@
+{
+  "queried": "2026-12-01",
+  "api": "https://lefttosolve.com/api/problems",
+  "receipts": [
+    {
+      "query": "averaged Colmez",
+      "url": "https://lefttosolve.com/api/problems?q=averaged+Colmez&limit=50",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "Yuan Zhang averaged",
+      "url": "https://lefttosolve.com/api/problems?q=Yuan+Zhang+averaged&limit=50",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "Kakde",
+      "url": "https://lefttosolve.com/api/problems?q=Kakde&limit=50",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "Silliman",
+      "url": "https://lefttosolve.com/api/problems?q=Silliman&limit=50",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "2310.16399",
+      "url": "https://lefttosolve.com/api/problems?q=2310.16399&limit=50",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    },
+    {
+      "query": "Brumer-Stark",
+      "url": "https://lefttosolve.com/api/problems?q=Brumer-Stark&limit=50",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    }
+  ]
+}
