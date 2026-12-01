@@ -1,0 +1,9 @@
+'DKSW.SourceAnnihilation.one_tmul_zmod_three_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.SourceAnnihilation.isUnit_three_z2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.SourceAnnihilation.two_smul_one_zmod_three_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.SourceAnnihilation.dyadic_tensor_kills_nonzero_quotient_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SourceAnnihilation.dyadic_tensor_kills_nonzero_two_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

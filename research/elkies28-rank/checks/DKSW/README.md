@@ -375,3 +375,105 @@ dependencies rebuilt where appropriate:
 `SmoothUnitQuotient.replay.log`, `IdealDivisorBridge.replay.log`, and
 `LocalUnitReadings.replay.log`. No full Axiom 4.36 compile, `bnfinit`,
 publication or root-rank result follows.
+
+## R10–R12: stability and the remaining integral/p-adic split
+
+All three directions in `smx4oslg0` have been checked, compiled by the
+coordinator, and accepted narrowly. Their overall run's `solved` label is for
+those directions only. DKSW's actual Fitting–annihilation and Euler reading
+stay open.
+
+### R10: base-prime stability for F-algebra automorphisms
+
+[`BasePrimeStability.lean`](BasePrimeStability.lean) uses `Ideal.comap_comap`
+and the fixed-base pointwise equality to prove
+
+```
+(primeAct σ.toRingEquiv⁻¹ w).under (𝓞 F) = w.under (𝓞 F).
+```
+
+Here `σ : L ≃ₐ[F] L`; the source locator is New's `FinPlace.below F` with the
+upstairs algebra map. It also has the source-shaped `.comap` proof and the
+`intEquiv` primeAct argument, so it does not require a blanket RingAut
+stability result. For `q : HeightOneSpectrum (𝓞 F)`, the inverse action
+preserves `{w | w.under (𝓞 F)=q}`. The result propagates to the already
+compiled smooth-unit quotient.
+
+The tower theorem supplies the exact shape
+`(w.under E).under F = w.under F`, and hence
+`primeAct σ⁻¹` also preserves the set
+`{w | w.under E .under F = q}` used by `layerPlacesAbove`.
+
+See [base-prime report](BasePrimeStabilityResult.md) and
+`BasePrimeStability.replay.log`; its ten main declarations have standard
+axioms only. **Not yet instantiated:** the literal dyadic scalar tower and
+`layerConjugation` at base `q`. The report distinguishes the general
+F-algebra statement from the remaining adapter that must compile with
+`layerBaseAlgebra` and the intended concrete tower, rather than simply naming
+that tower in a comment.
+
+### R11: explicit fractional-ideal/ℤ[G] action and stability of P
+
+[`FractionalIdealAction.lean`](FractionalIdealAction.lean) transports the
+public `New.BrumerStark.divAct` along the checked
+`idealDivisorOffEquiv`. It is therefore an actual action on nonzero
+fractional ideals away from `T`, not a convenient fake quotient action on
+some synonym for the ray class group.
+
+It proves that the transported action preserves `principalIdealDivisors H T`.
+This uses the genuinely equivariant source lemma
+`divMap_smoothAct` and `divAct_mem_principalDivisors`: `(g d)_{g w}=d_w`, with
+the `StablePrimes` hypothesis retained. The generator match is exactly the
+canonical principal off-corrections, not just any integers in a quotient.
+
+For commutative `G`, actual `Representation` and `Module.compHom` form an
+integral `ℤ[G]` module. Finite-support induction extends generator stability
+to all its scalars, and `principalSubmoduleOfGroupAction` supplies **the same**
+P that the previously generic `principalSubmoduleOfStable` asked for.
+
+See [action report](FractionalIdealActionResult.md) and
+`FractionalIdealAction.replay.log`. A concrete `StablePrimes` instance still
+needs the desired layer/base input; this result does not invent it, nor does
+it prove annihilation, δ or Euler reading.
+
+### R12: a real obstruction to reflecting tensor-zero to integral nonzero
+
+The closest generic New declarations located at the time of this audit are
+`New.OddPart.RitterWeiss.Tate.minus_tmul_eq_zero_of_mem_fitt` and the dyadic
+idelic annihilation theorem. They give zero after tensoring, in the quotient
+form indicated by their source types. They do not automatically exhibit a
+scaled integral δ nor the literal ideal-level `h9`.
+
+[`DyadicTensorLoss.lean`](DyadicTensorLoss.lean) provides a finite quotient
+control. It proves `3` is a unit in `ℤ_[2]`, while
+`2 • (1 : ZMod 3) ≠ 0` and its representative modulo the zero submodule is
+still nonzero. Nevertheless both pure `1`-tensors are zero. The reason is
+unit availability in `ℤ_[2]`, not false representatives.
+
+This is **not** a refutation of DKSW Theorem 1.2/2.4. Rather, it shows that
+those displayed tensor-zero conclusions alone cannot supply the required
+integral class annihilation. The remaining path needs actual scaled/integral
+lift objects, the correct ideal/module identification and the away-from-2
+argument provided by the paper; formal tensor relations cannot replace them.
+
+See [tensor boundary report](DyadicTensorResult.md) and its fresh replay.
+The separate full-chain compatibility failure described there provides no
+new theorem and is not used here. Likewise the `n=1, F=Q` classical
+Stickelberger case remains residual.
+
+### Exact focus after this checkpoint
+
+The broadly useful front-end interfaces are now materially more precise:
+base-prime stability, P stability and standard finite valuation/archimedean
+readout exist in compiled form. The next key issues are specifically:
+
+- assembling those instances for the real layer (including scalar-tower and
+  conjugation/base-q consistency), with a real scaled integral lift δ;
+- proving the actual annihilation on the corresponding fractional-ideal class
+  group with the full correction, then principal-unit/divisor construction;
+- matching the resulting true integer coefficients to Theta/
+  `layerEulerReading` and resolving `n=1` externally or by a proof.
+
+Ritter–Weiss/generalized Ribet/Fitting/modular-form core work remains largely
+ahead. None of these interfaces substitutes for that core theory or gives an
+Elkies28/rank/Dedekind-ERH conclusion.

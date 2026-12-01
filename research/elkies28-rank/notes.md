@@ -1465,3 +1465,30 @@ Coordinator rebuilt the modules plus the narrow original needed dependencies,
 with only standard axioms; all result notes remain local. Files
 `checks/DKSW/{SmoothUnitQuotient,IdealDivisorBridge,DKSWLocalUnitReadings}.lean`
 and their three replay/result files are the authoritative new receipts.
+
+### 29.34 Concrete base/P stability and an integral tensor warning
+
+`smx4oslg0` has three accepted, independently checked outcomes:
+A0. In general F-algebra automorphisms, base-fixed ideals and nested base-prime
+sets are primeAct stable, including the actual smoothUnit hT consumer. The
+proof uses Ideal.comap_comap and σ.commutes, not an arbitrary RingAut stability
+claim. The literal dyadic tower/layerConjugation instance remains to compile.
+B0. The divisor action is transported across the already certified exact
+nonzero ideal/divisor equivalence, with the source range-stable theorem and
+StablePrimes assumptions retained. Representation and Module.compHom make a
+genuine ℤ[G] action. Full generator and finite-scalar stability of the same P
+are proved, supplying subgroupOfStable's premise, not merely signed-coefficient
+stability.
+C0. `minus_tmul...of_mem_fitt` and dyadic tensor statements concern tensor-zero,
+not automatically integral nonzero class relation. New compiled ZMod3 quotient
+control proves 3∈ℤ_[2]ˣ, a nonzero scalar/nonzero quotient representative whose
+two tensors vanish. This legitimately blocks the naive tensor-zero to integral
+nonzero inference; it is NOT a counterexample to DKSW 2.4, which handles
+away-from-2 separately. Actual scaled lift, ideal/module map and away-from-2
+argument remain necessary; n=1/F=Q classical Stickelberger stays separate.
+
+Coordinators's fresh axiom reports (after explicit export-path corrections
+for receiver directories) are all standard. Three new reports and logs are
+`BasePrimeStabilityResult.md`, `FractionalIdealActionResult.md` and
+`DyadicTensorResult.md` under checks/DKSW, with independent replay log files.
+No new theorem about original rank or completed unit production follows.
