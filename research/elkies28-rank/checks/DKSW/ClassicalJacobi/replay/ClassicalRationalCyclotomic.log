@@ -1,0 +1,6 @@
+'New.OddPart.jacobi_mem_rationalCyclotomicField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.jacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.norm_jacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.decompGroup_le_cyclotomicKer_of_modEq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.neg_log_valuation_jacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.valuation_jacobiRationalCyclotomicUnit_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]

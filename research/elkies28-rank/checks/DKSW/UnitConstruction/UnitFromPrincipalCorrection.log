@@ -1,0 +1,11 @@
+'DKSW.IdealDivisorBridge.principalIdealOff_smoothAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdealDivisorBridge.principalIdealOff_div_smoothAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdealDivisorBridge.exists_smoothUnit_of_principalCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdealDivisorBridge.valuation_eq_one_of_principalCorrection_of_divisor_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdealDivisorBridge.layer_exists_smoothUnit_of_principalCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

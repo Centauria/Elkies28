@@ -1,0 +1,25 @@
+UnitDivisorSupport.lean:84:0: warning: automatically included section variable(s) unused in theorem `DKSW.IdealDivisorBridge.idealDivisorOff_group_smul_eq_zero_of_below_ne`:
+  [NumberField F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.IdealDivisorBridge.sum_character_mul_neg_log_valuation_eq_idealDivisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdealDivisorBridge.idealDivisorOff_of_smul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdealDivisorBridge.idealDivisorOff_group_smul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdealDivisorBridge.idealDivisorOff_group_smul_eq_zero_of_below_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdealDivisorBridge.below_primeAct_algEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdealDivisorBridge.mem_layerPlacesAbove_iff_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdealDivisorBridge.layer_unit_valuation_sub_one_lt_one_of_below_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdealDivisorBridge.layer_idealDivisorOff_group_smul_eq_zero_of_below_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdealDivisorBridge.layer_unit_valuation_eq_one_of_below_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

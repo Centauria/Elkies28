@@ -672,3 +672,122 @@ module under actual Lean 4.36 (`THETA_DIVISOR_OK`), and all ten principal
 axiom reports are standard. No L-value, normalized δ or h9 is assumed.
 The two results are meaningful actual field/divisor/unit progress, but not a
 finished DKSW unit or the Elkies equality.
+
+## R19: semantic controls, actual local units, and final-power assembly
+
+The accepted K/F/I/H components are now collected in
+[`UnitConstruction/`](UnitConstruction/README.md) and
+[`ClassicalJacobi/`](ClassicalJacobi/SOLUTION.md).
+They use the genuine layer and retain their arithmetic premises.
+
+* **Non-vacuity:** eleven new semantic declarations show that the
+  specialized `HasUnitSubStar` premise implies at least two infinite places,
+  so rank-one $E^+$ cannot occur. They also construct nontrivial conjugation
+  and odd characters, a nontrivial free orbit, large smoothing primes, and
+  inhabited full-splitting Frobenius hypotheses using actual Chebotarev.
+  This excludes only the $n=1$ branch of the **specialized endpoint**; it is
+  neither vacuity nor a solution of the general classical case. The semantic
+  rebuild audits three unchanged upstream declarations as well.
+* **Local unit construction:** sixteen checked declarations take a true
+  ideal equation (10) to $u=z/\operatorname{smoothAct}(c)z$, with the actual
+  principal ideal $(u)$, pointwise normalized valuations, norm one under all
+  complex embeddings, original smoothing congruences, and support above the
+  selected base prime. The source group-ring induction handles integer
+  scalars and its places; no generic support axiom is added.
+* **Power and assembly:** `RefinedUnitPower.lean` has seven standard-axiom
+  reports and `EndpointFromPrincipalCorrection.lean` three. From a genuine
+  (10), an honest orbit-divisor equality, and the scaled raw character sum,
+  the latter constructs the actual unit and takes the $2^{n-2}$ power to
+  obtain unscaled inverse-orbit readings. The full explicit $q$ premise is
+  present in `EndpointInspect.log`; an earlier draft missing that binder was
+  not accepted.
+* **Classical components:** the Jacobi replay rebuilt one unchanged library
+  module and four new modules, with sixteen standard-axiom reports. It
+  proves actual cyclotomic/layer/rational-cyclotomic membership, local orbit
+  orders, valuations, decomposition and archimedean facts. The analytic
+  `floorDiff` dictionary and final classical congruence still remain.
+
+These are compiled bounded components. None supplies normalized $\delta$,
+source annihilation, or a proof of `DKSWDyadicUnits`.
+
+## R20: analytic dictionary and complete-split stabilizer receipts
+
+The targeted Lake build for
+`New.LiteratureInputs.DyadicSplitStabilizer`,
+`New.LiteratureInputs.BrumerStarkTheta`, and
+`New.LiteratureInputs.DyadicUnitAdapter` now exits 0 (30,897 jobs including
+already cached/replayed dependencies). Its object hashes and the short
+terminal receipt are retained in [`AnalyticDictionary/`](AnalyticDictionary/README.md).
+The corrected audit imports all three targets and succeeds with eleven
+standard-axiom reports for the two dyadic theta-readout theorems, odd-value
+nonvanishing, quotient bijection and label identity, stabilizer and below-place
+lemmas, original-orbit coefficient extraction, and two theta comparison
+results. In particular `ERHLiteratureInputs.layerQuotient_eq_one_of_smul_eq_of_isFrob_layerKer`
+is now genuinely compiled, not merely read as source.
+
+The old audit had failed only because this target import was missing. The
+computation and proof statuses are separate: these are dictionary controls,
+not a producer of the unit consumed by `DyadicUnitAdapter`.
+
+## R21: full, unlocalized ray transport (smx4zbdnr/m5)
+
+[`RayTransport/`](RayTransport/README.md) contains six modules accepted as
+bounded component 9. The coordinator independently rebuilt them and both
+integral-kernel prerequisites from matching bytes: eight successful builds
+and 29 standard-axiom reports, ending in
+`M5_INDEPENDENT_REPLAY_OK`.
+
+The chain uses the actual one-real-place injection to reach full $S=\emptyset$
+idelic ray classes, expands the genuine source $\mathbb Z[G]$-action into
+signed full-ray twists, and transports the same finite sum to divisor ray
+classes over $\mathbb Z_2$ and `Localization.Away 2`. Quotient-kernel
+extraction returns a genuine smooth unit $z$ and correction representatives
+$a,ca$ with $[ca]=c[a]$. Dyadic input alone gives the necessary odd scalar;
+a same-class two-power or `Away(2)` relation gives the unscaled equation.
+A separate module proves that localized zero retains an $S$-supported
+correction, explicitly blocking the false $S_2\to$full implication.
+
+This removes a genuine transport gap. It still requires the actual
+one-real-place normalized annihilation and the genuine full-dual
+away-from-two arithmetic; it does not prove either.
+
+## R22: raw direct annihilation and split/saturated layers (smx4zbdnr/m7)
+
+[`DirectAnnihilation/`](DirectAnnihilation/README.md) contains accepted
+bounded component 10. Three modules were independently rebuilt with 24
+standard-axiom reports (`M7_INDEPENDENT_REPLAY_OK`). Signed coefficient
+symmetry explicitly factors the literal `inverseClassTheta` as $(1+c)A$ in
+the integral group ring. An explicit integral one-real-place map uses a
+fixed-place injectivity theorem, so cone annihilation descends to the full
+ray-minus quotient **before** scalar extension. The actual analytic split
+theorem supplies the sign symmetry in split layers and in saturated physical
+layers $2^b\mid P.q_1(s)$, with identical-representative tensor corollaries.
+
+The raw zero obtained this way is not DKSW's normalized
+$\Theta/2^{n-1}$ relation and must not be used to cancel a power of two on a
+module. The general nonsplit Ribet/Fitting inclusion remains unproved, as
+are normalized ideal (9), literal unit production, and Elkies28.
+
+## Current first missing inputs after R19–R22
+
+1. For the general endpoint, the normalized global Stickelberger/Fitting
+   input on the correct one-real-place class module, including the nonsplit
+   general case. The raw split/saturated result does not replace it.
+2. A genuine full-dual away-from-two relation for the **same normalized
+   class**. The odd-guarded `StrongBrumerStarkStatement 2` remains unusable.
+   Direction D has a separately developing conditional full-dual transport;
+   it is not counted as accepted arithmetic here.
+3. Join a true normalized full (9)/(10) to the selected orbit divisor,
+   match its scaled coefficients against the now-built analytic dictionary,
+   and transport the finite group unit to the literal quotient
+   `RibetLayerQuotient` with the original quantifier order and all four
+   conclusions. These are real assembly goals, not already discharged
+   hypotheses.
+4. For the paper's general $F=\mathbb Q$, $n=1$ theorem, connect the Jacobi
+   components to the analytic reading and final smoothing congruence.
+   The specialized endpoint's exclusion of this branch says nothing about
+   that separate source theorem.
+
+Ten directions of `smx4zbdnr` are accepted at this checkpoint. That count
+means ten scoped checked components, not a completed DKSW theorem, ERH, or
+rank proof. Directions B and D continue independently.

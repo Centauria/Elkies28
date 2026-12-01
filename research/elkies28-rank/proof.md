@@ -96,3 +96,42 @@ records; Michael Stoll's EllipticCurves and Mehta's EllipticCurveRank projects.
 The desk received the same findings in note #624606 and the lease was released with
 reason `missing_lemma`. The Ultramath board's `solved` label denotes completion of
 its assessment task, not proof of the rank statement.
+
+## Checked DKSW transport and local-unit boundary (not a DKSW proof)
+
+The current DKSW work has produced additional checked components, but no
+standard-axiom proof of `ERHLiteratureInputs.DKSWDyadicUnits` and no change to
+the main rank goal.
+
+* The semantic and actual local-unit modules in `checks/DKSW/UnitConstruction/`
+  build genuine $u=z/cz$ from a true ideal correction and prove its finite
+  valuations, archimedean norms and smoothing congruences. A checked
+  conditional assembly applies an explicit orbit-divisor identity and the
+  $2^{n-2}$ final power to get the inverse-orbit reading. The required
+  ideal, divisor and scaled-coefficient inputs all remain explicit.
+* The Jacobi files in `checks/DKSW/ClassicalJacobi/` have a full named-source
+  replay with sixteen standard-axiom reports, but no complete analytic or
+  smoothing assembly of the general classical case. The specialized
+  `HasUnitSubStar` endpoint does independently exclude rank-one $E^+$; that
+  is not vacuity and not a proof for general $F=\mathbb Q$.
+* The full-ray transport in `checks/DKSW/RayTransport/` was independently
+  rebuilt: eight modules and 29 standard-axiom reports. It transports a
+  genuine full $S=\emptyset$ idelic group-ring relation to smooth-principal
+  divisors, preserving the same class in both scalar localizations. Its
+  normalized annihilation and genuine full-dual away-two inputs remain open.
+* The raw/split package in `checks/DKSW/DirectAnnihilation/` independently
+  rebuilt three modules with 24 standard-axiom reports. Signed coefficients
+  factor a raw word through $1+c$, and a fixed-place integral injection gives
+  split/saturated full-ray zero. It does not prove the normalized word or
+  the general nonsplit theorem.
+* The analytic and stabilizer targets now build successfully. The eleven
+  axiom reports in `checks/DKSW/AnalyticDictionary/Audit.log` are standard,
+  including quotient reindexing, complete splitting and original-orbit
+  coefficients. The adapter still consumes, not produces, the required unit.
+
+The exact remaining DKSW boundary is therefore normalized global nonsplit
+annihilation on the appropriate one-real-place module, genuine normalized
+away-from-two input on the identical class, and literal quotient/analytic
+assembly of an actual unit. Existing logs establish the bounded implications
+only; no desired input is treated as proved because it has a matching type.
+The original unconditional rank status remains **NOT YET**.

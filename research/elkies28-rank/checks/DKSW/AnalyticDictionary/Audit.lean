@@ -1,0 +1,17 @@
+import New.LiteratureInputs.DyadicUnitCoefficients
+import New.LiteratureInputs.DyadicPrimeOrbit
+import New.LiteratureInputs.DyadicSplitStabilizer
+import New.LiteratureInputs.BrumerStarkTheta
+import New.LiteratureInputs.DyadicUnitAdapter
+
+#print axioms ERH.LiteratureInputs.dyadic_theta_all_qz_readings
+#print axioms ERH.LiteratureInputs.dyadic_theta_all_complex_readings
+#print axioms New.OddPart.SelmerLayer.oddLayerValue_ne_zero
+#print axioms New.OddPart.DyadicWordNonvanishing.layerLabelEquiv_layerQuotientRestriction
+#print axioms New.OddPart.DyadicWordNonvanishing.layerQuotientRestriction_bijective
+#print axioms ERHLiteratureInputs.mem_layerPlusSubgroup_of_fixes_layerField
+#print axioms ERHLiteratureInputs.layerQuotient_eq_one_of_smul_eq_of_isFrob_layerKer
+#print axioms ERHLiteratureInputs.layerPlace_below_eq_of_isPlaceOver
+#print axioms ERH.LiteratureInputs.exists_unit_with_original_orbit_coefficients
+#print axioms ERH.LiteratureInputs.dkClassWord_values
+#print axioms ERH.LiteratureInputs.dkThetaSharp_eq_classWord_awayTwo

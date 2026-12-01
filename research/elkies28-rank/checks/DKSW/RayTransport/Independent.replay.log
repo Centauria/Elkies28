@@ -1,0 +1,96 @@
+
+INDEPENDENT REBUILD DyadicIntegralKernel
+'DKSW.SourceAnnihilation.exists_not_two_dvd_zsmul_eq_zero_of_one_tmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SourceAnnihilation.one_tmul_eq_zero_of_not_two_dvd_zsmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SourceAnnihilation.one_tmul_eq_zero_iff_exists_not_two_dvd_zsmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SourceAnnihilation.zsmul_eq_zero_of_not_two_dvd_of_two_pow_zsmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD AwayTwoIntegralKernel
+'DKSW.SourceAnnihilation.exists_two_pow_zsmul_eq_zero_of_one_tmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SourceAnnihilation.zsmul_zero_of_dyadic_and_awayTwo_one_tmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD IdeleIdealTransport
+'DKSW.IdeleIdealTransport.map_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.dyadic_sum_eq_zero_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.awayTwo_sum_eq_zero_of_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.canonicalEquiv_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.divisor_dyadic_sum_eq_zero_of_idelic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.divisor_awayTwo_sum_eq_zero_of_idelic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD LocalizedRayCorrection
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-m5-independent/LocalizedRayCorrection.lean:34:0: warning: automatically included section variable(s) unused in theorem `DKSW.IdeleIdealTransport.offUnionInclusion_injective`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.IdeleIdealTransport.restrict_principalDivisorOff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.localizedClassMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.exists_smooth_principal_add_supported_of_localized_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD FullRayPrincipalCorrection
+'DKSW.IdeleIdealTransport.exists_principal_correction_of_minus_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.exists_not_two_dvd_principal_correction_of_one_tmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.exists_principal_correction_of_one_tmul_and_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.exists_not_two_dvd_smooth_principal_correction_of_idelic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.exists_smooth_principal_correction_of_idelic_and_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.exists_smooth_principal_correction_of_idelic_and_awayTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD FullRayGroupRingTransport
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-m5-independent/FullRayGroupRingTransport.lean:94:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [Finsupp.single_apply]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'DKSW.IdeleIdealTransport.layerAction_autLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.classProjection_fullAutRayAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.classProjection_groupRing_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.full_idelic_sum_eq_zero_of_groupRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.full_idelic_twist_sum_eq_zero_of_groupRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD FullRayGroupRingPrincipal
+'DKSW.IdeleIdealTransport.exists_not_two_dvd_smooth_principal_correction_of_groupRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+INDEPENDENT REBUILD RealPlaceFullRayTransport
+'DKSW.IdeleIdealTransport.idelic_annihilation_of_realPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.layer_idelic_annihilation_of_realPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+M5_INDEPENDENT_REPLAY_OK: eight modules; 29 standard-axiom reports.

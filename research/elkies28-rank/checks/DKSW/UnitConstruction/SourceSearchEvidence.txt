@@ -1,0 +1,17 @@
+DKSWDyadicUnits occurrences outside current swarm:
+../../../research/elkies28-rank/checks/DKSW/DKSWPrincipalDivisor.lean:43:Here `ord = -log` agrees with the summand in `DKSWDyadicUnits`. -/
+../../../research/elkies28-rank/checks/DKSW/CoreAudit.lean:8:not a proof of a Fitting membership or of `DKSWDyadicUnits`.
+../../../.scratch/dk-sw-layer-36/source/lean/New/LiteratureInputs/DyadicUnitCoefficients.lean:31:    (hUnit : ERHLiteratureInputs.DKSWDyadicUnits E b)
+../../../.scratch/dk-sw-layer-36/source/lean/New/LiteratureInputs/DyadicUnitAdapter.lean:27:    (hUnit : ERHLiteratureInputs.DKSWDyadicUnits E b) : BrumerStarkStatement 2 E b := by
+../../../.scratch/dk-sw-layer-36/source/lean/New/LiteratureInputs/DyadicUnitStatement.lean:45:def DKSWDyadicUnits : Prop :=
+
+KernelWordDivisibility occurrences:
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:23:* `kernelWordDivisibility_iff_unmarked`: the receiver's binder `KernelWordDivisibility` in that
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:26:So the receiver's binder `KernelWordDivisibility` is EQUIVALENT to: every smoothed word lies in
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:191:`KernelWordDivisibility`, the hypothesis of `dkswAtTwoInput_of_kernelDeterminants`, holds if and
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:196:    KernelWordDivisibility (E := E) b ↔
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:118:def KernelWordDivisibility : Prop :=
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:130:    (hdiv : KernelWordDivisibility (E := E) b) :
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:142:    (hdiv : ∀ (params : New.Parameters k) (s b : ℕ), KernelWordDivisibility (E := params.E s) b) :
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:158:    KernelWordDivisibility (E := stage) b := by
+../../../.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:183:      KernelWordDivisibility (E := params.E j) n) : ERH.DKSWAtTwoInput k := by

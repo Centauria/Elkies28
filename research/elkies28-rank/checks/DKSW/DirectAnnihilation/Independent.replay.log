@@ -1,0 +1,94 @@
+INDEPENDENT REBUILD IntegralMinusInjection
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-m7-independent/IntegralMinusInjection.lean:50:8: warning: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'New.OddPart.RitterWeiss.Tate.exists_integral_idelic_minus_injection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-m7-independent/IntegralMinusInjection.lean:155:22: warning: Variable name `hcw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'New.OddPart.RitterWeiss.Tate.exists_real_place_ray_minus_integral_injection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.integralIdelicMinusClassMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.RitterWeiss.Tate.integralIdelicMinusClassMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.integralIdelicMinusClassMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.RitterWeiss.Tate.realPlaceRayIntegralMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.RitterWeiss.Tate.realPlaceRayIntegralMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.realPlaceRayIntegralMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.RitterWeiss.Tate.realPlaceRay_quotient_eq_zero_of_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+INDEPENDENT REBUILD DirectMinusAnnihilation
+'New.OddPart.RitterWeiss.Tate.inverseClassTheta_eq_one_add_conj_mul_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.inverseClassTheta_smul_mem_normImage_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.inverseClassTheta_quotient_eq_zero_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.inverseClassTheta_one_tmul_quotient_eq_zero_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-m7-independent/DirectMinusAnnihilation.lean:208:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'New.OddPart.RitterWeiss.Tate.full_rayClass_inverseClassTheta_quotient_eq_zero_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.full_rayClass_inverseClassTheta_tmul_eq_zero_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.full_rayClass_inverseClassTheta_awayTwo_tmul_eq_zero_of_signed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.sum_single_eq_one_add_mul_of_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.sum_smul_of_eq_one_add_mul_of_involution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.smul_mem_normImage_of_eq_one_add_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.RitterWeiss.Tate.one_tmul_quotient_eq_zero_of_mem_normImage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+INDEPENDENT REBUILD SplitSignedCoefficients
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-m7-independent/SplitSignedCoefficients.lean:126:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'New.OddPart.DyadicSaturation.signedCoefficients_eq_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.DyadicSaturation.full_rayClass_inverseClassTheta_quotient_eq_zero_of_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.DyadicSaturation.exists_split_dyadic_of_saturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.DyadicSaturation.full_rayClass_inverseClassTheta_quotient_eq_zero_of_saturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+M7_INDEPENDENT_REPLAY_OK: three modules; 24 standard-axiom declarations.

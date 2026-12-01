@@ -1651,3 +1651,66 @@ Together E supplies z/cz and G gives its forward divisor/character formula.
 Still missing are normalized/Thetasource-annihilation and exact Away2, true
 S2/rayNorm transport, endpoint composition and n=1. Root #1 and deeper #282
 remain open; observed two failures do not force more case-search wrappers.
+
+### 29.39 DKSW semantic/unit, full-ray, raw-direct and analytic integration
+
+`smx4zbdnr` now has ten accepted **bounded** directions. This integration
+records the checked sources and receipts; it does not close the DKSW unit
+statement or any ERH/rank declaration. The DKSW index now has R19–R22 with
+per-file boundaries.
+
+First, the previously loose accepted K/F/I/H files are collected in
+`checks/DKSW/UnitConstruction/` and `checks/DKSW/ClassicalJacobi/`.
+The semantic replay has 11 new standard-axiom declarations plus three
+upstream reports: `HasUnitSubStar` really excludes rank-one E+ for the
+specialized endpoint, conjugation and odd sign data are nontrivial, large
+smoothing primes exist, and Chebotarev inhabits the split premise. This is
+not a vacuity trick and not the general classical case. Three actual local
+unit modules construct u=z/cz and all its local conditions from real (10),
+with 16 standard-axiom reports in their existing build logs. RefinedUnitPower
+(7) and EndpointFromPrincipalCorrection (3) preserve exact q/label directions
+and use the 2^(n−2) power. EndpointInspect expands the full main signature;
+the old missing-q draft remains rejected. Jacobi has a full five-module
+rebuild (one unchanged library module plus four new files) and 16 standard
+axiom rows. `floorDiff`→L and its final smoothing congruence are not proved,
+so no full classical theorem is claimed. The local unit modules' existing
+compiled receipts are marked as such; a complete independent replay of every
+upstream dependency during this integration is not claimed.
+
+Second, targeted Lake builds now cover
+`DyadicSplitStabilizer`, `BrumerStarkTheta`, and `DyadicUnitAdapter`.
+The final targeted command exits 0 and reports Build completed successfully
+(30897 jobs including cached/replayed dependencies). The corrected direct
+`Audit.lean` has eleven standard-axiom reports for the Euler dictionaries,
+odd nonvanishing, quotient reindexing, complete-split stabilizer,
+original-orbit coefficients, and two BrumerStarkTheta comparisons. The sole
+old failure was a missing target import, not a mathematical counterexample.
+See `checks/DKSW/AnalyticDictionary/`.
+
+Third, m5 completes a meaningful full-ray transport. Six new modules express
+one-real-place cone annihilation on full S=∅ idelic classes, expand the source
+integral group action into signed full-ray twists, identify those with actual
+divisor ray classes, and recover an original smooth-principal generator. The
+same sum acts in both coefficient localizations; an S-localized zero still
+leaves its S-supported correction. An independent rebuild of these six and
+two kernel prerequisites gives eight clean builds and 29 standard-axiom
+reports (`M5_INDEPENDENT_REPLAY_OK`). Required normalized one-real-place
+and genuine full-dual away-two arithmetic remains input, not an alias.
+Stored under `checks/DKSW/RayTransport/`.
+
+Fourth, m7's raw alternative was accepted only with its special-case limits.
+A sign-fibre sum explicitly factors inverseClassTheta=(1+c)A integrally.
+A genuine integral fixed-place ray injection descends integral zero before
+tensoring. Actual split coefficients and saturated layers 2^b|P.q₁s then give
+raw full-ray zero, with same-representative Z2 and Away2 corollaries.
+Three independently rebuilt modules give 24 standard axiom rows. This raw
+word is not Θ/2^(n−1): it does not cancel scalars on a class module or settle
+general nonsplit Fitting inclusion. Stored under
+`checks/DKSW/DirectAnnihilation/`.
+
+Current first missing inputs: general normalized nonsplit one-real-place
+annihilation, genuine normalized full-dual away-two on the identical class,
+and the remaining ideal-divisor/finite-group-to-literal-quotient analytic
+assembly. Direction D has newer conditional full-dual transport work but no
+accepted verdict yet; direction B remains active. Both will be judged on
+actual types and dependencies, not names. The main goal and ledger stay open.

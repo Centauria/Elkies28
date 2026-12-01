@@ -1,0 +1,13 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-zbdnr-m11/review/SplitPremiseNonVacuity.lean:45:57: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-zbdnr-m11/review/SplitPremiseNonVacuity.lean:28:0: warning: automatically included section variable(s) unused in theorem `DKSW.SemanticAudit.exists_split_frob_place_avoiding_smoothing`:
+  [IsCMField E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCMField E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.SemanticAudit.exists_split_frob_place_avoiding_smoothing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
