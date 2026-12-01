@@ -1,0 +1,3 @@
+'dedekind_criticalStrip_of_right_halfplane_and_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dedekind_xi_factors_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dedekind_criticalStrip_of_report_data' depends on axioms: [propext, Classical.choice, Quot.sound]

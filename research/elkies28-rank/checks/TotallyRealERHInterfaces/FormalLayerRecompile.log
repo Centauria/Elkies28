@@ -1,0 +1,79 @@
+# Commands run and their results (m2 formal-layer audit, smx4h0ntw)
+
+Working dir: `repo/.ultramath/smx4h0ntw/m2/build/`. Sources copied verbatim from the
+repository; oleans written only into my own build directory. Dependencies loaded from
+`repo/.scratch/descent-export` (existing accepted cache) plus the VM Mathlib oleans.
+
+```
+export LEAN_PATH="$B:$R/.scratch/descent-export:$R/research/elkies28-rank/checks:$LEAN_PATH"
+
+lean -o $B/RealKummerKill.olean   RealKummerKill.lean            # exit 0, 3.47 s
+lean -o $B/RealSignClosure.olean  RealSignClosure.lean           # exit 0, 4.15 s
+lean -o $B/CriticalStripCertificate.olean CriticalStripCertificate.lean   # exit 0
+lean -o $B/ERHGenerationApplication.olean ERHGenerationApplication.lean   # exit 0
+lean -o $B/LocalizedThirteenInterface.olean LocalizedThirteenInterface.lean # exit 0
+lean ClassCharacterDimTwo.lean                                   # exit 0
+lean Statements.lean                                             # exit 0
+```
+
+Axiom lines actually printed (excerpt; all declarations of every module above were
+printed by the module's own `#print axioms` block and/or by my `Statements.lean`):
+
+```
+'Elkies28.RealSignClosure.e28_discr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RealSignClosure.normalizedDeriv_signs' ...
+'Elkies28.RealSignClosure.pairSignFunctional_ne_zero' ...
+'Elkies28.RealSignClosure.pairSignFunctional_normMu' ...
+'Elkies28.RealSignClosure.exists_pairSignFunctional_killing_normMu' ...
+'Elkies28.RealSignClosure.twenty_nine_le_dimNormSel' ...
+'Elkies28.RealSignClosure.thirteen_le_localized_class' ...
+'Elkies28.RealSignClosure.localized_class_not_le_twelve' ...
+'Elkies28.RealSignClosure.rank_elkies28_le_28_of_localized_class13' ...
+'Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13' ...
+'dedekind_criticalStrip_of_right_halfplane_and_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dedekind_xi_factors_ne_zero' ...
+'dedekind_criticalStrip_of_report_data' ...
+'Elkies28.ERHAudit.finrank_le_thirteen_of_surjective_of_ker_eq' ...
+'Elkies28.ERHAudit.classTorsionRank2_le_thirteen_of_localization_certificate' ...
+'independent_pair_of_character_evaluations' ...
+'finrank_span_three_eq_two_of_character_evaluations' ...
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_26_places_and_localized_class13_of_kummer_kill' ...
+'Elkies28.E28Norm.dimNormSel_le_sixteen_add_localized_class_of_26_places' ...
+```
+
+Source hashes of the two audited RealSignClosure modules match the recorded
+`checks/RealSignClosure/SHA256SUMS`:
+```
+7abfc7dc052fdac5b3b070f90056f7fe5d96fcd939319f86a63a4567dc664177  RealSignClosure.lean
+1254bc41baacbe4438d4d128ef087df0289162497d054ca88e4fae7e3b6baf52  RealKummerKill.lean
+```
+`ClassCharacterDimTwo.lean` (`.ultramath/smx49f8oy/m1` and `/m3`, identical):
+```
+c74aabc51d8f62d25a9e84d879cf85acfa97f4fad08f4ac1da3da092555562c9
+```
+
+Exact `#check` output used in the audit report (whitespace flattened there):
+
+```
+Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13 :
+  SelmerUnitClass.classTorsionRank2 ↥((FactorPrimesAbove ... e28Factor).integer
+      (AdjoinRoot ↑e28Factor)) ≤ 13 →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+Elkies28.RealSignClosure.thirteen_le_localized_class :
+  13 ≤ SelmerUnitClass.classTorsionRank2 ↥((FactorPrimesAbove ... e28Factor).integer
+      (AdjoinRoot ↑e28Factor))
+Elkies28.E28Norm.rank_elkies28_eq_28_of_26_places_and_localized_class13_of_kummer_kill :
+  (FactorPrimesAbove ...).ncard = 26 → classTorsionRank2 (...) ≤ 13 →
+    (φ : NormSel →ₗ[ZMod 2] ZMod 2) → φ ≠ 0 →
+      (∀ P, φ (normMu P) = 0) → 28 ≤ finrank ℤ elkies28.Point → finrank = 28
+```
+
+Grep checks (0 hits each) for `opaque|sorry|admit|native_decide` in
+RealKummerKill, RealSignClosure, HimClosed, ScalarNormConsumer, NormUnitFullAdapter,
+LocalizedClassInterface, the three ERH interface sources, and ClassCharacterDimTwo:
+```
+0 0 0 0 0 0 0 0 0 0
+```
+
+Nothing was written outside `.ultramath/smx4h0ntw/m2/`. The repository working tree, the
+`formal/` sources and other members' directories were only read.
