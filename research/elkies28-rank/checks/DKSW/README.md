@@ -586,3 +586,40 @@ The subagent deadline was not falsely presented as a resumable VM interruption;
 The coordinator finished this bounded repair from the saved files/caches. No
 independent post-repair model review is claimed. The Lean kernel builds and
 coordinator's statement audit are the evidence here.
+
+## R16: precise missing Fitting/Hecke inputs (smx4zbdnr/m1)
+
+The accepted J contribution is a
+[source and alternative-input audit](FittingCoreAudit.md), not a new
+annihilation or unit theorem. The determinant-first unresolved proposition is
+`KernelWordDivisibility`: a determinant presentation and its Fitting generator
+do not by themselves prove that every smoothed integral word is divisible by
+this determinant. The actual theorem `kernelWordDivisibility_iff_unmarked`
+expresses exactly the missing unmarked Ribet/Fitting inclusion; its source
+comment expressly says that this is not proved there.
+
+The alternative Generalized-Ribet transfer route still requires genuine
+`StabilizedGlobalInput`, ordinary filtrations, irreducibility and attached
+Hecke/Euler inputs. The inspected definitions and Hecke consumers do not
+construct the global interpolation data from class formations or determinant
+formalism. The bounded literal-name/source search finds only definitions and
+consumers of that package at this checkpoint. This is a precise source-snapshot
+boundary, not a universal nonexistence claim or a prohibition on alternative
+cohomological proofs. A stale comment claiming a nonexistent
+`kernelWordDivisibility_of_character_word_count` is explicitly not used as a
+producer.
+
+Primary-paper comparison confirms the distinction: DKSW Theorem 2.7 transforms
+an existing inclusion into equality using its analytic/length input. It cannot
+replace the separate generalized-Ribet construction behind that inclusion
+via Theorems 2.15–2.16 and §3. Likewise supported-character nonvanishing is
+not determinant divisibility. The genuinely proved split-place exception is
+retained as a special case, not generalized to a nonsplit layer.
+
+The final `CoreAudit.lean` does **not** add a theorem. It prints axioms for five
+already present transport declarations. `FittingCoreAudit.replay.log` records
+the coordinator's successful independent rebuild from the exactly matching
+bytes with the actual Lean 4.36 executable. All five existing declarations
+have only the standard axioms. This evidence prevents a conditional transport
+from being mistaken for the missing arithmetic producer; it does not close
+Fitting input, unit construction, `DKSWDyadicUnits`, or the original rank goal.

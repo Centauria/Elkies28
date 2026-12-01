@@ -1,0 +1,25 @@
+SOURCE ROOT: .scratch/dk-sw-layer-36/source
+
+== StabilizedGlobalInput occurrences (retained source and research) ==
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/LocalizedRibetDeterminant.lean:130:    (hk : 2 < weight) (hweight : (p^d).totient ∣ weight - 1) (G : StabilizedGlobalInput F p)
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/LocalizedHilbertAttachment.lean:173:def StabilizedGlobalInput : Type 1 :=
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/LocalizedHilbertAttachment.lean:179:def StabilizedOrdinaryInput (G : StabilizedGlobalInput F p) : Prop :=
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/LocalizedHilbertAttachment.lean:185:def StabilizedIrreducibilityInput (G : StabilizedGlobalInput F p) : Prop :=
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/LocalizedHilbertAttachment.lean:195:    (hb : CoversHilbertLevel n p bad) (G : StabilizedGlobalInput F p)
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/AuxiliaryHilbertAttachment.lean:100:theorem LocalizedAttachmentInput.of_global (G : StabilizedGlobalInput F p)
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/CofinalRibetDeterminant.lean:483:    (G : StabilizedGlobalInput F p)
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/BrumerStark/CofinalRibetDeterminant.lean:491:    (G : StabilizedGlobalInput F p)
+
+== KernelWordDivisibility occurrences ==
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:23:* `kernelWordDivisibility_iff_unmarked`: the receiver's binder `KernelWordDivisibility` in that
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:26:So the receiver's binder `KernelWordDivisibility` is EQUIVALENT to: every smoothed word lies in
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:191:`KernelWordDivisibility`, the hypothesis of `dkswAtTwoInput_of_kernelDeterminants`, holds if and
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissArchJoinMinus.lean:196:    KernelWordDivisibility (E := E) b ↔
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:118:def KernelWordDivisibility : Prop :=
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:130:    (hdiv : KernelWordDivisibility (E := E) b) :
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:142:    (hdiv : ∀ (params : New.Parameters k) (s b : ℕ), KernelWordDivisibility (E := params.E s) b) :
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:158:    KernelWordDivisibility (E := stage) b := by
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/RitterWeissStageScalarCaller.lean:183:      KernelWordDivisibility (E := params.E j) n) : ERH.DKSWAtTwoInput k := by
+
+== Named producer claimed by a stale comment ==
+.scratch/dk-sw-layer-36/source/lean/New/Congruences/FirstOrder/DyadicWordNonvanishing.lean:38:   `kernelWordDivisibility_of_character_word_count` (and shows the image of `word(θ)` in

@@ -1581,3 +1581,38 @@ checks. `checks/DKSW/Lean36/README.md` records exact versions and the command;
 The requested toolchain/literal-hT gap is closed. Source Fitting/Theta,
 S2/rayNorm/ideal module transport, Away(2), unit and Euler/base cases stay open.
 Root goal #1 and class objective #251 remain open as before.
+
+### 29.37 Fitting/Hecke alternative-input audit (smx4zbdnr/m1)
+
+The long focused third-paper run has produced its first accepted scoped report,
+a negative/alternative-input audit rather than a unit/Fitting proof. The two
+existing routes were checked against actual Lean declarations and primary DKSW
+text rather than accepting another generic fitting wrapper.
+
+The determinant route's first unresolved arrow is `KernelWordDivisibility`, not
+presentation of bases or determinant construction. Its precise theorem
+`kernelWordDivisibility_iff_unmarked` identifies it with the unmarked-real-place
+Ribet inclusion, expressly documented as unproved. The arithmetic splitting
+exception has indeed been proved, but cannot be generalized to nonsplit layers.
+
+The generalized-Ribet transfer route still requires a nonprovided global
+Hecke interpolation package: `StabilizedGlobalInput`,
+`StabilizedOrdinaryInput`, `StabilizedIrreducibilityInput`, and attached
+class/Euler data. The examined exact names have definitions and consumers, not
+an established producer in the retained source/research snapshot. This is a
+bounded snapshot audit, not a general impossibility result or a reason to avoid
+a genuinely different direct cohomological strategy. Nonvanishing and reverse
+length/index/equality calculations cannot create the missing inclusion. The
+retained `kernelWordDivisibility_of_character_word_count` comment is stale and
+does not name an existing declaration.
+
+The submitted `CoreAudit.lean` prints axioms for five EXISTING transport
+theorems, never creates five new theorems. Coordinator copied its exact bytes
+and finally finished the queued independent rebuild under actual Lean 4.36
+with nonempty olean. All five existing declarations use only the standard
+axioms. The queued foreground timeout was merely the twelve-member compile
+lock; it was not a proof failure or deadlock. No other member's compile was
+stopped, and the independent check completed successfully before the result
+was archived. `FittingCoreAudit.md`, `FittingCoreAudit.replay.log` and
+`FittingCoreAuditSourceEvidence.txt` retain the scope and receipts. #282 and
+root #1 remain open; this first J result does not change them.
