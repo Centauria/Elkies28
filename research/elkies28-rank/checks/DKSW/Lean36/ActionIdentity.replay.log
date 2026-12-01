@@ -1,0 +1,48 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lean36/ActionIdentity.lean:30:0: warning: automatically included section variable(s) unused in theorem `DKSW.LayerAction.primeAct_ringEquiv_eq_smul`:
+  [NumberField F]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lean36/ActionIdentity.lean:36:0: warning: automatically included section variable(s) unused in theorem `DKSW.LayerAction.primeAct_ringEquiv_inv_eq_smul`:
+  [NumberField F]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lean36/ActionIdentity.lean:42:0: warning: automatically included section variable(s) unused in theorem `DKSW.LayerAction.primeAct_algEquiv_eq_smul`:
+  [NumberField F]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.LayerAction.primeAct_ringEquiv_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.primeAct_ringEquiv_inv_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.primeAct_algEquiv_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.stablePrimes_of_galois_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lean -j 1 --tstack=400000 -R /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lean36 -DautoImplicit=false -DrelaxedAutoImplicit=false -DmaxSynthPendingDepth=3 -DmaxHeartbeats=4000000 -Dpp.unicode.fun=true -o /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lean36/ActionIdentity.olean /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lean36/ActionIdentity.lean"
+	User time (seconds): 0.90
+	System time (seconds): 0.35
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3768056
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 88002
+	Voluntary context switches: 438
+	Involuntary context switches: 27
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

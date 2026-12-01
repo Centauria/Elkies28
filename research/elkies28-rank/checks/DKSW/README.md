@@ -523,15 +523,15 @@ unused-instance warnings are harmless; all four axiom reports are standard.
 See `ActionIdentity.replay.log`.
 
 The literal `layerPlacesAbove`/`layerConjugation` adapter in
-`.ultramath/smx4q9ome/m2/DyadicLayerInstantiation.lean` **has never compiled**
-and is not a checked theorem. Its real layer dependencies target Lean 4.36 and
-are not available as compatible compiled modules here. A small dependency
-attempt fails in `ContinuousCompletionMap.lean:88` over the 4.33/4.36
-`ramificationIdx` API. This is an elaboration/toolchain boundary, not a
-mathematical counterexample or proof of source consistency. The exact boundary
-is in [the layer audit](LayerInstantiationBoundary.md) and
-`LayerDependencyAudit.txt`; no full Axiom rebuild, toolchain installation or
-unlabelled draft promotion was done.
+**Historical status at `smx4q9ome`:** its
+`.ultramath/smx4q9ome/m2/DyadicLayerInstantiation.lean` did not compile, and
+the matching 4.36 layer dependencies had not yet been built. A small dependency
+attempt failed in `ContinuousCompletionMap.lean:88` over the 4.33/4.36
+`ramificationIdx` API. This was an elaboration/toolchain boundary, not a
+mathematical counterexample. It is superseded by the completed R15 toolchain
+and adapter build below; its original failure evidence remains in
+[the layer audit](LayerInstantiationBoundary.md) and
+`LayerDependencyAudit.txt`.
 
 A further coordinator source check found `RitterWeissRayAction.rayNorm_eq_range`:
 under its specific action compatibility, it identifies `rayNorm` with the
@@ -540,6 +540,49 @@ and action still need to be transported to the ideal class module, together
 with `S₂` descent and the normalized scalar input. It does localize the next
 module-transport question and avoids reinventing the norm-range identity.
 
-The overall checkpoint therefore adds real coefficient-level information and a
+The R10–R14 checkpoint therefore adds real coefficient-level information and a
 small checked compatibility API, **not** literal DKSW annihilation, a constructed
-unit, completed layer instantiation, ERH or an Elkies28 upper bound.
+unit or an Elkies28 upper bound. R15 now supplies the separately missing
+literal layer instantiation.
+
+## R15: real 4.36 layer instantiation and stable local congruence
+
+[The Lean 4.36 result](Lean36/README.md) resolves the toolchain boundary and
+compiles the true dyadic layer adapter. The exact locked source `c578e9b1` is
+used with Lean `611c117b` (4.36.0), Mathlib `fc4f59e5`, and the pinned
+DedekindZetaZeroFree revision. An explicit process-level check records the
+actual compiler path and version; no 4.33 executable or library leaks into
+this build. No global toolchain upgrade was made.
+
+The selected two-target layer build completed 30,200 Lake jobs successfully
+in 2 h 55 m. Its checked internal import traversal is 467 modules (`Lib` 408,
+`New` 59); all are built. `BaseModules.tail.log` retains the completion
+receipt, and `Lean36/replay.sh` reproduces the three adapter modules against
+these caches. Earlier runtime observations about a much smaller dependency
+closure were corrected rather than concealed by the changing Lake counter.
+
+Five genuine layer-specific results are now checked:
+`primeAct_inv_mem_layerPlacesAbove`,
+`layerConjugation_primeAct_inv_mem_layerPlacesAbove`,
+`layerConjugation_div_unitAct_mem_smoothUnits`,
+`layerConjugation_valuation_div_aut_sub_one_lt_one`, and
+`stablePrimes_layerPlacesAbove`. They use the actual layer and conjugation,
+and explicitly `New.BrumerStark.smoothUnits`. Together with three smooth-unit
+and four action-identity declarations, all **12** principal axiom reports are
+standard only. Two nonfatal proposition/def reducibility linter warnings and
+three unused-number-field warnings have no proof-theoretic effect.
+
+The repair uses the pinned subtype tower, a noncolliding local name for the
+group notation, coherent section binders, and precise `smoothUnits`
+qualification. It does not substitute generic fields or alter the targeted
+mathematical conditions. This is exactly the literal layer stability/hT and
+its congruence; it is **not** normalized `Theta`/Fitting or idelic
+(9)/(10)–(11) evidence, S2-to-ideal-class/rayNorm transport, Away(2), a
+constructed unit, `layerEulerReading`, or n=1. The broader open arithmetic
+objective still stands.
+
+The subagent deadline was not falsely presented as a resumable VM interruption;
+`ultramath_resume` accepted neither an active run nor the expired deadline.
+The coordinator finished this bounded repair from the saved files/caches. No
+independent post-repair model review is claimed. The Lean kernel builds and
+coordinator's statement audit are the evidence here.

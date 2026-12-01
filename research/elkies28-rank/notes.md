@@ -1541,3 +1541,43 @@ Sources, retained reports and coordinator logs:
 `LayerInstantiationBoundary.md`, `LayerDependencyAudit.txt`, and
 `ActionIdentity.replay.log`. Root Elkies goal #1 and its unconditional class
 objective #251 remain open, untouched by this auxiliary result.
+
+### 29.36 Real dyadic layer instantiation completed under pinned Lean 4.36
+
+The user selected this specific toolchain/adapter objective. Exact 4.36.0 was
+installed without changing default 4.33.1, and the exact pinned package set was
+retained. Matching Mathlib cache 9,117 artifacts did not remove the large real
+application import closure. Its two-target build completed **30200 jobs**, exit
+0, in 2 h 55 m. Static traversal identified exactly **467** required project
+modules: `Lib=408`, `New=59`. At the user's request CPU affinity was expanded
+live from one to all four cores without restarting or dropping artifacts.
+
+`checks/DKSW/Lean36/DyadicLayerInstantiation.lean` now compiles with the real
+`RibetLayerMinus`, `RitterWeissLayer`, `layerPlacesAbove 2 E b q` and
+`layerConjugation`. Five main declarations establish the inverse-prime hT,
+conjugation hT, actual smooth-unit quotient, nonarch valued congruence and full
+`StablePrimes`. They all have only `propext`, `Classical.choice`, `Quot.sound`.
+Together with three smooth-unit and four action-identity reports there are 12
+standard principal axiom records. The source includes two harmless class-def
+linter warnings, not holes. The actual compiler under `lake env` was also
+inspected: its absolute 4.36 executable has commit `611c117b`.
+
+Repairs, not generic substitutions: the native pinned Subfield tower instance,
+renamed local group notation `GAL` (to avoid `primeAct (G := ...)` macro
+conflict), coherent section binding of `b`, and explicit
+`New.BrumerStark.smoothUnits` qualification. The old failure explicitly remains
+unproved in its own run rather than rewritten as a success. The member's final
+Lean-dag had the same tower/binder errors; coordinator fixed and replayed them.
+
+The subagent did hit ordinary deadline rather than a VM `interrupted` state.
+`ultramath_resume` correctly rejects both a live run and a completed deadline,
+so a resume could not occur. Work was continued locally from existing source
+and complete caches, with no replacement swarm, no duplicate imports/build and
+no new root paper claim. Post-repair independent model review was not performed;
+actual kernel builds, source-level type inspection and replay logs are the
+checks. `checks/DKSW/Lean36/README.md` records exact versions and the command;
+`replay.sh` exits `LEAN36_ADAPTER_OK` only after all 12 declarations pass.
+
+The requested toolchain/literal-hT gap is closed. Source Fitting/Theta,
+S2/rayNorm/ideal module transport, Away(2), unit and Euler/base cases stay open.
+Root goal #1 and class objective #251 remain open as before.

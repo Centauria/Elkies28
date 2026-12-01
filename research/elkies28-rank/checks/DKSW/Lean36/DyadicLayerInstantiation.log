@@ -1,0 +1,16 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/coordinator-review/DyadicLayerInstantiation.lean:71:0: warning: Definition `DKSW.LayerAction.stablePrimes_layerPlacesAbove` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/coordinator-review/DyadicLayerInstantiation.lean:71:0: warning: Definition `stablePrimes_layerPlacesAbove` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'DKSW.LayerAction.primeAct_inv_mem_layerPlacesAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.LayerAction.layerConjugation_primeAct_inv_mem_layerPlacesAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.LayerAction.layerConjugation_div_unitAct_mem_smoothUnits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.LayerAction.layerConjugation_valuation_div_aut_sub_one_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.LayerAction.stablePrimes_layerPlacesAbove' depends on axioms: [propext, Classical.choice, Quot.sound]

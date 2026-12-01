@@ -50,12 +50,17 @@ those should be silently converted into new “background axioms” to reduce th
 apparent cost. Current source-directory keyword counts are not proof that
 such prerequisites are or are not available.
 
-Other major uncertainty: Axiom's project pins Lean 4.36.0 while this VM has
-4.33.1 and has not rebuilt the full project. Porting/rebuilding/refactoring
-is outside the table, as are the remaining reflection, BDF and full KSW
-finite imports toward the actual Elkies target. The complete Axiom
-million-line proof itself is not included in an estimate for only these
-three external papers.
+Other major uncertainty: Axiom pins Lean 4.36.0 while this VM originally
+provided only 4.33.1. The toolchain setup has since been completed without
+changing that default: the matching 4.36 compiler and pinned dependencies have
+built the two required layer targets, and the literal adapter and its standard
+axiom reports are checked in `checks/DKSW/Lean36/`. This removes the earlier
+toolchain/adapter barrier, but is not a complete independent rebuild or full
+review of the Axiom main development, nor a proof of its three external
+literature inputs. Further toolchain refactoring and the remaining reflection,
+BDF and full KSW finite imports toward the actual Elkies target remain outside
+the table. The complete Axiom million-line proof itself is not included in an
+estimate for only these three external papers.
 
 ## Cheapest subprojects versus actual admission
 
