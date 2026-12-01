@@ -1714,3 +1714,32 @@ and the remaining ideal-divisor/finite-group-to-literal-quotient analytic
 assembly. Direction D has newer conditional full-dual transport work but no
 accepted verdict yet; direction B remains active. Both will be judged on
 actual types and dependencies, not names. The main goal and ledger stay open.
+
+### 29.40 Away-from-two duality and normalized literal endpoint assembly
+
+m3 accepted as bounded component 11 after independent six-module replay
+(26 standard-axiom reports). `checks/DKSW/AwayTwo/` now proves that a genuine
+full-dual Strong BS Fitting hypothesis gives the original `Away(2)`/two-power
+relation on actual full divisor classes. It constructs the contragredient and
+signed-twist/norm-range comparisons; one explicit factor 2 occurs in the
+antisymmetric dual transfer. The arithmetic fitting premise is not supplied.
+`DK13LayerStatement` is a proposition with `[Fact (ℓ≠2)]`, not such a source
+producer at ℓ=2.
+
+The coordinator also completed the remaining conditional analytic/quotient
+assembly now enabled by the built targets. `QuotientCharacterSum.lean`
+reindexes the raw sum through `layerQuotientEquiv` and, from the integral
+relation N*θ'=θ for N=2^(n−2), derives the actual normalized refined reading
+using the genuine Dirichlet dictionary. `EndpointNormalizedAssembly.lean`
+composes this with h10 and hθdiv and proves an actual unit with **all four**
+literal endpoint properties, including `layerEulerReading` on the profinite
+quotient and the direct below-q congruence. The three axiom reports are
+standard. Report and sources: `UnitConstruction/NormalizedEndpointResult.md`.
+
+This is not a unit theorem from nothing: h10, hθdiv, the normalized integral
+coefficient law and all analytic source data remain visible. No universally
+quantified `DKSWDyadicUnits`, normalized Fitting inclusion or full-dual
+Strong BS membership is asserted. The remaining deep input is precisely
+constructing the normalized global class equations plus that underlying
+full-dual membership. The Jacobi general case is unchanged. Source-assembly
+checks are self+Lean, not falsely claimed independent model review.

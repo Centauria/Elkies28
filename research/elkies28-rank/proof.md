@@ -135,3 +135,27 @@ away-from-two input on the identical class, and literal quotient/analytic
 assembly of an actual unit. Existing logs establish the bounded implications
 only; no desired input is treated as proved because it has a matching type.
 The original unconditional rank status remains **NOT YET**.
+
+## Away-from-two duality and the normalized quotient assembly
+
+The accepted away-from-two package in `checks/DKSW/AwayTwo/` now proves the
+conditional implication from a genuine full-dual Fitting membership to the
+literal `Away(2)` or two-power relation on the original, unlocalized divisor
+ray classes. Its independent six-module replay has 26 standard-axiom reports.
+The full-dual arithmetic input is still open: the retained
+`DK13LayerStatement` carries an odd-prime stage assumption and is not a
+standard-axiom producer for the required dyadic condition.
+
+Separately, `checks/DKSW/UnitConstruction/QuotientCharacterSum.lean` and
+`EndpointNormalizedAssembly.lean` now close the conditional analytic/quotient
+assembly. Given the actual normalized ideal equations, their integral
+coefficient law and genuine Dirichlet data, the latter produces a unit with
+all four literal conclusions, including the exact profinite inverse-orbit
+reading and direct smoothing congruence. Its three new axiom reports contain
+only the standard three. This is a self-checked Lean development, not an
+independent model review or a proof of `DKSWDyadicUnits`.
+
+Hence the remaining work is not further transport boilerplate: construct the
+normalized global class equations and the genuine full-dual Strong
+Brumer--Stark membership. The general Jacobi classical case and the original
+unconditional rank target are still open.

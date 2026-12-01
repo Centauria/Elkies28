@@ -791,3 +791,49 @@ are normalized ideal (9), literal unit production, and Elkies28.
 Ten directions of `smx4zbdnr` are accepted at this checkpoint. That count
 means ten scoped checked components, not a completed DKSW theorem, ERH, or
 rank proof. Directions B and D continue independently.
+
+## R23: genuine full-dual to original-class away-from-two transport
+
+Accepted direction D (`smx4zbdnr/m3`) is now
+[`AwayTwo/`](AwayTwo/VERIFICATION.md), bounded component 11. Four specialized
+new modules establish the ordinary Pontryagin dual transfer, its genuine
+contragredient form, and specialization to the full unlocalized divisor ray
+class group. Together with the two unchanged integral kernels, the independent
+replay has six successful builds and 26 standard-axiom reports.
+
+The dual argument uses character separation, removes $(1+c)$ by
+antisymmetrization, and introduces exactly one factor $2$ via
+$[c(an)]=-[an]$. The group-ring involution has the checked relationship
+$(\theta^\#)f=f\circ\theta$. On the actual layer, basis scalars expand as the
+same signed divisor twists used by R21, and the `normImage` correction equals
+the principal-divisor star range. Given the genuine full-dual Strong
+Brumer--Stark Fitting membership, the result is the literal `Away(2)` tensor
+zero or two-power annihilation on the original class, not merely a character-
+or group-ring-localized statement.
+
+This does not prove that remaining membership. In particular the retained
+`DK13LayerStatement` is only a proposition with `[Fact (ℓ ≠ 2)]`; it cannot be
+silently instantiated to discharge the dyadic requirement.
+
+## R24: literal normalized analytic/quotient assembly completed conditionally
+
+Coordinator-written
+[`QuotientCharacterSum.lean`](UnitConstruction/QuotientCharacterSum.lean) and
+[`EndpointNormalizedAssembly.lean`](UnitConstruction/EndpointNormalizedAssembly.lean)
+now compile against the real dictionaries and accepted local-unit work.
+`exists_unit_of_h10_normalized_coefficients` consumes an actual normalized
+ideal/divisor equation, its integral relation $N\vartheta=\theta$ for
+$N=2^{n-2}$, and the genuine Dirichlet/smoothing data. It produces a unit
+with the exact four conclusions on the profinite quotient: off-prime valuation
+one, archimedean norm one, the inverse-orbit `layerEulerReading`, and the $T$
+congruence. The final sum and characters use `layerQuotientEquiv.symm` and
+the proved label identity; the same $N$ normalizes coefficients and powers
+the unit. The three new principal axiom reports are standard.
+
+The quotient/analytic assembly gap described at R19 is therefore closed
+**conditional on those actual normalized ideal inputs**. This is not a proof
+of `DKSWDyadicUnits`: the normalized global annihilation and underlying
+full-dual membership remain. The fixed-prime arithmetic inputs must still be
+constructed for every required sequence of primes. Eleven bounded swarm
+components are accepted; normalization direction B is still active and is
+not counted as a new result merely because its drafts are becoming sharper.
