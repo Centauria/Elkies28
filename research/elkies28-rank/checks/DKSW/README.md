@@ -623,3 +623,52 @@ bytes with the actual Lean 4.36 executable. All five existing declarations
 have only the standard axioms. This evidence prevents a conditional transport
 from being mistaken for the missing arithmetic producer; it does not close
 Fitting input, unit construction, `DKSWDyadicUnits`, or the original rank goal.
+
+## R17: actual layer principal correction and $(1-c)$ generator
+
+`smx4zbdnr/m8` completed the real E component in
+[`LayerPrincipalCorrection.lean`](LayerPrincipalCorrection.lean), with the
+[scoped report](LayerPrincipalCorrectionResult.md) and independently rebuilt
+[`LayerPrincipalCorrection.replay.log`](LayerPrincipalCorrection.replay.log).
+All ten reused helper sources are byte-identical to the accepted project files.
+
+Six declarations now prove, on the actual layer, not a stand-in module:
+
+* full `MonoidAlgebra ℤ GAL` stability of the genuine ray-principal fractional
+  ideals, from the checked literal `stablePrimes_layerPlacesAbove`;
+* the exact equivariance `g • (z) = (smoothAct g z)` in the canonical
+  ideal/signed-divisor module;
+* principal-ideal of a unit ratio is subtraction in the additive ideal group,
+  and therefore `(1-of c) • (z) = (z / smoothAct c z)`;
+* with the genuine two-stage minus h9 retained as the sole annihilation
+  premise, actual smooth $z$ and coprime $a$ satisfying (10); and with
+  $(1-c)\delta=\varepsilon$, the explicit (11) principal ideal
+  $\varepsilon \cdot P=(z/\mathrm{smoothAct}\ c\ z)$, using `layerConj_sq`.
+
+This closes the real principal stability and generator portion of DKSW
+(10)–(11). It supplies neither normalized $\delta,\varepsilon$ nor h9, the
+idelic/S2 transport, away-from-2, unit endpoint or local character conclusions.
+Ten helper modules and the new module were rebuilt in a fresh source root in
+about 95 seconds; all six new principal axiom lists contain only the standard
+three.
+
+## R18: actual orbit coefficients and forward character readings
+
+`smx4zbdnr/m9` complements that construction in
+[`ThetaDivisorReading.lean`](ThetaDivisorReading.lean). It proves the explicit
+integral word equals source `inverseClassTheta` and evaluates the genuine
+divisor action on `single P 1`. Under the actual free-orbit hypothesis, its
+coefficient at $s\bullet P$ is the inverse signed label of $s$. An honest
+`divMap` relation then gives both that valuation and its full complex character
+sum, not a naming-only interpretation. A `c`-even coefficient law gives zero
+sum by reindexing into paired halves, including the unit-side trivial-character
+valuation sum.
+
+That is checked forward arithmetic for the endpoint's inverse-orbit reading,
+not an analytic identity. `layerEulerReading`, quotient reindexing and
+(11)-normalization still require the explicitly identified analytic imports;
+the failed probe is not retained as a theorem. The coordinator rebuilt the
+module under actual Lean 4.36 (`THETA_DIVISOR_OK`), and all ten principal
+axiom reports are standard. No L-value, normalized δ or h9 is assumed.
+The two results are meaningful actual field/divisor/unit progress, but not a
+finished DKSW unit or the Elkies equality.

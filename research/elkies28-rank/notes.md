@@ -1616,3 +1616,38 @@ stopped, and the independent check completed successfully before the result
 was archived. `FittingCoreAudit.md`, `FittingCoreAudit.replay.log` and
 `FittingCoreAuditSourceEvidence.txt` retain the scope and receipts. #282 and
 root #1 remain open; this first J result does not change them.
+
+### 29.38 Real principal correction and forward orbit reading (m8,m9)
+
+Two substantive positive components were accepted, independently replayed and
+retained. These are not merely public new aliases to the abstract interfaces.
+
+E (`smx4zbdnr/m8`, `LayerPrincipalCorrection.lean`) works on the genuine
+`layerField 2 E b`, `layerPlacesAbove`, full `MonoidAlgebra ℤ GAL`, fractional
+ideals and original `New.BrumerStark.smoothUnits`. First four declarations show
+full group-ring principal stability, `g • (z) = (smoothAct g z)`, subtraction
+as unit division, and the explicit identity `(1-of c) • z = z/smoothAct c z`.
+The fifth takes only the literal two-stage minus h9 to produce a real smooth
+z and actual coprime a with (10). The sixth additionally keeps `(1-c)δ=ε` and
+uses the proved involution `layerConj_sq` to derive (11) with exact principal
+generator z/cz. No hfit, normalized δ, source h9, Away2 or unit conclusion is
+hidden. All ten reused helper files match the retained project bytes. Co-
+ordinator's whole eleven-module replay exited M8_LAYER_PRINCIPAL_CORRECTION_OK
+in about 95 s, with six standard new principal axiom rows.
+
+G (`smx4zbdnr/m9`, `ThetaDivisorReading.lean`) proves the raw integral word
+matches actual `inverseClassTheta`, evaluates the genuine divisor action on
+`single P 1`, and with the actual freeness hypothesis identifies the coefficient
+at s•P with the inverse signed cyclotomic label. A true `divMap` relation thus
+gives every valuation and its complete complex character sum. The c-even
+pairing halves the sum and proves the trivial-character valuation sum vanishes.
+This closes forward finite character arithmetic, not the analytic L reading.
+No `layerEulerReading` theorem or analytic equivalence is asserted; source
+reindexing and named analytic imports not in the supplied build are disclosed
+rather than replaced with a dummy. Fresh matching 4.36 replay returns
+THETA_DIVISOR_OK with ten standard declarations.
+
+Together E supplies z/cz and G gives its forward divisor/character formula.
+Still missing are normalized/Thetasource-annihilation and exact Away2, true
+S2/rayNorm transport, endpoint composition and n=1. Root #1 and deeper #282
+remain open; observed two failures do not force more case-search wrappers.

@@ -1,0 +1,20 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'DKSW.ThetaDivisor.ordAt_eq_neg_log_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.primeAct_eq_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.layerWord_eq_inverseClassTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.divAct_apply_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.orbitWordDivisor_apply_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.valuation_orbitWordDivisor_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.sum_character_mul_neg_log_valuation_eq_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.ThetaDivisor.sum_coefficients_eq_zero_of_c_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.ThetaDivisor.sum_inverseLabel_coefficients_eq_zero_of_c_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.ThetaDivisor.trivial_character_valuation_sum_eq_zero_of_c_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+THETA_DIVISOR_OK: 10 helper/principal declarations; standard axioms only.
+bbfe080dc046985b441d17e289502f97beb364cc9879dd0a9e57c14033de234b  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-zbdnr-m9/review/ThetaDivisorReading.lean
+b29303f25da1b927153ce9a98eba7878097765275bbc38727d5b036868cf1de2  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-zbdnr-m9/review/ThetaDivisorReading.olean
