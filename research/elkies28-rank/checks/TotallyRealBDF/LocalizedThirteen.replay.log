@@ -1,0 +1,57 @@
+'Elkies28.ERHAudit.finrank_quotient_le_thirteen_of_finrank_le_fifteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.ERHAudit.finrank_le_thirteen_of_surjective_of_ker_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+.ultramath/smx4g9qm5/m1/LocalizedThirteenInterface.lean:57:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx4g9qm5/m1/LocalizedThirteenInterface.lean:58:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx4g9qm5/m1/LocalizedThirteenInterface.lean:59:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx4g9qm5/m1/LocalizedThirteenInterface.lean:62:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.ERHAudit.TwoRankQuotient.inducedMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ERHAudit.TwoRankQuotient.inducedMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ERHAudit.classTorsionRank2_le_thirteen_of_localization_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Elkies28.ERHAudit.classTorsionRank2_le_thirteen_of_localization_certificate : ∀ {A : Type u_1} {B : Type u_2}
+  [inst : CommRing A] [inst_1 : IsDedekindDomain A] [inst_2 : CommRing B] [inst_3 : IsDedekindDomain B]
+  [Finite (ClassGroup A)] [Finite (ClassGroup B)] (e : Additive (ClassGroup A) →+ Additive (ClassGroup B)),
+  Function.Surjective ⇑e →
+    ∀
+      (W :
+        Submodule (ZMod 2)
+          (Additive (ClassGroup A) ⧸ (Elkies28.TwoRankQuotient.twoMap (Additive (ClassGroup A))).range)),
+      (AddMonoidHom.toZModLinearMap 2 (Elkies28.ERHAudit.TwoRankQuotient.inducedMap e)).ker = W →
+        Module.finrank (ZMod 2) ↥W = 2 →
+          SelmerUnitClass.classTorsionRank2 A ≤ 15 → SelmerUnitClass.classTorsionRank2 B ≤ 13
+'Elkies28.ERHAudit.classTorsionRank2_le_thirteen_of_localization_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
