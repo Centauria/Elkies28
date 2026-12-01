@@ -1,0 +1,19 @@
+import RealSignClosure
+
+#check Elkies28.RealSignClosure.pairSignFunctional_ne_zero
+#check Elkies28.RealSignClosure.pairSignFunctional_normMu
+#check Elkies28.RealSignClosure.exists_pairSignFunctional_killing_normMu
+#check Elkies28.RealSignClosure.twenty_nine_le_dimNormSel
+#check Elkies28.RealSignClosure.thirteen_le_localized_class
+#check Elkies28.RealSignClosure.localized_class_not_le_twelve
+#check Elkies28.RealSignClosure.rank_elkies28_le_28_of_localized_class13
+#check Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13
+
+#print axioms Elkies28.RealDescent.e28_three_real_roots
+#print axioms Elkies28.RealDescent.derivativeNormClass
+#print axioms Elkies28.RealSignClosure.exists_pairSignFunctional_killing_normMu
+#print axioms Elkies28.RealSignClosure.twenty_nine_le_dimNormSel
+#print axioms Elkies28.RealSignClosure.thirteen_le_localized_class
+#print axioms Elkies28.RealSignClosure.localized_class_not_le_twelve
+#print axioms Elkies28.RealSignClosure.rank_elkies28_le_28_of_localized_class13
+#print axioms Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13
