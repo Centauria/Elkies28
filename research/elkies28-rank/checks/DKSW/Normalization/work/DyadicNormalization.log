@@ -1,0 +1,8 @@
+'DKSW.Normalization.exists_normalized_of_fitt_mul_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Normalization.normalized_smul_eq_zero_of_fitt_mul_two_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.Normalization.algebraMap_layerConjugation_eq_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Normalization.one_sub_conj_mul_eq_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Normalization.map_one_sub_conj_mul_inverseClassTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Normalization.one_sub_conj_normalized_eq_raw_of_two_le' depends on axioms: [propext, Classical.choice, Quot.sound]

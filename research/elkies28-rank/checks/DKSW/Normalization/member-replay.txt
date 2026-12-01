@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ROOT="$(cd "$HERE/../../.." && pwd)"
+TREE="$ROOT/.scratch/dk-sw-layer-36/source"
+ELAN="$HOME/.elan/bin/elan"; TC=leanprover/lean4:v4.36.0
+"$ELAN" run "$TC" lean --version | tee "$HERE/work/toolchain.log"
+test "$(cat "$TREE/lean-toolchain")" = "$TC"
+test "$(git -C "$TREE/.lake/packages/mathlib" rev-parse HEAD)" = fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+test "$(git -C "$TREE/.lake/packages/dedekind_zeta" rev-parse HEAD)" = 15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4
+cd "$TREE"
+LP="$(env -u LEAN_PATH "$ELAN" run "$TC" lake env printenv LEAN_PATH)"
+case ":$LP:" in *":/opt/mathlib/"*|*":/opt/lean/"*) echo 'REFUSED inherited 4.33 path' >&2; exit 1;; esac
+printf '%s\n' "$LP" > "$HERE/work/lean-path.txt"
+cd "$HERE"
+for f in DyadicNormalization ArchimedeanNormalization; do
+  test -s "oleans/New/Congruences/FirstOrder/RitterWeissArchJoinLayer.olean" || {
+    test "$f" = ArchimedeanNormalization || continue
+    echo 'missing required arch join artifact' >&2; exit 2;
+  }
+  rm -f "work/$f.olean" "work/$f.log"
+  echo "REBUILD $f"
+  (flock 9; env LEAN_PATH="$HERE/oleans:$LP" "$ELAN" run "$TC" lean -j 1 --tstack=400000 \
+    -R "$HERE/work" -DautoImplicit=false -DrelaxedAutoImplicit=false \
+    -DmaxSynthPendingDepth=3 -DmaxHeartbeats=4000000 -Dpp.unicode.fun=true \
+    -o "$HERE/work/$f.olean" "$HERE/work/$f.lean" > "$HERE/work/$f.log" 2>&1) \
+    9>"$ROOT/.scratch/dk-sw-layer-36/compile.lock"
+  test -s "work/$f.olean"
+  cat "work/$f.log"
+  # Make the just-checked root declaration visible to the second file.
+  if test "$f" = DyadicNormalization; then cp "work/$f.olean" "oleans/$f.olean"; fi
+done
+printf 'NORMALIZATION_REPLAY_OK\n' | tee "$HERE/work/replay-status.txt"

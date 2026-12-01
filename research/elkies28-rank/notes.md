@@ -1743,3 +1743,33 @@ Strong BS membership is asserted. The remaining deep input is precisely
 constructing the normalized global class equations plus that underlying
 full-dual membership. The Jacobi general case is unchanged. Source-assembly
 checks are self+Lean, not falsely claimed independent model review.
+
+### 29.41 Conditional one-fibre normalization and swarm completion
+
+m6's final normalization package was independently rebuilt:
+`RitterWeissArchJoinLayer` from the retained source, followed by
+`DyadicNormalization` and `ArchimedeanNormalization`. All 12 principal
+axiom reports contain only propext/Classical.choice/Quot.sound. One overlay
+failure arose because a partial New directory hid the rest of the pinned
+package; a complete symlink overlay fixed the build rather than any theorem.
+Receipts: `checks/DKSW/Normalization/Independent.replay.log`.
+
+The first file proves genuine $\delta\in I$ with δ·2^k=θ from a product
+Fitting membership, plus normalized annihilation and $(1-c)δ=2δ$ on the
+actual minus ring, including the $n\ge2$ normalization for (11). The second
+obtains the all-real versus one-real-fibre relation with exponent n−1 on
+genuine Nabla cones and constructs the actual normalized factor. Its length
+argument uses v appended to the disjoint covering list and
+`length_eq_card_of_archUnion_eq_univ`; it does not divide coefficients or
+cancel ideals. `NORMALIZATION.md` has statements and exact limitations.
+
+The remaining raw input is uniquely visible: hθ ∈ Fitt(all real marked).
+m6 does not provide it. This is the same general nonsplit Ribet issue that
+KernelWordDivisibility exposes, not an eliminated problem. The full-dual
+Strong BS arithmetic is a second independent input (conditional bridge now
+accepted m3). Split/saturated raw special cases do not replace either input.
+
+All 12 bounded directions of `smx4zbdnr` are now accepted and the swarm has
+ended as solved on its assignment. The full normalized nonsplit input,
+full-dual membership, general classical theorem, ERH and original Elkies
+rank remain open. This distinction is part of the result, not paperwork.

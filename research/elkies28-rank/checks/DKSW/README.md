@@ -837,3 +837,34 @@ full-dual membership remain. The fixed-prime arithmetic inputs must still be
 constructed for every required sequence of primes. Eleven bounded swarm
 components are accepted; normalization direction B is still active and is
 not counted as a new result merely because its drafts are becoming sharper.
+
+## R25: conditional one-fibre normalization complete; bounded run ends
+
+Accepted direction B (`smx4zbdnr/m6`) is retained in
+[`Normalization/`](Normalization/NORMALIZATION.md). Two new modules, plus a
+fresh rebuild of the genuine `RitterWeissArchJoinLayer` source, independently
+pass with 12 standard-axiom reports (`M6_INDEPENDENT_REPLAY_OK`).
+
+The first module extracts a genuine $\delta\in I$ with $\delta2^k=\theta$
+from $\theta\in I(2)^k$, without coefficient division or cancellation. On the
+actual dyadic minus ring it proves $(1-c)\delta=2\delta$ and the necessary
+$n\ge2$ arithmetic for equations (10)–(11). The second proves
+`fitt(all) = fitt(one-fibre) * 2^(n-1)` on real `markedArchSquare`/`Nabla`
+cones and returns a normalized factor and normalized annihilator. The exponent
+arises from disjoint complementary fibres and their covering list, not from a
+truncated subtraction guess or an ideal cancellation claim.
+
+This closes the conditional archimedean normalization question identified at
+R19–R24, with the exponent and one-fibre module genuinely matched. It still
+consumes the raw fully marked membership `hθ`; it does not produce that
+membership. Read together with R21–R24, the remaining inputs are now
+precisely the normalized global class equations (whose nonsplit general
+Ribet proof is missing) and the genuine full-dual Strong Brumer–Stark
+membership. Both remain outside the checked sources rather than being hidden
+in another hypothesis.
+
+All 12 directions of `smx4zbdnr` have now been accepted and the run has ended
+as solved **in those bounded components**. This is not a solution of the
+third paper's theorem, ERH, or the original rank target. Some bounded pieces
+are conditional on these deep inputs and others cover only split/saturated
+layers. No further restart is warranted merely to reproduce them.

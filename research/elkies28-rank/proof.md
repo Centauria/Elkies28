@@ -159,3 +159,22 @@ Hence the remaining work is not further transport boilerplate: construct the
 normalized global class equations and the genuine full-dual Strong
 Brumer--Stark membership. The general Jacobi classical case and the original
 unconditional rank target are still open.
+
+## Conditional one-fibre normalization; end of bounded DKSW directions
+
+The final normalization component is independently checked in
+`checks/DKSW/Normalization/`: a fresh compilation of
+`RitterWeissArchJoinLayer` and two new modules gives 12 standard-axiom
+reports. Given the raw fully marked Fitting member, it constructs an actual
+normalized $\delta$ on the one-real-fibre cone with
+$\delta\,2^{n-1}=\Theta$, and proves $(1-c)\delta=2\delta$ and the matching
+$2^{n-2}$ identity for $n\ge2$. Its exponent comes from a disjoint covering
+list of fibres, not by dividing integer coefficients or cancelling ideals.
+
+This completes the assigned normalization component but not its raw Fitting
+premise. Likewise the conditional away-from-two and literal unit assemblies
+do not supply their global arithmetic inputs. The general nonsplit Ribet
+membership and the genuine full-dual Strong Brumer–Stark membership remain
+open. All 12 scoped directions of the long DKSW run were accepted; its
+`solved` status refers to those bounded tasks, not to DKSW, ERH, or Elkies.
+No restart is warranted just to reproduce these checked components.
