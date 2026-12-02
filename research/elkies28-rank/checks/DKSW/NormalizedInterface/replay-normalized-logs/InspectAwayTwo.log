@@ -1,0 +1,86 @@
+theorem DKSW.OrientationBridge.AwayTwo.mem_fitt_awayTwo_rawSelmer_of_integral : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)),
+  (New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) θ ∈
+      New.Selmer.fitt (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (DKSW.FullRaySelmer.selmerRepresentation q).asModule →
+    (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+            (New.OddPart.SelmerLayer.layerConjugation 2 E b)))
+        ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) θ) ∈
+      New.Selmer.fitt
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+          (New.OddPart.SelmerLayer.layerConjugation 2 E b))
+        (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+            (New.OddPart.SelmerLayer.layerConjugation 2 E b))
+          (DKSW.FullRaySelmer.selmerRepresentation q).asModule) :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q θ hθ ↦
+  Eq.mpr
+    (id
+      (congrArg
+        (fun _a ↦
+          (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+                  (New.OddPart.SelmerLayer.layerConjugation 2 E b)))
+              ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) θ) ∈
+            _a)
+        New.Selmer.fitt_baseChange))
+    (Ideal.mem_map_of_mem
+      (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+          (New.OddPart.SelmerLayer.layerConjugation 2 E b)))
+      hθ)
+theorem DKSW.OrientationBridge.AwayTwo.one_tmul_fullRayClass_of_integral_rawSelmer : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)),
+  (New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) θ ∈
+      New.Selmer.fitt (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (DKSW.FullRaySelmer.selmerRepresentation q).asModule →
+    ∀ (x : (DKSW.AwayTwo.Layer.fullRayClassRepresentation q).asModule), 1 ⊗ₜ[ℤ] Submodule.Quotient.mk (θ • x) = 0 :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q θ hθ x ↦
+  DKSW.FullRaySelmer.one_tmul_fullRayClass_of_normalized_selmer q θ
+    (DKSW.OrientationBridge.AwayTwo.mem_fitt_awayTwo_rawSelmer_of_integral b q θ hθ) x
+theorem DKSW.OrientationBridge.AwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_integral_rawSelmer : ∀ {E : Type}
+  [inst : Field E] [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) (P : New.FinPlace ↥(New.OddPart.layerField 2 E b))
+  (hP : P ∉ New.OddPart.layerPlacesAbove 2 E b q) (k : ℕ)
+  (Θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+  (δ :
+    New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+      (New.OddPart.SelmerLayer.layerConjugation 2 E b))
+  (hδ :
+    δ * 2 ^ k =
+      (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) (New.OddPart.SelmerLayer.layerConjugation 2 E b))
+        ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single (New.OddPart.SelmerLayer.layerConjugation 2 E b) 1 + 1}))
+          Θ)),
+  (have ε := DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ k Θ δ hδ;
+    (New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) ε ∈
+      New.Selmer.fitt (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (DKSW.FullRaySelmer.selmerRepresentation q).asModule) →
+    have ε := DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ k Θ δ hδ;
+    have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+    have cR :=
+      (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (New.OddPart.SelmerLayer.layerConjugation 2 E b);
+    1 ⊗ₜ[ℤ]
+        ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε •
+          Submodule.Quotient.mk (Submodule.Quotient.mk (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP))) =
+      0 :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q P hP k Θ δ hδ hraw ↦
+  let ε :=
+    DKSW.IntegralLift.normalizedIntegralLift (New.OddPart.RitterWeiss.Tate.layerConj_sq b)
+      (DKSW.IntegralLift.ActualLayer.layer_conj_ne_one b) k Θ δ hδ;
+  DKSW.SelectedPrimeAwayTwo.selectedPrime_one_tmul_eq_zero_of_fullRayClass b q P hP ε fun x ↦
+    DKSW.OrientationBridge.AwayTwo.one_tmul_fullRayClass_of_integral_rawSelmer b q ε hraw x
+'DKSW.OrientationBridge.AwayTwo.mem_fitt_awayTwo_rawSelmer_of_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OrientationBridge.AwayTwo.one_tmul_fullRayClass_of_integral_rawSelmer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OrientationBridge.AwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_integral_rawSelmer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

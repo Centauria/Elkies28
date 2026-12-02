@@ -1,0 +1,236 @@
+def DKSW.OrientationBridge.covariantToRaw : {p b : ℕ} →
+  [inst : New.ThePrime p] →
+    {E : Type} →
+      [inst_1 : Field E] →
+        [inst_2 : NumberField E] →
+          [inst_3 : NumberField.IsCMField E] →
+            [inst_4 : Algebra E New.Ω] →
+              (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E) →
+                TensorProduct (Polynomial ℤ_[p]) (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+                    D.selmer →ₗ[MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range]
+                  TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+                    (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+                    (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] D ↦
+  LinearMap.liftBaseChange (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+    (DKSW.OrientationBridge.selmerPolynomialIntegralMap D)
+theorem DKSW.OrientationBridge.covariantToRaw_surjective : ∀ {p b : ℕ} [inst : New.ThePrime p] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E), Function.Surjective ⇑(DKSW.OrientationBridge.covariantToRaw D) :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] D y ↦
+  TensorProduct.inductionOn y
+    (fun a x ↦
+      Exists.intro
+        (a ⊗ₜ[Polynomial ℤ_[p]]
+          (Module.AEval'.of
+              (New.BrumerStark.tensorEnd ℤ_[p]
+                (New.BrumerStark.Sel.minusAct (New.placesDividing (↥(New.OddPart.layerField p E b)) p)
+                  (New.OddPart.layerPlacesAbove p E b D.q) (New.OddPart.layerTwistAut b D.q 1 true)
+                  (New.OddPart.layerTwistAut b D.q D.gal false)
+                  (New.OddPart.SelmerLayer.LayerRibetDatum.selmer._proof_5 D))))
+            (1 ⊗ₜ[ℤ] (DKSW.FullRaySelmer.selmerMinusEquiv D.q) (Submodule.Quotient.mk x)))
+        (Eq.mpr
+          (id
+            (congrArg (fun _a ↦ _a = a ⊗ₜ[MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b)] x)
+              (DKSW.OrientationBridge.covariantToRaw_tmul D a
+                ((Module.AEval'.of
+                    (New.BrumerStark.tensorEnd ℤ_[p]
+                      (New.BrumerStark.Sel.minusAct (New.placesDividing (↥(New.OddPart.layerField p E b)) p)
+                        (New.OddPart.layerPlacesAbove p E b D.q) (New.OddPart.layerTwistAut b D.q 1 true)
+                        (New.OddPart.layerTwistAut b D.q D.gal false)
+                        (New.OddPart.SelmerLayer.LayerRibetDatum.selmer._proof_5 D))))
+                  (1 ⊗ₜ[ℤ] (DKSW.FullRaySelmer.selmerMinusEquiv D.q) (Submodule.Quotient.mk x))))))
+          (Eq.mpr
+            (id
+              (congrArg (fun _a ↦ a • _a = a ⊗ₜ[MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b)] x)
+                (DKSW.OrientationBridge.selmerIntegralMap_of_tmul_mk D 1 x)))
+            (Eq.mpr
+              (id
+                (congrFun'
+                  (congrArg Eq
+                    (congrArg (HSMul.hSMul a)
+                      (one_smul ℤ_[p] (1 ⊗ₜ[MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b)] x))))
+                  (a ⊗ₜ[MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b)] x)))
+              (Eq.symm (TensorProduct.tmul_eq_smul_one_tmul a x))))))
+    fun y z hy hz ↦
+    Exists.casesOn hy fun u hu ↦
+      Exists.casesOn hz fun v hv ↦
+        Exists.intro (u + v)
+          (Eq.mpr (id (congrArg (fun _a ↦ _a = y + z) (map_add (DKSW.OrientationBridge.covariantToRaw D) u v)))
+            (Eq.mpr (id (congrArg (fun _a ↦ _a + (DKSW.OrientationBridge.covariantToRaw D) v = y + z) hu))
+              (Eq.mpr (id (congrArg (fun _a ↦ y + _a = y + z) hv)) (Eq.refl (y + z)))))
+theorem DKSW.OrientationBridge.fitt_covariant_le_raw : ∀ {p b : ℕ} [inst : New.ThePrime p] {E : Type} [inst_1 : Field E]
+  [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E),
+  New.Selmer.fitt (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+      (TensorProduct (Polynomial ℤ_[p]) (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range) D.selmer) ≤
+    New.Selmer.fitt (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+      (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+        (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+        (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule) :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] D ↦
+  New.Selmer.fitt_le_of_surjective (DKSW.OrientationBridge.covariantToRaw D)
+    (DKSW.OrientationBridge.covariantToRaw_surjective D)
+theorem DKSW.OrientationBridge.thetaSharp_mem_fitt_rawSelmer_of_classical : ∀ {p b : ℕ} [inst : New.ThePrime p]
+  {E : Type} [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E) (M : D.Presentation) (CA : D.ConeArithmetic M),
+  D.tameCusps M CA.embedding CA.rayLevel →
+    ∀ (GI : ERH.DKRibet.StabilizedClassicalInput (↥(NumberField.maximalRealSubfield E)) p),
+      D.thetaSharp ∈
+        New.Selmer.fitt (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+          (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+            (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule) :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] D M CA cusps GI ↦
+  DKSW.OrientationBridge.fitt_covariant_le_raw D
+    (New.OddPart.SelmerLayer.LayerRibetDatum.thetaSharp_mem_fitt_groupRing_baseChange_of_classical D M CA cusps
+      fun {n} {hn} {k} ↦ GI)
+theorem DKSW.OrientationBridge.specialization_inv_dkClassWord : ∀ {p b : ℕ} [inst : New.ThePrime p] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  [New.HasUnitSubStar E] (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E),
+  (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+        (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range))
+      ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+        (ERH.LiteratureInputs.dkClassWord D)) =
+    D.thetaSharp :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω]
+    [New.HasUnitSubStar E] D ↦
+  id
+    (Eq.mpr
+      (id
+        (congrArg (fun _a ↦ _a = D.thetaSharp)
+          (Eq.symm
+            (New.OddPart.SelmerLayer.LayerRibetDatum.minusEquiv_specialization
+              ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+                (ERH.LiteratureInputs.dkClassWord D))))))
+      (Eq.mp
+        (congrArg
+          (Eq
+            ((New.BrumerStark.minusGroupRingLayerEquivCyc ℤ_[p] b)
+              ((algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+                  (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+                    (New.OddPart.SelmerLayer.layerConjugation p E b)))
+                ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+                  (ERH.LiteratureInputs.dkClassWord D)))))
+          (New.OddPart.SelmerLayer.LayerRibetDatum.eval_polynomial D))
+        (ERH.LiteratureInputs.dkClassWord_full_depletion D).right))
+theorem DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_rawSelmer_of_classical : ∀ {p b : ℕ} [inst : New.ThePrime p]
+  {E : Type} [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  [New.HasUnitSubStar E] (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E) (M : D.Presentation)
+  (CA : D.ConeArithmetic M),
+  D.tameCusps M CA.embedding CA.rayLevel →
+    ∀ (GI : ERH.DKRibet.StabilizedClassicalInput (↥(NumberField.maximalRealSubfield E)) p),
+      (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range))
+          ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (ERH.LiteratureInputs.dkClassWord D)) ∈
+        New.Selmer.fitt (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+          (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+            (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule) :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω]
+    [New.HasUnitSubStar E] D M CA cusps GI ↦
+  Eq.mpr
+    (id
+      (congrArg
+        (fun _a ↦
+          _a ∈
+            New.Selmer.fitt (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+              (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+                (MonoidAlgebra ℤ_[p] ↥(New.cyclotomicCharMod New.Ω (p ^ b)).range)
+                (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule))
+        (DKSW.OrientationBridge.specialization_inv_dkClassWord D)))
+    (DKSW.OrientationBridge.thetaSharp_mem_fitt_rawSelmer_of_classical D M CA cusps fun {n} {hn} {k} ↦ GI)
+theorem DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_fullMinusRing_rawSelmer_of_classical : ∀ {p b : ℕ}
+  [inst : New.ThePrime p] {E : Type} [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E]
+  [inst_4 : Algebra E New.Ω] [New.HasUnitSubStar E] (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E)
+  (M : D.Presentation) (CA : D.ConeArithmetic M),
+  D.tameCusps M CA.embedding CA.rayLevel →
+    ∀ (GI : ERH.DKRibet.StabilizedClassicalInput (↥(NumberField.maximalRealSubfield E)) p),
+      (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+              (New.OddPart.SelmerLayer.layerConjugation p E b)))
+          ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (ERH.LiteratureInputs.dkClassWord D)) ∈
+        New.Selmer.fitt
+          (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+            (New.OddPart.SelmerLayer.layerConjugation p E b))
+          (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+            (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+              (New.OddPart.SelmerLayer.layerConjugation p E b))
+            (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule) :=
+fun {p b} [New.ThePrime p] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω]
+    [New.HasUnitSubStar E] D M CA cusps GI ↦
+  let e := (New.BrumerStark.minusGroupRingLayerEquivCyc ℤ_[p] b).symm.toRingEquiv;
+  have he := fun r ↦
+    id
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a ↦
+              (New.BrumerStark.minusGroupRingLayerEquivCyc ℤ_[p] b).symm _a =
+                (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+                    (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+                      (New.OddPart.SelmerLayer.layerConjugation p E b)))
+                  r)
+            (Eq.symm (New.OddPart.SelmerLayer.LayerRibetDatum.minusEquiv_specialization r))))
+        (AlgEquiv.symm_apply_apply (New.BrumerStark.minusGroupRingLayerEquivCyc ℤ_[p] b)
+          ((algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+              (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+                (New.OddPart.SelmerLayer.layerConjugation p E b)))
+            r)));
+  have ht :=
+    DKSW.OrientationBridge.mem_fitt_baseChange_ringEquiv e he
+      (DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_rawSelmer_of_classical D M CA cusps fun {n} {hn} {k} ↦ GI);
+  Eq.mp
+    (congrArg
+      (fun _a ↦
+        _a ∈
+          New.Selmer.fitt
+            (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+              (New.OddPart.SelmerLayer.layerConjugation p E b))
+            (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+              (New.BrumerStark.minusGroupRing ℤ_[p] (New.OddPart.SelmerLayer.RibetLayerGroup p E b)
+                (New.OddPart.SelmerLayer.layerConjugation p E b))
+              (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule))
+      (he
+        ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup p E b))
+          (ERH.LiteratureInputs.dkClassWord D))))
+    ht
+theorem DKSW.OrientationBridge.no_ringHom_awayTwo_to_padicInt_two : IsEmpty (Localization.Away 2 →+* ℤ_[2]) :=
+have hnon :=
+  PadicInt.not_isUnit_iff.mpr
+    (PadicInt.norm_natCast_lt_one_iff.mpr
+      (Mathlib.Meta.NormNum.isNat_dvd_true (Mathlib.Meta.NormNum.isNat_ofNat ℕ (Eq.refl 2))
+        (Mathlib.Meta.NormNum.IsNat.raw_refl 2) (Eq.refl 0)));
+have hu :=
+  Eq.mp
+    (congrArg IsUnit
+      (Eq.trans (congrFun' (congrArg HPow.hPow (map_ofNat (algebraMap ℤ (Localization.Away 2)) 2)) 1) (pow_one 2)))
+    (IsLocalization.Away.algebraMap_pow_isUnit 2 1);
+{
+  false := fun f ↦
+    hnon
+      (have huf := IsUnit.map f hu;
+      Eq.mp (congrArg IsUnit (map_ofNat f 2)) huf) }
+'DKSW.OrientationBridge.rawOneTmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.rawMinusQuotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.rawMinusMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.selmerIntegralMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.selmerIntegralMap_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.selmerPolynomialIntegralMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.covariantToRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.covariantToRaw_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.fitt_covariant_le_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.thetaSharp_mem_fitt_rawSelmer_of_classical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OrientationBridge.specialization_inv_dkClassWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_rawSelmer_of_classical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OrientationBridge.mem_fitt_baseChange_ringEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_fullMinusRing_rawSelmer_of_classical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OrientationBridge.no_ringHom_awayTwo_to_padicInt_two' depends on axioms: [propext, Classical.choice, Quot.sound]

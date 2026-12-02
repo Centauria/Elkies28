@@ -1,0 +1,9 @@
+import AwayTwoNormalizedBridge
+
+#print DKSW.OrientationBridge.AwayTwo.oneRealNormalizedDatum_of_step5
+#print DKSW.OrientationBridge.AwayTwo.exists_normalized_fitt_of_oneRealNormalizedDatum
+#print DKSW.OrientationBridge.AwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_oneRealNormalizedDatum
+
+#print axioms DKSW.OrientationBridge.AwayTwo.oneRealNormalizedDatum_of_step5
+#print axioms DKSW.OrientationBridge.AwayTwo.exists_normalized_fitt_of_oneRealNormalizedDatum
+#print axioms DKSW.OrientationBridge.AwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_oneRealNormalizedDatum

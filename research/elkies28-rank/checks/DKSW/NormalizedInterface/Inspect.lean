@@ -1,0 +1,26 @@
+import OrientationBridge
+
+#print DKSW.OrientationBridge.covariantToRaw
+#print DKSW.OrientationBridge.covariantToRaw_surjective
+#print DKSW.OrientationBridge.fitt_covariant_le_raw
+#print DKSW.OrientationBridge.thetaSharp_mem_fitt_rawSelmer_of_classical
+#print DKSW.OrientationBridge.specialization_inv_dkClassWord
+#print DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_rawSelmer_of_classical
+#print DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_fullMinusRing_rawSelmer_of_classical
+#print DKSW.OrientationBridge.no_ringHom_awayTwo_to_padicInt_two
+
+#print axioms DKSW.OrientationBridge.rawOneTmul
+#print axioms DKSW.OrientationBridge.rawMinusQuotientMap
+#print axioms DKSW.OrientationBridge.rawMinusMap
+#print axioms DKSW.OrientationBridge.selmerIntegralMap
+#print axioms DKSW.OrientationBridge.selmerIntegralMap_X
+#print axioms DKSW.OrientationBridge.selmerPolynomialIntegralMap
+#print axioms DKSW.OrientationBridge.covariantToRaw
+#print axioms DKSW.OrientationBridge.covariantToRaw_surjective
+#print axioms DKSW.OrientationBridge.fitt_covariant_le_raw
+#print axioms DKSW.OrientationBridge.thetaSharp_mem_fitt_rawSelmer_of_classical
+#print axioms DKSW.OrientationBridge.specialization_inv_dkClassWord
+#print axioms DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_rawSelmer_of_classical
+#print axioms DKSW.OrientationBridge.mem_fitt_baseChange_ringEquiv
+#print axioms DKSW.OrientationBridge.inv_dkClassWord_mem_fitt_fullMinusRing_rawSelmer_of_classical
+#print axioms DKSW.OrientationBridge.no_ringHom_awayTwo_to_padicInt_two

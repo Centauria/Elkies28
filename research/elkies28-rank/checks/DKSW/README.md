@@ -1922,3 +1922,26 @@ inflated full-character roster, conductor/depletion compatibility, after-norm
 $q$-congruence or integral Brumer–Stark absorption. The independent replay
 took 428.761 seconds, with 11 standard-only axiom reports. See
 [verification](NormDescent/VERIFICATION.md).
+
+## R60: integral raw premise to literal Away(2) and one-real normalization
+
+[`NormalizedInterface/`](NormalizedInterface/) completes the second-stage
+literal coefficient bridge. **Given a real integral** `inv θ ∈ Fitt_{Z[G]} Raw`,
+it proves R55's normalized premise over `minusGroupRing (Localization.Away 2)`
+with the same involution. This is a base change, not $p$-adic descent or an
+invented map from `Away 2` into `Z_2`.
+
+The real full-ray-dual projection gives the corresponding tensor-zero class
+relation, and R52 produces selected-prime `haw` using exactly the existing
+normalized integral lift. A single `OneRealNormalizedDatum` preserves the
+accepted empty-finite/all-infinite fields; quotient injectivity identifies its
+ε with R47's normalized lift, giving one-real `hfit` on the same module.
+
+The stronger integral raw Fitting member and its odd-primary data are not
+produced. The separate finite covariant reverse deletion of Step 5, ordinary
+Hida/cusp inputs and the ultimate analytic unit stay open. This is a proved
+conditional interface, not an unconditional DKSW or unit theorem.
+
+The full raw, index, normalized and inspect replay took 1018.596 seconds and
+checked 21 standard-only axiom reports. See
+[verification](NormalizedInterface/VERIFICATION.md).

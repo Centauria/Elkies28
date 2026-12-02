@@ -1,0 +1,57 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+M4_ORIENTATION_BRIDGE_REPLAY_OK: raw Selmer surjection and full-minus Fitting member; 15 standard-only axiom reports.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+START 2026-12-02T16:06:53Z ClassicalAuxiliaryPoint
+END 2026-12-02T16:07:18Z ClassicalAuxiliaryPoint
+START 2026-12-02T16:07:18Z ClassicalAuxiliaryInput
+END 2026-12-02T16:07:21Z ClassicalAuxiliaryInput
+START 2026-12-02T16:07:21Z DyadicIntegralKernel
+END 2026-12-02T16:07:23Z DyadicIntegralKernel
+START 2026-12-02T16:07:23Z AwayTwoIntegralKernel
+END 2026-12-02T16:07:26Z AwayTwoIntegralKernel
+START 2026-12-02T16:07:26Z AwayTwoDuality
+END 2026-12-02T16:07:29Z AwayTwoDuality
+START 2026-12-02T16:07:29Z AwayTwoGroupRing
+END 2026-12-02T16:07:33Z AwayTwoGroupRing
+START 2026-12-02T16:07:33Z AwayTwoFitting
+END 2026-12-02T16:07:36Z AwayTwoFitting
+START 2026-12-02T16:07:36Z LayerAwayTwo
+END 2026-12-02T16:07:41Z LayerAwayTwo
+START 2026-12-02T16:07:41Z FullDualFitting
+END 2026-12-02T16:07:45Z FullDualFitting
+START 2026-12-02T16:07:45Z CovariantSelmerFitting
+END 2026-12-02T16:07:50Z CovariantSelmerFitting
+START 2026-12-02T16:07:50Z FullRaySelmer
+END 2026-12-02T16:08:28Z FullRaySelmer
+START 2026-12-02T16:08:28Z OrientationBridge
+END 2026-12-02T16:08:45Z OrientationBridge
+START 2026-12-02T16:08:45Z Inspect
+END 2026-12-02T16:08:47Z Inspect
+M4_ORIENTATION_BRIDGE_REPLAY_OK: raw Selmer surjection and full-minus Fitting member; 15 standard-only axiom reports.
+M4_AWAY_TWO_NORMALIZED_REPLAY_OK: exact Away(2), selected haw, and Step 5 normalized hfit; 21 standard-only reports.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+START 2026-12-02T16:08:54Z MinusInvolution
+END 2026-12-02T16:08:58Z MinusInvolution
+START 2026-12-02T16:08:58Z LayerFullDualFitting
+END 2026-12-02T16:09:02Z LayerFullDualFitting
+START 2026-12-02T16:09:02Z SelectedPrimeDyadic
+END 2026-12-02T16:11:51Z SelectedPrimeDyadic
+START 2026-12-02T16:11:51Z SelectedPrimeAwayTwo
+END 2026-12-02T16:12:14Z SelectedPrimeAwayTwo
+START 2026-12-02T16:12:14Z InfiniteRoster
+END 2026-12-02T16:12:31Z InfiniteRoster
+START 2026-12-02T16:12:31Z PlaceTransport
+END 2026-12-02T16:12:40Z PlaceTransport
+START 2026-12-02T16:12:40Z FullyMarkedOneReal
+END 2026-12-02T16:12:50Z FullyMarkedOneReal
+START 2026-12-02T16:12:50Z DyadicNormalization
+END 2026-12-02T16:12:55Z DyadicNormalization
+START 2026-12-02T16:12:55Z EmptyFiniteNormalization
+END 2026-12-02T16:14:26Z EmptyFiniteNormalization
+START 2026-12-02T16:14:26Z AwayTwoNormalizedBridge
+END 2026-12-02T16:15:45Z AwayTwoNormalizedBridge
+START 2026-12-02T16:15:45Z InspectAwayTwo
+END 2026-12-02T16:15:47Z InspectAwayTwo
+START 2026-12-02T16:15:47Z InspectStep5Join
+END 2026-12-02T16:15:50Z InspectStep5Join
+M4_AWAY_TWO_NORMALIZED_REPLAY_OK: exact Away(2), selected haw, and Step 5 normalized hfit; 21 standard-only reports.

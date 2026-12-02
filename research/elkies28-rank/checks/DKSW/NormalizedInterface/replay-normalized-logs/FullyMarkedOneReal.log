@@ -1,0 +1,9 @@
+'DKSW.OneRealPlace.fitt_markedArchSquare_archUnion_of_initialOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OneRealPlace.fitt_emptyFinite_markedArchSquare_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OneRealPlace.oneRealMarkedNablaEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OneRealPlace.oneRealMarkedFundamentalNablaEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.OneRealPlace.fitt_baseChange_markedOneReal_eq_oneRealFundamental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

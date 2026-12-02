@@ -1241,3 +1241,16 @@ This is not full classical Brumer–Stark. The inflated roster/conductor equatio
 smoothing congruence after norm and integral absorption of constants remain
 unproved. The newly targeted general-F Artin/depletion agent ended without a
 validated solution, so that obstacle also remains open.
+
+## Conditional integral-to-normalized Away(2) bridge
+
+`checks/DKSW/NormalizedInterface` now transports a still-unproduced integral
+raw-Selmer Fitting member to R55's literal `minusGroupRing (Localization.Away 2)`
+premise, through actual full-ray duality to tensor zero, via R52 to selected
+`haw`, and through quotient uniqueness to the normalized one-real `hfit`. This
+is genuinely stronger than a p-adic member and correctly drops no divisor.
+The replay took 1018.596 seconds, with 21 standard-only axiom reports; ledger
+entry 371 and checks 372–373 record its verification. The integral raw
+Fitting producer, original finite reverse deletion, ordinary/Hida facts and
+final analytic unit remain missing. The run's `solved` marker is for these
+scoped components, not for general DKSW or the original rank goal.

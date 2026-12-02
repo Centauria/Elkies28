@@ -1,0 +1,12 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx62h1pg-m4-away2-review/step5deps/InfiniteRoster.lean:171:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.OneRealPlace.fitt_markedArchSquare_archUnion_of_initialOrbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.OneRealPlace.fitt_emptyFinite_markedArchSquare_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
