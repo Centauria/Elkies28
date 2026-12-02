@@ -1517,3 +1517,36 @@ coprime $c$ and the factor $-2(c-\chi(c)^{-1})$. This closes the Artin/Bernoulli
 Jacobi comparison segment of $F=\mathbb Q,n=1$, but not the final
 $T$-smoothing congruence, construction of the classical Brumer–Stark unit,
 or fully marked/full-dual inputs for the general theorem.
+
+## R47: normalized selected-prime dyadic annihilation from the one-real cone
+
+`smx5q390f/m5` connects R32's one-real covariant Fitting member to R40's
+literal selected-prime `h₂` in
+[`SelectedPrimeDyadic/`](SelectedPrimeDyadic/RESULT.md). Coordinator replay of
+its implementation and all four expanded principal signatures had 12
+standard-only axiom reports.
+
+The proof recovers the genuine full-ray, $S=\varnothing$ annihilation from
+`hfit`; it does not substitute R38's bounded or unbounded characters for that
+class relation. It expands the transported fractional-ideal group-ring action
+into the same signed full-ray Galois twists and identifies conjugation with
+the actual divisor star.
+
+`exists_not_two_dvd_selectedPrime_correction_of_groupRing` then pulls the
+full-ray selected-prime correction through `idealDivisorOffEquiv`, retaining
+both the representative difference and the principal ideal correction to obtain
+$$m(\theta\mathbin{\bullet}x)=z+(1+c)\mathbin{\bullet}a,\qquad 2\nmid m.$$
+Both `selectedPrime_one_tmul_eq_zero_of_mem_fitt` and
+`normalizedIntegralLift_one_tmul_eq_zero_of_mem_fitt` then give the literal
+R40 dyadic tensor annihilation on the actual two-stage fractional-ideal minus
+class. The second uses the same normalized integral representative throughout
+`hδ` and `hfit`; no integral representative is silently replaced.
+
+Consequently `exists_unit_of_normalized_realPlace_fitt_and_awayTwo` supplies
+R40's four literal selected-prime unit clauses without an `h₂` hypothesis.
+The covariant `hfit` and normalization data remain deep inputs, while the
+same-representative `haw`, complete splitting and analytic inputs are still
+explicit. This closes the selected-prime **dyadic transport** edge only. It
+does not produce the nonsplit covariant Fitting source, place-delete to it,
+the full-dual/Away2 relation, a general DKSW unit, or the final classical
+smoothing congruence.

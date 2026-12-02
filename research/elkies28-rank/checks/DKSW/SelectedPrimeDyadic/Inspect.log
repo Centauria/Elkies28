@@ -1,0 +1,417 @@
+theorem DKSW.SelectedPrimeDyadic.exists_not_two_dvd_selectedPrime_correction_of_groupRing : ∀ {E : Type}
+  [inst : Field E] [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) (P : New.FinPlace ↥(New.OddPart.layerField 2 E b))
+  (hP : P ∉ New.OddPart.layerPlacesAbove 2 E b q) (θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)),
+  (∀
+      (x :
+        (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+            ↥(New.OddPart.layerField 2 E b)).asModule),
+      1 ⊗ₜ[ℤ]
+          Submodule.Quotient.mk
+            ((MonoidHom.toAdditive
+                (New.OddPart.RitterWeiss.finiteRayProjection (↥(New.OddPart.layerField 2 E b))
+                  (New.rayIdeleSubgroup ↥(New.OddPart.layerField 2 E b) ∅ (New.OddPart.layerPlacesAbove 2 E b q))))
+              ((New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+                    ↥(New.OddPart.layerField 2 E b)).asModuleEquiv
+                (θ • x))) =
+        0) →
+    have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+    have cR :=
+      (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    ∃ m, ¬2 ∣ m ∧ ∃ z ∈ P₀, ∃ a, m • θ • DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP = z + (1 + cR) • a :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q P hP θ hsrc ↦
+  let P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+  let cR :=
+    (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+      (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+  let e :=
+    DKSW.IdealDivisorBridge.idealDivisorOffEquiv (↥(New.OddPart.layerField 2 E b))
+      (New.OddPart.layerPlacesAbove 2 E b q);
+  let d := DKSW.NormalizedBridge.selectedPrimeDivisor b q P hP;
+  let x := DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP;
+  Exists.casesOn (DKSW.IdeleIdealTransport.exists_not_two_dvd_smooth_principal_correction_of_groupRing b q θ hsrc d)
+    fun Dθ h ↦
+    And.casesOn h fun hDθ right ↦
+      Exists.casesOn right fun m h ↦
+        And.casesOn h fun hm right ↦
+          Exists.casesOn right fun z h ↦
+            Exists.casesOn h fun a h ↦
+              Exists.casesOn h fun ca h ↦
+                And.casesOn h fun hca right ↦
+                  And.casesOn right fun heq right ↦
+                    have heval := fun u ↦ AddEquiv.apply_symm_apply e u;
+                    have heclass := fun u ↦ congrArg QuotientAddGroup.mk (heval u);
+                    have hxclass := heclass d;
+                    have hIθclass :=
+                      Eq.mpr
+                        (id
+                          (congrArg (fun _a ↦ _a = ↑Dθ)
+                            (DKSW.SelectedPrimeDyadic.fractionalIdealClass_groupRing_smul b q θ x)))
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a ↦
+                                ∑ s,
+                                    θ.coeff s •
+                                      (New.OddPart.brumerStarkRayClassAut
+                                          (New.OddPart.twistAutLayerField b (DKSW.IdeleIdealTransport.autLift b s)
+                                            (DKSW.IdeleIdealTransport.autSign b s))
+                                          (New.OddPart.layerPlacesAbove_stable_twist b
+                                            (DKSW.IdeleIdealTransport.autLift b s)
+                                            (DKSW.IdeleIdealTransport.autSign b s) q))
+                                        _a =
+                                  ↑Dθ)
+                              hxclass))
+                          (Eq.symm hDθ));
+                    have hDθclass := heclass Dθ;
+                    let p₀ := θ • x - e.symm Dθ;
+                    have hp₀ :=
+                      id
+                        ((DKSW.IdealDivisorBridge.fractionalIdealClass_eq_iff_sub_mem (↥(New.OddPart.layerField 2 E b))
+                              (New.OddPart.layerPlacesAbove 2 E b q)).mp
+                          (Eq.trans hIθclass (Eq.symm hDθclass)));
+                    have heqI := congrArg (⇑e.symm) heq;
+                    have hzP :=
+                      id
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a ↦
+                                _a ∈
+                                  New.BrumerStark.principalDivisors (↥(New.OddPart.layerField 2 E b))
+                                    (New.OddPart.layerPlacesAbove 2 E b q))
+                              (heval
+                                ((New.BrumerStark.divD (↥(New.OddPart.layerField 2 E b))
+                                    (New.OddPart.layerPlacesAbove 2 E b q))
+                                  z))))
+                          (Exists.intro z rfl));
+                    have hcastar := DKSW.SelectedPrimeDyadic.fractionalIdealClass_conj b q (e.symm a);
+                    have hcaIclass :=
+                      Trans.trans
+                        (Trans.trans (Trans.trans (heclass ca) hca)
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a ↦
+                                  (New.OddPart.brumerStarkRayClassAut (New.OddPart.twistAutLayerField b 1 true)
+                                        (New.OddPart.layerPlacesAbove_stable_twist b 1 true q))
+                                      ↑a =
+                                    (New.OddPart.brumerStarkRayClassAut (New.OddPart.twistAutLayerField b 1 true)
+                                        (New.OddPart.layerPlacesAbove_stable_twist b 1 true q))
+                                      _a)
+                                (heclass a)))
+                            (Eq.refl
+                              ((New.OddPart.brumerStarkRayClassAut (New.OddPart.twistAutLayerField b 1 true)
+                                  (New.OddPart.layerPlacesAbove_stable_twist b 1 true q))
+                                ↑a))))
+                        (Eq.symm hcastar);
+                    let pc := e.symm ca - cR • e.symm a;
+                    have hpc :=
+                      id
+                        ((DKSW.IdealDivisorBridge.fractionalIdealClass_eq_iff_sub_mem (↥(New.OddPart.layerField 2 E b))
+                              (New.OddPart.layerPlacesAbove 2 E b q)).mp
+                          hcaIclass);
+                    let z' :=
+                      m • p₀ +
+                          e.symm
+                            ((New.BrumerStark.divD (↥(New.OddPart.layerField 2 E b))
+                                (New.OddPart.layerPlacesAbove 2 E b q))
+                              z) +
+                        pc;
+                    have hz' :=
+                      Submodule.add_mem P₀ (Submodule.add_mem P₀ (AddSubgroup.zsmul_mem P₀.toAddSubgroup hp₀ m) hzP)
+                        hpc;
+                    Exists.intro m
+                      ⟨hm,
+                        Exists.intro z'
+                          ⟨hz',
+                            Exists.intro (e.symm a)
+                              (have hθx :=
+                                id
+                                  (DKSW.SelectedPrimeDyadic.exists_not_two_dvd_selectedPrime_correction_of_groupRing._abel_1_1
+                                    b q P hP θ Dθ);
+                              have hcaeq :=
+                                id
+                                  (Eq.mpr (id (congrArg (fun _a ↦ ⋯) (add_smul ⋯ ⋯ ⋯)))
+                                    (Eq.mpr (id (congrArg ⋯ ⋯))
+                                      (DKSW.SelectedPrimeDyadic.exists_not_two_dvd_selectedPrime_correction_of_groupRing._abel_1_2
+                                        b q a ca)));
+                              id
+                                (Eq.mpr (id (congrArg (fun _a ↦ ⋯) hθx))
+                                  (Eq.mpr (id (congrArg ⋯ ⋯)) (Eq.mpr (id ⋯) (Eq.mpr ⋯ ⋯)))))⟩⟩
+'DKSW.SelectedPrimeDyadic.exists_not_two_dvd_selectedPrime_correction_of_groupRing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem DKSW.SelectedPrimeDyadic.selectedPrime_one_tmul_eq_zero_of_mem_fitt : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) (P : New.FinPlace ↥(New.OddPart.layerField 2 E b))
+  (hP : P ∉ New.OddPart.layerPlacesAbove 2 E b q)
+  (z :
+    ↥(New.Z2
+        (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+          ↥(New.OddPart.layerField 2 E b))))
+  (p : ↥(New.Z2 (New.OddPart.RitterWeiss.Tate.localRep (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))))
+  (h :
+    New.OddPart.RitterWeiss.Tate.CompatibleClasses p z
+      (New.OddPart.RitterWeiss.Tate.subgroupIncl
+        (New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+          (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+      (New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b))))
+  (θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)),
+  (let N :=
+      New.OddPart.RitterWeiss.Tate.AssembledModule z
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+            (New.OddPart.RitterWeiss.Tate.layerRealPlace b))
+        (fun x ↦ p)
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+        ⋯ (New.OddPart.RitterWeiss.Tate.rayResidualCoefficient (New.OddPart.RitterWeiss.Tate.layerRealPlace b) q);
+    let A :=
+      New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    ∃ (hf : Module.Finite A (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A N)),
+      (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A) θ ∈
+        New.Selmer.fitt A (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A N)) →
+    have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+    have cR :=
+      (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    1 ⊗ₜ[ℤ]
+        ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) θ •
+          Submodule.Quotient.mk (Submodule.Quotient.mk (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP))) =
+      0 :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q P hP z p h θ hfit ↦
+  let P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+  let cR :=
+    (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+      (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+  let x := DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP;
+  let Q := DKSW.QuotientLift.MinusClass cR P₀;
+  let v := (Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) θ • Submodule.Quotient.mk (Submodule.Quotient.mk x);
+  have hsrc :=
+    let N :=
+      New.OddPart.RitterWeiss.Tate.AssembledModule z
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+            (New.OddPart.RitterWeiss.Tate.layerRealPlace b))
+        (fun x ↦ p)
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+        (fun x ↦ h)
+        (New.OddPart.RitterWeiss.Tate.rayResidualCoefficient (New.OddPart.RitterWeiss.Tate.layerRealPlace b) q);
+    let A :=
+      New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    Exists.casesOn hfit fun hf hmem ↦
+      have hθ :=
+        New.OddPart.RitterWeiss.Tate.minus_tmul_eq_zero_of_mem_fitt ℤ_[2]
+          (New.OddPart.RitterWeiss.Tate.layerAction b 1 true) N θ hmem;
+      DKSW.IdeleIdealTransport.layer_idelic_annihilation_of_realPlace b q z p h θ hθ;
+  Exists.casesOn (DKSW.SelectedPrimeDyadic.exists_not_two_dvd_selectedPrime_correction_of_groupRing b q P hP θ hsrc)
+    fun m h ↦
+    And.casesOn h fun hm right ↦
+      Exists.casesOn right fun z' h ↦
+        And.casesOn h fun hz' right ↦
+          Exists.casesOn right fun a heq ↦
+            have heq' :=
+              id
+                (Eq.mpr
+                  (id
+                    (congrFun' (congrArg Eq (smul_assoc m θ (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP)))
+                      (z' +
+                        (1 +
+                            (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                              (New.OddPart.RitterWeiss.Tate.layerAction b 1 true)) •
+                          a)))
+                  heq);
+            have hmzero' := DKSW.QuotientLift.minus_annihilation_of_principal_correction cR P₀ (m • θ) x z' a hz' heq';
+            have hmzero :=
+              id
+                (Eq.mp
+                  (congrFun'
+                    (congrArg Eq
+                      (Eq.trans
+                        (congrFun'
+                          (congrArg HSMul.hSMul (map_zsmul (Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) m θ))
+                          (Submodule.Quotient.mk (Submodule.Quotient.mk x)))
+                        (smul_assoc m ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) θ)
+                          (Submodule.Quotient.mk (Submodule.Quotient.mk x)))))
+                    0)
+                  hmzero');
+            DKSW.SourceAnnihilation.one_tmul_eq_zero_of_not_two_dvd_zsmul_eq_zero hm hmzero
+'DKSW.SelectedPrimeDyadic.selectedPrime_one_tmul_eq_zero_of_mem_fitt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem DKSW.SelectedPrimeDyadic.normalizedIntegralLift_one_tmul_eq_zero_of_mem_fitt : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) (P : New.FinPlace ↥(New.OddPart.layerField 2 E b))
+  (hP : P ∉ New.OddPart.layerPlacesAbove 2 E b q)
+  (z :
+    ↥(New.Z2
+        (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+          ↥(New.OddPart.layerField 2 E b))))
+  (p : ↥(New.Z2 (New.OddPart.RitterWeiss.Tate.localRep (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))))
+  (h :
+    New.OddPart.RitterWeiss.Tate.CompatibleClasses p z
+      (New.OddPart.RitterWeiss.Tate.subgroupIncl
+        (New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+          (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+      (New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b))))
+  (k : ℕ) (Θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+  (δ :
+    New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+      (New.OddPart.RitterWeiss.Tate.layerAction b 1 true))
+  (hδ :
+    δ * 2 ^ k =
+      (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) (New.OddPart.RitterWeiss.Tate.layerAction b 1 true))
+        ((Ideal.Quotient.mk
+            (Ideal.span {MonoidAlgebra.single (New.OddPart.RitterWeiss.Tate.layerAction b 1 true) 1 + 1}))
+          Θ)),
+  (have ε := DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ k Θ δ hδ;
+    let N :=
+      New.OddPart.RitterWeiss.Tate.AssembledModule z
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+            (New.OddPart.RitterWeiss.Tate.layerRealPlace b))
+        (fun x ↦ p)
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+        ⋯ (New.OddPart.RitterWeiss.Tate.rayResidualCoefficient (New.OddPart.RitterWeiss.Tate.layerRealPlace b) q);
+    let A :=
+      New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    ∃ (hf : Module.Finite A (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A N)),
+      (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A) ε ∈
+        New.Selmer.fitt A (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A N)) →
+    have ε := DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ k Θ δ hδ;
+    have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+    have cR :=
+      (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    1 ⊗ₜ[ℤ]
+        ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε •
+          Submodule.Quotient.mk (Submodule.Quotient.mk (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP))) =
+      0 :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q P hP z p h k Θ δ hδ hfit ↦
+  DKSW.SelectedPrimeDyadic.selectedPrime_one_tmul_eq_zero_of_mem_fitt b q P hP z p h
+    (DKSW.IntegralLift.normalizedIntegralLift (New.OddPart.RitterWeiss.Tate.layerConj_sq b)
+      (DKSW.IntegralLift.ActualLayer.layer_conj_ne_one b) k Θ δ hδ)
+    hfit
+'DKSW.SelectedPrimeDyadic.normalizedIntegralLift_one_tmul_eq_zero_of_mem_fitt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem DKSW.SelectedPrimeDyadic.exists_unit_of_normalized_realPlace_fitt_and_awayTwo : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) [New.HasUnitSubStar E]
+  (P : New.FinPlace ↥(New.OddPart.layerField 2 E b)) (hP : P ∉ New.OddPart.layerPlacesAbove 2 E b q),
+  (∀ (g : New.OddPart.SelmerLayer.RibetLayerQuotient 2 E b),
+      (New.OddPart.SelmerLayer.layerQuotientRestriction 2 E b) g • P = P → g = 1) →
+    ∀
+      (z :
+        ↥(New.Z2
+            (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+              ↥(New.OddPart.layerField 2 E b))))
+      (p : ↥(New.Z2 (New.OddPart.RitterWeiss.Tate.localRep (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))))
+      (h :
+        New.OddPart.RitterWeiss.Tate.CompatibleClasses p z
+          (New.OddPart.RitterWeiss.Tate.subgroupIncl
+            (New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+              (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+          (New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b))))
+      (θ : (ZMod (2 ^ b))ˣ × ℤˣ → ℤ),
+      (1 +
+              (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                (New.OddPart.RitterWeiss.Tate.layerAction b 1 true)) *
+            New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ =
+          0 →
+        ∀
+          (δ :
+            New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+              (New.OddPart.RitterWeiss.Tate.layerAction b 1 true))
+          (hδ :
+            δ * 2 ^ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1) =
+              (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2])
+                  (New.OddPart.RitterWeiss.Tate.layerAction b 1 true))
+                ((Ideal.Quotient.mk
+                    (Ideal.span {MonoidAlgebra.single (New.OddPart.RitterWeiss.Tate.layerAction b 1 true) 1 + 1}))
+                  (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ))),
+          (have ε :=
+              DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1)
+                (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) δ hδ;
+            let N :=
+              New.OddPart.RitterWeiss.Tate.AssembledModule z
+                (fun x ↦
+                  New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+                    (New.OddPart.RitterWeiss.Tate.layerRealPlace b))
+                (fun x ↦ p)
+                (fun x ↦
+                  New.OddPart.RitterWeiss.Tate.placeIntertwiner
+                    (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+                ⋯
+                (New.OddPart.RitterWeiss.Tate.rayResidualCoefficient (New.OddPart.RitterWeiss.Tate.layerRealPlace b) q);
+            let A :=
+              New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+                (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+            ∃ (hf :
+              Module.Finite A (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A N)),
+              (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A) ε ∈
+                New.Selmer.fitt A
+                  (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)) A N)) →
+            (have ε :=
+                DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1)
+                  (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) δ hδ;
+              have cR :=
+                (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                  (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+              have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+              1 ⊗ₜ[ℤ]
+                  ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε •
+                    Submodule.Quotient.mk (Submodule.Quotient.mk (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP))) =
+                0) →
+              ∀ {η : Ideal (NumberField.RingOfIntegers ↥(NumberField.maximalRealSubfield E)) →* ℤ},
+                New.OddPart.IsRelSymbol 2 E η →
+                  ∀ {q₀ : (ZMod (2 ^ b))ˣ × ℤˣ},
+                    ↑q₀.1 = ↑q.q →
+                      ↑q₀.2 = η q.asIdeal →
+                        ∀ {zvalues : (ZMod (2 ^ b))ˣ × ℤˣ → ℂ},
+                          (∀ (t : (ZMod (2 ^ b))ˣ × ℤˣ),
+                              New.IsDirichletValue (New.OddPart.classCoeff 2 η b t) 0 (zvalues t)) →
+                            (∀ (t : (ZMod (2 ^ b))ˣ × ℤˣ), ↑(θ t) = zvalues t - ↑q.q * zvalues (t * q₀⁻¹)) →
+                              ∃ u,
+                                (∀ (v : New.FinPlace ↥(New.OddPart.layerField 2 E b)),
+                                    New.FinPlace.below (↥(NumberField.maximalRealSubfield E)) v ≠
+                                        New.FinPlace.below (↥(NumberField.maximalRealSubfield E)) P →
+                                      (IsDedekindDomain.HeightOneSpectrum.valuation (↥(New.OddPart.layerField 2 E b)) v)
+                                          ↑u =
+                                        1) ∧
+                                  (∀ (φ : ↥(New.OddPart.layerField 2 E b) →+* ℂ), ‖φ ↑u‖ = 1) ∧
+                                    (∀ (χ : New.OddPart.SelmerLayer.RibetLayerQuotient 2 E b →* ℂˣ),
+                                        ∑ g,
+                                            ↑(χ g) *
+                                              ↑(-((IsDedekindDomain.HeightOneSpectrum.valuation
+                                                        (↥(New.OddPart.layerField 2 E b))
+                                                        ((New.OddPart.SelmerLayer.layerQuotientRestriction 2 E b) g⁻¹ •
+                                                          P))
+                                                      ↑u).log) =
+                                          New.OddPart.SelmerLayer.layerEulerReading 2 E b q ⋯.toFinset
+                                            (New.OddPart.SelmerLayer.rationalAngleCharacter χ)) ∧
+                                      ∀ (v : New.FinPlace ↥(New.OddPart.layerField 2 E b)),
+                                        New.FinPlace.below (↥(NumberField.maximalRealSubfield E)) v = q →
+                                          (IsDedekindDomain.HeightOneSpectrum.valuation
+                                                (↥(New.OddPart.layerField 2 E b)) v)
+                                              (↑u - 1) <
+                                            1 :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b q [New.HasUnitSubStar E] P hP hsplit z p
+    h θ hθodd δ hδ hfit haw {η} hη {q₀} hq₁ hq₂ {zvalues} hz hθ ↦
+  have hδalg := hδ;
+  have h₂ :=
+    DKSW.SelectedPrimeDyadic.normalizedIntegralLift_one_tmul_eq_zero_of_mem_fitt b q P hP z p h
+      (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1) (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) δ
+      hδ hfit;
+  DKSW.IntegralLift.SelectedPrime.exists_unit_of_normalized_dyadic_and_awayTwo b q P hP hsplit θ hθodd δ hδalg h₂ haw hη
+    hq₁ hq₂ hz hθ
+'DKSW.SelectedPrimeDyadic.exists_unit_of_normalized_realPlace_fitt_and_awayTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
