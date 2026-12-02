@@ -1,0 +1,2325 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5q390f-m1-review/work/Lemma421Transpose.lean:125:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.Lemma421.transposeCoker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.localCokernelMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.transposeProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.transposeProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.localCokernelMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.exact_localCokernelMap_transposeProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.exists_leftSplit_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.shortExact_localCokernelMap_transposeProjection_of_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@DKSW.Lemma421.exact_localCokernelMap_transposeProjection.{u_1, u_2, u_3,
+    u_4} : ∀ {U : Type u_1} {V : Type u_2} {Q : Type u_3} {B : Type u_4} [inst : AddCommGroup.{u_1} U]
+  [inst_1 : AddCommGroup.{u_2} V] [inst_2 : AddCommGroup.{u_3} Q] [inst_3 : AddCommGroup.{u_4} B]
+  [inst_4 : @Module.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst)]
+  [inst_5 : @Module.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)]
+  [inst_6 : @Module.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)]
+  [inst_7 : @Module.{0, u_4} Int B Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)]
+  (i :
+    @LinearMap.{0, 0, u_1, u_2} Int Int Int.instSemiring Int.instSemiring
+      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) U V
+      (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_4 inst_5)
+  (q :
+    @LinearMap.{0, 0, u_2, u_3} Int Int Int.instSemiring Int.instSemiring
+      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) V Q
+      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_5 inst_6)
+  (k :
+    @LinearMap.{0, 0, u_3, u_4} Int Int Int.instSemiring Int.instSemiring
+      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) Q B
+      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_6 inst_7)
+  (hki :
+    @Eq.{max (u_1 + 1) (u_4 + 1)}
+      (@LinearMap.{0, 0, u_1, u_4} Int Int Int.instSemiring Int.instSemiring
+        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) U B
+        (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_4 inst_7)
+      (@LinearMap.comp.{0, 0, 0, u_1, u_2, u_4} Int Int Int U V B Int.instSemiring Int.instSemiring Int.instSemiring
+        (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_4 inst_5 inst_7
+        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯
+        (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring Int.instSemiring
+          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5 inst_6 inst_7
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q)
+        i)
+      (@OfNat.ofNat.{max u_1 u_4}
+        (@LinearMap.{0, 0, u_1, u_4} Int Int Int.instSemiring Int.instSemiring
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) U B
+          (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_4 inst_7)
+        (nat_lit 0)
+        (@Zero.toOfNat0.{max u_1 u_4}
+          (@LinearMap.{0, 0, u_1, u_4} Int Int Int.instSemiring Int.instSemiring
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) U B
+            (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_4 inst_7)
+          (@LinearMap.instZero.{0, 0, u_1, u_4} Int Int U B Int.instSemiring Int.instSemiring
+            (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_4 inst_7
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))))),
+  @Function.Surjective.{u_2 + 1, u_3 + 1} V Q
+      (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_2 + 1, u_3 + 1}
+        (@LinearMap.{0, 0, u_2, u_3} Int Int Int.instSemiring Int.instSemiring
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) V Q
+          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_5 inst_6)
+        V (fun x ↦ Q)
+        (@LinearMap.instFunLike.{0, 0, u_2, u_3} Int Int V Q Int.instSemiring Int.instSemiring
+          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_5 inst_6
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+        q) →
+    @Function.Exact.{u_1, u_2, u_3} U V Q
+        (@DFunLike.coe.{max (u_1 + 1) (u_2 + 1), u_1 + 1, u_2 + 1}
+          (@LinearMap.{0, 0, u_1, u_2} Int Int Int.instSemiring Int.instSemiring
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) U V
+            (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_4 inst_5)
+          U (fun x ↦ V)
+          (@LinearMap.instFunLike.{0, 0, u_1, u_2} Int Int U V Int.instSemiring Int.instSemiring
+            (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_4 inst_5
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+          i)
+        (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_2 + 1, u_3 + 1}
+          (@LinearMap.{0, 0, u_2, u_3} Int Int Int.instSemiring Int.instSemiring
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) V Q
+            (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_5 inst_6)
+          V (fun x ↦ Q)
+          (@LinearMap.instFunLike.{0, 0, u_2, u_3} Int Int V Q Int.instSemiring Int.instSemiring
+            (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_5 inst_6
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+          q)
+        (@NegZeroClass.toZero.{u_3} Q
+          (@SubNegZeroMonoid.toNegZeroClass.{u_3} Q
+            (@SubtractionMonoid.toSubNegZeroMonoid.{u_3} Q
+              (@SubtractionCommMonoid.toSubtractionMonoid.{u_3} Q
+                (@AddCommGroup.toDivisionAddCommMonoid.{u_3} Q inst_2))))) →
+      @Function.Exact.{u_3, u_2, u_1} (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+        (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+          (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring Int.instSemiring
+            (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+            (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5 inst_6 inst_7
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+        (@Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+        (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_3 + 1, u_2 + 1}
+          (@LinearMap.{0, 0, u_3, u_2} Int Int Int.instSemiring Int.instSemiring
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+            (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+            (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+              (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+            (@Submodule.Quotient.addCommMonoid.{0, u_3} Int
+              (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+              Int.instRing
+              (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                DKSW.Lemma421.transposeCoker._proof_1)
+              (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                DKSW.Lemma421.transposeCoker._proof_2
+                (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  inst_7 k)))
+            (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+              (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+              Int.instRing
+              (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                DKSW.Lemma421.transposeCoker._proof_1)
+              (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                DKSW.Lemma421.transposeCoker._proof_2
+                (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+            (@AddCommGroup.toIntModule.{u_3}
+              (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+              (@Submodule.Quotient.addCommGroup.{0, u_3} Int
+                (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                Int.instRing
+                (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                  (@Semiring.toModule.{0} Int Int.instSemiring)
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                  (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                  (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  DKSW.Lemma421.transposeCoker._proof_2
+                  (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    inst_7 k))))
+            (@AddCommGroup.toIntModule.{u_2}
+              (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                  Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                  inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+              (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                Int.instRing
+                (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                  (@Semiring.toModule.{0} Int Int.instSemiring)
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                  (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                  (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  DKSW.Lemma421.transposeCoker._proof_2
+                  (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))))
+          (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+          (fun x ↦
+            @DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+              (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+          (@LinearMap.instFunLike.{0, 0, u_3, u_2} Int Int
+            (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+            (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+              (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+            Int.instSemiring Int.instSemiring
+            (@Submodule.Quotient.addCommMonoid.{0, u_3} Int
+              (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+              Int.instRing
+              (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                DKSW.Lemma421.transposeCoker._proof_1)
+              (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                DKSW.Lemma421.transposeCoker._proof_2
+                (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  inst_7 k)))
+            (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+              (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+              Int.instRing
+              (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                DKSW.Lemma421.transposeCoker._proof_1)
+              (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                DKSW.Lemma421.transposeCoker._proof_2
+                (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+            (@AddCommGroup.toIntModule.{u_3}
+              (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+              (@Submodule.Quotient.addCommGroup.{0, u_3} Int
+                (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                Int.instRing
+                (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                  (@Semiring.toModule.{0} Int Int.instSemiring)
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                  (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                  (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  DKSW.Lemma421.transposeCoker._proof_2
+                  (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    inst_7 k))))
+            (@AddCommGroup.toIntModule.{u_2}
+              (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                  Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                  inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+              (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                Int.instRing
+                (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                  (@Semiring.toModule.{0} Int Int.instSemiring)
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                  (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                  (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  DKSW.Lemma421.transposeCoker._proof_2
+                  (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q)))))
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+          (@DKSW.Lemma421.localCokernelMap.{u_2, u_3, u_4} V Q B inst_1 inst_2 inst_3 inst_5 inst_6 inst_7 q k))
+        (@DFunLike.coe.{max (u_1 + 1) (u_2 + 1), u_2 + 1, u_1 + 1}
+          (@LinearMap.{0, 0, u_2, u_1} Int Int Int.instSemiring Int.instSemiring
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+            (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+              (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+            (@Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+            (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+              (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+              Int.instRing
+              (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                DKSW.Lemma421.transposeCoker._proof_1)
+              (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                DKSW.Lemma421.transposeCoker._proof_2
+                (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+            (@LinearMap.addCommMonoid.{0, 0, u_1, 0} Int Int U Int Int.instSemiring Int.instSemiring
+              (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@Semiring.toAddCommMonoid.{0} Int Int.instSemiring) inst_4
+              (@Semiring.toModule.{0} Int Int.instSemiring)
+              (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+            (@AddCommGroup.toIntModule.{u_2}
+              (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                  Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                  inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+              (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                Int.instRing
+                (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                  (@Semiring.toModule.{0} Int Int.instSemiring)
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                  (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                  (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  DKSW.Lemma421.transposeCoker._proof_2
+                  (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q)))))
+            (@AddCommGroup.toIntModule.{u_1}
+              (@Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+              (@LinearMap.addCommGroup.{0, 0, u_1, 0} Int Int U Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_1} U inst) Int.instAddCommGroup inst_4
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))))
+          (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+            (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+              Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+              (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+              inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+              (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+              (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+          (fun x ↦ @Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+          (@LinearMap.instFunLike.{0, 0, u_2, u_1} Int Int
+            (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+              (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+            (@Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+            Int.instSemiring Int.instSemiring
+            (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+              (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+              Int.instRing
+              (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                DKSW.Lemma421.transposeCoker._proof_1)
+              (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@RingHom.id.{0} Int
+                  (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                DKSW.Lemma421.transposeCoker._proof_2
+                (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                  inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+            (@LinearMap.addCommMonoid.{0, 0, u_1, 0} Int Int U Int Int.instSemiring Int.instSemiring
+              (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@Semiring.toAddCommMonoid.{0} Int Int.instSemiring) inst_4
+              (@Semiring.toModule.{0} Int Int.instSemiring)
+              (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+            (@AddCommGroup.toIntModule.{u_2}
+              (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                  Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                  inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+              (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                Int.instRing
+                (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                  (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                  (@Semiring.toModule.{0} Int Int.instSemiring)
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring) (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                  DKSW.Lemma421.transposeCoker._proof_1)
+                (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                  (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                  (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                  (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                  (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@RingHom.id.{0} Int
+                    (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                  DKSW.Lemma421.transposeCoker._proof_2
+                  (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5 (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                    inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q)))))
+            (@AddCommGroup.toIntModule.{u_1}
+              (@Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+              (@LinearMap.addCommGroup.{0, 0, u_1, 0} Int Int U Int Int.instSemiring Int.instSemiring
+                (@AddCommGroup.toAddCommMonoid.{u_1} U inst) Int.instAddCommGroup inst_4
+                (@Semiring.toModule.{0} Int Int.instSemiring)
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))))
+            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+          (@DKSW.Lemma421.transposeProjection.{u_1, u_2, u_3, u_4} U V Q B inst inst_1 inst_2 inst_3 inst_4 inst_5
+            inst_6 inst_7 i q k hki))
+        (@LinearMap.instZero.{0, 0, u_1, 0} Int Int U Int Int.instSemiring Int.instSemiring
+          (@AddCommGroup.toAddCommMonoid.{u_1} U inst) (@Semiring.toAddCommMonoid.{0} Int Int.instSemiring) inst_4
+          (@Semiring.toModule.{0} Int Int.instSemiring)
+          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+@DKSW.Lemma421.shortExact_localCokernelMap_transposeProjection_of_free.{u_1, u_2, u_3,
+    u_4} : ∀ {U : ⋯} {V : ⋯} {Q : ⋯} {B : ⋯} [inst : ⋯] [inst_1 : ⋯] [inst_2 : ⋯] [inst_3 : ⋯] [inst_4 : ⋯] [inst_5 : ⋯]
+  [inst_6 : ⋯] [inst_7 : ⋯] [⋯] (i : ⋯) (q : ⋯) (k : ⋯) (hki : ⋯),
+  ⋯ →
+    ⋯ →
+      ⋯ →
+        And
+          (@Function.Injective.{u_3 + 1, u_2 + 1}
+            (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+            (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+              (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+            (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_3 + 1, u_2 + 1}
+              (@LinearMap.{0, 0, u_3, u_2} Int Int Int.instSemiring Int.instSemiring
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                (@Submodule.Quotient.addCommMonoid.{0, u_3} Int
+                  (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                  Int.instRing
+                  (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                    (@Semiring.toModule.{0} Int Int.instSemiring)
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                  (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                    (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                    (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    DKSW.Lemma421.transposeCoker._proof_2
+                    (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k)))
+                (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+                  (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                  Int.instRing
+                  (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                    (@Semiring.toModule.{0} Int Int.instSemiring)
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                  (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                    (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                    (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    DKSW.Lemma421.transposeCoker._proof_2
+                    (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                      (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                        Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        inst_5 inst_6 inst_7
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+                (@AddCommGroup.toIntModule.{u_3}
+                  (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                  (@Submodule.Quotient.addCommGroup.{0, u_3} Int
+                    (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k))))
+                (@AddCommGroup.toIntModule.{u_2}
+                  (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                  (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                    (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                        (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                          Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          inst_5 inst_6 inst_7
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))))
+              (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+              (fun x ↦
+                @DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+              (@LinearMap.instFunLike.{0, 0, u_3, u_2} Int Int
+                (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                  (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                    Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                    inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                Int.instSemiring Int.instSemiring
+                (@Submodule.Quotient.addCommMonoid.{0, u_3} Int
+                  (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                  Int.instRing
+                  (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                    (@Semiring.toModule.{0} Int Int.instSemiring)
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                  (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                    (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                    (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    DKSW.Lemma421.transposeCoker._proof_2
+                    (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k)))
+                (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+                  (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                  Int.instRing
+                  (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                    (@Semiring.toModule.{0} Int Int.instSemiring)
+                    (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                  (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                    (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                    DKSW.Lemma421.transposeCoker._proof_1)
+                  (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                    (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                    (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                    (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                    (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_7
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@RingHom.id.{0} Int
+                      (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                    DKSW.Lemma421.transposeCoker._proof_2
+                    (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                      (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                      (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                        Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        inst_5 inst_6 inst_7
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+                (@AddCommGroup.toIntModule.{u_3}
+                  (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                  (@Submodule.Quotient.addCommGroup.{0, u_3} Int
+                    (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k))))
+                (@AddCommGroup.toIntModule.{u_2}
+                  (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                  (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                    (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                        (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                          Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          inst_5 inst_6 inst_7
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q)))))
+                (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+              (@DKSW.Lemma421.localCokernelMap.{u_2, u_3, u_4} V Q B inst_1 inst_2 inst_3 inst_5 inst_6 inst_7 q k)))
+          (And
+            (@Function.Exact.{u_3, u_2, u_1}
+              (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+              (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                  Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                  (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5
+                  inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+              (@Module.Dual.{0, u_1} Int U Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_1} U inst) inst_4)
+              (@DFunLike.coe.{max (u_2 + 1) (u_3 + 1), u_3 + 1, u_2 + 1}
+                (@LinearMap.{0, 0, u_3, u_2} Int Int Int.instSemiring Int.instSemiring
+                  (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                  (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                  (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                  (@Submodule.Quotient.addCommMonoid.{0, u_3} Int
+                    (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k)))
+                  (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+                    (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                        (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                          Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          inst_5 inst_6 inst_7
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+                  (@AddCommGroup.toIntModule.{u_3}
+                    (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                    (@Submodule.Quotient.addCommGroup.{0, u_3} Int
+                      (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        inst_6)
+                      Int.instRing
+                      (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                        (@Semiring.toModule.{0} Int Int.instSemiring)
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                      (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                        (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                        (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                        (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                        (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          DKSW.Lemma421.transposeCoker._proof_1)
+                        (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          DKSW.Lemma421.transposeCoker._proof_1)
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        DKSW.Lemma421.transposeCoker._proof_2
+                        (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k))))
+                  (@AddCommGroup.toIntModule.{u_2}
+                    (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                      (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                        Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        inst_5 inst_6 inst_7
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                    (@Submodule.Quotient.addCommGroup.{0, u_2} Int
+                      (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        inst_5)
+                      Int.instRing
+                      (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                        (@Semiring.toModule.{0} Int Int.instSemiring)
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                      (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                        (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                        (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                        (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                        (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          DKSW.Lemma421.transposeCoker._proof_1)
+                        (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          DKSW.Lemma421.transposeCoker._proof_1)
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        DKSW.Lemma421.transposeCoker._proof_2
+                        (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                          (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                          (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                            Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                            (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                            (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_5 inst_6 inst_7
+                            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                            (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))))
+                (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                (fun x ↦
+                  @DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                (@LinearMap.instFunLike.{0, 0, u_3, u_2} Int Int
+                  (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                  (@DKSW.Lemma421.transposeCoker.{u_2, u_4} V B inst_1 inst_3 inst_5 inst_7
+                    (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                      Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                      inst_5 inst_6 inst_7 (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))
+                  Int.instSemiring Int.instSemiring
+                  (@Submodule.Quotient.addCommMonoid.{0, u_3} Int
+                    (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_6
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_3, u_4} Int Q B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7 k)))
+                  (@Submodule.Quotient.addCommMonoid.{0, u_2} Int
+                    (@Module.Dual.{0, u_2} Int V Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                    Int.instRing
+                    (@LinearMap.addCommGroup.{0, 0, u_2, 0} Int Int V Int Int.instSemiring Int.instSemiring
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) Int.instAddCommGroup inst_5
+                      (@Semiring.toModule.{0} Int Int.instSemiring)
+                      (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                    (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                      (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)) inst_5
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                      DKSW.Lemma421.transposeCoker._proof_1)
+                    (@LinearMap.range.{0, 0, u_4, u_2} Int Int
+                      (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                      (@Module.Dual.{0, u_2} Int V (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                      (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.addCommMonoid.{0, 0, u_2, 0} Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                      (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.module.{0, 0, 0, u_2, 0} Int Int Int V Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_5 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@RingHom.id.{0} Int
+                        (@Semiring.toNonAssocSemiring.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                      DKSW.Lemma421.transposeCoker._proof_2
+                      (@LinearMap.dualMap.{0, u_2, u_4} Int V B Int.instCommSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1) inst_5
+                        (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7
+                        (@LinearMap.comp.{0, 0, 0, u_2, u_3, u_4} Int Int Int V Q B Int.instSemiring Int.instSemiring
+                          Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_2} V inst_1)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          inst_5 inst_6 inst_7
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring))
+                          (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)) ⋯ k q))))
+                  (@AddCommGroup.toIntModule.{u_3}
+                    (@DKSW.Lemma421.transposeCoker.{u_3, u_4} Q B inst_2 inst_3 inst_6 inst_7 k)
+                    (@Submodule.Quotient.addCommGroup.{0, u_3} Int
+                      (@Module.Dual.{0, u_3} Int Q Int.instSemiring (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        inst_6)
+                      Int.instRing
+                      (@LinearMap.addCommGroup.{0, 0, u_3, 0} Int Int Q Int Int.instSemiring Int.instSemiring
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) Int.instAddCommGroup inst_6
+                        (@Semiring.toModule.{0} Int Int.instSemiring)
+                        (@RingHom.id.{0} Int (@Semiring.toNonAssocSemiring.{0} Int Int.instSemiring)))
+                      (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                        (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        (@RingHom.id.{0} Int
+                          (@Semiring.toNonAssocSemiring.{0} Int
+                            (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                        DKSW.Lemma421.transposeCoker._proof_1)
+                      (@LinearMap.range.{0, 0, u_4, u_3} Int Int
+                        (@Module.Dual.{0, u_4} Int B (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3) inst_7)
+                        (@Module.Dual.{0, u_3} Int Q (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2) inst_6)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                        (@LinearMap.addCommMonoid.{0, 0, u_4, 0} Int Int B Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                        (@LinearMap.addCommMonoid.{0, 0, u_3, 0} Int Int Q Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_3} Q inst_2)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_6 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))))
+                        (@LinearMap.module.{0, 0, 0, u_4, 0} Int Int Int B Int
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@AddCommGroup.toAddCommMonoid.{u_4} B inst_3)
+                          (@Semiring.toAddCommMonoid.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          inst_7 (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          (@RingHom.id.{0} Int
+                            (@Semiring.toNonAssocSemiring.{0} Int
+                              (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)))
+                          (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring)
+                          (@Semiring.toModule.{0} Int (@CommSemiring.toSemiring.{0} Int Int.instCommSemiring))
+                          DKSW.Lemma421.transposeCoker._proof_1)
+                        (@LinearMap.module.{0, 0, 0, u_3, 0} Int Int Int Q Int (@CommSemiring.toSemiring.{0} Int ⋯) ⋯ ⋯
+                          ⋯ ⋯ ⋯ ⋯ ⋯ ⋯ ⋯)
+                        ⋯ ⋯ ⋯)))
+                  ⋯ ⋯)
+                ⋯)
+              ⋯ ⋯)
+            ⋯)
+'DKSW.Lemma421.exact_localCokernelMap_transposeProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.Lemma421.shortExact_localCokernelMap_transposeProjection_of_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

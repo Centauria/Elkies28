@@ -1453,3 +1453,33 @@ sup ideal membership, without any `p ≠ 2` guard. A genuine
 the ordinary Hida–Wiles representations from Hilbert modular forms, construct
 those remaining cone/cusp data, or identify the Selmer module with the fully
 marked cone or a full-dual/unit input.
+
+## R45: the transpose-cokernel exact core of Lemma 4.21
+
+`smx5q390f/m1` supplies the integral homological core of Lemma 4.21 in
+[`Lemma421Transpose/`](Lemma421Transpose/RESULT.md). An independent frozen
+replay rebuilt its implementation and expanded principal signatures, with
+ten standard-only axiom reports.
+
+For an exact sequence $0\to U\to V\to Q\to 0$ and a map $k:Q\to B$,
+`localCokernelMap` is the explicit map induced by precomposition with $q$
+between the literal integral transpose cokernels. `transposeProjection`
+describes the quotient restriction from the larger transpose cokernel to
+$\operatorname{Hom}_{\mathbb Z}(U,\mathbb Z)$. The combined theorem
+`shortExact_localCokernelMap_transposeProjection_of_free` proves
+$$
+0\longrightarrow \operatorname{coker}(k^\vee)
+ \longrightarrow \operatorname{coker}(q^\vee\circ k^\vee)
+ \longrightarrow \operatorname{Hom}_{\mathbb Z}(U,\mathbb Z)
+ \longrightarrow 0
+$$
+in the explicit quotient-form sense: left injectivity, middle exactness and
+right surjectivity. Injectivity follows from surjectivity of $q$; exactness
+descends a functional killing $U$ through $Q$. Freeness of $Q$ supplies
+projectivity and the left split needed for right surjectivity.
+
+This is not merely a scope note or an existing Ext API repackaged: the direct
+cokernel descent and dual splitting arguments are newly compiled declarations.
+The separate identification with $\operatorname{Ext}^1(N,\mathbb Z)$ or the
+torsion Pontryagin dual is still not done, nor is a CM/Selmer instantiation.
+It supplies no new covariant Fitting member, full-dual input or unit theorem.
