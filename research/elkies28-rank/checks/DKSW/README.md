@@ -1021,3 +1021,35 @@ The remaining deep inputs are the genuine selected-prime h10 and global
 normalization. This component constructs neither those, nor fully marked
 Ribet/Fitting, nor full-dual input. It is a real normalization and
 object-construction advance, not a proof of the general DKSW unit theorem.
+
+## R31: finite Jacobi coefficients and the conditional Fourier boundary
+
+`smx5gtn16/m5` has contributed two genuinely new analytic components to
+[`ClassicalJacobi/`](ClassicalJacobi/ClassicalAnalysisResult.md), with 13
+standard-axiom reports in its independent three-module replay.
+
+`ClassicalFloorDiff.lean` proves, for an odd Dirichlet character and
+$c.\mathrm{Coprime}(N)$,
+$$\sum_a \chi(a)\,\mathrm{floorDiff}(c,a/N)
+ = 2(c-\chi(c)^{-1}) \sum_a \chi(a)\,a/N.$$
+The oddness supplies the factor two and the carry/fractional-representative
+formula plus multiplication by the coprime unit supplies the inverse character
+value. This gives the finite Jacobi-to-Bernoulli dictionary, not an assumed
+special value at zero.
+
+`ClassicalAbelBoundary.lean` uses bounded geometric-sum partials and
+Dirichlet's test to prove the conditional limit on the unit circle, then
+identifies it via Abel's theorem and slit-plane logarithm continuity. The
+natural partial-sum form avoids claiming unconditional summability. Finally
+`ClassicalSawtooth.lean` proves, for $0<a<1$,
+$$\sum_{i<n}\frac{\sin(2\pi(i+1)a)}{i+1}\longrightarrow
+\pi\left(\frac12-a\right),$$
+with the exact slit-plane membership and $\arg(1-e^{2\pi ia})=\pi a-\pi/2$.
+Its sign and normalizations match the complex logarithm's imaginary part.
+
+This is meaningful classical infrastructure: it does not yet give
+`sinZeta a 1`, `L(χ,0)` or the general `n=1,F=ℚ` theorem. The next required
+analytic edge is identifying the `sinZeta a 1` continuation with the proved
+conditional boundary limit. The depleted Dirichlet–Artin dictionary and
+final $T$-congruence remain additional genuine inputs, not hidden in these
+results.

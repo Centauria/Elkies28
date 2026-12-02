@@ -266,3 +266,19 @@ compiled with standard axioms. The remaining selected-prime global h10 and
 its normalization, fully marked Fitting membership and genuine full-dual
 membership remain separate inputs. This does not prove the universal DKSW
 endpoint or the main paper's global arithmetic.
+
+## Classical Jacobi finite sums and the sawtooth boundary
+
+Three accepted files in `checks/DKSW/ClassicalJacobi/` supply classical
+analytic content rather than another endpoint wrapper. With an odd Dirichlet
+character and $c$ coprime to $N$, they transform the finite Jacobi `floorDiff`
+sum into an exact $2(c-\chi(c)^{-1})$ Bernoulli sum, using oddness and a
+coprime residue reindexing. They also prove the unit-circle conditional
+logarithm limit by Dirichlet's test and Abel's theorem, and derive the
+sawtooth limit $\pi(1/2-a)$ for $0<a<1$ with the correct slit-plane branch.
+All 13 independently rebuilt principal declarations are standard-axiom only.
+
+The next necessary analytic step is to identify `sinZeta a 1` with this
+conditional limit. Dirichlet-Artin normalization, depleted/smoothing factors,
+and the final $T$-congruence remain unproved. This does not yet settle the
+general classical case or DKSW.

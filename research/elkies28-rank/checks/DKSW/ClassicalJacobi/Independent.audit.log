@@ -1,0 +1,14 @@
+ClassicalFloorDiff: New.OddPart.fracRep_ofZMod
+ClassicalFloorDiff: New.OddPart.floorDiff_neg
+ClassicalFloorDiff: New.OddPart.floor_nsmul_fracRep
+ClassicalFloorDiff: New.OddPart.floor_nsmul_fracRep_complex
+ClassicalFloorDiff: New.OddPart.sum_mul_floorDiff_eq_two_mul_sum_floor
+ClassicalFloorDiff: New.OddPart.sum_mul_nsmul_fracRep
+ClassicalFloorDiff: New.OddPart.sum_fracRep_ofZMod
+ClassicalFloorDiff: New.OddPart.sum_mul_floorDiff_eq_bernoulli_sum
+ClassicalAbelBoundary: New.OddPart.exists_limit_pow_succ_div_of_norm_eq_one
+ClassicalAbelBoundary: New.OddPart.limit_pow_succ_div_eq_neg_log_of_norm_eq_one
+ClassicalSawtooth: New.OddPart.one_sub_exp_two_pi_mul_mem_slitPlane
+ClassicalSawtooth: New.OddPart.arg_one_sub_exp_two_pi_mul
+ClassicalSawtooth: New.OddPart.tendsto_sum_sin_two_pi_div
+AUDIT_OK: 13 declarations, all standard axioms; no forbidden constructs

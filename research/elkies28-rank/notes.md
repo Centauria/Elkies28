@@ -1875,3 +1875,22 @@ Inspect 已由 coordinator 独立重编译，13 个主报告加签名报告全�
 仍未证明的是 selected-prime 的整体 h10 与源形归一化，及其上游 fully marked
 Ribet/full-dual。这项结果补齐了靠近终点的真实依赖，但绝不能反向当作这三项
 深层输入的生产者；论文3仍未整体形式化。
+
+### 29.47 经典 Jacobi：floorDiff→Bernoulli 与 Abel/sawtooth 边界值
+
+`smx5gtn16/m5` 最终三份源码经 coordinator 独立重编译，共 13 个标准公理
+reports，8+2+3 分别来自 ClassicalFloorDiff、AbelBoundary、Sawtooth。
+
+`sum_mul_floorDiff_eq_bernoulli_sum` 以奇 Dirichlet χ 和 c.Coprime N 证明
+Σχ(a)floorDiff(c,a/N)=2(c-χ(c)⁻¹)Σχ(a)a/N。先由奇性拿到因子 2，再以
+floor(c⟨x⟩)=c⟨x⟩−⟨cx⟩ 和 c*a 的 unit 重排得到精确 Bernoulli 和。它不是
+floorDiff 换名的 L 输入，而是另一端需要对接的有限显式 Jacobi 字典。
+
+AbelBoundary 用 Dirichlet 测试证明单位圆上条件极限，并由 Abel theorem 及
+slit-plane 对数识别为 −log(1−z)，正确保留自然部分和，不误写无条件 HasSum。
+Sawtooth 给出 0<a<1 的 Σ sin(2π(i+1)a)/(i+1) → π(1/2-a)，以及
+arg(1−exp(2πia))=πa−π/2。slit membership 和分支成立，包括 a>1/2 时正确负号。
+
+下一条真正缺边是 sinZeta a 1 continuation 与该条件极限的识别；随后才可
+连接 L(χ,0)、Dirichlet–Artin 字典以及最后 T congruence。未把任何这些剩余
+输入写成新条件组件。完整经典一般 case 仍未完成。
