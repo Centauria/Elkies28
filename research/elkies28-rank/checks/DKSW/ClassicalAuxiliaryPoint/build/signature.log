@@ -1,0 +1,175 @@
+structure ERH.DKRibet.ClassicalAuxiliaryPoint {F : Type} [Field.{0} F] [NumberField.{0} F] [Algebra.{0, 0} F New.Ω]
+  {p : ℕ} [Fact (Nat.Prime p)] {n : Ideal.{0} (NumberField.RingOfIntegers.{0} F)} {hn : Ne.{1} n 0}
+  (η : MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p))
+  (a : Ideal.{0} (NumberField.RingOfIntegers.{0} F) → PadicAlgCl p) (k : ℕ) (bad : Finset.{0} (New.FinPlace.{0} F)) :
+  Type 1
+number of parameters: 12
+fields:
+  ERH.DKRibet.ClassicalAuxiliaryPoint.Coeff : Type
+  ERH.DKRibet.ClassicalAuxiliaryPoint.Aux : Type
+  ERH.DKRibet.ClassicalAuxiliaryPoint.ring : CommRing.{0} self.Coeff
+  ERH.DKRibet.ClassicalAuxiliaryPoint.topology : TopologicalSpace.{0} self.Coeff
+  ERH.DKRibet.ClassicalAuxiliaryPoint.compact : CompactSpace.{0} self.Coeff
+  ERH.DKRibet.ClassicalAuxiliaryPoint.point : Option.{0} self.Aux → RingHom.{0, 0} self.Coeff (PadicAlgCl p)
+  ERH.DKRibet.ClassicalAuxiliaryPoint.continuous_point : ∀ (i : Option.{0} self.Aux), Continuous.{0, 0} ⇑(self.point i)
+  ERH.DKRibet.ClassicalAuxiliaryPoint.separates : Function.Injective.{1, 1} fun x i ↦ (self.point (some.{0} i)) x
+  ERH.DKRibet.ClassicalAuxiliaryPoint.traceCoeff : New.FinPlace.{0} F → self.Coeff
+  ERH.DKRibet.ClassicalAuxiliaryPoint.detCoeff : New.FinPlace.{0} F → self.Coeff
+  ERH.DKRibet.ClassicalAuxiliaryPoint.eigen : ∀ (v : New.FinPlace.{0} F),
+      Eq.{1} ((self.point none.{0}) (self.traceCoeff v)) (a (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+  ERH.DKRibet.ClassicalAuxiliaryPoint.constant : ∀ v ∉ bad,
+      ¬Dvd.dvd.{0} (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v) n →
+        IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v ∉ New.BrumerStark.OrdinaryFamily.above F p →
+          Eq.{1} ((self.point none.{0}) (self.detCoeff v))
+            (HMul.hMul.{0, 0, 0} ((New.BrumerStark.rayWeight.{0} η) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+              (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1)))
+  ERH.DKRibet.ClassicalAuxiliaryPoint.nebentype : self.Aux →
+      MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p)
+  ERH.DKRibet.ClassicalAuxiliaryPoint.detGood : ∀ (i : self.Aux),
+      ∀ v ∉ bad,
+        Eq.{1} ((self.point (some.{0} i)) (self.detCoeff v))
+          (HMul.hMul.{0, 0, 0}
+            ((New.BrumerStark.rayWeight.{0} (self.nebentype i)) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+            (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1)))
+  ERH.DKRibet.ClassicalAuxiliaryPoint.rho : self.Aux →
+      MonoidHom.{0, 0} Gal(New.Ω/F) (Matrix.GeneralLinearGroup.{0, 0} (Fin 2) (PadicAlgCl p))
+  ERH.DKRibet.ClassicalAuxiliaryPoint.representations : ∀ (i : self.Aux),
+      ERH.DKRibet.IsOrdinaryHilbertRepresentation F p k bad (ERH.DKRibet.hilbertRayAvatar.{0} (self.nebentype i))
+        (fun v ↦ (self.point (some.{0} i)) (self.traceCoeff v)) (self.rho i)
+  ERH.DKRibet.ClassicalAuxiliaryPoint.conjugation : Gal(New.Ω/F)
+  ERH.DKRibet.ClassicalAuxiliaryPoint.square_one : Eq.{1} (HMul.hMul.{0, 0, 0} self.conjugation self.conjugation) 1
+  ERH.DKRibet.ClassicalAuxiliaryPoint.odd : ∀ (i : self.Aux),
+      Eq.{1} (Matrix.det.{0, 0} ↑((self.rho i) self.conjugation)) (-1)
+constructor:
+  ERH.DKRibet.ClassicalAuxiliaryPoint.mk {F : Type} [Field.{0} F] [NumberField.{0} F] [Algebra.{0, 0} F New.Ω] {p : ℕ}
+    [Fact (Nat.Prime p)] {n : Ideal.{0} (NumberField.RingOfIntegers.{0} F)} {hn : Ne.{1} n 0}
+    {η : MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p)}
+    {a : Ideal.{0} (NumberField.RingOfIntegers.{0} F) → PadicAlgCl p} {k : ℕ} {bad : Finset.{0} (New.FinPlace.{0} F)}
+    (Coeff Aux : Type) [ring : CommRing.{0} Coeff] [topology : TopologicalSpace.{0} Coeff]
+    [compact : CompactSpace.{0} Coeff] (point : Option.{0} Aux → RingHom.{0, 0} Coeff (PadicAlgCl p))
+    (continuous_point : ∀ (i : Option.{0} Aux), Continuous.{0, 0} ⇑(point i))
+    (separates : Function.Injective.{1, 1} fun x i ↦ (point (some.{0} i)) x)
+    (traceCoeff detCoeff : New.FinPlace.{0} F → Coeff)
+    (eigen :
+      ∀ (v : New.FinPlace.{0} F),
+        Eq.{1} ((point none.{0}) (traceCoeff v)) (a (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v)))
+    (constant :
+      ∀ v ∉ bad,
+        ¬Dvd.dvd.{0} (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v) n →
+          IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v ∉ New.BrumerStark.OrdinaryFamily.above F p →
+            Eq.{1} ((point none.{0}) (detCoeff v))
+              (HMul.hMul.{0, 0, 0}
+                ((New.BrumerStark.rayWeight.{0} η) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+                (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1))))
+    (nebentype : Aux → MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p))
+    (detGood :
+      ∀ (i : Aux),
+        ∀ v ∉ bad,
+          Eq.{1} ((point (some.{0} i)) (detCoeff v))
+            (HMul.hMul.{0, 0, 0}
+              ((New.BrumerStark.rayWeight.{0} (nebentype i)) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+              (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1))))
+    (rho : Aux → MonoidHom.{0, 0} Gal(New.Ω/F) (Matrix.GeneralLinearGroup.{0, 0} (Fin 2) (PadicAlgCl p)))
+    (representations :
+      ∀ (i : Aux),
+        ERH.DKRibet.IsOrdinaryHilbertRepresentation F p k bad (ERH.DKRibet.hilbertRayAvatar.{0} (nebentype i))
+          (fun v ↦ (point (some.{0} i)) (traceCoeff v)) (rho i))
+    (conjugation : Gal(New.Ω/F)) (square_one : Eq.{1} (HMul.hMul.{0, 0, 0} conjugation conjugation) 1)
+    (odd : ∀ (i : Aux), Eq.{1} (Matrix.det.{0, 0} ↑((rho i) conjugation)) (-1)) :
+    ERH.DKRibet.ClassicalAuxiliaryPoint η a k bad
+def ERH.DKRibet.StabilizedClassicalInput : (F : Type) →
+  [inst : Field.{0} F] →
+    [NumberField.{0} F] →
+      [NumberField.IsTotallyReal.{0} F] → [Algebra.{0, 0} F New.Ω] → (p : ℕ) → [Fact (Nat.Prime p)] → Type 1 :=
+fun F [Field.{0} F] [NumberField.{0} F] [NumberField.IsTotallyReal.{0} F] [Algebra.{0, 0} F New.Ω] p
+    [Fact (Nat.Prime p)] ↦
+  {n : Ideal.{0} (NumberField.RingOfIntegers.{0} F)} →
+    {hn : Ne.{1} n 0} →
+      {k : ℕ} →
+        LT.lt.{0} 2 k →
+          {ι : RingHom.{0, 0} (PadicAlgCl p) ℂ} →
+            {η χ : MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p)} →
+              {a : Ideal.{0} (NumberField.RingOfIntegers.{0} F) → PadicAlgCl p} →
+                New.BrumerStark.OrdinaryFamily.localizedPoint.{0} ι p k η χ a →
+                  (bad : Finset.{0} (New.FinPlace.{0} F)) →
+                    ERH.DKRibet.CoversHilbertLevel n p bad → ERH.DKRibet.ClassicalAuxiliaryPoint η a k bad
+ERH.DKRibet.charpoly_at_frobenius_of_classical {F : Type} [Field.{0} F] [NumberField.{0} F] [Algebra.{0, 0} F New.Ω]
+  {p : ℕ} [Fact (Nat.Prime p)] {n : Ideal.{0} (NumberField.RingOfIntegers.{0} F)} {hn : Ne.{1} n 0} {k : ℕ}
+  {bad : Finset.{0} (New.FinPlace.{0} F)} (hb : ERH.DKRibet.CoversHilbertLevel n p bad)
+  {θ : MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p)}
+  {a : New.FinPlace.{0} F → PadicAlgCl p}
+  {ρ : MonoidHom.{0, 0} Gal(New.Ω/F) (Matrix.GeneralLinearGroup.{0, 0} (Fin 2) (PadicAlgCl p))}
+  (hρ : ERH.DKRibet.IsOrdinaryHilbertRepresentation F p k bad (ERH.DKRibet.hilbertRayAvatar.{0} θ) a ρ)
+  {v : New.FinPlace.{0} F} (hv : v ∉ bad) (A : New.ClosurePlace) (hA : New.IsPlaceOver.{0, 0} A v) {g : Gal(New.Ω/F)}
+  (hg : New.IsFrob.{0, 0} A (New.FinPlace.q.{0} v) g) {d : PadicAlgCl p}
+  (hd :
+    Eq.{1} d
+      (HMul.hMul.{0, 0, 0} ((New.BrumerStark.rayWeight.{0} θ) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+        (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1)))) :
+  Eq.{1} (Matrix.charpoly.{0, 0} ↑(ρ g))
+    (HAdd.hAdd.{0, 0, 0}
+      (HSub.hSub.{0, 0, 0} (HPow.hPow.{0, 0, 0} Polynomial.X.{0} 2)
+        (HMul.hMul.{0, 0, 0} (Polynomial.C.{0} (a v)) Polynomial.X.{0}))
+      (Polynomial.C.{0} d))
+ERH.DKRibet.auxiliaryHilbertPoint_of_classical {F Coeff Aux : Type} [Field.{0} F] [NumberField.{0} F]
+  [Algebra.{0, 0} F New.Ω] {p : ℕ} [Fact (Nat.Prime p)] {n : Ideal.{0} (NumberField.RingOfIntegers.{0} F)}
+  {hn : Ne.{1} n 0} [CommRing.{0} Coeff] [TopologicalSpace.{0} Coeff] [CompactSpace.{0} Coeff]
+  (η : MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p))
+  (a : Ideal.{0} (NumberField.RingOfIntegers.{0} F) → PadicAlgCl p) (k : ℕ) (bad : Finset.{0} (New.FinPlace.{0} F))
+  (hb : ERH.DKRibet.CoversHilbertLevel n p bad) (point : Option.{0} Aux → RingHom.{0, 0} Coeff (PadicAlgCl p))
+  (continuous_point : ∀ (i : Option.{0} Aux), Continuous.{0, 0} ⇑(point i))
+  (separates : Function.Injective.{1, 1} fun x i ↦ (point (some.{0} i)) x)
+  (traceCoeff detCoeff : New.FinPlace.{0} F → Coeff)
+  (eigen :
+    ∀ (v : New.FinPlace.{0} F),
+      Eq.{1} ((point none.{0}) (traceCoeff v)) (a (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v)))
+  (constant :
+    ∀ v ∉ bad,
+      ¬Dvd.dvd.{0} (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v) n →
+        IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v ∉ New.BrumerStark.OrdinaryFamily.above F p →
+          Eq.{1} ((point none.{0}) (detCoeff v))
+            (HMul.hMul.{0, 0, 0} ((New.BrumerStark.rayWeight.{0} η) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+              (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1))))
+  (nebentype : Aux → MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p))
+  (detGood :
+    ∀ (i : Aux),
+      ∀ v ∉ bad,
+        Eq.{1} ((point (some.{0} i)) (detCoeff v))
+          (HMul.hMul.{0, 0, 0}
+            ((New.BrumerStark.rayWeight.{0} (nebentype i)) (IsDedekindDomain.HeightOneSpectrum.asIdeal.{0} v))
+            (HPow.hPow.{0, 0, 0} (↑(New.FinPlace.q.{0} v)) (HSub.hSub.{0, 0, 0} k 1))))
+  (rho : Aux → MonoidHom.{0, 0} Gal(New.Ω/F) (Matrix.GeneralLinearGroup.{0, 0} (Fin 2) (PadicAlgCl p)))
+  (classical :
+    ∀ (i : Aux),
+      ERH.DKRibet.IsOrdinaryHilbertRepresentation F p k bad (ERH.DKRibet.hilbertRayAvatar.{0} (nebentype i))
+        (fun v ↦ (point (some.{0} i)) (traceCoeff v)) (rho i))
+  (conjugation : Gal(New.Ω/F)) (square_one : Eq.{1} (HMul.hMul.{0, 0, 0} conjugation conjugation) 1)
+  (odd : ∀ (i : Aux), Eq.{1} (Matrix.det.{0, 0} ↑((rho i) conjugation)) (-1)) :
+  ERH.DKRibet.AuxiliaryHilbertPoint η a k bad
+ERH.DKRibet.ClassicalAuxiliaryPoint.toAuxiliary {F : Type} [Field.{0} F] [NumberField.{0} F] [Algebra.{0, 0} F New.Ω]
+  {p : ℕ} [Fact (Nat.Prime p)] {n : Ideal.{0} (NumberField.RingOfIntegers.{0} F)} {hn : Ne.{1} n 0}
+  {η : MonoidHom.{0, 0} (DedekindZetaZeroFree.AbelianQuotient.RayIdealClass F n hn) (PadicAlgCl p)}
+  {a : Ideal.{0} (NumberField.RingOfIntegers.{0} F) → PadicAlgCl p} {k : ℕ} {bad : Finset.{0} (New.FinPlace.{0} F)}
+  (S : ERH.DKRibet.ClassicalAuxiliaryPoint η a k bad) (hb : ERH.DKRibet.CoversHilbertLevel n p bad) :
+  ERH.DKRibet.AuxiliaryHilbertPoint η a k bad
+ERH.DKRibet.StabilizedClassicalInput.auxiliary {F : Type} [Field.{0} F] [NumberField.{0} F]
+  [NumberField.IsTotallyReal.{0} F] [Algebra.{0, 0} F New.Ω] {p : ℕ} [Fact (Nat.Prime p)]
+  (G : ERH.DKRibet.StabilizedClassicalInput F p) : ERH.DKRibet.StabilizedAuxiliaryInput F p
+ERH.DKRibet.LocalizedAttachmentInput.of_classical {F : Type} [Field.{0} F] [NumberField.{0} F]
+  [NumberField.IsTotallyReal.{0} F] [Algebra.{0, 0} F New.Ω] {p : ℕ} [Fact (Nat.Prime p)]
+  (G : ERH.DKRibet.StabilizedClassicalInput F p) : ERH.DKRibet.LocalizedAttachmentInput F p
+New.OddPart.SelmerLayer.LayerRibetDatum.ideal_eq_of_cone_cusps_classical {p b : ℕ} [New.ThePrime p] {E : Type}
+  [Field.{0} E] [NumberField.{0} E] [NumberField.IsCMField.{0} E] [Algebra.{0, 0} E New.Ω]
+  (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E) (M : D.Presentation) (A : D.ConeArithmetic M)
+  (cusps : D.tameCusps M A.embedding A.rayLevel)
+  (G : ERH.DKRibet.StabilizedClassicalInput (↥(NumberField.maximalRealSubfield.{0} E)) p) :
+  Eq.{1} (Ideal.span.{0} (singleton.{0, 0} (Matrix.det.{0, 0} M.matrix))) (Ideal.span.{0} (singleton.{0, 0} M.theta))
+New.OddPart.SelmerLayer.LayerRibetDatum.polynomial_mem_fitt_of_classical {p b : ℕ} [New.ThePrime p] {E : Type}
+  [Field.{0} E] [NumberField.{0} E] [NumberField.IsCMField.{0} E] [Algebra.{0, 0} E New.Ω]
+  (D : New.OddPart.SelmerLayer.LayerRibetDatum p b E) (M : D.Presentation) (A : D.ConeArithmetic M)
+  (cusps : D.tameCusps M A.embedding A.rayLevel)
+  (G : ERH.DKRibet.StabilizedClassicalInput (↥(NumberField.maximalRealSubfield.{0} E)) p) :
+  Membership.mem.{0, 0}
+    (New.Selmer.fitt.{0} (Polynomial.{0} ℤ_[p]) D.selmer ⊔
+      Ideal.span.{0} (singleton.{0, 0} (HSub.hSub.{0, 0, 0} (HPow.hPow.{0, 0, 0} Polynomial.X.{0} D.order) 1)))
+    D.polynomial

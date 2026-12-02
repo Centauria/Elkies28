@@ -1425,3 +1425,31 @@ It does not by itself construct presentations, identify the Selmer modules with
 R32's covariant `AssembledModule`, identify arithmetic Frobenius, supply the
 norm-weighted second Euler factor, or produce a global covariant/full-dual
 Fitting input, `h₂`/`haw`, or a unit.
+
+## R44: classical ordinary attachments to the auxiliary Hilbert package
+
+`smx5q390f/m7` gives a new arithmetic reduction in
+[`ClassicalAuxiliaryPoint/`](ClassicalAuxiliaryPoint/RESULT.md). Coordinator
+replay of both modules and the expanded signatures succeeded, with seven
+standard-only axiom reports; no additional target representation is supplied.
+
+`charpoly_at_frobenius_of_classical` uses an actual ordinary Hilbert
+representation's trace and determinant clauses, together with the
+Artin-reciprocity diamond evaluation and the cyclotomic Frobenius evaluation
+$v.q$, to prove its characteristic polynomial
+$$X^2-C(a_v)X+C(\operatorname{rayWeight}\eta(v)\cdot(v.q)^{k-1})$$
+at a good place. `auxiliaryHilbertPoint_of_classical` then extracts the
+unramifiedness, good polynomial and ordinary local data from the standard
+ordinary attachments at each auxiliary classical point. Compact Hecke
+separation, ray-character/determinant compatibility and common oddness are
+still explicit inputs. The resulting target-free package is precisely the
+`StabilizedAuxiliaryInput` consumed by R27.
+
+The downstream `ideal_eq_of_cone_cusps_classical` and
+`polynomial_mem_fitt_of_classical` apply this to the actual cyclic layer,
+giving the determinant/Stickelberger ideal equality and the Selmer Fitting
+sup ideal membership, without any `p ≠ 2` guard. A genuine
+`ConeArithmetic` and its cofinal cusp input are retained. This does not prove
+the ordinary Hida–Wiles representations from Hilbert modular forms, construct
+those remaining cone/cusp data, or identify the Selmer module with the fully
+marked cone or a full-dual/unit input.
