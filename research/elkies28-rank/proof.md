@@ -313,3 +313,21 @@ foundational axioms.
 This is a real expansion of solved physical cases. It does not manufacture
 Fitting membership, full-dual input, or a general nonsplit argument; a layer
 that is not saturated must have $s+4<b$, and deeper/nonsplit work remains.
+
+## Dirichlet zero values and the Jacobi/Euler dictionary
+
+The new classical module proves seven additional results in
+`checks/DKSW/ClassicalJacobi/ClassicalDirichletZero.lean`. Given the explicit
+sawtooth hypothesis `hsin`, it evaluates the odd Hurwitz functional equation
+at $s=1$, proves the odd-periodic and odd-Dirichlet formula
+$L(Φ,0)=-(∑_a Φ(a)\,\mathrm{val}(a))/N$, and obtains the Jacobi dictionary
+$∑χ(a)\,\mathrm{floorDiff}(c,a/N)=-2(c-χ(c)^{-1})L(χ,0)$.
+Zero residue and the constant sum are handled by oddness, so no invalid
+endpoint substitution occurs. It also proves changeLevel preserves oddness and
+derives the precise depleted Euler product from the actual
+`DirichletCharacter.LFunction_changeLevel` at zero. The independent replay
+contains eight prior and seven new standard-axiom declarations.
+
+This narrows the classical requirement to the actual sinZeta continuation
+`hsin`, not another purported Bernoulli proof. Artin comparison and the
+ultimate smoothing congruence remain open.

@@ -1932,3 +1932,25 @@ HasUnitSubStar implication、q/p/P/character/off-prime/congruence 四属性。�
 hfit/h9/h10/full-dual。四个新声明全部只有标准三公理，日志和哈希在
 `checks/DKSW/PhysicalSaturation/`。nonsaturated 只推出 s+4<b，不能把该范围
 之外的层统一叫 nonsplit 或宣布处理完毕。
+
+### 29.50 条件 Hurwitz→Dirichlet L(χ,0) 与 changeLevel Euler 乘积
+
+`smx5n7aeg/m4` 的 `ClassicalDirichletZero.lean` 是 d4 sawtooth 之后真正需要的
+归一化层，而不是又一次 finite sum 包装。七个新声明以及八个旧 FloorDiff
+声明的独立 replay 全部标准。
+
+首先，hurwitzZetaOdd_one_sub 在 s=1 经 Gamma=1、sin(π/2)=1 与 2π 系数得
+ζ_odd(a,0)=sinZeta(a,1)/π。其次对任意 odd periodic Φ，
+ZMod.LFunction Φ 0 = −Σ_a Φ(a) val(a)/N。零剩余项和常数和分别由 oddness
+及 negation 严格去除，不利用不在定义域内的 sinZeta substitution。相同公式
+也用于 Dirichlet χ，因此 R31 的 floorDiff 求和直接变成
+−2(c−χ(c)⁻¹)L(χ,0)。这意味着 d3 只要证明 hs​​in，就不需再在别处补一个
+单独的 Bernoulli/L-value 证明。
+
+changeLevel 还保留 oddness，并由真实 DirichletCharacter.LFunction_changeLevel
+在 s=0 得到 B1(changeLevel)/N = B1(χ,M)/M · ∏_{p|N}(1−χp)。它不把本原层值
+和改变后的 residue 求和偷换，primeFactors 的支持集与乘级关系都合法。
+
+边界仍清楚：hsin 是显式待证的 continuation 输入，不是新 axiom；Artin–
+Hecke/Dirichlet 对接和最终 T congruence 未由本模块供给。论文一般经典
+情形真正剩下的可执行下一箭头因此进一步清楚。

@@ -1116,3 +1116,36 @@ The separate scope theorem says nonsaturation forces $s+4<b$; it does not
 claim every deeper or nonsaturated layer is nonsplit. This expands solved
 physical cases, not fully marked Fitting, full-dual Strong BS, the general
 classical case, or the whole paper.
+
+## R34: conditional Hurwitz/Dirichlet relation and depleted Euler arithmetic
+
+`smx5n7aeg/m4` adds seven new classical declarations in
+[`ClassicalJacobi/ClassicalDirichletZero.lean`](ClassicalJacobi/ClassicalDirichletZero.lean).
+The independent replay (`M4_CLASSICAL_ZERO_REPLAY_OK`) comprises eight accepted
+`ClassicalFloorDiff` declarations plus all seven new ones, with standard
+axioms only.
+
+First, the odd Hurwitz functional equation at `s=1` yields
+$\zeta_{\rm odd}(a,0)=\sinZeta(a,1)/\pi$, with the Gamma, sine and $2π$
+factors evaluated rather than suppressed. Next,
+$L(Φ,0)=-(∑_a Φ(a)\,\mathrm{val}(a))/N$ for every odd periodic $Φ$ and hence
+for odd Dirichlet characters. Residue zero is zero by oddness and the constant
+sum vanishes under negation, so the required endpoint is not substituted by
+accident. Combining that formula with R31 gives the direct
+$$\sum_a χ(a)\,\mathrm{floorDiff}(c,a/N)
+ = -2(c-χ(c)^{-1})L(χ,0).$$
+This is the actual Jacobi–Dirichlet normalization needed after R31.
+
+The module also proves changeLevel preserves oddness and, for $M\mid N$,
+$$\frac{-B_1(\mathrm{changeLevel}\ χ,N)}N
+ = \frac{-B_1(χ,M)}M \prod_{p\mid N}(1-χ(p)),$$
+where the Bernoulli sums are literally the corresponding negative sums of
+residue values times their numerators. It uses the actual Dirichlet
+`LFunction_changeLevel`, so nonprimitive-level Bernoulli sums and the factors
+at primes already dividing $M$ are handled correctly.
+
+The boundary is explicit: `hsin` is a precise sawtooth continuation premise,
+not a hidden completed continuation proof. The separate ongoing `sinZeta`
+argument must supply it, and the Artin–Hecke comparison and final smoothing
+congruence are not supplied by this finite dictionary. This does not claim
+completion of the general classical case.
