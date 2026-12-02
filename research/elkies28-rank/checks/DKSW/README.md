@@ -897,3 +897,37 @@ last equality uses the determinant presentation. It is still not
 marked Ritter–Weiss cone. No fully marked hθ, full-dual Strong BS,
 normalized ideal unit or general classical theorem is claimed here. This is
 a real new arithmetic producer, but a bounded one.
+
+## R27: target-free auxiliary Hida interpolation unlocks the Ribet consumers
+
+`smx5gtn16/m1` identified a second, substantially simpler route through the
+retained Hecke library. Its sources and independent replay are in
+[`AuxiliaryRibet/`](AuxiliaryRibet/RESULT.md). The original
+`AuxiliaryHilbertAttachment` was independently rebuilt as well as both new
+modules; all six reports (five new declarations and the cached producer)
+contain only the standard three axioms (`SMX5GTN16_M1_REPLAY_OK`).
+
+The critical distinction is that `AuxiliaryHilbertPoint.rho` has only domain
+`Aux`. It does not contain a target `rho none`. The existing producer
+`StabilizedAuxiliaryInput.attachment` interpolates target Frobenius data from
+these auxiliary Hida representations and proves target ordinary/irreducible
+properties using localized cusp data. Thus no `StabilizedGlobalInput`, its
+ordinary flags, or an extra irreducibility provision is required on this
+route. R26 remains a valid cusp proof, but this alternative uses the older
+cached producer and does not count as another copy of that core.
+
+`OrdinaryRibetTest`, `CofinalRibetTest`, and `IntegralRibetIndex` therefore
+now need only the auxiliary package. On the actual cyclic cone,
+`ideal_eq_of_cone_auxiliary` and `ideal_eq_of_cone_cusps_auxiliary` retain
+literally `span(matrix.det)=span(theta)`. The latter takes precisely
+`A : ConeArithmetic`, `D.tameCusps`, and the target-free auxiliary package;
+the cofinal congruence supplies its weights through
+`integralIndexOfCone_cusp`.
+
+The real remaining arithmetic is not hidden: construction of the
+Hida–Wiles `AuxiliaryHilbertPoint`, the cofinal cusp congruences, and the
+actual `ConeArithmetic` bases/H5/Euler/Hecke data. `D.selmer` still is not
+equated with the fully marked cone and no normalized unit or full-dual
+membership is manufactured. The paper's remaining fully marked/full-dual and
+classical obligations are therefore addressed by the continuing members, not
+declared solved by this route simplification.

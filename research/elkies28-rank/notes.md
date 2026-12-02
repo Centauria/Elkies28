@@ -1797,3 +1797,24 @@ Hecke/Galois、fully marked 与 genuine full-dual 三条主线。m4 同核心发
 已被 m7 更完整的下游结果覆盖，不重复记功。组件存于
 `checks/DKSW/GeneralRibet/`，old swarms 的 solved 与本轮 progress 均不扩大为
 论文完成。
+
+### 29.43 target-free auxiliary Hida package 打通了 IntegralRibetIndex 与真实 cone
+
+`smx5gtn16/m1` 发现已有的 `StabilizedAuxiliaryInput.attachment` 恰好由 auxiliary
+Hida representations 的 Frobenius 插值生成目标表示，并通过 cusp/ordinary 得到
+ordinary/irreducible 性质。此前被忽略的这条路线不再需 `StabilizedGlobalInput`、
+其 ordinary、irr 三包装，而这正是 R26 仍承担的负担。
+
+`AuxiliaryHilbertPoint.rho` 定义域确为 `Aux`，不是 `Option Aux`/target none；
+因此新输入不是把目标 Galois representation 藏进去。原件也已独立重新编译。
+`AuxiliaryAttachmentRoute` 保持 ordinary/cofinal/integral determinant 的真正
+span 与 theta 值；`AuxiliaryConeRoute` 的 `ideal_eq_of_cone_cusps_auxiliary`
+由真实 `ConeArithmetic`、非单位纤维 `tameCusps` 和 target-free auxiliary 组成，
+并用 `integralIndexOfCone_cusp` 取得正确的 cusp congruence 与 weights。
+六项公理报告（包括旧 attachment）全标准，见
+`checks/DKSW/AuxiliaryRibet/Independent.replay.log`。
+
+这实现了新的实际 determinant ideal 等式，不是“再声明一个 hfit”。
+真正仍需 Hida–Wiles auxiliary point、cofinal cusp congruence、真实 ConeArithmetic
+的 bases/H5/Euler/Hecke data。它与 fully marked/完整 full-dual/单位终点均不同，
+不自动解决论文3。R26 独立 cusp 结果，与本 auxiliary 路线不构成重复进展。

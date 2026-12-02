@@ -195,3 +195,21 @@ hidden in its input. The compact global `G`, auxiliary ordinary data,
 `ConeArithmetic` H5/Euler/Hecke data and cusp congruence remain real input.
 The module is `Sel.minusAct`, not automatically the fully marked Ritter–Weiss
 cone, so this does not yet prove `KernelWordDivisibility` or DKSW.
+
+## Target-free auxiliary interpolation for integral Ribet indices
+
+A second new route in `checks/DKSW/AuxiliaryRibet/` uses the already present
+`StabilizedAuxiliaryInput.attachment`. Its input has only auxiliary Hida
+representations, not the target representation. Frobenius interpolation
+produces the target locally, and cusp/ordinary arguments give its needed
+properties. This removes the separate global/ordinary/irreducibility wrappers
+from the determinant and integral-index routes. On the actual cyclic cone,
+`ideal_eq_of_cone_cusps_auxiliary` proves the literal determinant-theta ideal
+equality from `ConeArithmetic`, nonunit-fibre `tameCusps`, and the auxiliary
+package, using the exact `integralIndexOfCone_cusp` conversion.
+
+The upstream attachment source and both route files were independently
+rebuilt; all six standard-axiom reports pass. The Hida auxiliary point,
+cofinal cusp data and `ConeArithmetic` still remain to be constructed. This
+does not identify `D.selmer` with the fully marked cone, prove full-dual
+membership, or produce the unit required by DKSW.
