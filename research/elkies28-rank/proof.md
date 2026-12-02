@@ -1206,3 +1206,17 @@ applications are not included. It does not prove a Hida/cusp family,
 determinant/Fitting equality, normalized unit or the original rank goal. Two
 separate new directions continue the remaining general-F Artin/depletion and
 CM-subfield norm/normalization obstacles. The original goal remains open.
+
+## Signed-minus Frobenius coinduction
+
+The coefficient component in `checks/DKSW/CoefficientTransport` now constructs
+an actual linear equivalence between algebra-linear and coefficient-linear
+duals on the same arbitrary module. Both inverse laws and naturality under
+presentation precomposition are proved without assuming that module free.
+For the genuine signed-minus quotient `O[G]/(1+c)`, it builds the explicit
+identity-coset trace and sign-normalized inverse-coset dual basis, including
+the needed identity special case. No inversion of two is used. All four
+modules were rebuilt independently in 279.139 seconds with 15 standard-only
+axiom reports, recorded as ledger entry 365 and checks 366–367. This completes
+a specific coefficient gap; actual CM presentation and raw/minus Selmer
+comparison remain unproved, as do general DKSW and rank.

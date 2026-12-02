@@ -1874,3 +1874,27 @@ The coordinator's independent frozen replay passed in 860.577 seconds,
 with 15 standard-only axiom reports overall. See
 [verification](DyadicActualIndex/VERIFICATION.md),
 `DyadicActualIndex/logs/replay/` and its terminal `M1_...REPLAY_OK` receipt.
+
+## R58: ordinary and signed-minus Frobenius coinduction
+
+The new [`CoefficientTransport/`](CoefficientTransport/) closes the coefficient
+part identified after the raw Selmer result. It constructs an explicit linear
+equivalence
+$$\operatorname{Hom}_R(M,R)\simeq\operatorname{Hom}_O(M,O),$$
+with no freeness of $M$, by a Frobenius trace and dual basis rather than a
+dimension argument. Precomposition on the actual presentation is natural.
+
+The ordinary group-ring specialization uses coefficient-at-one trace. For the
+real `minusGroupRing O G c`, the identity-coset trace, off-coset vanishing and
+sign-normalized dual elements are proved directly. The basis vector at the
+identity coset is handled separately; every sign is unit without a $1/2$.
+The resulting coinduction works over arbitrary commutative $O$, including
+$\mathbb Z_2$, and needs only finite/decidable group data, $c^2=1$, $c\ne1$ and
+ordinary module/scalar instances.
+
+This does not yet instantiate Lemma 4.21 on actual CM `(B^theta)^-`, `V'` and
+`Nabla^-`, identify raw/minus Selmer modules, or compute a Fitting ideal.
+Coordinator replay of all four modules took 279.139 seconds, with 15
+standard-only axiom reports. Sources, expanded signatures,
+[scope](CoefficientTransport/COEFFICIENT_RESULT.md) and
+[verification](CoefficientTransport/VERIFICATION.md) are retained.
