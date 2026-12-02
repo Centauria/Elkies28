@@ -1,0 +1,24 @@
+import FullRaySelmer
+
+#print DKSW.FullRaySelmer.fullRayClassProjCompare_surjective
+#print DKSW.FullRaySelmer.fullRayClassProjBaseChange_surjective
+#print DKSW.FullRaySelmer.fitt_selmer_le_fullRayDual
+#print DKSW.FullRaySelmer.mem_fitt_fullRayDual_of_normalized_selmer
+#print DKSW.FullRaySelmer.one_tmul_fullRayClass_of_normalized_selmer
+#print DKSW.FullRaySelmer.selmerMinusEquiv
+#print DKSW.FullRaySelmer.selmerMinusEquiv_generator
+
+#print axioms DKSW.FullRaySelmer.layerPrimeStab
+#print axioms DKSW.FullRaySelmer.selmerRepresentation
+#print axioms DKSW.FullRaySelmer.rayClassCharacterToDualQZ_surjective
+#print axioms DKSW.FullRaySelmer.fullRayClassProjLinear
+#print axioms DKSW.FullRaySelmer.exists_fullRayClassProj_sub_conj
+#print axioms DKSW.FullRaySelmer.fullRayClassProjCompare_surjective
+#print axioms DKSW.FullRaySelmer.fullRayClassProjBaseChange_surjective
+#print axioms DKSW.FullRaySelmer.fitt_selmer_le_fullRayDual
+#print axioms DKSW.FullRaySelmer.mem_fitt_fullRayDual_of_normalized_selmer
+#print axioms DKSW.FullRaySelmer.one_tmul_fullRayClass_of_normalized_selmer
+#print axioms DKSW.FullRaySelmer.selmer_moduleFinite_int
+#print axioms DKSW.FullRaySelmer.selmer_normImage_eq_plusRange
+#print axioms DKSW.FullRaySelmer.selmerMinusEquiv
+#print axioms DKSW.FullRaySelmer.selmerMinusEquiv_generator

@@ -1781,3 +1781,41 @@ These are the exact residual-replacement and generalized deletion packages.
 They do not establish the full marked-roster to one-real/empty-finite-set
 transport, identify `selRep` with that covariant cone, construct `hfit`, or
 produce normalized `haw` or a unit.
+
+## R55: full-ray dual Fitting membership from the actual Selmer module
+
+`smx5td7ba/m8` gives an arithmetic alternative to R48's square-presentation
+requirement in [`FullRaySelmer/`](FullRaySelmer/RESULT.md). The frozen
+independent replay rebuilt all seven retained dependency files and the new
+source and inspection modules, with 14 principal reports each containing
+exactly the three standard axioms. No retained `.olean` was reused.
+
+For the genuine raw layer Selmer representation with full layer-group action,
+`fullRayClassProjBaseChange` maps into the literal whole $\mathbb Q/\mathbb Z$
+contragredient of `fullRayClassRepresentation`. A finite, nonzero modulus
+comes from the actual ray-class exponent theorem. The finite-coefficient
+character dictionary is onto, and its group-ring covariance is checked on
+representatives. No bounded character depth or replacement module is used.
+
+The key input `exists_fullRayClassProj_sub_conj` constructs, for every
+full-dual character $f$, a raw Selmer preimage of $f-cf$. This is the existing
+`exists_classProj_eq` identity transported through the full-dual dictionary.
+On the minus quotient $[f-cf]=2[f]$, and two is a unit in
+`Localization.Away 2`. Hence the coefficient comparison and actual Away(2)
+base change are both surjective, **including $\ell=2$**, by a proof rather than
+an odd-prime guard.
+
+Consequently, `fitt_selmer_le_fullRayDual` proves the inclusion by the checked
+surjection theorem, not by confusing annihilation with Fitting membership.
+`mem_fitt_fullRayDual_of_normalized_selmer` sends the inverse-Stickelberger
+word to the literal full-dual Fitting ideal, and
+`one_tmul_fullRayClass_of_normalized_selmer` reaches the unchanged R23
+Away(2) endpoint. The additional `selmerMinusEquiv` and its generator theorem
+identify the norm image and the real cyclic action with the actual `Sel.Minus`
+underlying `D.selmer`.
+
+This still takes a normalized Fitting member on the Selmer module as input:
+it does not manufacture the fully marked source, identify that module with
+R32's one-real `AssembledModule`, or supply the normalized integral lift and
+selected-prime `haw`. It is nevertheless a genuine alternative route: no
+ray-class square presentation is asserted or required.

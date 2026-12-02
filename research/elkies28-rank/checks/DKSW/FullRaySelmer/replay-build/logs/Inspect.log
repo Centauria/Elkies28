@@ -1,0 +1,224 @@
+theorem DKSW.FullRaySelmer.fullRayClassProjCompare_surjective : ∀ {ℓ b : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)),
+  Function.Surjective ⇑(DKSW.FullRaySelmer.fullRayClassProjCompare q) :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] q z =>
+  TensorProduct.inductionOn z
+    (fun a v =>
+      Exists.casesOn
+        (Submodule.mkQ_surjective
+          (New.OddPart.RitterWeiss.Tate.normImage (New.OddPart.SelmerLayer.layerConjugation ℓ E b)
+            DKSW.AwayTwo.contragredient.asModule)
+          v)
+        fun f h =>
+        h ▸
+          have hm :=
+            Submodule.smul_mem_iff_of_isUnit (DKSW.FullRaySelmer.fullRayClassProjCompare q).range
+              DKSW.FullRaySelmer.twoUnitAway✝;
+          Exists.casesOn (hm.mp (DKSW.FullRaySelmer.fullRayClassProjCompare_two_tmul_mem_range q a f)) fun y hy =>
+            Exists.intro y hy)
+    fun z w hz hw =>
+    Exists.casesOn hz fun x hx =>
+      Exists.casesOn hw fun y hy =>
+        Exists.intro (x + y)
+          (Eq.mpr (id (congrArg (fun _a => _a = z + w) (map_add (DKSW.FullRaySelmer.fullRayClassProjCompare q) x y)))
+            (Eq.mpr (id (congrArg (fun _a => _a + (DKSW.FullRaySelmer.fullRayClassProjCompare q) y = z + w) hx))
+              (Eq.mpr (id (congrArg (fun _a => z + _a = z + w) hy)) (Eq.refl (z + w)))))
+theorem DKSW.FullRaySelmer.fullRayClassProjBaseChange_surjective : ∀ {ℓ b : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)),
+  Function.Surjective ⇑(DKSW.FullRaySelmer.fullRayClassProjBaseChange q) :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] q z =>
+  Exists.casesOn
+    (DKSW.FullRaySelmer.fullRayClassProjCompare_surjective q ((DKSW.FullRaySelmer.dualCoefficientEquiv q) z))
+    fun y hy =>
+    Exists.intro ((DKSW.FullRaySelmer.selmerCoefficientEquiv q).symm y)
+      (LinearEquiv.injective (DKSW.FullRaySelmer.dualCoefficientEquiv q) hy)
+theorem DKSW.FullRaySelmer.fitt_selmer_le_fullRayDual : ∀ {ℓ b : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  [inst_5 :
+    Module.Finite
+      (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+        (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+      (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (DKSW.FullRaySelmer.selmerRepresentation q).asModule)]
+  [inst_6 :
+    Module.Finite
+      (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+        (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+      (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        DKSW.AwayTwo.contragredient.asModule)],
+  New.Selmer.fitt
+      (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+        (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+      (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (DKSW.FullRaySelmer.selmerRepresentation q).asModule) ≤
+    New.Selmer.fitt
+      (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+        (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+      (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        DKSW.AwayTwo.contragredient.asModule) :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] q
+    [Module.Finite
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+          (DKSW.FullRaySelmer.selmerRepresentation q).asModule)]
+    [Module.Finite
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+          DKSW.AwayTwo.contragredient.asModule)] =>
+  New.Selmer.fitt_le_of_surjective (DKSW.FullRaySelmer.fullRayClassProjBaseChange q)
+    (DKSW.FullRaySelmer.fullRayClassProjBaseChange_surjective q)
+theorem DKSW.FullRaySelmer.mem_fitt_fullRayDual_of_normalized_selmer : ∀ {ℓ b : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)),
+  (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b)))
+        ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)) θ) ∈
+      New.Selmer.fitt
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+          (DKSW.FullRaySelmer.selmerRepresentation q).asModule) →
+    (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b)))
+        ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)) θ) ∈
+      New.Selmer.fitt
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+          DKSW.AwayTwo.contragredient.asModule) :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] q θ hθ =>
+  DKSW.FullRaySelmer.fitt_selmer_le_fullRayDual q hθ
+theorem DKSW.FullRaySelmer.one_tmul_fullRayClass_of_normalized_selmer : ∀ {ℓ b : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (θ : MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)),
+  (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b)))
+        ((New.OddPart.groupRingInvolution ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)) θ) ∈
+      New.Selmer.fitt
+        (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+          (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+        (TensorProduct (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+          (New.BrumerStark.minusGroupRing (Localization.Away 2) (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b)
+            (New.OddPart.SelmerLayer.layerConjugation ℓ E b))
+          (DKSW.FullRaySelmer.selmerRepresentation q).asModule) →
+    ∀ (x : (DKSW.AwayTwo.Layer.fullRayClassRepresentation q).asModule), 1 ⊗ₜ[ℤ] Submodule.Quotient.mk (θ • x) = 0 :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] q θ hθ x =>
+  DKSW.AwayTwo.Layer.one_tmul_fullRayClass_of_dk13 q θ
+    (DKSW.FullRaySelmer.mem_fitt_fullRayDual_of_normalized_selmer q θ hθ) x
+def DKSW.FullRaySelmer.selmerMinusEquiv : {ℓ b : ℕ} →
+  [inst : New.ThePrime ℓ] →
+    {E : Type} →
+      [inst_1 : Field E] →
+        [inst_2 : NumberField E] →
+          [inst_3 : NumberField.IsCMField E] →
+            [inst_4 : Algebra E New.Ω] →
+              (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) →
+                ((DKSW.FullRaySelmer.selmerRepresentation q).asModule ⧸
+                    New.OddPart.RitterWeiss.Tate.normImage (New.OddPart.SelmerLayer.layerConjugation ℓ E b)
+                      (DKSW.FullRaySelmer.selmerRepresentation q).asModule) ≃ₗ[ℤ]
+                  New.BrumerStark.Sel.Minus (New.placesDividing (↥(New.OddPart.layerField ℓ E b)) ℓ)
+                    (New.OddPart.layerPlacesAbove ℓ E b q) (New.OddPart.layerTwistAut b q 1 true) :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] q =>
+  Submodule.Quotient.equiv
+    (New.OddPart.RitterWeiss.Tate.normImage (New.OddPart.SelmerLayer.layerConjugation ℓ E b)
+      (DKSW.FullRaySelmer.selmerRepresentation q).asModule)
+    (AddSubgroup.toIntSubmodule
+      (New.BrumerStark.Sel.plusRange (New.placesDividing (↥(New.OddPart.layerField ℓ E b)) ℓ)
+        (New.OddPart.layerPlacesAbove ℓ E b q) (New.OddPart.layerTwistAut b q 1 true)))
+    (DKSW.FullRaySelmer.selmerRepresentation q).asModuleEquiv ⋯
+theorem DKSW.FullRaySelmer.selmerMinusEquiv_generator : ∀ {ℓ b : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω]
+  (D : New.OddPart.SelmerLayer.LayerRibetDatum ℓ b E) (x : (DKSW.FullRaySelmer.selmerRepresentation D.q).asModule),
+  (DKSW.FullRaySelmer.selmerMinusEquiv D.q)
+      (Submodule.Quotient.mk
+        ((MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+            (New.OddPart.RitterWeiss.Tate.layerAction b D.gal false) •
+          x)) =
+    (New.BrumerStark.Sel.minusAct (New.placesDividing (↥(New.OddPart.layerField ℓ E b)) ℓ)
+        (New.OddPart.layerPlacesAbove ℓ E b D.q) (New.OddPart.layerTwistAut b D.q 1 true)
+        (New.OddPart.layerTwistAut b D.q D.gal false) ⋯)
+      ((DKSW.FullRaySelmer.selmerMinusEquiv D.q) (Submodule.Quotient.mk x)) :=
+fun {ℓ b} [New.ThePrime ℓ] {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] D x =>
+  id
+    (Eq.mpr
+      (id
+        (congrArg
+          (fun _a =>
+            ↑_a =
+              (New.BrumerStark.Sel.minusAct (New.placesDividing (↥(New.OddPart.layerField ℓ E b)) ℓ)
+                  (New.OddPart.layerPlacesAbove ℓ E b D.q) (New.OddPart.layerTwistAut b D.q 1 true)
+                  (New.OddPart.layerTwistAut b D.q D.gal false) (New.OddPart.layerTwistAut_mul_conj b D.q D.gal))
+                ↑((DKSW.FullRaySelmer.selmerRepresentation D.q).asModuleEquiv x))
+          (Representation.asModuleEquiv_map_smul (DKSW.FullRaySelmer.selmerRepresentation D.q)
+            ((MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup ℓ E b))
+              (New.OddPart.RitterWeiss.Tate.layerAction b D.gal false))
+            x)))
+      (Eq.mpr
+        (id
+          (congrArg
+            (fun _a =>
+              ↑(_a ((DKSW.FullRaySelmer.selmerRepresentation D.q).asModuleEquiv x)) =
+                (New.BrumerStark.Sel.minusAct (New.placesDividing (↥(New.OddPart.layerField ℓ E b)) ℓ)
+                    (New.OddPart.layerPlacesAbove ℓ E b D.q) (New.OddPart.layerTwistAut b D.q 1 true)
+                    (New.OddPart.layerTwistAut b D.q D.gal false) (New.OddPart.layerTwistAut_mul_conj b D.q D.gal))
+                  ↑((DKSW.FullRaySelmer.selmerRepresentation D.q).asModuleEquiv x))
+            (Representation.asAlgebraHom_of (DKSW.FullRaySelmer.selmerRepresentation D.q)
+              (New.OddPart.RitterWeiss.Tate.layerAction b D.gal false))))
+        (id
+          (Eq.mpr
+            (id
+              (congrArg
+                (fun _a =>
+                  ↑(_a • (DKSW.FullRaySelmer.selmerRepresentation D.q).asModuleEquiv x) =
+                    (New.BrumerStark.Sel.minusAct (New.placesDividing (↥(New.OddPart.layerField ℓ E b)) ℓ)
+                        (New.OddPart.layerPlacesAbove ℓ E b D.q) (New.OddPart.layerTwistAut b D.q 1 true)
+                        (New.OddPart.layerTwistAut b D.q D.gal false) (New.OddPart.layerTwistAut_mul_conj b D.q D.gal))
+                      ↑((DKSW.FullRaySelmer.selmerRepresentation D.q).asModuleEquiv x))
+                (DKSW.FullRaySelmer.layerPrimeStab_generator D)))
+            (Eq.refl
+              ↑(New.OddPart.layerTwistAut b D.q D.gal false •
+                  (DKSW.FullRaySelmer.selmerRepresentation D.q).asModuleEquiv x))))))
+'DKSW.FullRaySelmer.layerPrimeStab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.selmerRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.rayClassCharacterToDualQZ_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.fullRayClassProjLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.exists_fullRayClassProj_sub_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.fullRayClassProjCompare_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.fullRayClassProjBaseChange_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.fitt_selmer_le_fullRayDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.mem_fitt_fullRayDual_of_normalized_selmer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.FullRaySelmer.one_tmul_fullRayClass_of_normalized_selmer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.FullRaySelmer.selmer_moduleFinite_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.selmer_normImage_eq_plusRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.selmerMinusEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullRaySelmer.selmerMinusEquiv_generator' depends on axioms: [propext, Classical.choice, Quot.sound]

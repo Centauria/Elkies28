@@ -1,0 +1,6 @@
+'DKSW.SourceAnnihilation.exists_two_pow_zsmul_eq_zero_of_one_tmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SourceAnnihilation.zsmul_zero_of_dyadic_and_awayTwo_one_tmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
