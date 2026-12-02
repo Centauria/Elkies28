@@ -1,0 +1,32 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/ClassicalJacobi/DirichletAbel.lean:54:89: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/ClassicalJacobi/DirichletAbel.lean:54:93: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/ClassicalJacobi/DirichletAbel.lean:54:93: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/ClassicalJacobi/DirichletAbel.lean:192:2: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/ClassicalJacobi/DirichletAbel.lean:271:73: warning: This simp argument is unused:
+  Complex.ofReal_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.ofReal_one, Complex.cpow_one, Complex.ofReal_div]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/ClassicalJacobi/DirichletAbel.lean:273:6: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'New.OddPart.tendsto_dirichlet_weighted_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.tendsto_dirichletAbel_tsum_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.dirichletAbel_one_eq_sawtooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sinZeta_one_eq_sawtooth' depends on axioms: [propext, Classical.choice, Quot.sound]

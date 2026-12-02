@@ -1483,3 +1483,37 @@ cokernel descent and dual splitting arguments are newly compiled declarations.
 The separate identification with $\operatorname{Ext}^1(N,\mathbb Z)$ or the
 torsion Pontryagin dual is still not done, nor is a CM/Selmer instantiation.
 It supplies no new covariant Fitting member, full-dual input or unit theorem.
+
+## R46: cyclotomic Artin–Dirichlet comparison with exact modulus depletion
+
+`smx5q390f/m8` proves the classical rational cyclotomic comparison in
+[`ClassicalCyclotomicArtin/`](ClassicalCyclotomicArtin/RESULT.md). The coordinator
+independently rebuilt the six accepted analytic prerequisites, the three new
+modules and the expanded signatures. All 47 axiom reports contain only the
+standard three axioms.
+
+For any $M\ne0$ and nontrivial $\psi:(\mathbb Z/M\mathbb Z)^\times\to\mathbb Q/\mathbb Z$,
+the new `cyclotomicQZChar` and `cyclotomicDirichletCharacter` do not require
+primitivity or faithfulness. `modulusPlaces` is exactly the finite set of
+places containing $M$. The theorem
+`artinDepletion_mul_artinHeckeL_zero_eq_dirichlet` proves that the primitive
+Artin value multiplied by all these places' Euler correction factors equals
+the corresponding Dirichlet $L$-value at zero, at the **same possibly
+imprimitive modulus**. It is not an equality of an undepleted primitive
+Artin value with an arbitrary imprimitive series.
+
+The local argument shows that at $v\mid M$ the Dirichlet coefficient vanishes;
+at $v\nmid M$ it equals the actual Artin Frobenius evaluation, using the
+cyclotomic Frobenius theorem. `eulerProd_erase` and the rational Hecke recovery
+then prove the real identity for $x>1$. Both are analytically continued to
+zero by the identity principle on $\mathbb C\setminus\{1\}$, using an explicit
+sequence approaching $2$. The regular Artin definition has an $(s-1)$ factor in
+its principal case, while nontrivial $\psi$ excludes that pole.
+
+`depletedCyclotomicArtinL_zero_eq_bernoulli_sum` and
+`sum_mul_floorDiff_eq_neg_two_mul_mul_depletedCyclotomicArtinL` combine this
+with the unconditionally accepted R35 dictionary, retaining oddness, level,
+coprime $c$ and the factor $-2(c-\chi(c)^{-1})$. This closes the Artin/Bernoulli/
+Jacobi comparison segment of $F=\mathbb Q,n=1$, but not the final
+$T$-smoothing congruence, construction of the classical Brumer–Stark unit,
+or fully marked/full-dual inputs for the general theorem.
