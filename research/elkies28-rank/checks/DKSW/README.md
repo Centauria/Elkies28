@@ -1584,3 +1584,37 @@ identify that member with R32's one-real `AssembledModule`, or supply the
 corresponding selected-prime `haw`/normalized analytic unit. The next genuine
 arithmetic gaps are exactly those inputs, then the classical smoothing congruence
 and the endpoint assembly, not another annihilation-versus-dual wrapper.
+
+## R49: conditional covariant Fitting membership on the actual layer Selmer module
+
+`smx5td7ba/m6` turns R44's quotient Fitting statement into genuine
+coefficient-ring membership in
+[`CovariantSelmerFitting/`](CovariantSelmerFitting/RESULT.md). The coordinator
+independently rebuilt both R44 sources and the new implementation/signature,
+obtaining eight principal plus eight repeated standard-only axiom reports.
+The cached `BrumerStarkTheta` orientation dictionary is explicitly disclosed.
+
+The new general lemma `mem_fitt_baseChange_of_mem_sup_ker` moves a member of
+$\operatorname{Fitt}_R(M)+\ker f$ to the actual base-changed module.
+It performs no cancellation and assumes no flatness. Evaluating
+$X\mapsto D.generator$ has kernel exactly $(X^{D.order}-1)$, so R44's sup ideal
+disappears under the honest coefficient quotient. This proves
+`thetaSharp_mem_fitt_groupRing_baseChange_of_classical` at every prime,
+including $p=2$, on the literal $D.selmer$, without a separate split-layer
+hypothesis.
+
+The map `selmerCoefficientMap` transports this to the actual full-layer
+dyadic-minus coefficient ring. Its kernel again equals the cyclicity ideal,
+and the selected polynomial is identified with
+`groupRingInvolution(dkClassWord D)` using the proved analytic dictionary. Hence
+`inv_dkClassWord_mem_fitt_fullMinusRing_baseChange_of_classical` gives a genuine
+covariant Fitting membership, conditional on actual `ConeArithmetic`, tame cusps,
+`StabilizedClassicalInput`, and `HasUnitSubStar` for the analytic class-word
+comparison. It constructs none of those deep families.
+
+Orientation is checked separately in
+`minusEquiv_inverseClassTheta_two`: the raw `inverseClassTheta` used by R40/R47
+maps to `thetaSharp#`, whereas the new polynomial maps to `thetaSharp`. No
+normalized hfit, full-ray identification, selected-prime `h₂`/`haw`, or
+R48 input is asserted by simply quotienting the ideal. That remaining module
+identification and normalization work is the next real step.
