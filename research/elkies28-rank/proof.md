@@ -232,3 +232,19 @@ properties; no Fitting, away-from-two, or normalized class equation is needed.
 This is restricted mathematics, not a solution for nonsplit layers. Once
 split constancy fails there is no such coefficient-zero argument. General
 Ribet, full-dual and general classical obligations remain open.
+
+## A real GL2 filtration matrix from DKSW Lemma 3.12
+
+In `checks/DKSW/Lemma312/`, a new theorem constructs an actual
+$GL_2(K)$-conjugation $M^{-1} A M$ to a lower-triangular matrix with diagonal
+entries $u$ and $c-u$, from the quadratic minimal polynomial and its root in
+an arbitrary commutative coefficient algebra. The proof has the cyclic-basis
+and determinant-unit constraints explicitly checked; there are no
+irreducibility, invertibility-of-$d$, or field hypotheses on $K$. Repeated-root
+cases are therefore included. Independent replay reports exactly the
+standard foundational axioms.
+
+This is a meaningful local ordinary-filtration component. It does not create
+Hida–Wiles families, fully marked Fitting membership, full-dual input or the
+final DKSW unit. Earlier duplicated cusp-irreducibility work was excluded from
+the claimed contribution.

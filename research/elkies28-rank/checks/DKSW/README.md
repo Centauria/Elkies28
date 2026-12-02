@@ -964,3 +964,28 @@ constancy. It does not prove nonsplit Ribet/Fitting membership, general DKSW,
 a full-dual member, or the general classical Jacobi theorem. Nevertheless,
 this is an independently checked complete special case of the literal unit
 statement, a genuinely new result beyond raw special-case annihilation.
+
+## R29: genuine §3.3 GL2 filtration matrix, including repeated roots
+
+`smx5gtn16/m4` adds a precise local Lemma 3.12 component in
+[`Lemma312/`](Lemma312/RESULT.md). The theorem
+`ERH.DKRibet.exists_gl2_conj_of_minpoly_eq_quadratic` constructs an actual
+`M : GL (Fin 2) K` with
+`M⁻¹ A M = ![u,0;-1,c-u]`, from the quadratic minimal polynomial and the
+corresponding root relation. The independent rebuild has one standard-axiom
+report. Its older `StabilizedIrreducibility.lean` shares the core of R26 and is
+explicitly not counted as new work.
+
+The proof uses a quadratic minimal polynomial to exclude scalar endomorphisms,
+constructs $v,f(v)$ as a cyclic basis, obtains the companion matrix, and uses
+`Basis.is_basis_iff_det` plus `RingHom.map_det` to get a genuine matrix unit
+over any commutative $E$-algebra. The second matrix `[[1,u],[0,-1]]` is
+involutory, and the triangularization follows solely from the root relation.
+Therefore reducible and repeated-root cases are available: there is no
+irreducibility, inverting $d$, or field assumption on $K$.
+
+This matches the source Lemma 3.12's explicit two-root filtration and is a
+useful input for local ordinary-Hilbert attachments. It does not construct a
+Hida–Wiles point family, cofinal cusp congruence, fully marked Fitting member,
+full-dual member, or DKSW unit. These remaining global steps must still be
+built (R26–R27 now reduce which of those inputs are required).

@@ -1838,3 +1838,20 @@ span 与 theta 值；`AuxiliaryConeRoute` 的 `ideal_eq_of_cone_cusps_auxiliary`
 障碍限定得很清楚：这是 split/饱和的完整受限 case，不是 nonsplit/general
 结论。非 split 后 coefficients_eq_of_split 无法使用，不能由此推出 θ=0。
 一般 Ribet/full-dual 和标准 Jacobi 分离事项仍 open，不能据此说论文3已完。
+
+### 29.45 论文 Lemma 3.12 的真实 GL2 局部过滤矩阵
+
+`smx5gtn16/m4` 提交 `exists_gl2_conj_of_minpoly_eq_quadratic`。从 minpoly
+E A=X²−cX+d 和任意交换 E-代数 K 中根关系 u²−φcu+φd=0，构造实际
+`M : GL (Fin 2) K`，得到 `M⁻¹*A.map φ*M=!![u,0;-1,φc-u]`。这正对应
+DKSW §3.3、Theorem 3.9附近的局部 ordinary filtration，而不是仅泛泛包装
+ordinary family 类型。
+
+验证细节：二次最小多项式排除 scalar endomorphism，故确有循环向量 v,fv。
+伴随矩阵和 `Basis.is_basis_iff_det` 产生真正的 matrix unit，且经 RingHom.map_det
+保留到 K。`Q₀=!![1,u;0,-1]` 自逆，三角化只用根关系，无须二次式不可约、
+d 可逆或 K 为域，故可处理 reducible/repeated-root 情形。独立 replay 一条
+axiom 只含标准三公理。先前 cusp-irreducibility 源与 m7 重合，不重复计入。
+
+边界明确：它没有构造 Hida–Wiles point、cusp congruence 或全实位
+Fitting/full-dual 成员，也不解决 DKSWDyadicUnits。全局数据的构造仍是缺口。
