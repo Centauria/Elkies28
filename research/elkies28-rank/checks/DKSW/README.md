@@ -1945,3 +1945,25 @@ conditional interface, not an unconditional DKSW or unit theorem.
 The full raw, index, normalized and inspect replay took 1018.596 seconds and
 checked 21 standard-only axiom reports. See
 [verification](NormalizedInterface/VERIFICATION.md).
+
+## R61: general-F pullback and norm-powered depletion
+
+The package [`GeneralFComparison/`](GeneralFComparison/) gives a real
+cyclotomic-layer character dictionary. The character is formed from the
+actual layer label's first coordinate, and its pullback is restriction of the
+rational cyclotomic character to the maximal real subfield, without needing
+its original surjectivity. This is a specific residue-projection family, not
+all quotient characters.
+
+The corresponding smoothing factors are exactly
+$1-χ(q)^{f_w}q^{f_w}$ with the genuine residue degree,
+and the literal dyadic depletion set is expanded on the actual finite fibre.
+A one-factor product holds only under an explicit all-ramified inertia
+hypothesis. The old orbit formula keeps its sign-sheet factor 2 and all its
+rational smoothing/Jacobi/depletion constants.
+
+It does not yet give the remaining general-F Artin induction/base-change,
+ramified local dictionary, all trivial/even characters or the final unit.
+Four rebuilt modules ended with the general-F replay receipt, 16 new and 32
+total standard-only axiom reports, and seven expanded signatures. See
+[verification](GeneralFComparison/VERIFICATION.md).

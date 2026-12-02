@@ -1254,3 +1254,22 @@ entry 371 and checks 372–373 record its verification. The integral raw
 Fitting producer, original finite reverse deletion, ordinary/Hida facts and
 final analytic unit remain missing. The run's `solved` marker is for these
 scoped components, not for general DKSW or the original rank goal.
+
+## General-F character pullback and depletion
+
+`checks/DKSW/GeneralFComparison` now identifies a genuine residue-projection
+character on the actual Ribet layer quotient with no original surjectivity
+premise. Its pullback is restriction of the rational cyclotomic character to
+the maximal real base, and its oddness follows the same condition. Smoothing
+places acquire the exact inertia-degree powers $1-χ(q)^f q^f$, while the
+literal dyadic depletion is the full finite fibre. The simplification of that
+product to one is only established under an explicit all-ramified inertia
+premise.
+
+The actual module and expanded inspector compiled successfully, producing 16
+new standard-only axiom reports (32 with the unchanged dependency) and seven
+expanded signatures; ledger entry 374 and checks 375–376. The earlier local
+utility source `GeneralFComparison.lean` is byte-identical to the retained
+one. The original orbit sum is rewritten by these literal characters with all
+factors retained. General Artin induction and remaining character/unit cases
+are still open; no general DKSW or classical endpoint follows.

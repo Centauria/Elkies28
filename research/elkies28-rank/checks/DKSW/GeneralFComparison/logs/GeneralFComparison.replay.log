@@ -1,0 +1,68 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx6e77ht-m5-review/deps/GeneralFComparison.lean:180:0: warning: automatically included section variable(s) unused in theorem `DKSW.GeneralFComparison.natCast_mem_iff_natCast_mem_below`:
+  [NumberField K]
+  [NumberField L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [NumberField L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx6e77ht-m5-review/deps/GeneralFComparison.lean:186:0: warning: automatically included section variable(s) unused in theorem `DKSW.GeneralFComparison.finite_below_preimage`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx6e77ht-m5-review/deps/GeneralFComparison.lean:243:0: warning: automatically included section variable(s) unused in theorem `DKSW.GeneralFComparison.dyadicPlaceSet_realBase_eq_preimage_modulusPlaces`:
+  [IsCMField E]
+  [Algebra E Ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCMField E] [Algebra E Ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx6e77ht-m5-review/deps/GeneralFComparison.lean:280:0: warning: automatically included section variable(s) unused in theorem `DKSW.GeneralFComparison.artinHeckeChar_restrict_realBase`:
+  [IsCMField E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCMField E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx6e77ht-m5-review/deps/GeneralFComparison.lean:293:0: warning: automatically included section variable(s) unused in theorem `DKSW.GeneralFComparison.artinHeckeChar_restrictCyclotomic_realBase_above_ratPlace`:
+  [IsCMField E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCMField E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'DKSW.GeneralFComparison.inertiaGroup_le_ker_of_isPlaceOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.GeneralFComparison.artinHeckeChar_eq_of_frob_of_isPlaceOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.artinHeckeChar_restrict_eq_pow_of_isPlaceOver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.artinHeckeChar_restrict_eq_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.GeneralFComparison.natCast_mem_set_eq_below_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.GeneralFComparison.finite_natCast_mem_toFinset_eq_below_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.modulusPlaces_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.GeneralFComparison.dyadicPlaceSet_realBase_eq_preimage_modulusPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.finite_natCast_two_realBase_toFinset_eq_modulus_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.modulusPlaces_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.GeneralFComparison.dyadicPlaceSet_realBase_eq_singleton_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.finite_natCast_two_realBase_toFinset_eq_singleton_fibre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.artinHeckeChar_restrict_realBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.GeneralFComparison.artinHeckeChar_restrictCyclotomic_realBase_above_ratPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.one_sub_restrictCyclotomic_mul_q_realBase_above_ratPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.GeneralFComparison.one_sub_restrictCyclotomic_mul_q_realBase_of_inertiaDeg_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
