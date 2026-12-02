@@ -1,0 +1,47 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/AwayTwo/AwayTwoGroupRing.lean:29:32: warning: This simp argument is unused:
+  normImage
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [normMap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/AwayTwo/AwayTwoGroupRing.lean:31:32: warning: This simp argument is unused:
+  normImage
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [normMap]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/AwayTwo/AwayTwoGroupRing.lean:78:10: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [MonoidAlgebra.of_apply]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/AwayTwo/AwayTwoGroupRing.lean:80:28: warning: This simp argument is unused:
+  Representation.asAlgebraHom_of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [contragredient]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/AwayTwo/AwayTwoGroupRing.lean:84:31: warning: This simp argument is unused:
+  add_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dualPrecomp_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/AwayTwo/AwayTwoGroupRing.lean:88:31: warning: This simp argument is unused:
+  smul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dualPrecomp_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'DKSW.AwayTwo.contragredient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.AwayTwo.contragredient_asAlgebraHom_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.AwayTwo.contragredient_basis_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.AwayTwo.one_tmul_eq_zero_of_contragredient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.AwayTwo.normRange_moduleScalar_of_eq_normImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.AwayTwo.one_tmul_eq_zero_of_groupRing_pontryagin' depends on axioms: [propext, Classical.choice, Quot.sound]

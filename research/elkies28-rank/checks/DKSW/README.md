@@ -1550,3 +1550,37 @@ explicit. This closes the selected-prime **dyadic transport** edge only. It
 does not produce the nonsplit covariant Fitting source, place-delete to it,
 the full-dual/Away2 relation, a general DKSW unit, or the final classical
 smoothing congruence.
+
+## R48: full-dual Fitting transfer through a genuine square presentation
+
+`smx5q390f/m4` moves the covariant–full-dual boundary forward in
+[`FullDualFitting/`](FullDualFitting/RESULT.md). The coordinator rebuilt all
+six retained R23 sources, the three new modules and all expanded signatures.
+The resulting 26 retained and 19 inspected axiom reports contain only the
+standard three axioms.
+
+For a finite integral $G$-module $N$ whose exponent is $d$, the new
+`pontryaginDualEquivQZ` is a genuine $\mathbb Z[G]$-linear equivalence between
+the transpose library's finite-coefficient `PontryaginDual` and AwayTwo's
+entire `Q/Z` contragredient. The library transpose computation therefore yields
+$$\operatorname{Fitt}_{\mathbb Z[G]}(N^\vee)
+ =\operatorname{Fitt}_{\mathbb Z[G]}(N)^\#,$$
+with the inverse-precomposition action and no bounded-character quotient.
+
+The new minus-ring involution descends $g\mapsto g^{-1}$ because $c^2=1$, and is
+compatible with the integral scalar map. Combined with Fitting base change,
+`mem_fitt_fullRayDual_of_mem_fitt_fullRayClass_of_square` proves that, on the
+actual `fullRayClassRepresentation`, a given square presentation and a covariant
+Fitting member $\theta$ in the Away(2) minus ring produce the **genuine full-dual
+Fitting member** $\theta^\#$. This instantiates the exact premise kept abstract
+in R23, not R38's annihilation statement. Its companion theorem closes the
+acceptance-replayed AwayTwo tensor-zero consequence without globally asserting
+the old `DK13LayerStatement`.
+
+All eight members of `smx5q390f` have now supplied accepted bounded components.
+This is not the unconditional Strong–Brumer–Stark theorem. It does not construct
+the required square presentation or the covariant integral ray-class member,
+identify that member with R32's one-real `AssembledModule`, or supply the
+corresponding selected-prime `haw`/normalized analytic unit. The next genuine
+arithmetic gaps are exactly those inputs, then the classical smoothing congruence
+and the endpoint assembly, not another annihilation-versus-dual wrapper.
