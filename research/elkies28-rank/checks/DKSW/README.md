@@ -1275,3 +1275,32 @@ The result is deliberately weaker than Fitting membership on the full dual and
 does not produce the remaining `AwayTwo` or `DK13LayerStatement` input. Its
 covariant one-real Fitting member, the finite-marked-place deletion and the
 actual normalized unit are still missing. The general DKSW theorem remains open.
+
+## R39: Euler-factor deletion of one Selmer Galois orbit
+
+`smx5n7aeg/m5` proves a new integral finite-orbit correction in
+[`SelmerOrbitDeletion/`](SelmerOrbitDeletion/RESULT.md). The independent frozen
+replay compiled the module in 4 seconds with eight standard-only axiom reports.
+
+For the genuine Selmer short exact sequence associated to removing one Galois
+orbit, `fitt_largeSel_eq_smallSel_mul_sub_one` proves
+$$\operatorname{Fitt}_{\mathbb Z[G]}(\operatorname{Sel}_{S,T})
+ =\operatorname{Fitt}_{\mathbb Z[G]}(\operatorname{Sel}_{S_0,T})
+   (\sigma-1),$$
+where the orbit has cyclic stabilizer $\langle\sigma\rangle$. The first module
+computation identifies $\operatorname{Fitt}_0\mathbb Z[G/H]$ with $(\sigma-1)$,
+not merely an annihilator inclusion. An explicit coset/function representation
+equivalence supplies the kernel of the actual `removedPlaceMap`/`shrink`
+sequence; no unsupported injection between covariant cones is assumed.
+
+Consequently `exists_mem_fitt_smallSel_of_mem_fitt_largeSel` produces, from a
+large-Selmer member $\theta$, an actual small-Selmer Fitting member $\delta$
+with $\delta(\sigma-1)=\theta$. It only extracts a factor from an ideal product;
+it does not divide in the group ring. An arbitrary square presentation of the
+small module, finite `T`, one-orbit transitivity and finite-module instances
+remain explicit inputs.
+
+This is a new transposed Selmer-side step toward the marked-place boundary, not
+the earlier covariant Fitting inclusion. Iterating several orbits and extending
+the result to the dyadic-minus coefficient ring remain. It does not yet produce
+the normalized one-real Fitting member, full-dual input, or a DKSW unit.
