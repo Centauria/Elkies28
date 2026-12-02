@@ -1363,8 +1363,37 @@ $\delta\prod_k(\sigma_k-1)=\theta$, without division or cancellation.
 
 All orbit representatives, stabilizers and presentations are indexed only by
 `Fin n`, so no phantom representatives or presentations are demanded beyond
-the terminal stage. The empty chain correctly has unit Euler product. The
-proof inducts through the real Selmer removed-place/shrink exact sequence and
-uses only ideal-product identities. It does not yet construct those square
+the terminal stage. The empty chain correctly has unit Euler product. The proof inducts through the real Selmer removed-place/shrink exact sequence
+and uses only ideal-product identities. It does not yet construct those square
 presentations, apply dyadic-minus base change, identify the terminal module
 with the one-real covariant cone, or provide any full-dual/unit conclusion.
+
+## R42: ramified and special-inertia ordinary local filtration
+
+`smx5q390f/m2` extends R36 to nontrivial inertia in
+[`RamifiedLocalFiltration/`](RamifiedLocalFiltration/RESULT.md). The independent
+replay (`jmx5qub7u`, 8 m 28 s including lock waiting) rebuilt R29, R36, the
+new module and all expanded signatures, yielding ten standard-only axiom
+reports.
+
+Given a fixed basis in which all inertia matrices are lower triangular with
+upper-left entry one, `exists_ramified_lowerTriangular_of_frobenius` extends a
+lower-triangular Frobenius matrix through the actual decomposition group.
+The lower-left and lower-right inertia entries are not assumed trivial.
+It constructs two continuous diagonal characters and makes the upper-left one
+unramified. `exists_ordinary_ramified_of_frobenius` then gives the swapped
+ordinary quotient, its prescribed value at every arithmetic Frobenius and the
+matrix identities, without any global unramifiedness assumption.
+
+When both diagonal inertia entries are one,
+`exists_steinberg_inertia_cocycle_of_frobenius` retains the continuous
+off-diagonal coefficient $\beta$. It proves
+$$\beta(gh)=\beta(g)\eta(h)+\xi(g)\beta(h),$$
+with $\eta=\xi=1$ on inertia and $\beta(gh)=\beta(g)+\beta(h)$ on inertia products.
+This captures nontrivial unipotent inertia and its cocycle rather than forcing
+the representation to be semisimple or unramified.
+
+The common fixed basis, with its Frobenius and inertia matrix hypotheses,
+remains an input. In the paper's ramified level case this input comes from
+Carayol/local Langlands and Steinberg theory; those existence theorems and the
+`AuxiliaryHilbertPoint` are still not constructed.
