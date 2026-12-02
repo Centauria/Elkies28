@@ -1,0 +1,20 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m5-review/DyadicMinusMultipleOrbitDeletion.lean:168:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.SelmerDeletion.span_prod_sub_one_eq_span_prod_one_sub_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelmerDeletion.fitt_baseChange_initialSel_eq_terminalSel_mul_span_inverseEulerProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelmerDeletion.exists_mem_fitt_baseChange_terminalSel_of_mem_fitt_initialSel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelmerDeletion.exists_mem_fitt_dyadicMinus_terminalSel_of_algebraMap_mem_fitt_initialSel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1745,3 +1745,39 @@ through this equivalence. This closes the **abstract** Ext/torsion-dual step
 of Lemma 4.21. It still must be instantiated with the actual CM Selmer
 presentation; it supplies no covariant Fitting member, full-dual member or
 selected-prime unit.
+
+## R54: finite-chain base change and exact one-real residual replacement
+
+`smx5td7ba/m5` proves two independent finite-place and assembled-module
+components in
+[`OneRealPlaceReindex/`](OneRealPlaceReindex/RESULT.md). The coordinator rebuilt
+R39, R41 and R43 from source, plus the new modules and expanded signatures;
+all 39 stipulated axiom reports contain only the standard three axioms.
+
+`fitt_baseChange_initialSel_eq_terminalSel_mul_span_inverseEulerProd` transports
+R41's finite-chain Fitting identity to any commutative $\mathbb Z[G]$-algebra.
+The deletions use actual Selmer modules and the genuine stage-specific square
+presentations, not tensoring the short exact sequence or requiring flatness.
+The separate induction converts $\prod(\sigma_k-1)$ to
+$\prod(1-\sigma_k^{-1})$ by the explicit unit multipliers of R43.
+
+`exists_mem_fitt_baseChange_terminalSel_of_mem_fitt_initialSel` accepts an
+arbitrary initial member $\theta:R'$, with no integral lift required, and
+returns a genuine terminal member multiplied by that Euler product to $\theta$.
+Its literal `minusGroupRing ℤ_[2] G c` specialization uses the R32-style
+`algebraMap` element and the real dyadic-minus tensor module.
+
+Independently, `oneRealResidualNablaEquiv` constructs a genuine
+$\mathbb Z[G]$-linear equivalence between the two Unit-indexed local-global
+squares whose coefficients are, respectively, the native localized residual
+coefficient and R32's actual `rayResidualCoefficient w q`. It uses the same
+literal global/local fundamental cocycles, and a proved residual-range equality,
+not a module invented from an arbitrary matrix. The one-real orbit unique
+result identifies the actual distinguished real place, not merely an
+unidentified conjugate. `fitt_oneRealNative_eq_fitt_oneRealFundamental` and its
+arbitrary-coefficient counterpart preserve the corresponding Fitting ideals.
+
+These are the exact residual-replacement and generalized deletion packages.
+They do not establish the full marked-roster to one-real/empty-finite-set
+transport, identify `selRep` with that covariant cone, construct `hfit`, or
+produce normalized `haw` or a unit.

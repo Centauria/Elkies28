@@ -1,0 +1,6 @@
+'DKSW.SelmerDeletion.fitt_initialSel_eq_terminalSel_mul_span_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelmerDeletion.exists_mem_fitt_terminalSel_of_mem_fitt_initialSel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
