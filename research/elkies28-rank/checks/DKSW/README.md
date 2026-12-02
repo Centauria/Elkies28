@@ -1397,3 +1397,31 @@ The common fixed basis, with its Frobenius and inertia matrix hypotheses,
 remains an input. In the paper's ramified level case this input comes from
 Carayol/local Langlands and Steinberg theory; those existence theorems and the
 `AuxiliaryHilbertPoint` are still not constructed.
+
+## R43: dyadic-minus base change of Selmer deletion
+
+`smx5q390f/m3` transports the R39 one-orbit identity to actual extended
+coefficient modules in
+[`DyadicMinusSelmerDeletion/`](DyadicMinusSelmerDeletion/RESULT.md). Independent
+replay `jmx5qub9c` rebuilt R39, the new module and expanded signatures, with
+all 18 stipulated axiom reports containing only the standard three axioms.
+
+For any commutative $\mathbb Z[G]$-algebra $R'$, its base-changed Fitting ideal
+on $R'\otimes_{\mathbb Z[G]}\operatorname{Sel}$ is handled by the checked
+`New.Selmer.fitt_baseChange`, not by tensoring the short exact sequence. No
+flatness or dyadic direct-factor split is asserted. Explicit unit multipliers
+prove $\operatorname{span}(\sigma-1)=\operatorname{span}(1-\sigma^{-1})$,
+giving the inverse-Frobenius normalization of Lemma 2.5 without cancellation.
+
+The theorem `exists_mem_fitt_baseChange_smallSel_of_mem_fitt_largeSel` accepts
+any member $\theta:R'$ of the large base-changed Fitting ideal; $\theta$ need
+not be an integral lift. It returns an actual $\delta:R'$ on the smaller
+extended module with $\delta(1-\sigma^{-1})=\theta$. The literal specialization
+to `minusGroupRing ℤ_[2] G c` uses its original `minusScalarAlgebra` and accepts
+the R32-style image `algebraMap θ` on the large Selmer module.
+
+This supplies part of the dyadic-minus marked-place arithmetic alongside R41.
+It does not by itself construct presentations, identify the Selmer modules with
+R32's covariant `AssembledModule`, identify arithmetic Frobenius, supply the
+norm-weighted second Euler factor, or produce a global covariant/full-dual
+Fitting input, `h₂`/`haw`, or a unit.

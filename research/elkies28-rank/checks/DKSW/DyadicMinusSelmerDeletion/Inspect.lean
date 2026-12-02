@@ -1,0 +1,17 @@
+import DyadicMinusSelmerDeletion
+
+set_option pp.universes true in
+set_option pp.explicit true in
+set_option pp.fullNames true in
+#check @DKSW.SelmerDeletion.exists_mem_fitt_dyadicMinus_smallSel_of_algebraMap_mem_fitt_largeSel
+
+set_option pp.universes true in
+set_option pp.explicit true in
+set_option pp.fullNames true in
+#check @DKSW.SelmerDeletion.fitt_baseChange_largeSel_eq_smallSel_mul_one_sub_inv
+
+#print axioms DKSW.SelmerDeletion.span_sub_one_eq_span_one_sub_inv
+#print axioms DKSW.SelmerDeletion.fitt_baseChange_largeSel_eq_smallSel_mul_sub_one
+#print axioms DKSW.SelmerDeletion.fitt_baseChange_largeSel_eq_smallSel_mul_one_sub_inv
+#print axioms DKSW.SelmerDeletion.exists_mem_fitt_baseChange_smallSel_of_mem_fitt_largeSel
+#print axioms DKSW.SelmerDeletion.exists_mem_fitt_dyadicMinus_smallSel_of_algebraMap_mem_fitt_largeSel
