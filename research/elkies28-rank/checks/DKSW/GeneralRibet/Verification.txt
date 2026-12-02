@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Axiom-source revision: c578e9b1b80b7d649bde82eb8f0ff02d176ae301
+leanprover/lean4:v4.36.0
+Mathlib revision required by lakefile: rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+DedekindZeta revision required by lakefile: rev = "15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4"
+9f7552821eedc00e201f931f4196470ad1a5c4f9f85faea5662a07a8b4801b14  CuspidalIrreducibility.replay.log
+754f59d61f7130ac0b623bc1d921b67442846dabc7fc7d0c4b377bc620f85de5  GeneralSelmerRibet.replay.log
+M7_GENERAL_RIBET_OK: 8 declarations; standard axioms only; clean pinned rebuilds.

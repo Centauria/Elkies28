@@ -1,0 +1,23 @@
+INDEPENDENT REBUILD CuspidalIrreducibility
+'ERH.DKRibet.HilbertPointSystem.ordinary_of_localized_cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERH.DKRibet.HilbertPointSystem.targetIrreducible_of_localized_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ERH.DKRibet.stabilizedIrreducibilityInput_of_localized_cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERH.DKRibet.LocalizedAttachmentInput.of_global_of_localized_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ERH.DKRibet.OrdinaryRibetTest.det_mem_of_global_of_localized_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ERH.DKRibet.CofinalRibetTest.det_mem_of_global_of_localized_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ERH.DKRibet.IntegralRibetIndex.ideal_eq_of_global_of_localized_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+INDEPENDENT REBUILD GeneralSelmerRibet
+'New.OddPart.SelmerLayer.LayerRibetDatum.polynomial_mem_fitt_of_global_of_localized_cusp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SMX5GTN16_M7_REPLAY_OK: two modules; 8 standard-axiom declarations.

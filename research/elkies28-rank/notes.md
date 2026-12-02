@@ -1773,3 +1773,27 @@ All 12 bounded directions of `smx4zbdnr` are now accepted and the swarm has
 ended as solved on its assignment. The full normalized nonsplit input,
 full-dual membership, general classical theorem, ERH and original Elkies
 rank remain open. This distinction is part of the result, not paperwork.
+
+### 29.42 新一轮 Generalized-Ribet：不可约性输入消去及真实 Selmer Fitting 生成器
+
+`smx5gtn16/m7` 的第一个验收结果已独立 replay 两次 module（job jmx5h8701），
+8 个 axiom rows 全部标准。这不是重温以前的 source audit，而是把已编译的
+localized cuspidal/ordinary 表示论接到了原 R16 未闭合的实际 consumer：
+`StabilizedIrreducibilityInput` 现在由 `StabilizedGlobalInput` 配合真实
+localized cusp 与 auxiliary ordinary filtration 推出，不再是额外的算术要求。
+新的 LocalizedAttachmentInput、ordinary/cofinal determinant、IntegralRibetIndex
+也已消去独立 irr 参数。
+
+`GeneralSelmerRibet.polynomial_mem_fitt_of_global_of_localized_cusp` 通过真实
+RibetLayerPresentation 的 dual_rows 和 determinant ideal 等式，给出字面
+`D.polynomial ∈ Fitt(D.selmer) ⊔ (X^D.order-1)`，p 任意，包括 2。
+没有把 `ConeArithmetic` 内的 Euler/Square/H5/Hecke/cusp 当虚输入，也没有odd guard。
+这是已有全局表示论与 Selmer matching 的实际新连接，不是把 fitting 假设改名。
+
+边界仍必要：没有构造 `G`, `ord`, cusp congruence 或整个 ConeArithmetic；
+D.selmer = AEval'(Sel.minusAct)，并不自动是 fully marked Ritter–Weiss cone。
+所以它不能马上替代 KernelWordDivisibility。论文3仍未证，下一轮仍需
+Hecke/Galois、fully marked 与 genuine full-dual 三条主线。m4 同核心发现
+已被 m7 更完整的下游结果覆盖，不重复记功。组件存于
+`checks/DKSW/GeneralRibet/`，old swarms 的 solved 与本轮 progress 均不扩大为
+论文完成。

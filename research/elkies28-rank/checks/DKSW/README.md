@@ -868,3 +868,32 @@ as solved **in those bounded components**. This is not a solution of the
 third paper's theorem, ERH, or the original rank target. Some bounded pieces
 are conditional on these deep inputs and others cover only split/saturated
 layers. No further restart is warranted merely to reproduce them.
+
+## R26: Generalized-Ribet progress from actual localized cuspidality
+
+`smx5gtn16/m7` produced the first accepted component of the renewed attack:
+[`CuspidalIrreducibility.lean`](GeneralRibet/CuspidalIrreducibility.lean) and
+[`GeneralSelmerRibet.lean`](GeneralRibet/GeneralSelmerRibet.lean).
+The coordinator independently rebuilt both (`jmx5h8701`), obtaining eight
+standard-axiom reports (`SMX5GTN16_M7_REPLAY_OK`). A separate m4 source found
+the same irreducibility observation; it is not counted as another independent
+arithmetic advance.
+
+The localized cusp form's nonvanishing and the auxiliary ordinary filtrations
+supply target irreducibility through the already existing ordinary cusp
+representation theorem. Consequently every `StabilizedGlobalInput` yields its
+`StabilizedIrreducibilityInput` without a separate irreducibility provision.
+This propagates through localized attachment, ordinary/cofinal determinants,
+and `IntegralRibetIndex`. The last theorem composes the determinant-ideal
+equality with the actual Selmer presentation and its dual rows, giving the
+literal `D.polynomial ∈ Fitt(D.selmer) ⊔ (X^D.order-1)` for arbitrary `p`,
+including `2`.
+
+The genuine remaining inputs now stand out: the global compact `G`, auxiliary
+ordinary flags, cusp congruence, and `ConeArithmetic` square/H5/Euler/Hecke
+data. The target membership is not a hidden field in `ConeArithmetic`; the
+last equality uses the determinant presentation. It is still not
+`KernelWordDivisibility`: `D.selmer` comes from `Sel.minusAct`, not the fully
+marked Ritter–Weiss cone. No fully marked hθ, full-dual Strong BS,
+normalized ideal unit or general classical theorem is claimed here. This is
+a real new arithmetic producer, but a bounded one.

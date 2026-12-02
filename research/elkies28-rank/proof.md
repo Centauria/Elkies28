@@ -178,3 +178,20 @@ membership and the genuine full-dual Strong Brumer–Stark membership remain
 open. All 12 scoped directions of the long DKSW run were accepted; its
 `solved` status refers to those bounded tasks, not to DKSW, ERH, or Elkies.
 No restart is warranted just to reproduce these checked components.
+
+## A real Generalized-Ribet producer, with the remaining module distinction
+
+The renewed paper-3 attack has produced an actual new Ribet/Fitting component
+in `checks/DKSW/GeneralRibet/`, independently rebuilt with eight standard-axiom
+reports. Localized cuspidality and the auxiliary ordinary filtrations prove the
+target's irreducibility. Thus `StabilizedIrreducibilityInput` is no longer an
+independent requirement in the localized attachment, determinant and integral
+Ribet-index chain.
+
+The composed presentation proof yields the literal
+`D.polynomial ∈ Fitt(D.selmer) ⊔ (X^D.order-1)` for arbitrary `p`, including
+`2`, with the determinant-ideal equality rather than the desired membership
+hidden in its input. The compact global `G`, auxiliary ordinary data,
+`ConeArithmetic` H5/Euler/Hecke data and cusp congruence remain real input.
+The module is `Sel.minusAct`, not automatically the fully marked Ritter–Weiss
+cone, so this does not yet prove `KernelWordDivisibility` or DKSW.
