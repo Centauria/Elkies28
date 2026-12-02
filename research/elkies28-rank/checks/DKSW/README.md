@@ -1340,3 +1340,31 @@ a genuine full-dual Strong Brumer–Stark input, and the actual selected-class
 scalar relations `h₂` and `haw`. The classical final congruence also remains.
 None of these is discharged merely by constructing an integral representative
 or by having the conditional four-clause endpoint.
+
+## R41: finite multiple-orbit Selmer deletion
+
+`smx5q390f/m6` extends R39 to an arbitrary finite chain of actual integral
+Selmer place deletions in
+[`SelmerMultipleOrbitDeletion/`](SelmerMultipleOrbitDeletion/RESULT.md). The
+coordinator independently rebuilt the byte-identical R39 dependency, the new
+module and its expanded signatures, with 12 standard-only axiom reports.
+
+For a decreasing chain $S_0\supseteq\cdots\supseteq S_n$, if every removed set
+$S_k\setminus(S_{k+1}\cup T)$ is a transitive orbit with cyclic stabilizer
+$\langle\sigma_k\rangle$, then
+$$\operatorname{Fitt}_{\mathbb Z[G]}(\operatorname{Sel}_{S_0,T})
+ =\operatorname{Fitt}_{\mathbb Z[G]}(\operatorname{Sel}_{S_n,T})
+   \left(\prod_{k<n}(\sigma_k-1)\right).$$
+A genuine square presentation of the next smaller module is supplied at every
+stage, with an individual index type. `fitt_initialSel_eq_terminalSel_mul_span_prod`
+is the ideal identity; `exists_mem_fitt_terminalSel_of_mem_fitt_initialSel`
+takes any initial member $\theta$ to an actual terminal member $\delta$ with
+$\delta\prod_k(\sigma_k-1)=\theta$, without division or cancellation.
+
+All orbit representatives, stabilizers and presentations are indexed only by
+`Fin n`, so no phantom representatives or presentations are demanded beyond
+the terminal stage. The empty chain correctly has unit Euler product. The
+proof inducts through the real Selmer removed-place/shrink exact sequence and
+uses only ideal-product identities. It does not yet construct those square
+presentations, apply dyadic-minus base change, identify the terminal module
+with the one-real covariant cone, or provide any full-dual/unit conclusion.
