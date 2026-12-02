@@ -1,0 +1,5 @@
+'New.OddPart.sum_mul_floorDiff_nsmul_ofZMod_eq_inv_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_mul_smoothed_floorDiff_ofZMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_mul_smoothed_floorDiff_eq_euler_mul_depletedCyclotomicArtinL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

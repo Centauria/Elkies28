@@ -1,0 +1,47 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m2-review/ClassicalSmoothing.lean:37:0: warning: automatically included section variable(s) unused in theorem `New.OddPart.smoothedJacobi_torsion_add_level`:
+  [NeZero M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m2-review/ClassicalSmoothing.lean:43:0: warning: automatically included section variable(s) unused in theorem `New.OddPart.smoothedJacobi_mem_principalUnits`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m2-review/ClassicalSmoothing.lean:58:0: warning: automatically included section variable(s) unused in theorem `New.OddPart.ordRat_smoothedJacobi`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m2-review/ClassicalSmoothing.lean:79:0: warning: automatically included section variable(s) unused in theorem `New.OddPart.galUnitsRep_smoothedJacobi_eq`:
+  hp
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hp in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'New.OddPart.smoothedJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.nsmul_ofZMod_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.smoothedJacobi_torsion_add_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.smoothedJacobi_mem_principalUnits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.toMul_smoothedJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.ordRat_smoothedJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.galUnitsRep_smoothedJacobi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.galUnitsRep_smoothedJacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.smoothedJacobi_mem_rationalCyclotomicField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.smoothedJacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.coe_smoothedJacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.ofBase_smoothedJacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.norm_smoothedJacobiRationalCyclotomicUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.valuation_smoothedJacobiRationalCyclotomicUnit_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.valuation_smoothedJacobiRationalCyclotomicUnit_sub_one_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.exists_cyclotomicChar_ordRat_smoothedJacobi_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.neg_log_valuation_smoothedJacobiRationalCyclotomicUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

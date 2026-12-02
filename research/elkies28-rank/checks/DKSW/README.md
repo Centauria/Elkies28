@@ -1618,3 +1618,71 @@ maps to `thetaSharp#`, whereas the new polynomial maps to `thetaSharp`. No
 normalized hfit, full-ray identification, selected-prime `h₂`/`haw`, or
 R48 input is asserted by simply quotienting the ideal. That remaining module
 identification and normalization work is the next real step.
+
+## R50: selected Jacobi-layer unit orders under complete splitting
+
+`smx5td7ba/m3` supplies actual Jacobi-layer units and their normalized selected
+orders in
+[`JacobiLayerSelectedValuation/`](JacobiLayerSelectedValuation/RESULT.md).
+The coordinator independently rebuilt the two accepted Jacobi prerequisites,
+the three new modules and their signatures; all 23 axiom reports contain only
+the standard three axioms.
+
+For a closure place over the rational prime, if the layer place has ramification
+index and inertia degree one over $\mathbb Q$, the decomposition group lies in
+the layer-fixing subgroup and `ordRat` on the layer equals the rational one.
+Consequently `neg_log_valuation_jacobiLayerUnit_of_degree_one` gives
+$-\log(v(u))=\operatorname{floorDiff}(c,a\mathbin{\bullet}x)$ for some $a$.
+At the base place,
+`neg_log_valuation_jacobiLayerUnit_at_base` gives precisely
+$-\log(w(u))=\operatorname{floorDiff}(c,x)$ without an orbit multiplier.
+
+`modEq_one_of_layer_degree_one` proves $p\equiv1\pmod{\ell^b}$ when the
+modulus is unit at the chosen place. Every $\ell^b$-root of unity is in the
+literal layer, and Frobenius fixes it under the stated splitting conditions;
+no auxiliary global congruence is postulated. Constructively calling
+`exists_isJacobiFamily` then returns a true `jacobiLayerUnit` with unit complex
+norms and valuation one at the specified off-$p$ places, not merely a field
+element with a claimed valuation formula.
+
+A checked level-eight specialization constructs a unit in
+`layerField 2 E 3` with selected normalized order exactly $-1$. This controls
+one genuine local degree-one layer unit, not all character sums, arbitrary
+ramification, final smoothing or the general DKSW/unit statement.
+
+## R51: cyclotomic orbit-smoothing with an explicit Euler factor
+
+`smx5td7ba/m2` constructs a genuine smoothed Jacobi unit in
+[`ClassicalSmoothing/`](ClassicalSmoothing/RESULT.md). Its independent replay
+rebuilt all 14 required modules without the accepted R46 object directory and
+obtained 61 standard-only axiom reports, plus five expanded signatures.
+
+For a Jacobi family at level $qM$ with $M\mathbin{\bullet}x=0$, define
+$$U_x=\prod_{b\in\mathbb Z/q\mathbb Z}J(x)/J(x+b/q).$$
+The multiplicativity and reindexing of this whole product under a cyclotomic
+character prove that it lies in the **actual rational cyclotomic field**
+$Q(\mu_M)$. No root-of-unity correction from a distribution relation is used.
+
+The new `ordRat_smoothedJacobi` computes exactly
+$$q\,\operatorname{floorDiff}(c,x)-
+  \operatorname{floorDiff}(c,q\mathbin{\bullet}x),$$
+using the accepted distribution identity. Descended finite-place statements
+retain a shared translate across the relevant place orbit. For suitable $q$
+with $q\mid p-1$, the same construction is a principal unit above $q$, giving
+$v(U-1)<1$; it also has unit complex norms and valuation one at the stated
+other places. The local proofs are transferred using real `IsPlaceOver`
+equivalences, not ambient valuation notation.
+
+On the analytic side, multiplication by $q$ reindexes the residue variable by
+a unit and therefore produces $\chi(q)^{-1}$. Combining with R46 gives
+$$\sum_a\chi(a)\big(qd_c(a)-d_c(qa)\big)
+ =-2(q-\chi(q)^{-1})(c-\chi(c)^{-1})
+  \operatorname{depletedCyclotomicArtinL}(\psi,0),$$
+for nontrivial odd $\psi$ and the stated coprimality conditions. The Jacobi
+parameter factor $c-\chi(c)^{-1}$ is not omitted, and the modulus remains the
+chosen, complete-depletion modulus with no primitive/faithful requirement.
+
+Remaining work is the connection to selected-prime/layerEulerReading,
+prescribed CM subextensions and their orbits, and the final classical or general
+Brumer–Stark endpoint. No covariant Fitting or full-dual input follows by
+relabeling this unit.

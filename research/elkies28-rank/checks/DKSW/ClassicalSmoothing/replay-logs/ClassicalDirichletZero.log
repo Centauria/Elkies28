@@ -1,0 +1,11 @@
+'New.OddPart.hurwitzZetaOdd_zero_eq_sinZeta_div_pi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.hurwitzZetaOdd_zero_eq_one_half_sub_of_sinZeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.LFunction_apply_zero_of_odd_of_sinZeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.dirichlet_LFunction_apply_zero_of_odd_of_sinZeta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.odd_changeLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.bernoulli_sum_changeLevel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_mul_floorDiff_eq_neg_two_mul_mul_LFunction_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

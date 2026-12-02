@@ -1,0 +1,8 @@
+'New.OddPart.fracRep_ofZMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.floorDiff_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.floor_nsmul_fracRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.floor_nsmul_fracRep_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_mul_floorDiff_eq_two_mul_sum_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_mul_nsmul_fracRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_fracRep_ofZMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.sum_mul_floorDiff_eq_bernoulli_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

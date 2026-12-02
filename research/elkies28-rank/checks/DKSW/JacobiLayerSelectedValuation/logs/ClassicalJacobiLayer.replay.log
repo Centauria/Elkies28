@@ -1,0 +1,5 @@
+'New.OddPart.jacobi_mem_layerField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.jacobiLayerUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.coe_jacobiLayerUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.norm_jacobiLayerUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New.OddPart.valuation_jacobiLayerUnit_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
