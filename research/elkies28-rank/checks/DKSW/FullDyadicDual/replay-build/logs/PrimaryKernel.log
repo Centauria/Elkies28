@@ -1,0 +1,8 @@
+'DKSW.FullDyadicDual.primaryCharacter_precomp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.FullDyadicDual.nsmul_eq_zero_of_primaryCharacter_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.FullDyadicDual.not_two_dvd_of_coprime_two_pow' depends on axioms: [propext, Quot.sound]
+'DKSW.FullDyadicDual.one_tmul_eq_zero_of_primaryCharacter_eq_zero_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

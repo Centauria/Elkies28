@@ -1,0 +1,3 @@
+'DKSW.Adversarial.exists_exact_layerWord_normalization_of_dyadic_of_dirichlet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

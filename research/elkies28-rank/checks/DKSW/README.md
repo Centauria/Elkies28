@@ -1214,3 +1214,64 @@ continuity and unramifiedness hypotheses, and does not handle the
 ramified/Steinberg branch. It constructs no Hida–Wiles
 `AuxiliaryHilbertPoint`, cofinal cusp congruence, `ConeArithmetic`, fully
 marked Fitting member, full-dual member, or general `DKSWDyadicUnits` result.
+
+## R37: exact integral normalization from dyadic data and analytic parity
+
+`smx5n7aeg/m2` combines its new parity producer with `m6`'s integral-saturation
+sources in [`IntegralNormalization/`](IntegralNormalization/RESULT.md). The
+coordinator froze all seven dependency/new source files and independently
+rebuilt them, followed by the new signature check, in 62 seconds. The four
+reviewed build logs contain 12 standard-only axiom reports; the expanded main
+statement retains the real Dirichlet hypotheses and the actual dyadic factor
+$\delta$. See `build/` and `Sources.sha256` in the component directory.
+
+For $n=[E^+:\mathbb Q]\ge2$ and the original smoothed Dirichlet data,
+`one_add_conj_mul_inverseClassTheta_eq_zero` proves
+$(1+c)\operatorname{inverseClassTheta}(\theta)=0$ in the **integral** group
+ring. Coefficients are compared as $a_t+a_{ct}$, and the genuine odd
+Dirichlet/trivial-zero theorem supplies $a_{ct}=-a_t$. No separate parity
+premise is introduced.
+
+`exists_exact_layerWord_normalization_of_dyadic_of_dirichlet` consumes R25's
+$\delta\,2^{n-1}=\operatorname{algebraMap}(\Theta)$, but now produces an
+integral $\varepsilon$ satisfying both $\operatorname{map}([\varepsilon])=\delta$
+and
+$$((1-c)\varepsilon)2^{n-2}=\operatorname{layerWord}(\theta)$$
+in $\mathbb Z[G]$. The saturation uses an explicit orbit basis and
+$\mathbb Z\cap2^k\mathbb Z_2=2^k\mathbb Z$. The remaining quotient correction is
+removed only with the proved parity and cancellation of the integer scalar two.
+A separate augmentation obstruction confirms that arbitrary quotient equalities
+do not justify this integral conclusion.
+
+This supplies the normalization premise for the actual selected-prime bridge,
+not its independent equation (10). It constructs no covariant Fitting member,
+no fully marked member, no full-dual member and no unit.
+
+## R38: unbounded full-dyadic annihilation from the one-real covariant member
+
+`smx5n7aeg/m8` adds [`FullDyadicDual/`](FullDyadicDual/RESULT.md), consuming
+exactly R32's one-real, empty-finite-set covariant Fitting premise. The
+coordinator's independent replay rebuilt the unchanged upstream dual source,
+R32 transport and all new modules plus their signature inspection in 10 m 33 s.
+The stipulated 26 axiom reports contain only the standard three axioms.
+
+For every unbounded anti-invariant `Q/Z`-character $f$ of the actual full
+$S=\varnothing$ idelic ray-class group,
+`one_tmul_fullDualWord_eq_zero_of_mem_fitt` proves
+$$1\otimes_{\mathbb Z}\operatorname{fullDualWord}(\theta,f)=0$$
+in the scalar extension to $\mathbb Z_2$. Its word is the literal finite
+$\theta.coeff.support$ sum of precompositions by `fullAutRayAction`; there is no
+depth bound and no odd-prime guard.
+
+The proof first shows that these actual twists commute with `fullStar`, so the
+word remains anti-invariant. Projection of a $2^B t$-torsion character to its
+$2^B$-primary component converts it to the literal bounded dyadic input of R32.
+If the projected word vanishes, the complementary odd factor kills the original
+character. R13's exact dyadic kernel then gives the tensor-zero conclusion
+**without bounding the character's depth**; this is not just the finite-depth
+statement repeated under another name.
+
+The result is deliberately weaker than Fitting membership on the full dual and
+does not produce the remaining `AwayTwo` or `DK13LayerStatement` input. Its
+covariant one-real Fitting member, the finite-marked-place deletion and the
+actual normalized unit are still missing. The general DKSW theorem remains open.

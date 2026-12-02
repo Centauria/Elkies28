@@ -1,0 +1,50 @@
+@DKSW.Adversarial.exists_exact_layerWord_normalization_of_dyadic_of_dirichlet : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ),
+  2 ≤ Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) →
+    ∀ {η : Ideal (NumberField.RingOfIntegers ↥(NumberField.maximalRealSubfield E)) →* ℤ},
+      New.OddPart.IsRelSymbol 2 E η →
+        ∀ (S : Finset (New.FinPlace ↥(NumberField.maximalRealSubfield E))),
+          (∀ (v : New.FinPlace ↥(NumberField.maximalRealSubfield E)), v ∈ S ↔ η v.asIdeal = 0) →
+            ∀ {q : New.FinPlace ↥(NumberField.maximalRealSubfield E)} {q₀ : (ZMod (2 ^ b))ˣ × ℤˣ},
+              ↑q₀.1 = ↑q.q →
+                ↑q₀.2 = η q.asIdeal →
+                  ∀ {zvalues : (ZMod (2 ^ b))ˣ × ℤˣ → ℂ},
+                    (∀ (t : (ZMod (2 ^ b))ˣ × ℤˣ),
+                        New.IsDirichletValue (New.OddPart.classCoeff 2 η b t) 0 (zvalues t)) →
+                      ∀ (θ : (ZMod (2 ^ b))ˣ × ℤˣ → ℤ),
+                        (∀ (t : (ZMod (2 ^ b))ˣ × ℤˣ), ↑(θ t) = zvalues t - ↑q.q * zvalues (t * q₀⁻¹)) →
+                          ∀
+                            (δ :
+                              New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+                                (New.OddPart.SelmerLayer.layerConjugation 2 E b)),
+                            δ * 2 ^ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1) =
+                                (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                                    (New.BrumerStark.minusGroupRing ℤ_[2]
+                                      (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+                                      (New.OddPart.SelmerLayer.layerConjugation 2 E b)))
+                                  (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) →
+                              ∃ ε,
+                                (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2])
+                                        (New.OddPart.SelmerLayer.layerConjugation 2 E b))
+                                      ((Ideal.Quotient.mk
+                                          (Ideal.span
+                                            {MonoidAlgebra.single (New.OddPart.SelmerLayer.layerConjugation 2 E b) 1 +
+                                                1}))
+                                        ε) =
+                                    δ ∧
+                                  (1 -
+                                          (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                                            (New.OddPart.SelmerLayer.layerConjugation 2 E b)) *
+                                        ε *
+                                      2 ^ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 2) =
+                                    DKSW.ThetaDivisor.layerWord b θ
+'DKSW.Adversarial.exists_exact_layerWord_normalization_of_dyadic_of_dirichlet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.Adversarial.one_add_conj_mul_inverseClassTheta_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IntegralLift.ActualLayer.exists_exact_layerWord_normalization_of_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IntegralLift.exists_exact_integral_normalization_of_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

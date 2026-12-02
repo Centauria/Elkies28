@@ -1,0 +1,7 @@
+import DirichletIntegralNormalization
+
+#check @DKSW.Adversarial.exists_exact_layerWord_normalization_of_dyadic_of_dirichlet
+#print axioms DKSW.Adversarial.exists_exact_layerWord_normalization_of_dyadic_of_dirichlet
+#print axioms DKSW.Adversarial.one_add_conj_mul_inverseClassTheta_eq_zero
+#print axioms DKSW.IntegralLift.ActualLayer.exists_exact_layerWord_normalization_of_dyadic
+#print axioms DKSW.IntegralLift.exists_exact_integral_normalization_of_odd

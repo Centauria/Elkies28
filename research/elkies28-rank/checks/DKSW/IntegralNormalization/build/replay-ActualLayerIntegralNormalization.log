@@ -1,0 +1,6 @@
+'DKSW.IntegralLift.ActualLayer.exists_exact_layerWord_normalization_of_dyadic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IntegralLift.ActualLayer.exists_integral_odd_layerWord_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
