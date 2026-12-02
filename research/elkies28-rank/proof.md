@@ -213,3 +213,22 @@ rebuilt; all six standard-axiom reports pass. The Hida auxiliary point,
 cofinal cusp data and `ConeArithmetic` still remain to be constructed. This
 does not identify `D.selmer` with the fully marked cone, prove full-dual
 membership, or produce the unit required by DKSW.
+
+## A complete literal DKSW unit theorem on split and saturated layers
+
+The current run has produced the first complete restricted endpoint theorem:
+`checks/DKSW/SplitSaturated/SaturatedDyadicUnits.lean` proves the original
+`DKSWDyadicUnits (P.E s) b` at a completely split depleted dyadic place and,
+as a corollary, whenever `2^b ∣ P.q₁ s`. All seven principal axiom reports
+were independently replayed and are standard.
+
+Split constancy plus the zero trivial-character sum forces the smoothed
+coefficients to vanish on the finite quotient. The signed-label quotient
+covers both sheets, while labels without a lift vanish by the existing
+lemma. The genuine Dirichlet/integrality producers therefore give zero
+Euler readings for every complex character. Taking `u=1` proves all four
+properties; no Fitting, away-from-two, or normalized class equation is needed.
+
+This is restricted mathematics, not a solution for nonsplit layers. Once
+split constancy fails there is no such coefficient-zero argument. General
+Ribet, full-dual and general classical obligations remain open.

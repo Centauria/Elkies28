@@ -931,3 +931,36 @@ equated with the fully marked cone and no normalized unit or full-dual
 membership is manufactured. The paper's remaining fully marked/full-dual and
 classical obligations are therefore addressed by the continuing members, not
 declared solved by this route simplification.
+
+## R28: complete split and saturated literal DKSW unit theorems
+
+`smx5gtn16/m3` has now supplied a complete **restricted endpoint theorem**,
+not merely an interface. Its
+[`SplitSaturated/`](SplitSaturated/RESULT.md) sources prove
+`DKSW.SplitSaturated.dkswDyadicUnits_of_split` and
+`dkswDyadicUnits_of_saturated` for the untouched
+`ERHLiteratureInputs.DKSWDyadicUnits` proposition. The coordinator's
+independent replay has seven standard-axiom reports
+(`SMX5GTN16_M3_REPLAY_OK`).
+
+The argument is stronger than the raw split factorization of R22. At a fully
+split depleted dyadic place, the genuine analytic constancy theorem makes
+the coefficients constant on the whole finite quotient. Their zero
+trivial-character sum forces that constant to zero. Positive and negative
+`layerClass` sheets are covered by the quotient; labels without a lift vanish
+by the existing theorem. Therefore **every coefficient is zero**, including
+off-orbit labels. The actual Dirichlet/integrality producers then give zero
+on every `layerEulerReading`, and `u=1` proves all four clauses directly.
+
+The split hypothesis has real arithmetic meaning and is not the desired unit,
+h9/hfit or full-dual input. In the saturated theorem,
+`2^b ∣ P.q₁ s` simply produces that depleted place via the accepted R22
+arithmetic. Full endpoint quantifiers, the initial `HasUnitSubStar` arrow,
+odd smoothing/non-split primes, arbitrary completely split prime `P′`, all
+complex characters and the direct smoothing congruence remain intact.
+
+Outside this condition, the argument stops exactly at the loss of coefficient
+constancy. It does not prove nonsplit Ribet/Fitting membership, general DKSW,
+a full-dual member, or the general classical Jacobi theorem. Nevertheless,
+this is an independently checked complete special case of the literal unit
+statement, a genuinely new result beyond raw special-case annihilation.

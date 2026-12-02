@@ -1818,3 +1818,23 @@ span 与 theta 值；`AuxiliaryConeRoute` 的 `ideal_eq_of_cone_cusps_auxiliary`
 真正仍需 Hida–Wiles auxiliary point、cofinal cusp congruence、真实 ConeArithmetic
 的 bases/H5/Euler/Hecke data。它与 fully marked/完整 full-dual/单位终点均不同，
 不自动解决论文3。R26 独立 cusp 结果，与本 auxiliary 路线不构成重复进展。
+
+### 29.44 Split/saturated 的原始 DKSW 单位谓词已经完整证明
+
+`smx5gtn16/m3` 的 `SaturatedDyadicUnits.lean` 不只是 raw helper。它直接证明
+`DKSW.SplitSaturated.dkswDyadicUnits_of_split` 和
+`dkswDyadicUnits_of_saturated`，输出未经修改的
+`ERHLiteratureInputs.DKSWDyadicUnits (P.E s) b`，且没有遗留 h9/hfit/full-dual
+或 desired unit 作为输入。七个独立重编译公理行全部标准。
+
+数学关键是比 R22 更强的系数论证：depleted split place 使整个有限商群的 θ
+恒定，DyadicEvenVanishing 的平凡和为 0，所以常值也为 0。正、负两 sheet 均
+由 layerClass 覆盖；无 lift 标签有现成的为零定理，故所有标签的 θ 都为 0。
+这样 Dirichlet producers 和全字符字典给出所有 Euler readings = 0，取 u=1
+即可直接满足 off-prime valuation、全 arch norm、inverse-orbit reading 以及
+直接 below-q congruence。没有借归一化、Fitting 或幂次清分母偷换任何量词。
+饱和条件 2^b∣P.q₁ s 仅通过已验收的存在分裂位定理供给 split 前提。
+
+障碍限定得很清楚：这是 split/饱和的完整受限 case，不是 nonsplit/general
+结论。非 split 后 coefficients_eq_of_split 无法使用，不能由此推出 θ=0。
+一般 Ribet/full-dual 和标准 Jacobi 分离事项仍 open，不能据此说论文3已完。
