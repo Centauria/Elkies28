@@ -1,0 +1,3 @@
+'New.BrumerStark.dyadic_fitt_markedEmpty_eq_span_of_ribet_surjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

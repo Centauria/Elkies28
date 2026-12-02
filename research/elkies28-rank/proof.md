@@ -1174,3 +1174,18 @@ Brumer–Stark endpoint. `ConeArithmetic`, cofinal cusp and ordinary-family
 inputs, fully marked arithmetic production, the normalized lift and the
 remaining classical case stay explicit. The original goal's gate still reports
 `NOT YET: the goal #1 is open`.
+
+## Selected dyadic Nabla–Ribet Fitting assembly
+
+The accepted Step 3 component in `checks/DKSW/SelectedNabla` now proves a
+conditional same-module Fitting equality on the literal dyadic `markedEmpty`
+Nabla. The generalized-Ribet input constructs a genuine surjection, and its
+ordinary readings produce the inclusion into the span of the same inverse
+Stickelberger representative; the matching analytic comparison upgrades that
+inclusion to equality. It does not assume the source inclusion or replace the
+module by an arbitrary presentation. The four adopted modules were frozen and
+independently rebuilt in 358.106 seconds, with 12 standard-only axiom reports.
+N/kappa, Artin/local, ordinary, analytic and presentation data remain real
+inputs. This settles a conditional Step 3 assembly, not the auxiliary-family
+production, component-ring conversion, one-real normalization, unit endpoint,
+classical base case, or the rank goal.

@@ -1819,3 +1819,31 @@ it does not manufacture the fully marked source, identify that module with
 R32's one-real `AssembledModule`, or supply the normalized integral lift and
 selected-prime `haw`. It is nevertheless a genuine alternative route: no
 ray-class square presentation is asserted or required.
+
+## R56: selected dyadic Nabla–Ribet Fitting equality
+
+`smx62h1pg/m3` completes the selected same-module assembly in
+[`SelectedNabla/`](SelectedNabla/RESULT.md). Under genuine supplied
+Ribet/ordinary inputs it proves on the literal dyadic `markedEmpty` square
+that
+$$\operatorname{Fitt}_A(A\otimes_{\mathbb Z[G]}\nabla)
+ =(\operatorname{inverseClassTheta}(\theta_{\rm empty})),$$
+where $A$ is the full dyadic minus ring, not a supported or replacement order.
+
+The ordinary-congruence theorem invokes the actual
+`fitt_nabla_le_of_ordinary_congruence` on this square: the internal
+`ribet_nabla_baseChange` constructs the surjection from the stated Artin and
+local-snake data, so the source Fitting inclusion is not added as a premise.
+The subsequent analytic comparison uses exactly that same square and
+representative. A second theorem handles an already supplied Ribet surjection.
+
+This is a conditional same-module Theorem 2.14 component, not unconditional
+arithmetic. N/kappa, Artin/local data, ordinary readings, analytic evaluation
+and the square presentation remain explicit. Character-component-to-full-ring
+conversion, fully marked to one-real deletion, normalized lifts and units
+remain open. No alternative R49/R55 module or word is silently substituted.
+
+The coordinator independently rebuilt all four new modules in 358.106 seconds.
+All 12 axiom reports use only standard axioms. Retained upstream cache use is
+accounted for separately. See [the verification record](SelectedNabla/VERIFICATION.md),
+`SelectedNabla/logs/` and `SelectedNabla/coordinator-replay.stdout.log`.
