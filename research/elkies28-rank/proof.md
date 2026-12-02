@@ -298,3 +298,18 @@ as input. The next real theorem must connect the earlier fully marked
 normalized cone to this one-real, empty-finite-set cone by correct
 finite-place deletion and Euler factors. There is no proof yet of nonsplit
 Fitting, full-dual Strong Brumer–Stark, or `DKSWDyadicUnits`.
+
+## Automatic saturated DKSW units through stage $s+4$
+
+`checks/DKSW/PhysicalSaturation/` now proves $2^{s+4}\mid P.q_1s$ from the
+actual parameter divisibility $18480\mid q_0$ and the definition
+$q_1(s)=q_0\cdot 3^{\log_3s+5}2^s$. Thus the complete literal
+`DKSWDyadicUnits (P.E s) b` is proved for every physical layer with
+$b\le s+4$, not only the previous automatically covered $b\le s+1$.
+The older `two_pow_dvd_q₁` definition was directly inspected as well. Four
+new declarations and their independent axiom checks all use only standard
+foundational axioms.
+
+This is a real expansion of solved physical cases. It does not manufacture
+Fitting membership, full-dual input, or a general nonsplit argument; a layer
+that is not saturated must have $s+4<b$, and deeper/nonsplit work remains.

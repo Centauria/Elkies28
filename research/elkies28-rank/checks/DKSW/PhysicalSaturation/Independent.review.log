@@ -1,0 +1,8 @@
+'DKSW.PhysicalSaturation.two_pow_stage_add_four_dvd_q₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.PhysicalSaturation.saturated_of_depth_le_stage_add_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.PhysicalSaturation.dkswDyadicUnits_of_depth_le_stage_add_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.PhysicalSaturation.stage_add_four_lt_of_not_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]

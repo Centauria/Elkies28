@@ -1916,3 +1916,19 @@ DK13 full dual 和真正 DKSW unit 仍未由此解决。
 本轮8个成员获验收7个有界组件后已结束（board solved）。它显示的是分配
 任务完成，而不是文章定理3完成。下一步应转攻这些剩余算术，而不是重启已完成的
 normalization、dual bridge和end assembly。
+
+### 29.49 物理塔的自动饱和深度由 s+1 提升到 s+4
+
+`smx5n7aeg/m1` 的 `PhysicalSaturation.lean` 证明了
+`2^(s+4) ∣ P.q₁ s`。从真实 `P.dvd_18480` 得 `2^4 ∣ q₀`，而
+`towerDeg s=3^(Nat.log3s+5)*2^s`。乘积给出 `2^(s+4) ∣ q₀*towerDeg`，
+后者正是 `New.Parameters.q₁` 的展开。coordinator 不仅让新定理通过 Lean，
+还直接检查了 q₁、towerDeg 和旧 `two_pow_dvd_q₁` 的定义；它真是旧 `2^(s+1)`
+常数界的严格加深，而非改写抽象 assumption。
+
+`dkswDyadicUnits_of_depth_le_stage_add_four` 随后在每个 b≤s+4 复用已验收
+`dkswDyadicUnits_of_saturated`，保留完整原始 `DKSWDyadicUnits (P.E s) b`、
+HasUnitSubStar implication、q/p/P/character/off-prime/congruence 四属性。无需
+hfit/h9/h10/full-dual。四个新声明全部只有标准三公理，日志和哈希在
+`checks/DKSW/PhysicalSaturation/`。nonsaturated 只推出 s+4<b，不能把该范围
+之外的层统一叫 nonsplit 或宣布处理完毕。

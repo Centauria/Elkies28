@@ -1088,3 +1088,31 @@ one-real, empty-finite-set cone. A correct finite-place deletion/transpose/Euler
 correction is still required, as is general nonsplit Ribet and DK13 input.
 `smx5gtn16` has ended with seven accepted bounded directions, not a finished
 DKSW paper or an unconditional unit theorem.
+
+## R33: automatic physical saturation through depth $s+4$
+
+`smx5n7aeg/m1` gives a concrete expansion of the complete restricted endpoint:
+[`PhysicalSaturation/`](PhysicalSaturation/RESULT.md). The new proof has four
+standard-axiom reports from the coordinator's compile, and a separate direct
+inspection of `New.Parameters.q₁`, `New.towerDeg` and the older
+`two_pow_dvd_q₁`.
+
+The actual parameter identities are `q₁(s)=q₀·towerDeg(s)` and
+`towerDeg(s)=3^(log_3 s+5)·2^s`. The parameter axiom `18480 ∣ q₀` gives
+$2^4\mid q_0$, so their product is divisible by
+$2^{s+4}$, three dyadic levels beyond the old uniform $2^{s+1}$ bound. This is
+multiplication of genuine integer divisibility with `Nat.pow_add`; it is not
+an inequality turned into divisibility or a substitute for Ribet.
+
+Therefore
+`dkswDyadicUnits_of_depth_le_stage_add_four` proves the original untouched
+`DKSWDyadicUnits (P.E s) b` for **every** $b\le s+4$, by supplying that bound
+to the already accepted `dkswDyadicUnits_of_saturated`. The full
+`HasUnitSubStar` implication, smoothing/non-split primes, arbitrary completely
+split prime, complex characters and smoothing congruence remain, and $u=1$
+remains legitimate because R28 proves all such readings zero.
+
+The separate scope theorem says nonsaturation forces $s+4<b$; it does not
+claim every deeper or nonsaturated layer is nonsplit. This expands solved
+physical cases, not fully marked Fitting, full-dual Strong BS, the general
+classical case, or the whole paper.
