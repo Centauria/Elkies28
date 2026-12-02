@@ -989,3 +989,35 @@ useful input for local ordinary-Hilbert attachments. It does not construct a
 Hida–Wiles point family, cofinal cusp congruence, fully marked Fitting member,
 full-dual member, or DKSW unit. These remaining global steps must still be
 built (R26–R27 now reduce which of those inputs are required).
+
+## R30: selected-prime ideal and a constructed normalized divisor identity
+
+`smx5gtn16/m8` sharpens R24's finite-field assembly into a selected-prime
+[coefficient/ideal bridge](NormalizedBridge/RESULT.md). Its main theorem
+`DKSW.NormalizedBridge.exists_unit_of_h10_integral_normalization` constructs a
+unit with all four literal conclusions from the actual selected-prime (10), an
+integral normalization, complete splitting, and the original Dirichlet data.
+The coordinator independently rebuilt two small accepted dependencies, the
+main file, and a complete signature inspection. All 13 bridge reports plus the
+signature's recheck are standard (`M8_NORMALIZED_BRIDGE_OK`).
+
+The proof constructs ambient `wordCoefficients` from an arbitrary integral
+group-ring element and proves `layerWord_wordCoefficients`, with the correct
+inverse coefficient indexing and zero on unrealized labels. A source-shaped
+normalization therefore supplies all coefficient divisibility needed on real
+layer labels; the previous free $\theta'$ and every-ambient-label assumptions
+are gone.
+
+The new `selectedPrimeIdeal` is an actual fractional ideal via the checked
+ideal/divisor equivalence and has divisor exactly `single P 1`, with $P\notin T$
+from the original $p\ne q$. The theorem then derives
+`idealDivisorOff_one_sub_conj_normalized_selectedPrime`, so the previous
+independent `hθdiv` input is no longer required. The ideal in h10 is this
+selected ideal, not an arbitrary class representative. Full integrality,
+complete-split stabilizer transport, actual Dirichlet values, all complex
+characters, the profinite quotient and all four unit properties remain visible.
+
+The remaining deep inputs are the genuine selected-prime h10 and global
+normalization. This component constructs neither those, nor fully marked
+Ribet/Fitting, nor full-dual input. It is a real normalization and
+object-construction advance, not a proof of the general DKSW unit theorem.

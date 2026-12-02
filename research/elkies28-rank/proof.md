@@ -248,3 +248,21 @@ This is a meaningful local ordinary-filtration component. It does not create
 Hida–Wiles families, fully marked Fitting membership, full-dual input or the
 final DKSW unit. Earlier duplicated cusp-irreducibility work was excluded from
 the claimed contribution.
+
+## Selected-prime normalized divisor construction
+
+The revised bridge in `checks/DKSW/NormalizedBridge/` proves
+`DKSW.NormalizedBridge.exists_unit_of_h10_integral_normalization`.
+From a genuine selected-prime equation (10), its integral normalization,
+complete splitting and the same original Dirichlet data, it produces all four
+literal unit conclusions. The selected ideal is constructed by a true
+ideal/divisor equivalence with divisor `single P 1`; `P ∉ T` comes from the
+original `p ≠ q`. The refined divisor identity is derived from `(1-c)δ`,
+rather than assumed. The integral coefficient relation is needed only on
+realized layer labels, not on arbitrary ambient labels.
+
+Thirteen bridge declarations plus the full-signature recheck were independently
+compiled with standard axioms. The remaining selected-prime global h10 and
+its normalization, fully marked Fitting membership and genuine full-dual
+membership remain separate inputs. This does not prove the universal DKSW
+endpoint or the main paper's global arithmetic.

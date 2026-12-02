@@ -1855,3 +1855,23 @@ axiom 只含标准三公理。先前 cusp-irreducibility 源与 m7 重合，不�
 
 边界明确：它没有构造 Hida–Wiles point、cusp congruence 或全实位
 Fitting/full-dual 成员，也不解决 DKSWDyadicUnits。全局数据的构造仍是缺口。
+
+### 29.46 selected prime 的 hθdiv 与系数字典已由 `(1-c)δ` 构造
+
+`smx5gtn16/m8` 的新 `NormalizedCoefficientIdealBridge.lean` 收紧了前一轮
+EndpointNormalizedAssembly：`exists_unit_of_h10_integral_normalization` 现在
+吃掉真实 selected-prime h10、源形 integral normalization、完全分裂和原始
+Dirichlet 数据，构造四项真实 local/analytic 结论。两个已验收小依赖、主文件和
+Inspect 已由 coordinator 独立重编译，13 个主报告加签名报告全部标准。
+
+新数学不只是串联旧库：`wordCoefficients` 从任意整群环元素提取 ambient labels，
+在 label(t) 上得到 coeff(t⁻¹)，并证明 layerWord_wordCoefficients 精确重建原元素。
+从 normalization 得到的系数可除性只在真实标签上使用，不强加群外标签可除性。
+`selectedPrimeIdeal` 是经过真实 ideal/divisor equivalence 得到的对象，divisor
+确为 single P 1；p≠q 通过直接 base prime 证 P∉T。随后由实际群环作用构造
+`idealDivisorOff_one_sub_conj_normalized_selectedPrime`，即原 hθdiv 本身是
+新定理，不再作为 hθdiv 与自由 θ' 的独立输入存在。x 固定为选中的理想。
+
+仍未证明的是 selected-prime 的整体 h10 与源形归一化，及其上游 fully marked
+Ribet/full-dual。这项结果补齐了靠近终点的真实依赖，但绝不能反向当作这三项
+深层输入的生产者；论文3仍未整体形式化。
