@@ -1967,3 +1967,25 @@ ramified local dictionary, all trivial/even characters or the final unit.
 Four rebuilt modules ended with the general-F replay receipt, 16 new and 32
 total standard-only axiom reports, and seven expanded signatures. See
 [verification](GeneralFComparison/VERIFICATION.md).
+
+## R62: principal-unit congruence after relative norms
+
+[`NormCongruence/`](NormCongruence/) proves, for finite Galois number fields
+$L/K$, that if every place `w` over `v` has
+$w(u-1)<1$, then
+$$v(\operatorname{Norm}_{L/K}u-1)<1.$$
+This holds without split or unramified assumptions. The argument uses the
+finite product of Galois conjugates, so it never mistakes
+$N(u-1)$ for $N(u)-1$.
+
+The valuated-place proof uses the valuation at transformed places rather than
+pretending the given place is Galois invariant. A nonempty fibre supplies a
+place where the closure of principal-unit products is checked; ramification
+indices then correctly transport the inequality downstairs. m6's actual
+smoothed unit now has this after-norm congruence along with all three previous
+norm-descent clauses.
+
+The remaining work is specifically the weighted character and conductor
+dictionary and a genuine integral Stickelberger normalizer. The independent
+replay took 316.371 seconds with five standard-only axiom reports. See
+[verification](NormCongruence/VERIFICATION.md).

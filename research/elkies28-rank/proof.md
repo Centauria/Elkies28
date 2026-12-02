@@ -1273,3 +1273,19 @@ utility source `GeneralFComparison.lean` is byte-identical to the retained
 one. The original orbit sum is rewritten by these literal characters with all
 factors retained. General Artin induction and remaining character/unit cases
 are still open; no general DKSW or classical endpoint follows.
+
+## Smoothing congruence after relative norms
+
+The general theorem in `checks/DKSW/NormCongruence` proves that if every place
+above $v$ has $w(u-1)<1$, then the same holds at $v$ for $\Algebra.norm u - 1$,
+with no split or unramified hypothesis. The proof uses finite Galois conjugate
+products, transformed-place valuation, and the ramification-index exponent;
+it does not equate $N(u-1)$ with $N(u)-1$.
+
+Applied to m6's actual rational-cyclotomic unit, this adds the above-$q$
+congruence to the earlier norm-descent conclusions simultaneously on each CM
+intermediate field. Independent replay succeeded in 316.371 seconds, with five
+standard-only axiom reports and five expanded signatures, recorded as ledger
+entry 377 and checks 378–379. The character roster/conductor dictionary and
+integral normalization remain unfinished; this is a bounded local theorem, not
+classical Brumer–Stark or the original rank goal.
