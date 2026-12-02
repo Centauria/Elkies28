@@ -1220,3 +1220,24 @@ modules were rebuilt independently in 279.139 seconds with 15 standard-only
 axiom reports, recorded as ledger entry 365 and checks 366–367. This completes
 a specific coefficient gap; actual CM presentation and raw/minus Selmer
 comparison remain unproved, as do general DKSW and rank.
+
+## Relative norm and classical-subfield valuation descent
+
+`checks/DKSW/NormDescent` proves a real finite-place norm formula for relative
+algebra norms: normalized valuation is the fibre product with exact inertia
+exponents. The proof identifies alternative completion structures by
+continuity, invokes the pinned local norm and semilocal product, and does not
+assume split or unramified primes. This yields the logarithmic formula needed
+by subsequent character sums.
+
+It is applied to m6's actual rational-cyclotomic smoothing unit: on any CM
+intermediate field, the descended norm preserves unit absolute values, exact
+inertia-weighted valuations and off-$p$ units. The surviving analytic prefix
+is nonzero exactly when $c\ne1$. The frozen replay used 428.761 seconds, with
+11 standard-only axiom reports, recorded as ledger entry 368 and checks
+369–370.
+
+This is not full classical Brumer–Stark. The inflated roster/conductor equation,
+smoothing congruence after norm and integral absorption of constants remain
+unproved. The newly targeted general-F Artin/depletion agent ended without a
+validated solution, so that obstacle also remains open.

@@ -1898,3 +1898,27 @@ Coordinator replay of all four modules took 279.139 seconds, with 15
 standard-only axiom reports. Sources, expanded signatures,
 [scope](CoefficientTransport/COEFFICIENT_RESULT.md) and
 [verification](CoefficientTransport/VERIFICATION.md) are retained.
+
+
+## R59: relative-norm valuation descent for the classical smoothing unit
+
+The accepted [`NormDescent/`](NormDescent/) proves, for number fields $L/K$
+and nonzero $x ∈ L$,
+$$v(N_{L/K}x)=\prod_{w\mid v} w(x)^{f_{w/v}},$$
+with the exact normalized inertia-degree weights. It uses the genuine
+semilocal norm factorization and the equality of the two completion algebra
+structures by continuity; no split/unramified hypothesis is inserted.
+A corresponding logarithmic formula implements the fibre weights needed by
+character sums.
+
+The module applies this to m6's actual full-cyclotomic unit and its relative
+norm into every CM intermediate field, proving absolute value one, exact
+inertia-weighted finite orders and off-$p$ valuation one. It also proves the
+retained $2χ(q)^{-1}(c-χ(c)^{-1})$ prefix is nonzero exactly when $c≠1$,
+rather than silently discarding it.
+
+This closes a real finite-place norm/valuation input. It does not prove the
+inflated full-character roster, conductor/depletion compatibility, after-norm
+$q$-congruence or integral Brumer–Stark absorption. The independent replay
+took 428.761 seconds, with 11 standard-only axiom reports. See
+[verification](NormDescent/VERIFICATION.md).
