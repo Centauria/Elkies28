@@ -1954,3 +1954,23 @@ changeLevel 还保留 oddness，并由真实 DirichletCharacter.LFunction_change
 边界仍清楚：hsin 是显式待证的 continuation 输入，不是新 axiom；Artin–
 Hecke/Dirichlet 对接和最终 T congruence 未由本模块供给。论文一般经典
 情形真正剩下的可执行下一箭头因此进一步清楚。
+
+### 29.51 sinZeta(a,1) 的解析延拓与无条件 Jacobi–Dirichlet 字典
+
+`smx5n7aeg/m3` 的 `DirichletAbel.lean` 真正补齐了 R31 的余下 analytic edge：
+对所有实数 0<a<1，hurwitzZeta.sinZeta a 1=π(1/2-a)。
+
+它不是通过 HasSum 偷换：先用 Abel summation-by-parts 与权重变化的
+mean-value estimate 得 uniform O(i^-2)，把 original natural partial sums
+转成可由 Tannery dominated convergence 控制的 Abel sum，并证它从 σ>1
+右侧连续。σ>1 时又与 Mathlib 绝对收敛的 sinZeta 表达式按自然部分和比较。
+最后用 sinZeta 自身在 s=1 的可微性，和已证 sawtooth conditional limit 的
+极限唯一性，识别延拓值。这里不宣称边界原级数绝对收敛。
+
+`ClassicalSinZetaJoin` 消去了 R34 的 hsin：现在奇 Dirichlet χ 的
+χ.LFunction 0 = −Σχ(a)val(a)/N，且 Σχ floorDiff =
+−2(c−χ(c)⁻¹)χ.LFunction 0，都是无条件形式。六模块独立重编译全部
+27 个公理 reports 均为 propext/Classical.choice/Quot.sound。至此 finite-sum/
+Hurwitz–Dirichlet/conditional–analytic boundary 的链路真正闭合。
+剩余的 rational-cyclotomic Artin、最后 T congruence、fully marked/full-dual
+与 DKSW 主整体仍未由此解决。

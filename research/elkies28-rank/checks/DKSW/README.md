@@ -1149,3 +1149,34 @@ not a hidden completed continuation proof. The separate ongoing `sinZeta`
 argument must supply it, and the Artin–Hecke comparison and final smoothing
 congruence are not supplied by this finite dictionary. This does not claim
 completion of the general classical case.
+
+## R35: the actual sinZeta continuation and unconditional Jacobi–Dirichlet formula
+
+`smx5n7aeg/m3` closes the analytic gap after R31:
+[`ContinuationResult.md`](ClassicalJacobi/ContinuationResult.md) proves
+$\sinZeta(a,1)=\pi(1/2-a)$ for $0<a<1$. The coordinator independently rebuilt
+all six classical modules, with 27 standard-axiom reports and a final successful
+`M3_REPLAY_OK`.
+
+`DirichletAbel.lean` proves a general continuity theorem for Dirichlet-like
+series with bounded coefficient partial sums. Weight variation for
+$1\le\sigma\le2$ is estimated by the mean value theorem as
+$\|w_\sigma(i)-w_\sigma(i+1)\|\le 2(i+1)^{-2}$, uniformly in position. Abel
+summation by parts expresses the original natural partial sums as an
+absolutely controlled sum plus a negligible end term. Its dominated-convergence
+argument yields right continuity at `σ=1`. For the positive sine coefficients,
+geometric-sum bounds supply the needed bounded partial sums, and comparison with
+Mathlib's absolutely convergent `sinZeta` representation for `σ>1` identifies
+both analytic continuations. Differentiability at `s=1`, right continuity and
+limit uniqueness conclude. There is no claim that the boundary sine series is
+unconditionally summable.
+
+The subsequent `ClassicalSinZetaJoin.lean` eliminates R34's `hsin`: odd Dirichlet
+characters have the unconditional Bernoulli formula
+$L(χ,0)=-(∑_a χ(a)\,\mathrm{val}(a))/N$, and the Jacobi formula becomes
+$$\sum_a χ(a)\,\mathrm{floorDiff}(c,a/N)
+ = -2(c-χ(c)^{-1})L(χ,0).$$
+This is a real closed classical boundary dictionary, not a numerical substitution
+or a renamed continuous-limit formula. Artin/Hecke comparison and the final
+Jacobi-unit $T$-smoothing congruence are still not proved, nor is the general
+DKSW unit theorem or the fully marked/full-dual arithmetic.

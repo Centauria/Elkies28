@@ -331,3 +331,21 @@ contains eight prior and seven new standard-axiom declarations.
 This narrows the classical requirement to the actual sinZeta continuation
 `hsin`, not another purported Bernoulli proof. Artin comparison and the
 ultimate smoothing congruence remain open.
+
+## The actual sinZeta continuation closes the classical dictionary
+
+`DirichletAbel.lean` now proves $\sinZeta(a,1)=\pi(1/2-a)$ for every real
+$0<a<1$. Abel summation by parts rewrites the natural partial sums into a
+sum controlled by a uniform $O(i^{-2})$ majorant. Weight variation is bounded
+using the mean value theorem; Tannery dominated convergence supplies right
+continuity. For $\sigma>1$, comparison with Mathlib's absolutely convergent
+`sinZeta` representation identifies the Abel sum, and at $\sigma=1$ analytic
+continuity plus uniqueness of limits yields the boundary value. No
+unconditional endpoint `HasSum` is claimed.
+
+The accompanying join eliminates `hsin` unconditionally. For an odd Dirichlet
+character it proves the Bernoulli formula and the Jacobi dictionary
+$∑χ(a)\,\mathrm{floorDiff}(c,a/N)=-2(c-χ(c)^{-1})L(χ,0)$. The independent replay
+of six modules has 27 standard-axiom reports. Artin comparison, last smoothing
+congruence, fully marked Fitting and full-dual Strong Brumer–Stark are
+separate unfinished inputs.
