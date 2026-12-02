@@ -1,0 +1,39 @@
+'DKSW.IdeleIdealTransport.idelic_annihilation_of_realPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.layer_idelic_annihilation_of_realPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5gtn16-m2-review/RealPlaceFullRayTransport.lean:220:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5gtn16-m2-review/RealPlaceFullRayTransport.lean:222:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5gtn16-m2-review/RealPlaceFullRayTransport.lean:224:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.IdeleIdealTransport.classProjection_support_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.full_ray_character_sum_of_realPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.full_ray_boundedDual_sum_of_mem_fitt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+queued 2026-12-02T04:37:33Z
+started 2026-12-02T04:37:33Z
+finished 2026-12-02T04:40:14Z status=0
+NORMALIZED_DUAL_REPLAY_OK: 5 standard-axiom reports; clean rebuild.

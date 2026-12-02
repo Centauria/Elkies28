@@ -1053,3 +1053,38 @@ analytic edge is identifying the `sinZeta a 1` continuation with the proved
 conditional boundary limit. The depleted Dirichlet–Artin dictionary and
 final $T$-congruence remain additional genuine inputs, not hidden in these
 results.
+
+## R32: one-real covariant Fitting to bounded full-ray dual annihilation
+
+`smx5gtn16/m2` completes an additional normalized annihilation component in
+[`NormalizedDualTransport/`](NormalizedDualTransport/RESULT.md). It appends
+three new declarations to an identical private copy of the accepted Proposition
+4.7 transport, leaving that original integrated file unchanged.
+The independent rebuild has **five** standard-axiom reports (three new plus the
+two original real-place transports), with a separate full-signature check.
+
+`classProjection_support_smul` expands the genuine group-ring projection into
+`Finsupp.sum` finite support. It avoids depending on a private enumeration or
+`Fintype` instance from an older compilation. This is a useful interface
+correction, not an analytic axiom.
+
+`full_ray_character_sum_of_realPlace` begins with genuine annihilation on the
+one-real, empty-finite-set assembled cone and proves that every minus character
+from full `$S=\varnothing$` idelic ray classes into an arbitrary
+`ℤ_[2]`-module kills the finite-support word. It uses the actual Proposition 4.7
+injection, the genuine `(1+c)` correction, and
+`apply_eq_zero_of_one_tmul_eq_zero`. There is no odd-primary surjectivity,
+halving, or character-cofinality trick.
+
+`full_ray_boundedDual_sum_of_mem_fitt` specializes this to genuine bounded
+`rayClassDualMinus ... ℤ_[2]` full-ray minus characters, from an actual covariant
+`algebraMap θ` Fitting member with its `Module.Finite` witness. It does **not**
+assume DK13 full-dual membership and does not use `Away 2` or an odd guard.
+The $\mathbb Z_2$ coefficients and bounded nature are genuinely retained.
+
+The first residual edge is therefore now explicit: the old fully marked /
+dyadic-finite-place-retaining normalized cone is not identical to this
+one-real, empty-finite-set cone. A correct finite-place deletion/transpose/Euler
+correction is still required, as is general nonsplit Ribet and DK13 input.
+`smx5gtn16` has ended with seven accepted bounded directions, not a finished
+DKSW paper or an unconditional unit theorem.

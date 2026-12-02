@@ -282,3 +282,19 @@ The next necessary analytic step is to identify `sinZeta a 1` with this
 conditional limit. Dirichlet-Artin normalization, depleted/smoothing factors,
 and the final $T$-congruence remain unproved. This does not yet settle the
 general classical case or DKSW.
+
+## One-real covariant Fitting annihilation on the full dyadic dual
+
+The new `NormalizedDualTransport` component proves three additional results
+while preserving the two accepted direct one-real transports. It expands
+finite-support group-ring action without a private `Fintype` instance and,
+from real one-real/empty-finite-set annihilation, proves the corresponding
+minus-character and bounded full-ray dual zeros over $\mathbb Z_2$. The
+five principal axiom reports (new three and retained two) are standard.
+
+This is a genuine normalized annihilation route with no odd-prime guard and
+no DK13 full-dual premise. It leaves the covariant Fitting member explicitly
+as input. The next real theorem must connect the earlier fully marked
+normalized cone to this one-real, empty-finite-set cone by correct
+finite-place deletion and Euler factors. There is no proof yet of nonsplit
+Fitting, full-dual Strong Brumer–Stark, or `DKSWDyadicUnits`.

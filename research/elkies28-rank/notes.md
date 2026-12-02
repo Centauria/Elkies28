@@ -1894,3 +1894,25 @@ arg(1−exp(2πia))=πa−π/2。slit membership 和分支成立，包括 a>1/2 
 下一条真正缺边是 sinZeta a 1 continuation 与该条件极限的识别；随后才可
 连接 L(χ,0)、Dirichlet–Artin 字典以及最后 T congruence。未把任何这些剩余
 输入写成新条件组件。完整经典一般 case 仍未完成。
+
+### 29.48 一实位 covariant Fitting 到 full-ray bounded dual
+
+`smx5gtn16/m2` 的结果不是同一 m5 文件的重复使用，而是保留旧 Proposition 4.7
+两条结果、续写三条新声明的 normalized-dual 组件。
+`classProjection_support_smul` 使用 Finsupp.sum 展开实际群环作用，避免私有
+Fintype enumeration；`full_ray_character_sum_of_realPlace` 以真实 4.7 injection、
+`layer_rayNorm_eq_starRange` 与 correction lift，对任意 ℤ₂-module 上的 minus
+character 得出完整 full-ray word 零化。`full_ray_boundedDual_sum_of_mem_fitt`
+则将同 one-real empty finite cone 的真实 Fitting membership 送到 bounded、非 S2
+`rayClassDualMinus`，不借用 DK13 输入、ℓ≠2 guard 或 Away2。五份独立重编译报告
+（三新两旧）全部标准，完整签名也已核准。
+
+这条路线给出 covariant global fitting → bounded dual annihilation 的正确桥梁，
+但不提供 fitting 自身。第一条没闭合的算术是保留有限 dyadic places 的
+all-marked normalized cone 到这里 one-real empty-finite cone 的删除、转置和
+Euler correction；不能仅把模块名写成相同的 N。一般 Ribet、selected h10、
+DK13 full dual 和真正 DKSW unit 仍未由此解决。
+
+本轮8个成员获验收7个有界组件后已结束（board solved）。它显示的是分配
+任务完成，而不是文章定理3完成。下一步应转攻这些剩余算术，而不是重启已完成的
+normalization、dual bridge和end assembly。

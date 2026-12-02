@@ -1,0 +1,99 @@
+@DKSW.IdeleIdealTransport.classProjection_support_smul : ∀ {ℓ : ℕ} [inst : New.ThePrime ℓ] {E : Type} [inst_1 : Field E]
+  [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (θ : MonoidAlgebra ℤ Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E)))
+  (x :
+    (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+        ↥(New.OddPart.layerField ℓ E b)).asModule),
+  (New.OddPart.RitterWeiss.Tate.classProjection (↥(NumberField.maximalRealSubfield E))
+        (New.rayIdeleSubgroup ↥(New.OddPart.layerField ℓ E b) ∅ (New.OddPart.layerPlacesAbove ℓ E b q)))
+      (θ • x) =
+    θ.coeff.sum fun s a ↦
+      a •
+        (DKSW.IdeleIdealTransport.fullAutRayAction b q s)
+          ((New.OddPart.RitterWeiss.Tate.classProjection (↥(NumberField.maximalRealSubfield E))
+              (New.rayIdeleSubgroup ↥(New.OddPart.layerField ℓ E b) ∅ (New.OddPart.layerPlacesAbove ℓ E b q)))
+            x)
+@DKSW.IdeleIdealTransport.full_ray_character_sum_of_realPlace : ∀ {ℓ : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (z :
+    ↥(New.Z2
+        (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+          ↥(New.OddPart.layerField ℓ E b))))
+  (p : ↥(New.Z2 (New.OddPart.RitterWeiss.Tate.localRep (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))))
+  (h :
+    New.OddPart.RitterWeiss.Tate.CompatibleClasses p z
+      (New.OddPart.RitterWeiss.Tate.subgroupIncl
+        (New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+          (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+      (New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b))))
+  (θ : MonoidAlgebra ℤ Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E))),
+  (∀
+      (t :
+        New.OddPart.RitterWeiss.Tate.AssembledModule z
+          (fun x ↦
+            New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+              (New.OddPart.RitterWeiss.Tate.layerRealPlace b))
+          (fun x ↦ p)
+          (fun x ↦
+            New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+          ⋯ (New.OddPart.RitterWeiss.Tate.rayResidualCoefficient (New.OddPart.RitterWeiss.Tate.layerRealPlace b) q)),
+      1 ⊗ₜ[ℤ] Submodule.Quotient.mk (θ • t) = 0) →
+    ∀ {Z : Type u_1} [inst_5 : AddCommGroup Z] [Module ℤ_[2] Z]
+      (ψ :
+        Additive (New.IdeleRayClassGroup ↥(New.OddPart.layerField ℓ E b) ∅ (New.OddPart.layerPlacesAbove ℓ E b q)) →+
+          Z),
+      (∀
+          (y :
+            Additive (New.IdeleRayClassGroup ↥(New.OddPart.layerField ℓ E b) ∅ (New.OddPart.layerPlacesAbove ℓ E b q))),
+          ψ ((DKSW.IdeleIdealTransport.fullStar b q) y) = -ψ y) →
+        ∀
+          (y :
+            Additive (New.IdeleRayClassGroup ↥(New.OddPart.layerField ℓ E b) ∅ (New.OddPart.layerPlacesAbove ℓ E b q))),
+          (θ.coeff.sum fun s a ↦ a • ψ ((DKSW.IdeleIdealTransport.fullAutRayAction b q s) y)) = 0
+@DKSW.IdeleIdealTransport.full_ray_boundedDual_sum_of_mem_fitt : ∀ {ℓ : ℕ} [inst : New.ThePrime ℓ] {E : Type}
+  [inst_1 : Field E] [inst_2 : NumberField E] [inst_3 : NumberField.IsCMField E] [inst_4 : Algebra E New.Ω] (b : ℕ)
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E))
+  (z :
+    ↥(New.Z2
+        (New.OddPart.RitterWeiss.Tate.galoisClassRep ↥(NumberField.maximalRealSubfield E)
+          ↥(New.OddPart.layerField ℓ E b))))
+  (p : ↥(New.Z2 (New.OddPart.RitterWeiss.Tate.localRep (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))))
+  (h :
+    New.OddPart.RitterWeiss.Tate.CompatibleClasses p z
+      (New.OddPart.RitterWeiss.Tate.subgroupIncl
+        (New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+          (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+      (New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b))))
+  (θ : MonoidAlgebra ℤ Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E))),
+  (let N :=
+      New.OddPart.RitterWeiss.Tate.AssembledModule z
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.archDecomposition (↥(NumberField.maximalRealSubfield E))
+            (New.OddPart.RitterWeiss.Tate.layerRealPlace b))
+        (fun x ↦ p)
+        (fun x ↦
+          New.OddPart.RitterWeiss.Tate.placeIntertwiner (Sum.inr (New.OddPart.RitterWeiss.Tate.layerRealPlace b)))
+        ⋯ (New.OddPart.RitterWeiss.Tate.rayResidualCoefficient (New.OddPart.RitterWeiss.Tate.layerRealPlace b) q);
+    let A :=
+      New.BrumerStark.minusGroupRing ℤ_[2] Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E))
+        (New.OddPart.RitterWeiss.Tate.layerAction b 1 true);
+    ∃ (hf :
+      Module.Finite A
+        (TensorProduct (MonoidAlgebra ℤ Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E))) A
+          N)),
+      (algebraMap (MonoidAlgebra ℤ Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E))) A) θ ∈
+        New.Selmer.fitt A
+          (TensorProduct (MonoidAlgebra ℤ Gal(↥(New.OddPart.layerField ℓ E b)/↥(NumberField.maximalRealSubfield E))) A
+            N)) →
+    ∀ (B : ℕ) (ψ : ↥(New.OddPart.rayClassDualMinus ℓ E ℤ_[2] b B ∅ (New.OddPart.layerPlacesAbove ℓ E b q) ⋯ ⋯))
+      (y : Additive (New.IdeleRayClassGroup ↥(New.OddPart.layerField ℓ E b) ∅ (New.OddPart.layerPlacesAbove ℓ E b q))),
+      (θ.coeff.sum fun s a ↦ a • ↑ψ ((DKSW.IdeleIdealTransport.fullAutRayAction b q s) y)) = 0
+'DKSW.IdeleIdealTransport.classProjection_support_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IdeleIdealTransport.full_ray_character_sum_of_realPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.IdeleIdealTransport.full_ray_boundedDual_sum_of_mem_fitt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
