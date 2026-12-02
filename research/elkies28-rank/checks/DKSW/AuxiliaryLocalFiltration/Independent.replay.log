@@ -1,0 +1,23 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lemma312/DKSWLemma312.lean:63:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lemma312/DKSWLemma312.lean:63:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'ERH.DKRibet.exists_gl2_conj_of_minpoly_eq_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5n7aeg-m7-review/AuxiliaryLocalFiltration.lean:29:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ERH.DKRibet.exists_unramified_lowerTriangular_of_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERH.DKRibet.exists_unramified_lowerTriangular_of_minpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ERH.DKRibet.exists_ordinary_unramified_of_minpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+M7_LOCAL_FILTER_REPLAY_OK: R29 plus three new declarations; four standard-axiom reports.
+996834fcc7a1423da084d1f5177050fea028085392f353edb398c807a973f859  AuxiliaryLocalFiltration.lean
+bbe1d62e0078fadf640dd751c8b7b2639b482ca60c89c0d1e86842e4df0f1355  replay.sh
+51511f808d684668c5c195a49b3b54c25b476b63b14244d1f61cbfa754e80450  RESULT.md
+23a1fbc8f963c65ff25fd1a089381f6c930f1e59a137f33ef4360391724e3481  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/DKSW/Lemma312/DKSWLemma312.lean

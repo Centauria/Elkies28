@@ -1180,3 +1180,37 @@ This is a real closed classical boundary dictionary, not a numerical substitutio
 or a renamed continuous-limit formula. Artin/Hecke comparison and the final
 Jacobi-unit $T$-smoothing congruence are still not proved, nor is the general
 DKSW unit theorem or the fully marked/full-dual arithmetic.
+
+## R36: unramified local filtration and continuous characters after Lemma 3.12
+
+`smx5n7aeg/m7` supplies the unramified part of the Lemma 3.11 construction in
+[`AuxiliaryLocalFiltration/`](AuxiliaryLocalFiltration/RESULT.md), applying
+R29's actual GL2 matrix to a genuine decomposition group. The coordinator's
+independent replay `jmx5oy1dq` rebuilt both R29 and the new module in 7 m 49 s
+with exit 0 at repository revision `39925d1`, under the locked Lean 4.36.0 and
+pinned dependencies. Four axiom reports—the unchanged R29 matrix and three new
+theorems—contain only the standard three axioms. The retained source is
+byte-identical to the reviewed submission; see the component's
+`Independent.replay.log`, `build/` and `sources.sha256`.
+
+`exists_unramified_lowerTriangular_of_frobenius` proves that if a continuous
+rank-two representation is trivial on inertia and has lower-triangular matrix
+at one arithmetic Frobenius, the same basis is lower-triangular throughout the
+actual decomposition group. It uses the local-Galois density of Frobenius
+powers times inertia, a closed triangle condition and continuity. The diagonal
+entries become two continuous unit-valued characters; the upper-left one is
+trivial on inertia and has the prescribed Frobenius value.
+
+`exists_unramified_lowerTriangular_of_minpoly` joins this to R29 over any
+commutative coefficient algebra containing a root of the quadratic Frobenius
+minimal polynomial. Irreducibility and invertibility of the constant term are
+not added. `exists_ordinary_unramified_of_minpoly` then swaps the basis to give
+the ordinary orientation `(1,0)=0`; its lower-right character is continuous,
+unramified and has that root as its value at **every** arithmetic Frobenius.
+
+This is an actual local Galois/group-theoretic step, not a renamed auxiliary
+package. It retains the representation, quadratic-minimal-polynomial, root,
+continuity and unramifiedness hypotheses, and does not handle the
+ramified/Steinberg branch. It constructs no Hida–Wiles
+`AuxiliaryHilbertPoint`, cofinal cusp congruence, `ConeArithmetic`, fully
+marked Fitting member, full-dual member, or general `DKSWDyadicUnits` result.
