@@ -1,0 +1,31 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m4-review/SelectedPrimeAwayTwo.lean:252:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5td7ba-m4-review/SelectedPrimeAwayTwo.lean:254:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.SelectedPrimeAwayTwo.exists_two_pow_smooth_principal_correction_of_fullRayClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelectedPrimeAwayTwo.exists_two_pow_selectedPrime_correction_of_fullRayClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelectedPrimeAwayTwo.selectedPrime_one_tmul_eq_zero_of_fullRayClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelectedPrimeAwayTwo.selectedPrime_one_tmul_eq_zero_of_covariant_fitt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DKSW.SelectedPrimeAwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_covariant_fitt_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1686,3 +1686,62 @@ Remaining work is the connection to selected-prime/layerEulerReading,
 prescribed CM subextensions and their orbits, and the final classical or general
 Brumer–Stark endpoint. No covariant Fitting or full-dual input follows by
 relabeling this unit.
+
+## R52: selected-prime normalized Away(2) from full-ray covariant data
+
+`smx5td7ba/m4` carries R48's full-dual consequence back to the actual selected
+fractional ideal in
+[`SelectedPrimeAwayTwo/`](SelectedPrimeAwayTwo/RESULT.md). The independent
+replay rebuilt the six R23 sources, all three R48 modules, R47 and its five
+expanded principal signatures, giving 47 standard-only axiom reports. All
+other cached inputs are separately registered in `CACHE_ACCOUNTING.md` rather
+than presented as freshly redeveloped mathematics.
+
+The exact Away(2) scalar-extension kernel first gives a power-of-two smooth
+principal correction, preserving the actual full-ray signed Galois expansion and
+divisor-star. It is then pulled through `idealDivisorOffEquiv`; the principal
+differences identifying the group-ring action and complex conjugation are
+explicitly retained. For selected fractional-ideal $x$ this is
+$$2^N(\theta\mathbin{\bullet}x)=z+(1+c)\mathbin{\bullet}a,$$
+with $z$ in the genuine ray-principal submodule of group action.
+
+Consequently, `selectedPrime_one_tmul_eq_zero_of_covariant_fitt_square` and
+`normalizedIntegralLift_one_tmul_awayTwo_of_covariant_fitt_square` give R40/R47's
+literal selected-prime Away(2) tensor-zero `haw`, on the same selected
+two-stage minus class and unchanged normalized integral representative. There
+is no second involution: R48 transforms $\theta$ to $\theta^\#$ on the dual but
+then annihilates by the original $\theta$ on the original full ray module.
+
+The square presentation, finiteness instances and covariant Fitting member
+remain explicit inputs. R49's covariant Selmer member is not silently
+identified with the full-ray class, R38 is not used, and neither `hfit` nor a
+general unit is constructed. The next task remains such arithmetic production,
+including an exact module/normalization match, not another dual annihilation
+wrapper.
+
+## R53: abstract presentation, Ext and torsion-dual identification
+
+`smx5td7ba/m1` completes the abstract homological boundary left by R45 in
+[`Lemma421Duality/`](Lemma421Duality/RESULT.md). Independent rebuilding of the
+R45 source and all new modules yielded 28 standard-only axiom reports. Every
+`.lean` file in the supplied archive matches the working source used in review.
+
+For injective $k:Q\to B$ with $B$ free, the presentation's actual connecting
+homomorphism proves
+$$\operatorname{transposeCoker}(k)
+ \simeq_{\mathbb Z}\operatorname{Ext}^1(B/\operatorname{range}k,\mathbb Z),$$
+where `Ext` is Mathlib's derived-category Ext. The kernel is exactly the
+restriction image of $k$. For every torsion abelian group $N$, the genuine
+sequence $0\to\mathbb Z\to\mathbb Q\to\mathbb Q/\mathbb Z\to0$ gives
+$\operatorname{Ext}^1(N,\mathbb Z)\simeq+\operatorname{CharacterModule}(N)$;
+torsion kills $\operatorname{Hom}(N,\mathbb Q)$ and $\mathbb Q$ is injective.
+The finitely generated case identifies this with exactly $N_{\mathrm{tors}}$
+by freeness of the quotient.
+
+Finally, `shortExact_torsionDualSelmerMap_transposeProjection` gives the left
+term as the literal `CharacterModule (AddCommGroup.torsion N)` and transports
+the genuine R45 left injectivity, middle exactness and right surjectivity
+through this equivalence. This closes the **abstract** Ext/torsion-dual step
+of Lemma 4.21. It still must be instantiated with the actual CM Selmer
+presentation; it supplies no covariant Fitting member, full-dual member or
+selected-prime unit.
