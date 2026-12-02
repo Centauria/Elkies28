@@ -1304,3 +1304,39 @@ This is a new transposed Selmer-side step toward the marked-place boundary, not
 the earlier covariant Fitting inclusion. Iterating several orbits and extending
 the result to the dyadic-minus coefficient ring remain. It does not yet produce
 the normalized one-real Fitting member, full-dual input, or a DKSW unit.
+
+## R40: same-representative h10 and a conditional selected-prime unit
+
+`smx5n7aeg/m6` finishes the normalized integral-repair chain in
+[`SelectedPrimeNormalizedProducer/`](SelectedPrimeNormalizedProducer/RESULT.md).
+The coordinator independently rebuilt all nine implementation/check modules
+and checked all axioms and the expanded principal signature in 1 minute. The
+three integral-lift sources are byte-identical to R37's independently replayed
+`m6deps` and are not counted as a second new lift.
+
+`exists_principal_correction_of_dyadic_normalization` fixes the integral
+representative supplied by saturation. It requires genuine dyadic and
+`Localization.Away 2` annihilation on **that same representative** and the same
+two-stage class quotient, then returns an unquotiented
+$\varepsilon\mathbin{\bullet}x=z+(1+c)\mathbin{\bullet}a$ together with
+$\operatorname{map}([\varepsilon])=\delta$ and the exact integral quotient
+normalization. Injectivity of the orbit-coordinate base change makes the
+$(1-c)$ action independent of the integral representative, so the same chosen
+representative can be used for both h10 and the normalization.
+
+`DKSW.IntegralLift.SelectedPrime.exists_unit_of_normalized_dyadic_and_awayTwo`
+then specializes this at the actual `selectedPrimeIdeal`, extracts a genuine
+smooth field unit from its principal correction, and applies R30's checked
+analytic/coefficient bridge. Subject to the still-visible `hδ`, `hθodd`, `h₂`,
+`haw`, complete splitting and original Dirichlet inputs, the conclusion is the
+literal four-clause selected-prime unit statement. This is neither the
+unconditional general DKSW statement nor the requested ERH/rank conclusion.
+
+All eight bounded directions of `smx5n7aeg` have now been independently checked
+and accepted. Their solved status is scoped to those components. The principal
+remaining work is genuinely deep: the nonsplit normalized covariant Fitting
+source on the one-real cone, the multiple-orbit/dyadic-minus extension of R39,
+a genuine full-dual Strong Brumer–Stark input, and the actual selected-class
+scalar relations `h₂` and `haw`. The classical final congruence also remains.
+None of these is discharged merely by constructing an integral representative
+or by having the conditional four-clause endpoint.

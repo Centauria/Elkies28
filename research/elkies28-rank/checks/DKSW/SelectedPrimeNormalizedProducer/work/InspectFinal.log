@@ -1,0 +1,230 @@
+theorem DKSW.IntegralLift.SelectedPrime.exists_unit_of_normalized_dyadic_and_awayTwo : ∀ {E : Type} [inst : Field E]
+  [inst_1 : NumberField E] [inst_2 : NumberField.IsCMField E] [inst_3 : Algebra E New.Ω] (b : ℕ) [New.HasUnitSubStar E]
+  (q : New.FinPlace ↥(NumberField.maximalRealSubfield E)) (P : New.FinPlace ↥(New.OddPart.layerField 2 E b))
+  (hP : P ∉ New.OddPart.layerPlacesAbove 2 E b q),
+  (∀ (g : New.OddPart.SelmerLayer.RibetLayerQuotient 2 E b),
+      (New.OddPart.SelmerLayer.layerQuotientRestriction 2 E b) g • P = P → g = 1) →
+    ∀ (θ : (ZMod (2 ^ b))ˣ × ℤˣ → ℤ),
+      (1 +
+              (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                (New.OddPart.SelmerLayer.layerConjugation 2 E b)) *
+            New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ =
+          0 →
+        ∀
+          (δ :
+            New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+              (New.OddPart.SelmerLayer.layerConjugation 2 E b))
+          (hδ :
+            δ * 2 ^ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1) =
+              (algebraMap (MonoidAlgebra ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                  (New.BrumerStark.minusGroupRing ℤ_[2] (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b)
+                    (New.OddPart.SelmerLayer.layerConjugation 2 E b)))
+                (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ)),
+          (have ε :=
+              DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1)
+                (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) δ hδ;
+            have cR :=
+              (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                (New.OddPart.SelmerLayer.layerConjugation 2 E b);
+            have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+            1 ⊗ₜ[ℤ]
+                ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε •
+                  Submodule.Quotient.mk (Submodule.Quotient.mk (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP))) =
+              0) →
+            (have ε :=
+                DKSW.IntegralLift.normalizedIntegralLift ⋯ ⋯ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1)
+                  (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) δ hδ;
+              have cR :=
+                (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                  (New.OddPart.SelmerLayer.layerConjugation 2 E b);
+              have P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+              1 ⊗ₜ[ℤ]
+                  ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε •
+                    Submodule.Quotient.mk (Submodule.Quotient.mk (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP))) =
+                0) →
+              ∀ {η : Ideal (NumberField.RingOfIntegers ↥(NumberField.maximalRealSubfield E)) →* ℤ},
+                New.OddPart.IsRelSymbol 2 E η →
+                  ∀ {q₀ : (ZMod (2 ^ b))ˣ × ℤˣ},
+                    ↑q₀.1 = ↑q.q →
+                      ↑q₀.2 = η q.asIdeal →
+                        ∀ {zvalues : (ZMod (2 ^ b))ˣ × ℤˣ → ℂ},
+                          (∀ (t : (ZMod (2 ^ b))ˣ × ℤˣ),
+                              New.IsDirichletValue (New.OddPart.classCoeff 2 η b t) 0 (zvalues t)) →
+                            (∀ (t : (ZMod (2 ^ b))ˣ × ℤˣ), ↑(θ t) = zvalues t - ↑q.q * zvalues (t * q₀⁻¹)) →
+                              ∃ u,
+                                (∀ (w : New.FinPlace ↥(New.OddPart.layerField 2 E b)),
+                                    New.FinPlace.below (↥(NumberField.maximalRealSubfield E)) w ≠
+                                        New.FinPlace.below (↥(NumberField.maximalRealSubfield E)) P →
+                                      (IsDedekindDomain.HeightOneSpectrum.valuation (↥(New.OddPart.layerField 2 E b)) w)
+                                          ↑u =
+                                        1) ∧
+                                  (∀ (φ : ↥(New.OddPart.layerField 2 E b) →+* ℂ), ‖φ ↑u‖ = 1) ∧
+                                    (∀ (χ : New.OddPart.SelmerLayer.RibetLayerQuotient 2 E b →* ℂˣ),
+                                        ∑ g,
+                                            ↑(χ g) *
+                                              ↑(-((IsDedekindDomain.HeightOneSpectrum.valuation
+                                                        (↥(New.OddPart.layerField 2 E b))
+                                                        ((New.OddPart.SelmerLayer.layerQuotientRestriction 2 E b) g⁻¹ •
+                                                          P))
+                                                      ↑u).log) =
+                                          New.OddPart.SelmerLayer.layerEulerReading 2 E b q ⋯.toFinset
+                                            (New.OddPart.SelmerLayer.rationalAngleCharacter χ)) ∧
+                                      ∀ (w : New.FinPlace ↥(New.OddPart.layerField 2 E b)),
+                                        New.FinPlace.below (↥(NumberField.maximalRealSubfield E)) w = q →
+                                          (IsDedekindDomain.HeightOneSpectrum.valuation
+                                                (↥(New.OddPart.layerField 2 E b)) w)
+                                              (↑u - 1) <
+                                            1 :=
+fun {E} [Field E] [NumberField E] [NumberField.IsCMField E] [Algebra E New.Ω] b [New.HasUnitSubStar E] q P hP hsplit θ
+    hθodd δ hδ h₂ haw {η} hη {q₀} hq₁ hq₂ {zvalues} hz hθ ↦
+  let P₀ := DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction (New.OddPart.layerPlacesAbove 2 E b q);
+  have hn := DKSW.SemanticAudit.two_le_finrank_maximalRealSubfield E;
+  Exists.casesOn
+    (DKSW.IntegralLift.exists_principal_correction_of_dyadic_normalization (New.OddPart.RitterWeiss.Tate.layerConj_sq b)
+      (DKSW.IntegralLift.ActualLayer.layer_conj_ne_one b) (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 1)
+      (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) δ hδ P₀ (DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP)
+      h₂ haw)
+    fun ε h ↦
+    Exists.casesOn h fun z h ↦
+      And.casesOn h fun hzmem right ↦
+        Exists.casesOn right fun a h ↦
+          And.casesOn h fun h10 right ↦
+            And.casesOn right fun hε right ↦
+              id
+                (fun hzmem ↦
+                  Exists.casesOn
+                    ((DKSW.IdealDivisorBridge.mem_principalIdealDivisors_iff (↥(New.OddPart.layerField 2 E b))
+                          (New.OddPart.layerPlacesAbove 2 E b q)).mp
+                      hzmem)
+                    fun z' hz' ↦
+                    have h10' :=
+                      Eq.mpr
+                        (id
+                          (congrArg
+                            (fun _a ↦
+                              ε • DKSW.NormalizedBridge.selectedPrimeIdeal b q P hP =
+                                _a +
+                                  (1 +
+                                      (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                                        (New.OddPart.SelmerLayer.layerConjugation 2 E b)) •
+                                    a)
+                            hz'))
+                        h10;
+                    have hscaleI :=
+                      DKSW.IntegralLift.exact_integral_normalization_of_odd_of_map
+                        (New.OddPart.RitterWeiss.Tate.layerConj_sq b)
+                        (DKSW.IntegralLift.ActualLayer.layer_conj_ne_one b) hn
+                        (New.OddPart.RitterWeiss.Tate.inverseClassTheta b θ) ε δ hθodd hδ hε;
+                    have hscale :=
+                      Eq.mpr
+                        (id
+                          (congrArg
+                            (fun _a ↦
+                              (1 -
+                                      (MonoidAlgebra.of ℤ (New.OddPart.SelmerLayer.RibetLayerGroup 2 E b))
+                                        (New.OddPart.SelmerLayer.layerConjugation 2 E b)) *
+                                    ε *
+                                  2 ^ (Module.finrank ℚ ↥(NumberField.maximalRealSubfield E) - 2) =
+                                _a)
+                            (DKSW.ThetaDivisor.layerWord_eq_inverseClassTheta b θ)))
+                        hscaleI;
+                    DKSW.NormalizedBridge.exists_unit_of_h10_integral_normalization b q P hP hsplit ε a z' h10' θ hscale
+                      hη hq₁ hq₂ hz hθ)
+                hzmem
+'DKSW.IntegralLift.SelectedPrime.exists_unit_of_normalized_dyadic_and_awayTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem DKSW.IntegralLift.exists_integral_groupRing_of_mul_two_pow.{u_1} : ∀ {G : Type u_1} [inst : CommGroup G]
+  [Finite G] {c : G},
+  c * c = 1 →
+    c ≠ 1 →
+      ∀ (k : ℕ) (Θ : MonoidAlgebra ℤ G) (δ : New.BrumerStark.minusGroupRing ℤ_[2] G c),
+        δ * 2 ^ k =
+            (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) c)
+              ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ) →
+          ∃ ε,
+            (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) c)
+                  ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) ε) =
+                δ ∧
+              (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) (ε * 2 ^ k) =
+                (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ :=
+fun {G} [CommGroup G] [Finite G] {c} hc2 hc1 k Θ δ hδ ↦
+  Exists.casesOn
+    (DKSW.IntegralLift.exists_integral_quotient_of_mul_two_pow hc2 hc1 k
+      ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ) δ hδ)
+    fun ε h ↦
+    And.casesOn h fun hmap hnorm ↦
+      Exists.casesOn (Ideal.Quotient.mk_surjective ε) fun ε₀ h ↦
+        Eq.ndrec (motive := fun ε ↦
+          (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) c) ε = δ →
+            ε * 2 ^ k = (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ →
+              ∃ ε,
+                (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) c)
+                      ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) ε) =
+                    δ ∧
+                  (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) (ε * 2 ^ k) =
+                    (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ)
+          (fun hmap hnorm ↦
+            Exists.intro ε₀
+              ⟨hmap,
+                Eq.mpr
+                  (id
+                    (congrArg (fun _a ↦ _a = (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ)
+                      (map_mul (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) ε₀ (2 ^ k))))
+                  (Eq.mpr
+                    (id
+                      (congrArg
+                        (fun _a ↦
+                          (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) ε₀ * _a =
+                            (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ)
+                        (map_pow (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) 2 k)))
+                    hnorm)⟩)
+          h hmap hnorm
+'DKSW.IntegralLift.exists_integral_groupRing_of_mul_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem DKSW.IntegralLift.exists_principal_correction_of_dyadic_normalization.{u_1, u_2} : ∀ {G : Type u_1}
+  {M : Type u_2} [inst : CommGroup G] [inst_1 : Finite G] [inst_2 : AddCommGroup M]
+  [inst_3 : Module (MonoidAlgebra ℤ G) M] {c : G} (hc2 : c * c = 1) (hc1 : c ≠ 1) (k : ℕ) (Θ : MonoidAlgebra ℤ G)
+  (δ : New.BrumerStark.minusGroupRing ℤ_[2] G c)
+  (hδ :
+    δ * 2 ^ k =
+      (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) c)
+        ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ))
+  (P : Submodule (MonoidAlgebra ℤ G) M) (x : M),
+  (have ε := DKSW.IntegralLift.normalizedIntegralLift hc2 hc1 k Θ δ hδ;
+    have cR := (MonoidAlgebra.of ℤ G) c;
+    1 ⊗ₜ[ℤ]
+        ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε • Submodule.Quotient.mk (Submodule.Quotient.mk x)) =
+      0) →
+    (have ε := DKSW.IntegralLift.normalizedIntegralLift hc2 hc1 k Θ δ hδ;
+      have cR := (MonoidAlgebra.of ℤ G) c;
+      1 ⊗ₜ[ℤ]
+          ((Ideal.Quotient.mk (DKSW.QuotientLift.minusIdeal cR)) ε • Submodule.Quotient.mk (Submodule.Quotient.mk x)) =
+        0) →
+      ∃ ε,
+        ∃ z ∈ P,
+          ∃ a,
+            ε • x = z + (1 + (MonoidAlgebra.of ℤ G) c) • a ∧
+              (New.BrumerStark.minusGroupRingMap (Int.castRingHom ℤ_[2]) c)
+                    ((Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) ε) =
+                  δ ∧
+                (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) (ε * 2 ^ k) =
+                  (Ideal.Quotient.mk (Ideal.span {MonoidAlgebra.single c 1 + 1})) Θ :=
+fun {G} {M} [CommGroup G] [Finite G] [AddCommGroup M] [Module (MonoidAlgebra ℤ G) M] {c} hc2 hc1 k Θ δ hδ P x h₂ haw ↦
+  let ε := DKSW.IntegralLift.normalizedIntegralLift hc2 hc1 k Θ δ hδ;
+  let cR := (MonoidAlgebra.of ℤ G) c;
+  have h₂' := h₂;
+  have haw' := haw;
+  have h9 := DKSW.SourceAnnihilation.minus_annihilation_of_dyadic_and_awayTwo_one_tmul_eq_zero cR P ε x h₂' haw';
+  Exists.casesOn (DKSW.QuotientLift.exists_principal_correction_of_minus_annihilation cR P ε x h9) fun z h ↦
+    And.casesOn h fun hz right ↦
+      Exists.casesOn right fun a h10 ↦
+        Exists.intro ε
+          (Exists.intro z
+            ⟨hz,
+              Exists.intro a
+                ⟨h10,
+                  ⟨DKSW.IntegralLift.normalizedIntegralLift_map hc2 hc1 k Θ δ hδ,
+                    DKSW.IntegralLift.normalizedIntegralLift_scale hc2 hc1 k Θ δ hδ⟩⟩⟩)
+'DKSW.IntegralLift.exists_principal_correction_of_dyadic_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

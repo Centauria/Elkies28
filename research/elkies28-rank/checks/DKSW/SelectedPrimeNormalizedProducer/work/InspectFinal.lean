@@ -1,0 +1,10 @@
+import SelectedPrimeNormalizedProducer
+
+#print DKSW.IntegralLift.SelectedPrime.exists_unit_of_normalized_dyadic_and_awayTwo
+#print axioms DKSW.IntegralLift.SelectedPrime.exists_unit_of_normalized_dyadic_and_awayTwo
+
+#print DKSW.IntegralLift.exists_integral_groupRing_of_mul_two_pow
+#print axioms DKSW.IntegralLift.exists_integral_groupRing_of_mul_two_pow
+
+#print DKSW.IntegralLift.exists_principal_correction_of_dyadic_normalization
+#print axioms DKSW.IntegralLift.exists_principal_correction_of_dyadic_normalization

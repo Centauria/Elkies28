@@ -1,0 +1,35 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5n7aeg-m6-review/work/DyadicIntegralLift.lean:42:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5n7aeg-m6-review/work/DyadicIntegralLift.lean:83:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.IntegralLift.exists_integral_quotient_of_mul_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IntegralLift.exists_integral_groupRing_of_mul_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IntegralLift.exists_integral_odd_normalized_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IntegralLift.exists_exact_integral_normalization_of_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx5n7aeg-m6-review/work/DyadicIntegralLift.lean:310:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DKSW.IntegralLift.minusGroupRingMap_intCast_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IntegralLift.one_sub_conj_eq_of_mk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DKSW.IntegralLift.exact_integral_normalization_of_odd_of_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
