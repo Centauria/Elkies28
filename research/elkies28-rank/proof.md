@@ -1189,3 +1189,20 @@ N/kappa, Artin/local, ordinary, analytic and presentation data remain real
 inputs. This settles a conditional Step 3 assembly, not the auxiliary-family
 production, component-ring conversion, one-real normalization, unit endpoint,
 classical base case, or the rank goal.
+
+## Actual dyadic-square Ribet index component
+
+`checks/DKSW/DyadicActualIndex` now supplies `ofSquare`, constructing a genuine
+`IntegralRibetIndex` on the literal dyadic Ritter–Weiss `localGlobalSquare`.
+The accepted proof uses the actual class-number comparison, real residual
+kernel bases and matrix transport, supported-order contraction and tame Hecke
+tests, rather than a renamed `ConeArithmetic` assumption. The frozen rebuild
+passed in 860.577 seconds with 15 standard-only axiom reports, recorded as
+ledger entry 362 and checks 363–364.
+
+The component leaves hθ, hS2, local-compatible classes, bases/matrix identity,
+ray level, theta readings and Hecke data as inputs. Its previously failing
+applications are not included. It does not prove a Hida/cusp family,
+determinant/Fitting equality, normalized unit or the original rank goal. Two
+separate new directions continue the remaining general-F Artin/depletion and
+CM-subfield norm/normalization obstacles. The original goal remains open.

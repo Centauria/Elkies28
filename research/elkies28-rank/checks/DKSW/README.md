@@ -1847,3 +1847,30 @@ The coordinator independently rebuilt all four new modules in 358.106 seconds.
 All 12 axiom reports use only standard axioms. Retained upstream cache use is
 accounted for separately. See [the verification record](SelectedNabla/VERIFICATION.md),
 `SelectedNabla/logs/` and `SelectedNabla/coordinator-replay.stdout.log`.
+
+## R57: actual dyadic-square integral Ribet index
+
+The bounded run `smx61qqk0` proves `ofSquare` in
+[`DyadicActualIndex/`](DyadicActualIndex/RESULT.md). On the literal dyadic
+Ritter–Weiss `localGlobalSquare`, it constructs
+`IntegralRibetIndex base 2 M.matrix M.theta`, rather than merely restating
+`ConeArithmetic`.
+
+The actual `LayerGroupRingIndex` class-number comparison,
+`kernelMatrixCokernelEquiv` and genuine kernel-base matrix transport are
+combined with the supported projection/contraction and tame Hecke tests.
+Full dyadic decomposition makes the necessary supported character order
+available; this is not character nonvanishing being presented as Fitting
+membership.
+
+The hypotheses `hθ`/`hS2`, compatible global/local classes, vertical
+surjectivity, bases/matrix identity, ray level, theta readings and Hecke data
+remain substantive inputs. **Uncompiled downstream applications are not part
+of the acceptance.** There is no new cusp congruence or ordinary Hida family,
+and no claimed determinant/Fitting equality, normalized unit, full BS or rank
+result. The build's large heartbeat is an elaboration-cost receipt.
+
+The coordinator's independent frozen replay passed in 860.577 seconds,
+with 15 standard-only axiom reports overall. See
+[verification](DyadicActualIndex/VERIFICATION.md),
+`DyadicActualIndex/logs/replay/` and its terminal `M1_...REPLAY_OK` receipt.

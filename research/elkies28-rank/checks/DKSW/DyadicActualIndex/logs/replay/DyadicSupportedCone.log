@@ -1,0 +1,30 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx61qqk0-m1-review/sources/DyadicSupportedCone.lean:34:0: warning: automatically included section variable(s) unused in theorem `New.OddPart.SelmerLayer.LayerRibetDatum.orbitArtinCharacter_at_conjugation_ne_one`:
+  [HasUnitSubStar E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [HasUnitSubStar E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx61qqk0-m1-review/sources/DyadicSupportedCone.lean:35:54: warning: Variable name `M` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _M
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-smx61qqk0-m1-review/sources/DyadicSupportedCone.lean:91:8: warning: automatically included section variable(s) unused in theorem `_private.DyadicSupportedCone.0.New.OddPart.SelmerLayer.LayerRibetDatum.project_univ_injective`:
+  [HasUnitSubStar E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [HasUnitSubStar E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'New.OddPart.SelmerLayer.LayerRibetDatum.orbitArtinCharacter_at_conjugation_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.SelmerLayer.LayerRibetDatum.involutionTheta_ne_zero_of_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.SelmerLayer.LayerRibetDatum.nonzeroOrbits_eq_univ_of_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'New.OddPart.SelmerLayer.LayerRibetDatum.supportedOrderEquiv_of_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
