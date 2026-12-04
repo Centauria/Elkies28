@@ -1,8 +1,0 @@
-import AwayTwoNormalizedBridge
-
-#print DKSW.OrientationBridge.AwayTwo.mem_fitt_awayTwo_rawSelmer_of_integral
-#print DKSW.OrientationBridge.AwayTwo.one_tmul_fullRayClass_of_integral_rawSelmer
-#print DKSW.OrientationBridge.AwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_integral_rawSelmer
-#print axioms DKSW.OrientationBridge.AwayTwo.mem_fitt_awayTwo_rawSelmer_of_integral
-#print axioms DKSW.OrientationBridge.AwayTwo.one_tmul_fullRayClass_of_integral_rawSelmer
-#print axioms DKSW.OrientationBridge.AwayTwo.normalizedIntegralLift_one_tmul_awayTwo_of_integral_rawSelmer

@@ -1,4 +1,0 @@
-import NormalizedCoefficientIdealBridge
-
-#print DKSW.NormalizedBridge.exists_unit_of_h10_integral_normalization
-#print axioms DKSW.NormalizedBridge.exists_unit_of_h10_integral_normalization

@@ -1,3 +1,0 @@
-'DKSW.GeneralFComparison.sum_layerCharacter_orbit_eq_two_mul_normalized_cyclotomic_reading' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

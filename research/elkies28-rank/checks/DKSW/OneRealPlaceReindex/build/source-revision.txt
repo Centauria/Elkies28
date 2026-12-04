@@ -1,3 +1,0 @@
-locked_source_manifest c578e9b1b80b7d649bde82eb8f0ff02d176ae301
-git_resolved_root 5562b5e76e4ff56c45356cfca0fa5429eaabb4eb
-coordinator 5562b5e76e4ff56c45356cfca0fa5429eaabb4eb

@@ -1,9 +1,0 @@
-'ERH.DKRibet.ClassicalAuxiliaryPoint.toAuxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ERH.DKRibet.StabilizedClassicalInput.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ERH.DKRibet.LocalizedAttachmentInput.of_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.SelmerLayer.LayerRibetDatum.ideal_eq_of_cone_cusps_classical' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'New.OddPart.SelmerLayer.LayerRibetDatum.polynomial_mem_fitt_of_classical' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

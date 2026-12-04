@@ -1,3 +1,0 @@
-M10_REPLAY_OK: 16 axiom rows, all standard; one unchanged library module and four modules rebuilt.
-Audit rerun after correcting row selection to exclude the concatenated axioms.log itself.
-See individual replay/*.log files for the actual compiler output and sources.sha256 for exact inputs.

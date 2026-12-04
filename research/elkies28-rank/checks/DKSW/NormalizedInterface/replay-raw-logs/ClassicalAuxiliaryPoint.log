@@ -1,2 +1,0 @@
-'ERH.DKRibet.charpoly_at_frobenius_of_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ERH.DKRibet.auxiliaryHilbertPoint_of_classical' depends on axioms: [propext, Classical.choice, Quot.sound]

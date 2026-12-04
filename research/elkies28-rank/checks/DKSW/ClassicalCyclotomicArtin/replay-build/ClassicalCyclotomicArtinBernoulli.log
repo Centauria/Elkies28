@@ -1,5 +1,0 @@
-'New.OddPart.cyclotomicDirichletCharacter_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.depletedCyclotomicArtinL_zero_eq_bernoulli_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.sum_mul_floorDiff_eq_neg_two_mul_mul_depletedCyclotomicArtinL' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

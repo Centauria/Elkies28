@@ -1,6 +1,0 @@
-Targeted build, pinned Lean 4.36: DyadicSplitStabilizer, BrumerStarkTheta, DyadicUnitAdapter
-Command: env -u LEAN_PATH elan run leanprover/lean4:v4.36.0 lake build <three targets>
-Exit status: 0. Selected exact result lines from the raw command output:
-Build completed successfully (30897 jobs).
-The unmodified compiler output is .scratch/dk-sw-literature-build/TargetBuild.full.log
-Its SHA-256 is recorded in TargetBuild.full.sha256; this file is a receipt summary, not a sanitized compiler log.

@@ -1,3 +1,0 @@
-'New.BrumerStark.div_unitAct_mem_smoothUnits_of_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.BrumerStark.valuation_div_aut_sub_one_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.BrumerStark.valuation_div_unitAct_sub_one_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]

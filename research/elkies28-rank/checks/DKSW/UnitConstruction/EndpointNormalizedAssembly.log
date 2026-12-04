@@ -1,3 +1,0 @@
-'DKSW.LiteralAssembly.exists_unit_of_h10_normalized_coefficients' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

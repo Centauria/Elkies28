@@ -1,6 +1,0 @@
-'DKSW.SemanticAudit.layerConjugation_ne_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.SemanticAudit.layerConjugation_order_two_data' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.SemanticAudit.layerComplexSign_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.SemanticAudit.exists_odd_complex_character' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.SemanticAudit.conjugation_moves_of_trivial_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.SemanticAudit.exists_ne_in_orbit_of_trivial_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]

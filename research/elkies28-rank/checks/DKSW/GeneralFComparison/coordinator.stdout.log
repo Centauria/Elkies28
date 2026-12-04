@@ -1,9 +1,0 @@
-CLEAN REBUILD GeneralFComparison
-ELAPSED 3.44 s
-CLEAN REBUILD LayerPullbackComparison
-ELAPSED 3.41 s
-CLEAN REBUILD LayerOrbitCharacterReading
-ELAPSED 3.01 s
-CLEAN REBUILD Inspect
-ELAPSED 3.60 s
-M5_GENERAL_F_REPLAY_OK: 4 modules; 16 new standard-only axiom reports; 32 reports including the unchanged dependency; seven expanded signatures.

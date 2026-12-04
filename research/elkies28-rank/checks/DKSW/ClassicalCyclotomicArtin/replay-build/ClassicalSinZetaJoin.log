@@ -1,5 +1,0 @@
-'New.OddPart.sinZeta_one_input' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.dirichlet_LFunction_apply_zero_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.sum_mul_floorDiff_eq_neg_two_mul_mul_LFunction_zero_unconditional' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

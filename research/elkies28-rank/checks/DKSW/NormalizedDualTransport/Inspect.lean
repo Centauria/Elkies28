@@ -1,9 +1,0 @@
-import RealPlaceFullRayTransport
-
-#check @DKSW.IdeleIdealTransport.classProjection_support_smul
-#check @DKSW.IdeleIdealTransport.full_ray_character_sum_of_realPlace
-#check @DKSW.IdeleIdealTransport.full_ray_boundedDual_sum_of_mem_fitt
-
-#print axioms DKSW.IdeleIdealTransport.classProjection_support_smul
-#print axioms DKSW.IdeleIdealTransport.full_ray_character_sum_of_realPlace
-#print axioms DKSW.IdeleIdealTransport.full_ray_boundedDual_sum_of_mem_fitt

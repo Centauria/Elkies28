@@ -1,7 +1,0 @@
-import SelmerMultipleOrbitDeletion
-
-#print DKSW.SelmerDeletion.fitt_initialSel_eq_terminalSel_mul_span_prod
-#print axioms DKSW.SelmerDeletion.fitt_initialSel_eq_terminalSel_mul_span_prod
-
-#print DKSW.SelmerDeletion.exists_mem_fitt_terminalSel_of_mem_fitt_initialSel
-#print axioms DKSW.SelmerDeletion.exists_mem_fitt_terminalSel_of_mem_fitt_initialSel

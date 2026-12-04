@@ -1,8 +1,0 @@
-'DKSW.IdealDivisorBridge.fractionalIdealDivAct_mem_principalIdealDivisors' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'DKSW.IdealDivisorBridge.principalIdealDivisors_group_smul_mem' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'DKSW.IdealDivisorBridge.principalSubmoduleOfGroupAction' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.IdealDivisorBridge.mem_principalSubmoduleOfGroupAction' depends on axioms: [propext, Classical.choice, Quot.sound]

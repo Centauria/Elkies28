@@ -1,8 +1,0 @@
-'DKSW.LocalUnits.norm_div_eq_one_of_map_star' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.LocalUnits.norm_coe_eq_one_of_coe_div' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.LocalUnits.forall_norm_coe_eq_one_of_coe_div' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.LocalUnits.ordAt_eq_neg_log_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.LocalUnits.ordAt_eq_of_principal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-'DKSW.LocalUnits.sum_character_mul_neg_log_valuation_eq_sum_divisor' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

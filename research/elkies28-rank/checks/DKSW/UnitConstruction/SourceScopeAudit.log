@@ -1,1 +1,0 @@
-'DKSWAudit.strongBrumerStarkStatement_two_is_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]

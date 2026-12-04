@@ -1,6 +1,0 @@
-import EndpointFromPrincipalCorrection
-set_option pp.proofs false in
-#print DKSW.Endpoint.exists_standard_unit_of_h10_word
-#print axioms DKSW.Endpoint.exists_standard_unit_of_h10_word
-#print axioms DKSW.Endpoint.exists_layer_pow_unit_of_refined
-#print axioms DKSW.SemanticAudit.two_le_finrank_maximalRealSubfield

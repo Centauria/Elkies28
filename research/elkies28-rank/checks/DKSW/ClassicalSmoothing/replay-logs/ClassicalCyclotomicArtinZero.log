@@ -1,5 +1,0 @@
-'New.OddPart.differentiable_artinDepletion' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.depletedCyclotomicArtinL_zero_eq_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.OddPart.artinDepletion_mul_artinHeckeL_zero_eq_dirichlet' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
