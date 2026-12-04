@@ -1,0 +1,7 @@
+'Elkies28.M1.mem_sUnit_of_pow_two_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.M1.sUnitModPowToSelmer_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.M1.pow_finrank_add_one_le_natCard_selmer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.M1.finrank_sUnit_add_one_le_finrank_selmer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.M1.numberField_selmer_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.M1.K28_selmer_dim_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.M1.not_brumerKramer_shape' depends on axioms: [propext, Classical.choice, Quot.sound]

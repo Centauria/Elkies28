@@ -1,0 +1,42 @@
+.ultramath/smx471lbj/m5/K28PrimeFive.lean:110:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.K28PrimeFive.root_q_xi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeFive.minpoly_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeFive.adjoin_xi_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeFive.norm_derivative_eta_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeFive.not_five_dvd_exponent_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeFive.normalizedFactors_q_map_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeFive.card_primesOver_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+K28PrimeFive 6.50 sec 6858760 KiB
+'Elkies28.PrimeFiveLiteral.natGenerator_v5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeFiveLiteral.v5_mem_badPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeFiveLiteral.card_underFiber_v5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeFiveLiteral.card_underFiber_v5bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeFiveLiteral 2.64 sec 6827716 KiB
+.ultramath/smx471lbj/m5/K28PrimeSeven.lean:116:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.K28PrimeSeven.root_q_xi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeSeven.minpoly_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeSeven.adjoin_xi_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeSeven.norm_derivative_eta_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeSeven.not_seven_dvd_exponent_eta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeSeven.normalizedFactors_q_map_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeSeven.card_primesOver_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+K28PrimeSeven 6.55 sec 6859676 KiB
+'Elkies28.PrimeSevenLiteral.natGenerator_v7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeSevenLiteral.v7_mem_badPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeSevenLiteral.card_underFiber_v7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeSevenLiteral.card_underFiber_v7bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeSevenLiteral 2.67 sec 6829928 KiB

@@ -1,0 +1,64 @@
+research/elkies28-rank/formal/BKUnits.lean:108:39: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/elkies28-rank/formal/BKUnits.lean:134:18: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+research/elkies28-rank/formal/BKUnits.lean:155:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/elkies28-rank/formal/BKUnits.lean:179:0: warning: automatically included section variable(s) unused in theorem `Elkies28.BKUnits.neg_one_mem_torsion`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/formal/BKUnits.lean:199:27: warning: This simp argument is unused:
+  if_pos (rfl : (1 : 𝓞 K) = 1)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx, hy, if_neg (neg_one_ne_one_units (K := K))] at hxy
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/elkies28-rank/formal/BKUnits.lean:204:10: warning: This simp argument is unused:
+  if_pos (rfl : (1 : 𝓞 K) = 1)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hx, hy, if_neg (neg_one_ne_one_units (K := K))] at hxy
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+research/elkies28-rank/formal/BKUnits.lean:214:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/elkies28-rank/formal/BKUnits.lean:215:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.BKUnits.nrRealPlaces_add_two_mul_nrComplexPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.nrComplexPlaces_eq_zero_or_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.card_infinitePlace_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.card_infinitePlace_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.units_rank_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.units_rank_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.kswU_eq_units_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.kswU_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.units_rank_eq_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.orderOf_le_two_of_mem_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.eq_one_or_neg_one_of_mem_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.torsionOrder_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BKUnits.torsionOrder_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]

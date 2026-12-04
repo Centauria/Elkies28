@@ -1,0 +1,22 @@
+.scratch/smx3zmuds-review/m5/NormalSelDimBound.lean:106:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.scratch/smx3zmuds-review/m5/NormalSelDimBound.lean:108:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.Bound.f_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Bound.payload_bk_inconsistent_of_splitting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Bound.normalSel_card_eq_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Bound.natCard_factor_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Bound.finrank_NormalSel_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Bound.finrank_NormalSel_ge_29' depends on axioms: [propext, Classical.choice, Quot.sound]

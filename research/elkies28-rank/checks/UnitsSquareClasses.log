@@ -1,0 +1,36 @@
+research/elkies28-rank/formal/UnitsSquareClasses.lean:16:0: warning: automatically included section variable(s) unused in theorem `Elkies28.UnitSquares.sq_of_mem_twoTorsion`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/formal/UnitsSquareClasses.lean:21:0: warning: automatically included section variable(s) unused in theorem `Elkies28.UnitSquares.twoTorsion_of_sq`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/formal/UnitsSquareClasses.lean:34:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+research/elkies28-rank/formal/UnitsSquareClasses.lean:62:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/elkies28-rank/formal/UnitsSquareClasses.lean:63:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.UnitSquares.natCard_twoTorsion_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.natCard_unit_modPow_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.finrank_K28_squareClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.natCard_K28_modPow_squares' depends on axioms: [propext, Classical.choice, Quot.sound]

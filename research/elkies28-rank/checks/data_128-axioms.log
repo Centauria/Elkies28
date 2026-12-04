@@ -1,0 +1,6 @@
+'Elkies28.LeadRankCert.Payload.certRow_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LeadRankCert.Payload.payload_rank_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elkies28.LeadRankCert.Payload.payload_rank_ge : ∀ (m : ℕ) (M : Matrix (Fin m) (Fin 92638) (ZMod 2))
+  (ρ : Fin Elkies28.LeadRankCert.Payload.certData.length → Fin m),
+  (∀ (i : Fin Elkies28.LeadRankCert.Payload.certData.length), M.row (ρ i) = Elkies28.LeadRankCert.Payload.certRow i) →
+    128 ≤ M.rank

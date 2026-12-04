@@ -1,0 +1,7 @@
+'Elkies28.NormalFieldModels.e28Normal_a₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFieldModels.e28Normal_a₄' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFieldModels.e28Normal_a₆' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFieldModels.q_at_four_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFieldModels.q_eval_one_sub_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFieldModels.q_root_of_h_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFieldModels.q_root_at_K28_root' depends on axioms: [propext, Classical.choice, Quot.sound]

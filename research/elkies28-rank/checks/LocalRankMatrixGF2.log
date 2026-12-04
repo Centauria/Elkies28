@@ -1,0 +1,8 @@
+places          = 26
+rational primes = 12
+block sizes     = [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3]
+rank of 12x26 incidence matrix over GF(2) = 12
+kernel dimension of block-sum map         = 14
+naive 'one place, one condition' kernel   = 0
+control: rank of a generic 12x26 matrix   = 12
+OK: rank 12, kernel 14, blocks [2]*10+[3,3]

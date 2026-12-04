@@ -1,0 +1,25 @@
+'Elkies28.ClassCount.two_pow_twoRank_dvd_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassCount.twoRank_le_twentyone_of_card_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassCount.exists_twoRank_ne_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassCount.exists_card_lt_two_pow_22_twoRank_eq_21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassCount.rank_eq_twentyeight_of_card_lt_two_pow_22' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.F2Duality.span_eq_top_iff_forall_dual_apply_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.F2Duality.twoSpan_eq_top_iff_forall_char' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.F2Duality.heckeSum_eq_card_of_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IndexRegulator.classNumber_eq_card_subgroup_mul_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.IndexRegulator.classUnitIndex_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IndexRegulator.saturation_factor_wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IndexRegulator.regulator_bound_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IndexRegulator.no_uniform_bound_of_regulator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.TwoRankQuotient.finrank_quotient_range_eq_twoRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.TwoRankQuotient.twoRank_le_card_of_generates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Reduction.rank_eq_twentyeight_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Reduction.regulatorData_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Reduction.factorBase_generates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Reduction.twoRank_le_card_of_generates' depends on axioms: [propext, Classical.choice, Quot.sound]

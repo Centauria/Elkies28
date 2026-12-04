@@ -1,0 +1,13 @@
+D_K/ disc(h) = 1/4098960812369899700224000000
+p=2 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[2, 1]
+p=3 #ideals=3 idealdeg=[1, 1, 1] hmodpdeg=[1, 1, 1] e=[1, 1, 1]
+p=5 #ideals=3 idealdeg=[1, 1, 1] hmodpdeg=[1, 1] e=[1, 1, 1]
+p=7 #ideals=2 idealdeg=[1, 2] hmodpdeg=[1, 1] e=[1, 1]
+p=11 #ideals=2 idealdeg=[1, 2] hmodpdeg=[1, 1] e=[1, 1]
+p=13 #ideals=2 idealdeg=[1, 2] hmodpdeg=[1, 1] e=[1, 1]
+p=17 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[2, 1]
+p=19 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[1, 2]
+p=48463 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[2, 1]
+p=20650099 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[2, 1]
+p=315574902691581877528345013999136728634663121 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[2, 1]
+p=376018840263193489397987439236873583997122096511452343225772113000611087671413 #ideals=2 idealdeg=[1, 1] hmodpdeg=[1, 1] e=[2, 1]

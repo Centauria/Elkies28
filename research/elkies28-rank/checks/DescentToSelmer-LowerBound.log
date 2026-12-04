@@ -1,0 +1,58 @@
+research/elkies28-rank/checks/LowerBoundLocal.lean:159:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+research/elkies28-rank/checks/LowerBoundLocal.lean:793:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.primesAbove_mono`:
+  [IsDedekindDomain R]
+  [IsDedekindDomain B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain R] [IsDedekindDomain B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:799:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.primesAbove_empty`:
+  [IsDedekindDomain R]
+  [IsDedekindDomain B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain R] [IsDedekindDomain B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:832:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.mem_selmerGroupAbove_iff`:
+  [IsDedekindDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:874:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.comapOfNeBot_asIdeal`:
+  [IsDedekindDomain B]
+  [IsDedekindDomain C]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDedekindDomain B] [IsDedekindDomain C] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:2830:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:7260:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:7898:5: warning: Ambiguous namespace `Affine`: it is interpreted as `_root_.WeierstrassCurve.Affine` because this `open` occurs inside `namespace WeierstrassCurve`, while `_root_.Affine` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.WeierstrassCurve.Affine`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+research/elkies28-rank/checks/LowerBoundLocal.lean:8175:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cert28_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rank28' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+UpperGapInterface.lean:62:0: warning: `KSWUpperData`: universes `u_1`, `u_2` only occur together. This usually means there is a `max` expression in the type where none of these universes appear on their own.
+
+Note: This linter can be disabled with `set_option linter.checkUnivs false`
+'OMA.Gap.KSWUpperData.rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Gap.KSWUpperData.rank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Gap.KSWUpperData.classTorsionRank2_eq_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.Gap.KSWUpperData.selmerRank_eq_twentyeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticCurveRank.WeierstrassCurve.elkies28IsElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]

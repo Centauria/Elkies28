@@ -1,0 +1,6 @@
+'Elkies28.ERHScope.isTotallyReal_or_isTotallyComplex_of_forall_exists_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.ERHScope.mixed_not_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ERHScope.twoSpan_range_eq_top_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ERHScope.exists_notMem_of_twoSpan_range_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]

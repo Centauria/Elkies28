@@ -1,0 +1,27 @@
+'ElkiesBK.Δ_lit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.c4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.Δ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.Δ_toCharNeTwoNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.vD_2' depends on axioms: [propext]
+'ElkiesBK.vD_P1' depends on axioms: [propext]
+'ElkiesBK.vD_P2' depends on axioms: [propext]
+'ElkiesBK.vC_3' depends on axioms: [propext]
+'ElkiesBK.vC_P2' depends on axioms: [propext]
+'ElkiesBK.PhiM_eq' does not depend on any axioms
+'ElkiesBK.PhiA_eq' does not depend on any axioms
+'ElkiesBK.nConst_eq' depends on axioms: [propext]
+'ElkiesBK.uConst_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.u_add_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.vDisc_all' depends on axioms: [propext]
+'ElkiesBK.vC4_all' depends on axioms: [propext]
+'ElkiesBK.prime_smallPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.prime_dvd_prod_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.prime_dvd_ΔZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.red_classification' does not depend on any axioms
+'ElkiesBK.even_valuation_list' does not depend on any axioms
+'ElkiesBK.bk_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.bkBound_eq_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.dimSel_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.classRank_ge_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.selmer_finrank_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.rank_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]

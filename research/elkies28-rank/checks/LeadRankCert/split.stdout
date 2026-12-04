@@ -1,0 +1,15 @@
+disc ok: 1
+2 -> 2 primes, degrees [1, 1]
+3 -> 3 primes, degrees [1, 1, 1]
+5 -> 3 primes, degrees [1, 1, 1]
+7 -> 2 primes, degrees [1, 2]
+11 -> 2 primes, degrees [1, 2]
+13 -> 2 primes, degrees [1, 2]
+17 -> 2 primes, degrees [1, 1]
+19 -> 2 primes, degrees [1, 1]
+48463 -> 2 primes, degrees [1, 1]
+20650099 -> 2 primes, degrees [1, 1]
+315574902691581877528345013999136728634663121 -> 2 primes, degrees [1, 1]
+376018840263193489397987439236873583997122096511452343225772113000611087671413 -> 2 primes, degrees [1, 1]
+total S_lift = 26
+has root mod p (linear factor): [2, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]
