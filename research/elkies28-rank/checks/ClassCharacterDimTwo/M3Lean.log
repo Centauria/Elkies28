@@ -1,0 +1,15 @@
+ClassCharacterDimTwo.lean:27:41: warning: Variable name `hcz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ClassCharacterDimTwo.lean:28:41: warning: Variable name `hpz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hpz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'independent_pair_of_character_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'finrank_span_three_eq_two_of_character_evaluations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean elapsed=2.26 rssKB=6773372 exit=0

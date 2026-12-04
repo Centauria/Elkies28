@@ -1,0 +1,66 @@
+EXACT_INTEGER_MATRIX_MATCH = PASS; all 149155 rows, including 8 repeated controls
+EMPTY_COLUMN_CERTIFICATE = PASS; count 307, minimum underlying prime 504817 >= 200440
+ALL_MATRIX_SHA256 = PASS {'integer': 'c01b1a3931033323b9679b7893641e5406df6b74b1a7ea80d908ee76a1a596a1', 'f2': 'd15943f0638304c4d82e92599ba65247b5a10c2645382041561eeb7a431755cd', 'reduced': 'd41a44d0126b8b49b4cd8affad9481678c4ce9086adb52f266b424bd523c94f2'}
+PYTHON_KERNEL_CHECK 0 free 92613 nnz 45908 all_original_rows 149155
+PYTHON_KERNEL_CHECK 1 free 92614 nnz 46315 all_original_rows 149155
+PYTHON_KERNEL_CHECK 2 free 92615 nnz 46353 all_original_rows 149155
+PYTHON_KERNEL_CHECK 3 free 92616 nnz 45864 all_original_rows 149155
+PYTHON_KERNEL_CHECK 4 free 92617 nnz 46305 all_original_rows 149155
+PYTHON_KERNEL_CHECK 5 free 92618 nnz 46505 all_original_rows 149155
+PYTHON_KERNEL_CHECK 6 free 92619 nnz 46107 all_original_rows 149155
+PYTHON_KERNEL_CHECK 7 free 92621 nnz 46108 all_original_rows 149155
+PYTHON_KERNEL_CHECK 8 free 92622 nnz 46303 all_original_rows 149155
+PYTHON_KERNEL_CHECK 9 free 92623 nnz 46409 all_original_rows 149155
+PYTHON_KERNEL_CHECK 10 free 92624 nnz 46453 all_original_rows 149155
+PYTHON_KERNEL_CHECK 11 free 92625 nnz 46206 all_original_rows 149155
+PYTHON_KERNEL_CHECK 12 free 92627 nnz 46246 all_original_rows 149155
+PYTHON_KERNEL_CHECK 13 free 92628 nnz 46593 all_original_rows 149155
+PYTHON_KERNEL_CHECK 14 free 92630 nnz 46260 all_original_rows 149155
+PYTHON_KERNEL_CHECK 15 free 92631 nnz 46314 all_original_rows 149155
+PYTHON_KERNEL_CHECK 16 free 92633 nnz 46412 all_original_rows 149155
+PYTHON_KERNEL_CHECK 17 free 92634 nnz 46334 all_original_rows 149155
+PYTHON_KERNEL_CHECK 18 free 92636 nnz 46440 all_original_rows 149155
+PYTHON_KERNEL_CHECK 19 free 92637 nnz 46315 all_original_rows 149155
+{
+  "scope": "reconstructed full principal-ideal valuation inputs and independent M4RI rank, not GRH or a Lean theorem",
+  "input_relations": 149155,
+  "control_rows_repeated": 8,
+  "exact_integer_matrix_match": true,
+  "matrix_hashes": {
+    "integer": "c01b1a3931033323b9679b7893641e5406df6b74b1a7ea80d908ee76a1a596a1",
+    "f2": "d15943f0638304c4d82e92599ba65247b5a10c2645382041561eeb7a431755cd",
+    "reduced": "d41a44d0126b8b49b4cd8affad9481678c4ce9086adb52f266b424bd523c94f2"
+  },
+  "columns_before_empty_deletion": 92945,
+  "columns_after_empty_deletion": 92638,
+  "empty_columns": 307,
+  "minimum_empty_column_provided_prime": 504817,
+  "required_belabas_strict_norm_bound": 200440,
+  "packed_rank": 92618,
+  "packed_right_nullity": 20,
+  "kernel_vectors_python_checked": 20,
+  "kernel_basis_free_columns": [
+    92613,
+    92614,
+    92615,
+    92616,
+    92617,
+    92618,
+    92619,
+    92621,
+    92622,
+    92623,
+    92624,
+    92625,
+    92627,
+    92628,
+    92630,
+    92631,
+    92633,
+    92634,
+    92636,
+    92637
+  ],
+  "kernel_file_sha256": "aa66711f375c2bf2977505bb58c3256d5a5305fde1a44ac12b95a79e49bbafb3",
+  "cpu_seconds_reconstruction_and_fresh_python_checks": 6.9740751560000005
+}

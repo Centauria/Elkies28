@@ -1,0 +1,43 @@
+{
+  "scope": "reconstructed full principal-ideal valuation inputs and independent M4RI rank, not GRH or a Lean theorem",
+  "input_relations": 149155,
+  "control_rows_repeated": 8,
+  "exact_integer_matrix_match": true,
+  "matrix_hashes": {
+    "integer": "c01b1a3931033323b9679b7893641e5406df6b74b1a7ea80d908ee76a1a596a1",
+    "f2": "d15943f0638304c4d82e92599ba65247b5a10c2645382041561eeb7a431755cd",
+    "reduced": "d41a44d0126b8b49b4cd8affad9481678c4ce9086adb52f266b424bd523c94f2"
+  },
+  "columns_before_empty_deletion": 92945,
+  "columns_after_empty_deletion": 92638,
+  "empty_columns": 307,
+  "minimum_empty_column_provided_prime": 504817,
+  "required_belabas_strict_norm_bound": 200440,
+  "packed_rank": 92618,
+  "packed_right_nullity": 20,
+  "kernel_vectors_python_checked": 20,
+  "kernel_basis_free_columns": [
+    92613,
+    92614,
+    92615,
+    92616,
+    92617,
+    92618,
+    92619,
+    92621,
+    92622,
+    92623,
+    92624,
+    92625,
+    92627,
+    92628,
+    92630,
+    92631,
+    92633,
+    92634,
+    92636,
+    92637
+  ],
+  "kernel_file_sha256": "aa66711f375c2bf2977505bb58c3256d5a5305fde1a44ac12b95a79e49bbafb3",
+  "cpu_seconds_reconstruction_and_fresh_python_checks": 6.9740751560000005
+}

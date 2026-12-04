@@ -1,0 +1,20 @@
+INPUT rows 149155 columns 92621 words 1448 load_seconds 0.309
+RANK 92606 NULLITY 15 ALGORITHM m4ri rank_seconds 367.082
+ECHELON_STRUCTURE = PASS
+KERNEL_VECTOR 0 free_column 92598 verified_original_rows 149155 nnz 46150
+KERNEL_VECTOR 1 free_column 92601 verified_original_rows 149155 nnz 46393
+KERNEL_VECTOR 2 free_column 92602 verified_original_rows 149155 nnz 46430
+KERNEL_VECTOR 3 free_column 92604 verified_original_rows 149155 nnz 46189
+KERNEL_VECTOR 4 free_column 92606 verified_original_rows 149155 nnz 46334
+KERNEL_VECTOR 5 free_column 92607 verified_original_rows 149155 nnz 46319
+KERNEL_VECTOR 6 free_column 92608 verified_original_rows 149155 nnz 46645
+KERNEL_VECTOR 7 free_column 92610 verified_original_rows 149155 nnz 46245
+KERNEL_VECTOR 8 free_column 92611 verified_original_rows 149155 nnz 46439
+KERNEL_VECTOR 9 free_column 92613 verified_original_rows 149155 nnz 46159
+KERNEL_VECTOR 10 free_column 92614 verified_original_rows 149155 nnz 46229
+KERNEL_VECTOR 11 free_column 92616 verified_original_rows 149155 nnz 46184
+KERNEL_VECTOR 12 free_column 92617 verified_original_rows 149155 nnz 46334
+KERNEL_VECTOR 13 free_column 92619 verified_original_rows 149155 nnz 46511
+KERNEL_VECTOR 14 free_column 92620 verified_original_rows 149155 nnz 46309
+ALL_ORIGINAL_ROWS_KERNEL_CHECK = PASS; number_of_independent_vectors 15
+COMPLETE seconds 369.427
