@@ -1,0 +1,201 @@
+PARI/GP 2.17.3 source excerpts
+Release: https://pari.math.u-bordeaux.fr/pub/pari/unix/pari-2.17.3.tar.gz
+Tar SHA256: 8d9c4fcd584c468d27e0f23c36836587284452094c4b1c404c20c4b810462dcb
+Annotated tag: 161b3c4c056fbffaddce334b15a3f4ed3eafc739
+Dereferenced commit: 708fa90a7dff1a5a7b8bbd3c74b008014fae85d4
+
+--- src/basemath/buch3.c:673-719 (class generation bound) ---
+   673	minkowski_bound(GEN D, long N, long r2, long prec)
+   674	{
+   675	  pari_sp av = avma;
+   676	  GEN c = divri(mpfactr(N,prec), powuu(N,N));
+   677	  if (r2) c = mulrr(c, powru(divur(4,mppi(prec)), r2));
+   678	  c = mulrr(c, gsqrt(absi_shallow(D),prec));
+   679	  return gerepileuptoleaf(av, c);
+   680	}
+   681	
+   682	/* N = [K:Q] > 1, D = disc(K) */
+   683	static GEN
+   684	zimmertbound(GEN D, long N, long R2)
+   685	{
+   686	  pari_sp av = avma;
+   687	  GEN w;
+   688	
+   689	  if (N > 20) w = minkowski_bound(D, N, R2, DEFAULTPREC);
+   690	  else
+   691	  {
+   692	    const double c[19][11] = {
+   693	{/*2*/  0.6931,     0.45158},
+   694	{/*3*/  1.71733859, 1.37420604},
+   695	{/*4*/  2.91799837, 2.50091538, 2.11943331},
+   696	{/*5*/  4.22701425, 3.75471588, 3.31196660},
+   697	{/*6*/  5.61209925, 5.09730381, 4.60693851, 4.14303665},
+   698	{/*7*/  7.05406203, 6.50550021, 5.97735406, 5.47145968},
+   699	{/*8*/  8.54052636, 7.96438858, 7.40555445, 6.86558259, 6.34608077},
+   700	{/*9*/ 10.0630022,  9.46382812, 8.87952524, 8.31139202, 7.76081149},
+   701	{/*10*/11.6153797, 10.9966020, 10.3907654,  9.79895170, 9.22232770, 8.66213267},
+   702	{/*11*/13.1930961, 12.5573772, 11.9330458, 11.3210061, 10.7222412, 10.1378082},
+   703	{/*12*/14.7926394, 14.1420915, 13.5016616, 12.8721114, 12.2542699, 11.6490374,
+   704	       11.0573775},
+   705	{/*13*/16.4112395, 15.7475710, 15.0929680, 14.4480777, 13.8136054, 13.1903162,
+   706	       12.5790381},
+   707	{/*14*/18.0466672, 17.3712806, 16.7040780, 16.0456127, 15.3964878, 14.7573587,
+   708	       14.1289364, 13.5119848},
+   709	{/*15*/19.6970961, 19.0111606, 18.3326615, 17.6620757, 16.9999233, 16.3467686,
+   710	       15.7032228, 15.0699480},
+   711	{/*16*/21.3610081, 20.6655103, 19.9768082, 19.2953176, 18.6214885, 17.9558093,
+   712	       17.2988108, 16.6510652, 16.0131906},
+   713	
+   714	{/*17*/23.0371259, 22.3329066, 21.6349299, 20.9435607, 20.2591899, 19.5822454,
+   715	       18.9131878, 18.2525157, 17.6007672},
+   716	
+   717	{/*18*/24.7243611, 24.0121449, 23.3056902, 22.6053167, 21.9113705, 21.2242247,
+   718	       20.5442836, 19.8719830, 19.2077941, 18.5522234},
+   719	
+   720	{/*19*/26.4217792, 25.7021950, 24.9879497, 24.2793271, 23.5766321, 22.8801952,
+   721	       22.1903709, 21.5075437, 20.8321263, 20.1645647},
+   722	{/*20*/28.1285704, 27.4021674, 26.6807314, 25.9645140, 25.2537867, 24.5488420,
+   723	       23.8499943, 23.1575823, 22.4719720, 21.7935548, 21.1227537}
+   724	    };
+   725	    w = mulrr(dbltor(exp(-c[N-2][R2])), gsqrt(absi_shallow(D),DEFAULTPREC));
+   726	  }
+   727	  return gerepileuptoint(av, ceil_safe(w));
+   728	}
+
+--- src/basemath/buch3.c:1209-1245 (flag return before units) ---
+  1209	bnfcertify0(GEN bnf, long flag)
+  1210	{
+  1211	  pari_sp av = avma;
+  1212	  long N;
+  1213	  GEN nf, cyc, B, U;
+  1214	  ulong bound, p;
+  1215	  struct check_pr S;
+  1216	  forprime_t T;
+  1217	
+  1218	  bnf = checkbnf(bnf);
+  1219	  nf = bnf_get_nf(bnf);
+  1220	  N = nf_get_degree(nf); if (N==1) return 1;
+  1221	  B = zimmertbound(nf_get_disc(nf), N, nf_get_r2(nf));
+  1222	  if (is_bigint(B))
+  1223	    pari_warn(warner,"Zimmert's bound is large (%Ps), certification will take a long time", B);
+  1224	  if (!is_pm1(nf_get_index(nf)))
+  1225	  {
+  1226	    GEN D = nf_get_diff(nf), L;
+  1227	    if (DEBUGLEVEL>1) err_printf("**** Testing Different = %Ps\n",D);
+  1228	    L = bnfisprincipal0(bnf, D, nf_FORCE);
+  1229	    if (DEBUGLEVEL>1) err_printf("     is %Ps\n", L);
+  1230	  }
+  1231	  if (DEBUGLEVEL)
+  1232	  {
+  1233	    err_printf("PHASE 1 [CLASS GROUP]: are all primes good ?\n");
+  1234	    err_printf("  Testing primes <= %Ps\n", B);
+  1235	  }
+  1236	  bnftestprimes(bnf, B);
+  1237	  if (flag) return 1;
+  1238	
+  1239	  U = bnf_build_units(bnf);
+  1240	  cyc = bnf_get_cyc(bnf);
+  1241	  S.w = bnf_get_tuN(bnf);
+  1242	  S.mu = gel(U,1);
+  1243	  S.fu = vecslice(U,2,lg(U)-1);
+  1244	  S.cyc = cyc;
+  1245	  S.cycgen = bnf_build_cycgen(bnf);
+
+--- src/basemath/buch2.c:2869-2941 (prime tests) ---
+  2869	bnftestprimes(GEN bnf, GEN BOUND)
+  2870	{
+  2871	  pari_sp av0 = avma, av;
+  2872	  ulong count = 0;
+  2873	  GEN auts, p, nf = bnf_get_nf(bnf), Vbase = bnf_get_vbase(bnf);
+  2874	  GEN fb = gen_sort_shallow(Vbase, (void*)&cmp_prime_ideal, cmp_nodata);
+  2875	  ulong pmax = pr_get_smallp(veclast(fb)); /*largest p in factorbase*/
+  2876	  forprime_t S;
+  2877	  FACT *fact;
+  2878	  FB_t F;
+  2879	
+  2880	  (void)recover_partFB(&F, Vbase, nf_get_degree(nf));
+  2881	  fact = (FACT*)stack_malloc((F.KC+1)*sizeof(FACT));
+  2882	  forprime_init(&S, gen_2, BOUND);
+  2883	  auts = automorphism_matrices(nf, NULL);
+  2884	  if (lg(auts) == 1) auts = NULL;
+  2885	  av = avma;
+  2886	  while (( p = forprime_next(&S) ))
+  2887	  {
+  2888	    GEN pr_orbit, vP;
+  2889	    long j, J;
+  2890	
+  2891	    if (DEBUGLEVEL == 1 && ++count > 1000)
+  2892	    {
+  2893	      err_printf("passing p = %Ps / %Ps\n", p, BOUND);
+  2894	      count = 0;
+  2895	    }
+  2896	    set_avma(av);
+  2897	    vP = idealprimedec_limit_norm(nf, p, BOUND);
+  2898	    J = lg(vP);
+  2899	    /* if last is unramified, all P|p in subgroup generated by FB: skip last */
+  2900	    if (J > 1 && pr_get_e(gel(vP,J-1)) == 1) J--;
+  2901	    if (J == 1) continue;
+  2902	    if (DEBUGLEVEL>1) err_printf("*** p = %Ps\n",p);
+  2903	    pr_orbit = auts? zero_zv(J-1): NULL;
+  2904	    for (j = 1; j < J; j++)
+  2905	    {
+  2906	      GEN P = gel(vP,j);
+  2907	      long k = 0;
+  2908	      if (pr_orbit)
+  2909	      {
+  2910	        if (pr_orbit[j]) continue;
+  2911	        /* discard all primes in automorphism orbit simultaneously */
+  2912	        pr_orbit_fill(pr_orbit, auts, vP, j);
+  2913	      }
+  2914	      if (abscmpiu(p, pmax) > 0 || !(k = tablesearch(fb, P, &cmp_prime_ideal)))
+  2915	        (void)SPLIT(&F, nf, pr_hnf(nf,P), Vbase, fact);
+  2916	      if (DEBUGLEVEL>1)
+  2917	      {
+  2918	        err_printf("  Testing P = %Ps\n",P);
+  2919	        if (k) err_printf("    #%ld in factor base\n",k);
+  2920	        else err_printf("    is %Ps\n", isprincipal(bnf,P));
+  2921	      }
+  2922	    }
+  2923	  }
+  2924	  set_avma(av0);
+  2925	}
+  2926	
+  2927	/* A t_MAT of complex floats, in fact reals. Extract a submatrix B
+  2928	 * whose columns are definitely nonzero, i.e. gexpo(A[j]) >= -2
+  2929	 *
+  2930	 * If possible precision problem (t_REAL 0 with large exponent), set
+  2931	 * *precpb to 1 */
+  2932	static GEN
+  2933	clean_cols(GEN A, int *precpb)
+  2934	{
+  2935	  long l = lg(A), h, i, j, k;
+  2936	  GEN B;
+  2937	  *precpb = 0;
+  2938	  if (l == 1) return A;
+  2939	  h = lgcols(A);;
+  2940	  B = cgetg(l, t_MAT);
+  2941	  for (i = k = 1; i < l; i++)
+
+
+--- src/functions/number_fields/bnfcertify (release documentation source) ---
+Function: bnfcertify
+Section: number_fields
+C-Name: bnfcertify0
+Prototype: lGD0,L,
+Help: bnfcertify(bnf,{flag = 0}): certify the correctness (i.e. remove the GRH)
+ of the bnf data output by bnfinit. If flag is present, only certify that the
+ class group is a quotient of the one computed in bnf (much simpler in general).
+Doc: $\var{bnf}$ being as output by
+ \kbd{bnfinit}, checks whether the result is correct, i.e.~whether it is
+ possible to remove the assumption of the Generalized Riemann
+ Hypothesis\sidx{GRH}. It is correct if and only if the answer is 1. If it is
+ incorrect, the program may output some error message, or loop indefinitely.
+ You can check its progress by increasing the debug level. The \var{bnf}
+ structure must contain the fundamental units:
+
+ [The manual's GP examples are omitted from this short excerpt.]
+
+ If $\fl$ is present, only certify that the class group is a quotient of the
+ one computed in bnf (much simpler in general); likewise, the computed units
+ may form a subgroup of the full unit group. In this variant, the units are
+ no longer needed:

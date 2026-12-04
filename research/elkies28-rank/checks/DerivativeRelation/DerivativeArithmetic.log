@@ -1,0 +1,16 @@
+disc(h)=D*index^2 verified; index=64023127168000
+index factorization={2: 10, 5: 3, 7: 2, 11: 1, 13: 2, 17: 2, 19: 1}
+D valuations at big primes and coprimality to index:
+p=20650099: v_p(D)=v_p(disc h)=1, gcd(p,index)=1
+  repeated_root=3215712
+  simple_root=14218675; h(r)=h'(r)=0 mod p; h'(s)!=0 mod p
+p=315574902691581877528345013999136728634663121: v_p(D)=v_p(disc h)=1, gcd(p,index)=1
+  repeated_root=1742622396584901136396536192672733868182527
+  simple_root=312089657898412075255551941613791260898298067; h(r)=h'(r)=0 mod p; h'(s)!=0 mod p
+p=376018840263193489397987439236873583997122096511452343225772113000611087671413: v_p(D)=v_p(disc h)=1, gcd(p,index)=1
+  repeated_root=27189037545566384582859951550337650846254588316306419786777928987480344383074
+  simple_root=321640765172060720232267536136198282304612919878839503652216255025650398905265; h(r)=h'(r)=0 mod p; h'(s)!=0 mod p
+At each big p, the ramified prime divides h'(theta), the unramified degree-one prime does not.
+Since v_p(N h'(theta))=1, their valuations are respectively 1 and 0.
+Every remaining rational prime dividing Norm(h'(theta)) lies in [2, 5, 7, 11, 13, 17, 19, 48463]
+DERIVATIVE_ARITHMETIC_OK

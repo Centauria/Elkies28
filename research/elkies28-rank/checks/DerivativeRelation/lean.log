@@ -1,0 +1,4 @@
+DerivativeRelationNoGo.lean:14:37: warning: Try `simp at hcoeff` instead of `simpa using hcoeff`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'not_linearIndependent_three_of_sum_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

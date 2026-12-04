@@ -1,0 +1,30 @@
+field discriminant: nfdisc == D ? 1   <-- must be 1
+PASS 12 bad primes covered got 12 want 12
+PASS total primes above bad primes (T.ncard) got 26 want 26
+PASS degree-one primes above bad primes got 23 want 23
+PASS degree-two primes above bad primes got 3 want 3
+PASS degree-two primes sit at 7,11,13 got [7, 11, 13] want [7, 11, 13]
+PASS degree-one primes above the nine small bad primes (= the 17 bad columns) got 17 want 17
+PASS all primes above the nine small bad primes got 20 want 20
+PASS primes above the three large bad primes got 6 want 6
+PASS pattern 2+3+3+9*2 got [2, 3, 3] want [2, 3, 3]
+PASS other nine give 2 each got [2] want [2]
+PASS 3 splits completely (f=1 three times) got [[1, 1], [1, 1], [1, 1]] want [[1, 1], [1, 1], [1, 1]]
+PASS 5 splits completely got [[1, 1], [1, 1], [1, 1]] want [[1, 1], [1, 1], [1, 1]]
+PASS each large bad prime has shape (p)=r^2*u got [[[1, 1], [2, 1]], [[1, 1], [2, 1]], [[1, 1], [2, 1]]] want [[[1, 1], [2, 1]], [[1, 1], [2, 1]], [[1, 1], [2, 1]]]
+PASS pi above 48463 are in the factor base (norm<=cutoff) got True want True
+PASS pi above the large bad primes are outside it got True want True
+     ramification at 2 : sum(e-1)f = 1  v_p(D) = 3  -> WILD (v_p(D)=3)
+     ramification at 17 : sum(e-1)f = 1  v_p(D) = 1  -> tame
+     ramification at 19 : sum(e-1)f = 1  v_p(D) = 1  -> tame
+     ramification at 48463 : sum(e-1)f = 1  v_p(D) = 1  -> tame
+     ramification at 20650099... : sum(e-1)f = 1  v_p(D) = 1  -> tame
+     ramification at 315574902691... : sum(e-1)f = 1  v_p(D) = 1  -> tame
+     ramification at 376018840263... : sum(e-1)f = 1  v_p(D) = 1  -> tame
+PASS all six large+17,19,48463 tame with v_p(D)=1 got True want True
+PASS 2 is wildly ramified with v_2(D)=3 got (1, 3) want (1, 3)
+PASS dim_F2 (upstairs S-unit square classes) got 29 want 29
+PASS dim_F2 (base S-unit square classes) got 13 want 13
+PASS difference 29-13 got 16 want 16
+
+OVERALL: PASS
