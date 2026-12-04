@@ -2,5 +2,9 @@
 .skill/
 .ultramath/
 *.olean
+*.olean.*
 *.ilean
+*.ilean.*
 *.trace
+*.ir
+*.ir.*
