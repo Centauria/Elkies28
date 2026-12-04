@@ -1,0 +1,33 @@
+BadPrimeFibreSum.lean:60:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BadPrimeFibreSum.lean:135:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.BadPrimeFibreSum.ncard_primesAbove_eq_26_of_K28_remaining_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BadPrimeFibreSum.natGenerator_badPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.fibreCard_badPlace_eq_K28_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.sum_fibreCard_eq_26_of_K28_remaining_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BadPrimeFibreSum.badPrimesEquivList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.sum_fibreCard_eq_list_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.sum_fibreCard_eq_twelve_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.badPlace_three_eq_v3bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.fibreCard_badPlace_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimeFibreSum.sum_fibreCard_eq_26_of_remaining_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elapsed=0:03.92 maxrss=6901268KB

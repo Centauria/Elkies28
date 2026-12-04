@@ -1,0 +1,9 @@
+'Elkies28.K28PrimeTwo.norm_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.norm_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.norm_theta_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.exists_dyadic_prime_of_even_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.delta_mem_of_mem_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.two_le_card_primesOver_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.not_two_lt_card_primesOver_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeTwo.card_primesOver_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+6.72 sec 6842420 KiB

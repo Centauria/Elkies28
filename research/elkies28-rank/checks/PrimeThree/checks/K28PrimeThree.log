@@ -1,0 +1,6 @@
+'Elkies28.K28PrimeThree.exponent_dvd_norm_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.minpoly_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.norm_derivative_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.not_three_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.normalizedFactors_h_map_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.card_primesOver_three' depends on axioms: [propext, Classical.choice, Quot.sound]

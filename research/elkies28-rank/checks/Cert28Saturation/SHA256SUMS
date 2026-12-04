@@ -1,0 +1,5 @@
+54c4dbd87a39970d08061c24d99ff0a864fd6d92ea985d669a7f55a9089ece7f  Cert28Saturation.lean
+b1890f040885c0fb70b7c93dbaef9d511fdfba6ea077fceca6969b7d7227c047  Cert28SaturationAudit.lean
+0d27e2ca736c108097835f43a6dda3822020a8776403b458804f0c73c81f70ec  Elkies28F2HalfSaturation_M3.lean
+8b7d3ca7368f7c58c365682d8ac91e8f28272bf1221c7b1d3f459d1ccf814a19  ../../../research/elkies28-rank/checks/LowerBoundLocal.lean
+0d27e2ca736c108097835f43a6dda3822020a8776403b458804f0c73c81f70ec  ../../../research/elkies28-rank/formal/Elkies28F2HalfSaturation_M3.lean

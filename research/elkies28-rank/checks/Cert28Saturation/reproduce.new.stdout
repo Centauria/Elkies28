@@ -1,0 +1,23 @@
+Cert28Saturation.lean: OK
+Cert28SaturationAudit.lean: OK
+Elkies28F2HalfSaturation_M3.lean: OK
+../../../research/elkies28-rank/checks/LowerBoundLocal.lean: OK
+../../../research/elkies28-rank/formal/Elkies28F2HalfSaturation_M3.lean: OK
+Cert28Saturation.lean: OK
+Cert28SaturationAudit.lean: OK
+Elkies28F2HalfSaturation_M3.lean: OK
+../../../research/elkies28-rank/checks/LowerBoundLocal.lean: OK
+../../../research/elkies28-rank/formal/Elkies28F2HalfSaturation_M3.lean: OK
+theorem Elkies28.Cert28Saturation.cert28_elkies28_half_saturated_free : ∃ q,
+  LinearIndependent ℤ q ∧
+    ∀ {R : EllipticCurveRank.WeierstrassCurve.elkies28.Point},
+      R + R ∈ Elkies28HalfSat.lat q → R ∈ Elkies28HalfSat.lat q :=
+Elkies28.Cert28Saturation.cert28_original_half_saturated_free
+'Elkies28.Cert28Saturation.cert28_saturated_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Cert28Saturation.toShortChange_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Cert28Saturation.cert28_original_half_saturated_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.Cert28Saturation.cert28_elkies28_half_saturated_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
