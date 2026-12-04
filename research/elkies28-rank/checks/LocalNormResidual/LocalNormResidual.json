@@ -1,0 +1,805 @@
+{
+  "scope": "Exact odd-place and real local norm-kernel calculation; no global rank bound.",
+  "source": "../../smx374fh8/m4/local_blocks.json",
+  "source_sha256": "c315b4069e6aeac0d3c6bde0737e1438867be449e364a90744f94b9825e3c673",
+  "norm_coordinate_convention_odd_p": "(sum f_v*valuation_v, sum residue_character_v) mod 2",
+  "places": {
+    "3": {
+      "decomposition_e_f": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "ambient_dimension": 6,
+      "norm_matrix_N": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "norm_rank": 2,
+      "norm_kernel_dimension": 4,
+      "norm_kernel_row_basis_Z_chi_equals_Z_transpose_zeta": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "kummer_image_dimension": 2,
+      "kummer_basis_in_Z_coordinates": [
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "restricted_old_checks_H_times_Z_transpose": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "independent_residual_checks_RREF": [
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "independent_original_H_row_indices_zero_based": [
+        0,
+        1
+      ],
+      "independent_original_H_rows": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "independent_original_H_rows_in_Z_coordinates": [
+        [
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "residual_rank": 2,
+      "quotient_dimension_norm_kernel_mod_kummer": 2,
+      "strict_witness_in_norm_kernel_not_kummer_image": {
+        "norm_kernel_coordinates": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "ambient_coordinates": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "nonzero_old_checks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "exhaustive_coordinate_check": true,
+      "two_rank_methods_agree": true
+    },
+    "5": {
+      "decomposition_e_f": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "ambient_dimension": 6,
+      "norm_matrix_N": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "norm_rank": 2,
+      "norm_kernel_dimension": 4,
+      "norm_kernel_row_basis_Z_chi_equals_Z_transpose_zeta": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "kummer_image_dimension": 2,
+      "kummer_basis_in_Z_coordinates": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "restricted_old_checks_H_times_Z_transpose": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "independent_residual_checks_RREF": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "independent_original_H_row_indices_zero_based": [
+        0,
+        1
+      ],
+      "independent_original_H_rows": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "independent_original_H_rows_in_Z_coordinates": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "residual_rank": 2,
+      "quotient_dimension_norm_kernel_mod_kummer": 2,
+      "strict_witness_in_norm_kernel_not_kummer_image": {
+        "norm_kernel_coordinates": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "ambient_coordinates": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "nonzero_old_checks": [
+          1,
+          3
+        ]
+      },
+      "exhaustive_coordinate_check": true,
+      "two_rank_methods_agree": true
+    },
+    "7": {
+      "decomposition_e_f": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "ambient_dimension": 4,
+      "norm_matrix_N": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "norm_rank": 2,
+      "norm_kernel_dimension": 2,
+      "norm_kernel_row_basis_Z_chi_equals_Z_transpose_zeta": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "kummer_image_dimension": 1,
+      "kummer_basis_in_Z_coordinates": [
+        [
+          1,
+          0
+        ]
+      ],
+      "restricted_old_checks_H_times_Z_transpose": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_residual_checks_RREF": [
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_original_H_row_indices_zero_based": [
+        1
+      ],
+      "independent_original_H_rows": [
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "independent_original_H_rows_in_Z_coordinates": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_rank": 1,
+      "quotient_dimension_norm_kernel_mod_kummer": 1,
+      "strict_witness_in_norm_kernel_not_kummer_image": {
+        "norm_kernel_coordinates": [
+          0,
+          1
+        ],
+        "ambient_coordinates": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "nonzero_old_checks": [
+          1,
+          2
+        ]
+      },
+      "exhaustive_coordinate_check": true,
+      "two_rank_methods_agree": true
+    },
+    "11": {
+      "decomposition_e_f": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "ambient_dimension": 4,
+      "norm_matrix_N": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "norm_rank": 2,
+      "norm_kernel_dimension": 2,
+      "norm_kernel_row_basis_Z_chi_equals_Z_transpose_zeta": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "kummer_image_dimension": 1,
+      "kummer_basis_in_Z_coordinates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "restricted_old_checks_H_times_Z_transpose": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "independent_residual_checks_RREF": [
+        [
+          1,
+          1
+        ]
+      ],
+      "independent_original_H_row_indices_zero_based": [
+        1
+      ],
+      "independent_original_H_rows": [
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "independent_original_H_rows_in_Z_coordinates": [
+        [
+          1,
+          1
+        ]
+      ],
+      "residual_rank": 1,
+      "quotient_dimension_norm_kernel_mod_kummer": 1,
+      "strict_witness_in_norm_kernel_not_kummer_image": {
+        "norm_kernel_coordinates": [
+          0,
+          1
+        ],
+        "ambient_coordinates": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "nonzero_old_checks": [
+          1
+        ]
+      },
+      "exhaustive_coordinate_check": true,
+      "two_rank_methods_agree": true
+    },
+    "13": {
+      "decomposition_e_f": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "ambient_dimension": 4,
+      "norm_matrix_N": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "norm_rank": 2,
+      "norm_kernel_dimension": 2,
+      "norm_kernel_row_basis_Z_chi_equals_Z_transpose_zeta": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "kummer_image_dimension": 1,
+      "kummer_basis_in_Z_coordinates": [
+        [
+          1,
+          0
+        ]
+      ],
+      "restricted_old_checks_H_times_Z_transpose": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_residual_checks_RREF": [
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_original_H_row_indices_zero_based": [
+        1
+      ],
+      "independent_original_H_rows": [
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "independent_original_H_rows_in_Z_coordinates": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_rank": 1,
+      "quotient_dimension_norm_kernel_mod_kummer": 1,
+      "strict_witness_in_norm_kernel_not_kummer_image": {
+        "norm_kernel_coordinates": [
+          0,
+          1
+        ],
+        "ambient_coordinates": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "nonzero_old_checks": [
+          1,
+          2
+        ]
+      },
+      "exhaustive_coordinate_check": true,
+      "two_rank_methods_agree": true
+    },
+    "infinity": {
+      "decomposition_e_f": [
+        [
+          "real",
+          1
+        ],
+        [
+          "real",
+          1
+        ],
+        [
+          "real",
+          1
+        ]
+      ],
+      "ambient_dimension": 3,
+      "norm_matrix_N": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "norm_rank": 1,
+      "norm_kernel_dimension": 2,
+      "norm_kernel_row_basis_Z_chi_equals_Z_transpose_zeta": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "kummer_image_dimension": 1,
+      "kummer_basis_in_Z_coordinates": [
+        [
+          1,
+          0
+        ]
+      ],
+      "restricted_old_checks_H_times_Z_transpose": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_residual_checks_RREF": [
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_original_H_row_indices_zero_based": [
+        0
+      ],
+      "independent_original_H_rows": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "independent_original_H_rows_in_Z_coordinates": [
+        [
+          0,
+          1
+        ]
+      ],
+      "residual_rank": 1,
+      "quotient_dimension_norm_kernel_mod_kummer": 1,
+      "strict_witness_in_norm_kernel_not_kummer_image": {
+        "norm_kernel_coordinates": [
+          0,
+          1
+        ],
+        "ambient_coordinates": [
+          1,
+          0,
+          1
+        ],
+        "nonzero_old_checks": [
+          0,
+          1
+        ]
+      },
+      "exhaustive_coordinate_check": true,
+      "two_rank_methods_agree": true
+    }
+  },
+  "totals_excluding_2": {
+    "ambient": 27,
+    "norm_rank": 11,
+    "norm_kernel": 16,
+    "kummer": 8,
+    "residual": 8
+  }
+}

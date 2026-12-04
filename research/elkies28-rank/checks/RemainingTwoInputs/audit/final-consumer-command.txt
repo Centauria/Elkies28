@@ -1,0 +1,3 @@
+env LEAN_PATH="$PWD/build:$PWD/../../../.scratch/descent-export:$LEAN_PATH" \
+  lean -j 1 -o build/RemainingTwoInputs.olean RemainingTwoInputs.lean \
+  > logs/RemainingTwoInputs.rebuild.log 2>&1

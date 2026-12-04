@@ -1,0 +1,5 @@
+import NormUnitClosingAdapter
+
+#print Elkies28.E28Norm.rank_elkies28_eq_28_of_explicit_localized_data
+#print axioms Elkies28.E28Norm.rank_elkies28_eq_28_of_explicit_localized_data
+#print axioms Elkies28.E28Norm.twelve_le_e28LocalizedClassRank_of_unit_data

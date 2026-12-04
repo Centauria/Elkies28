@@ -1,0 +1,348 @@
+{
+  "3": {
+    "tested_local_points": 1834,
+    "ambient_dimension": 6,
+    "local_Kummer_image_dimension": 2,
+    "basis_witness_x_and_coordinates": [
+      [
+        -2000,
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        -1979,
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  },
+  "5": {
+    "tested_local_points": 1643,
+    "ambient_dimension": 6,
+    "local_Kummer_image_dimension": 2,
+    "basis_witness_x_and_coordinates": [
+      [
+        -1999,
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        -1997,
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  },
+  "7": {
+    "tested_local_points": 1705,
+    "ambient_dimension": 4,
+    "local_Kummer_image_dimension": 1,
+    "basis_witness_x_and_coordinates": [
+      [
+        -1995,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  },
+  "11": {
+    "tested_local_points": 2031,
+    "ambient_dimension": 4,
+    "local_Kummer_image_dimension": 1,
+    "basis_witness_x_and_coordinates": [
+      [
+        -1983,
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  },
+  "13": {
+    "tested_local_points": 1846,
+    "ambient_dimension": 4,
+    "local_Kummer_image_dimension": 1,
+    "basis_witness_x_and_coordinates": [
+      [
+        -1991,
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  },
+  "2": {
+    "tested_local_points": 664,
+    "ambient_dimension": 7,
+    "local_Kummer_image_dimension": 2,
+    "basis_witness_x_and_coordinates": [
+      [
+        -1985,
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        -1980,
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  },
+  "infinity": {
+    "tested_local_points": 4001,
+    "ambient_dimension": 3,
+    "local_Kummer_image_dimension": 1,
+    "basis_witness_x_and_coordinates": [
+      [
+        -2000,
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "parity_check_rows_H": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "verification": "H annihilates every sampled local image vector; independent RREF rank equals theoretical dimension"
+  }
+}

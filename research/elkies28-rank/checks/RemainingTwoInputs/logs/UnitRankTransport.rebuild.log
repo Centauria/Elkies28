@@ -1,0 +1,9 @@
+'Elkies28.UnitSquares.additiveUnitsEquiv' depends on axioms: [propext, Quot.sound]
+'Elkies28.UnitSquares.finrank_units_ringEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.factor_unit_rank_eq_two_of_ringEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_ringEquiv_K28_and_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_ringEquiv_K28_and_fibre_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

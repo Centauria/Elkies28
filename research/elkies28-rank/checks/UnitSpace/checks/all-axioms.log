@@ -1,0 +1,178 @@
+UnitSquareRank.lean:46:0: warning: automatically included section variable(s) unused in theorem `Elkies28.UnitSquares.eq_zero_or_negOneSTorsion`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+UnitSquareRank.lean:88:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:90:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:92:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:120:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:131:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.UnitSquares.natCard_sUnit_torsion_two_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses_eq_rank_add_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses_numberField' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnitSquareRank.lean:175:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:177:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:179:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.E28Norm.dimE28UnitSquare_eq_rank_add_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_unit_rank_and_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnitSquareRank.lean:237:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:238:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:239:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+UnitSquareRank.lean:240:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.UnitSquares.primesAboveEquivSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.ncard_primesAbove_eq_sum_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnitSquareRank.lean:295:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_unit_rank_and_fibre_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.UnitSquares.additiveUnitsEquiv' depends on axioms: [propext, Quot.sound]
+'Elkies28.UnitSquares.finrank_units_ringEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.factor_unit_rank_eq_two_of_ringEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_ringEquiv_K28_and_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_ringEquiv_K28_and_fibre_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PrimeAboveFibres.lean:41:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.UnitSquares.underFiberEquivPrimesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.card_underFiber_eq_card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.ncard_primesAbove_eq_sum_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeAboveFibres.lean:86:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_ringEquiv_K28_and_primesOver_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.FactorRingTransport.factorIntegersEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.factorIntegersRingEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.coe_factorIntegersEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.coe_factorIntegersRingEquiv_K28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.FactorRingTransport.factorClassGroupEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.factorHeightOneSpectrumEquiv_K28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.actual_factor_unit_rank_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_actual_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.actual_ncard_eq_26_iff_dimE28UnitSquare_eq_29' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_actual_fibre_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_actual_primesOver_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_actual_ncard_and_localized_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

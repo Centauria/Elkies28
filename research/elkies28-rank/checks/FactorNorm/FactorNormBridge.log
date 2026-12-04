@@ -1,0 +1,22 @@
+.scratch/norm-factor-review/FactorNormBridge.lean:40:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.scratch/norm-factor-review/FactorNormBridge.lean:41:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.NormalFactor.norm_eq_norm_factorProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFactor.map_norm_factorProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.NormalFactor.mem_factorNormRestrictedSelmer_factorProjection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.NormalFactor.normRestrictedFactorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

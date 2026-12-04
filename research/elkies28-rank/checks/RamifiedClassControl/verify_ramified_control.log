@@ -1,0 +1,7 @@
+disc(h) = -643 = -p
+h = (x-157)^2 (x-329) modulo 643; h'(329) != 0 modulo 643
+alpha(r) = -73945 = -115*643
+Norm(alpha) = resultant(h,2-3*x^2) = -643
+CONTROL_ARITHMETIC_OK
+As R=(p,theta-r) has norm p, alpha in R and |Norm alpha|=p imply (alpha)=R.
+No bnf, class-group algorithm, GRH, BSD, or numerical rank computation is used.

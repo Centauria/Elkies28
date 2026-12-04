@@ -1,0 +1,125 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:46:0: warning: automatically included section variable(s) unused in theorem `Elkies28.UnitSquares.eq_zero_or_negOneSTorsion`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:88:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:90:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:92:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:120:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:131:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.UnitSquares.natCard_sUnit_torsion_two_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses_eq_rank_add_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.UnitSquares.finrank_unitSquareClasses_numberField' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:175:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:177:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:179:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.E28Norm.dimE28UnitSquare_eq_rank_add_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_unit_rank_and_ncard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:237:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:238:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:239:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:240:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.UnitSquares.primesAboveEquivSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.UnitSquares.ncard_primesAbove_eq_sum_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m3/../../../research/elkies28-rank/formal/UnitSquareRank.lean:295:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_unit_rank_and_fibre_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

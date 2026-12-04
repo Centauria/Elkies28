@@ -1,0 +1,7 @@
+3 |K|= 16 |W|= 4 |residual image|= 4 strict witness= True
+5 |K|= 16 |W|= 4 |residual image|= 4 strict witness= True
+7 |K|= 4 |W|= 2 |residual image|= 2 strict witness= True
+11 |K|= 4 |W|= 2 |residual image|= 2 strict witness= True
+13 |K|= 4 |W|= 2 |residual image|= 2 strict witness= True
+infinity |K|= 4 |W|= 2 |residual image|= 2 strict witness= True
+PASS: exhaustive ambient norms, Kummer spans and residual images; totals K/W/residual = [16, 8, 8]

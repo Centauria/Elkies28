@@ -1,0 +1,7 @@
+'Elkies28.BadPrimePlaces.thirteen_le_dimUnitNormRange_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimePlaces.dimNormSel_le_sixteen_add_localized_class_of_actual_norm_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BadPrimePlaces.rank_elkies28_eq_28_of_actual_norm_and_localized_class_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

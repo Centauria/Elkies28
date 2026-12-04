@@ -1,0 +1,14 @@
+Elkies28.LocalizedClassNoGo.smallDual_rank : smallDual.rank = 5
+Elkies28.LocalizedClassNoGo.smallModel_finrank : Module.finrank (ZMod 2) ((Fin 20 → ZMod 2) ⧸ smallKilled) = 15
+Elkies28.LocalizedClassNoGo.thirteen_le_smallModel_quotient (x y z : (Fin 20 → ZMod 2) ⧸ smallKilled)
+  (h : x + y + z = 0) : 13 ≤ Module.finrank (ZMod 2) (((Fin 20 → ZMod 2) ⧸ smallKilled) ⧸ ramifiedSpan x y z)
+Elkies28.LocalizedClassNoGo.not_finrank_quotient_ramifiedSpan_le_twelve.{u_1} {V : Type u_1} [AddCommGroup V]
+  [Module (ZMod 2) V] [Module.Finite (ZMod 2) V] (hV : Module.finrank (ZMod 2) V = 15) (x y z : V) (h : x + y + z = 0) :
+  ¬Module.finrank (ZMod 2) (V ⧸ ramifiedSpan x y z) ≤ 12
+'Elkies28.LocalizedClassNoGo.smallDual_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LocalizedClassNoGo.smallModel_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LocalizedClassNoGo.thirteen_le_smallModel_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LocalizedClassNoGo.not_finrank_quotient_ramifiedSpan_le_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ELAPSED=2.18 MAXRSS_KB=6755752

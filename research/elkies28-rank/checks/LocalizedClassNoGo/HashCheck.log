@@ -1,0 +1,5 @@
+LocalizedClassNoGo.lean: OK
+ConsumerCheck.lean: OK
+verify_small_dual.py: OK
+run_checks.sh: OK
+REPORT.md: OK

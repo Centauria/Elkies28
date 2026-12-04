@@ -1,0 +1,14 @@
+769e16a54859faca6652a0a8c5f12c86108348e195af642919bbd2e19b9872ee  ../../../research/elkies28-rank/formal/PrattCertificates.lean
+836289ac2c0c6770cef80f0e34e0bb0b314f9cc091df671ed4cd703b41531bc2  ../../../research/elkies28-rank/formal/BadPrimePlaces.lean
+044fb933883226e02e069a24b29471cdb868ba349ee160711965d3cf75316032  ../../../research/elkies28-rank/formal/FactorNormDimension.lean
+2b517eff727907d5a56ebf680eb4569014048f7a17b442221219d4e479e7d02d  ../../../research/elkies28-rank/formal/ScalarNormImage.lean
+84e4f008e10c31092f7af9a9918fd55071b81aa7add34ce74f976a50455f9439  ../../../research/elkies28-rank/formal/NormUnitLocalized.lean
+7d7f971bac69af494b0bed468af2524770c317e7866a2825f0cfe7bbb5ea3e6f  ../../../research/elkies28-rank/formal/ScalarNormConsumer.lean
+8c7c4e5e47443213036309993b599d06f8f27fe1ca00c2ae5bd7c271fe01b65f  ../../../research/elkies28-rank/formal/HimClosed.lean
+d275d73e4d6dd5bf7946a9806a2bb79cb5f39567ad5bc01300f21b7a12e84f4a  ../../../research/elkies28-rank/formal/UnitSquareRank.lean
+a34d7af42ca389598f08c8475bc809e11fcdd32f56598a898e3a51afc5b2d1b4  ../../../research/elkies28-rank/formal/UnitRankTransport.lean
+1d96de8656a1278f047c4e3fc0934451087395b2b8876a1aabaab90a72f7f264  ../../../research/elkies28-rank/formal/PrimeAboveFibres.lean
+d891c67b1f54d01acedeb01a44f9602cc9b85b8b379aa2d75b20f5cefbee3678  ../../../research/elkies28-rank/formal/FactorRingTransport.lean
+1e12827dd70db5f643402655d6294ff2858fa9ee378134882eb2f963fc255e63  ../../../research/elkies28-rank/formal/NormUnitClosingAdapter.lean
+b18642dc4dfc1f5e736f3f8531d626cdb02aa94463fa967e64474234464b686b  ../../../research/elkies28-rank/formal/UnitSpaceBridge.lean
+404569d62a0ad2516736c8006c3815f8601f09d6bb5dd352d9ccb2e64fbbcd10  ../../../research/elkies28-rank/formal/NormUnitFullAdapter.lean

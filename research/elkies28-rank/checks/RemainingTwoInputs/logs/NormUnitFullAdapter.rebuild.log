@@ -1,0 +1,6 @@
+'Elkies28.E28Norm.dimNormSel_le_sixteen_add_localized_class_of_26_places' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_26_places_and_localized_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

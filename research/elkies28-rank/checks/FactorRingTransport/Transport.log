@@ -1,0 +1,42 @@
+.ultramath/smx456h43/m1/FactorRingTransport.lean:98:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m1/FactorRingTransport.lean:99:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m1/FactorRingTransport.lean:141:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.FactorRingTransport.factorIntegersEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.factorIntegersRingEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.coe_factorIntegersEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.coe_factorIntegersRingEquiv_K28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.FactorRingTransport.factorClassGroupEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.factorHeightOneSpectrumEquiv_K28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.FactorRingTransport.classTorsionRank2_eq_twoRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.twoRank_eq_of_ringEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FactorRingTransport.classTorsionRank2_eq_of_ringEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.FactorRingTransport.factor_classTorsionRank2_le_twenty_of_payload' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

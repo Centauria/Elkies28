@@ -1,0 +1,10 @@
+SOURCE /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smx45zphn/m2/LocalizedClassNoGo.lean
+SOURCE_SHA256 a0e57a82b14343216bf31e8a1c1e9b1c5c910ff175783558159a45c7be2c53eb
+JSON /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/LocalizedClass/data/PartialLocalization.json
+JSON_SHA256 08f17eb8e23f4bda8cf6b794e3cadd226f18cb720881f80c0a2699c8007f81e3
+LITERAL_ROWS_EQUAL 17
+NONZERO_ROW_INDICES [0, 5, 7, 11, 14, 15]
+DENSE_GF2_RANK 5
+DENSE_GF2_PIVOTS [0, 1, 3, 4, 8]
+RIGHT_NULLITY 15
+SMALL_DUAL_SOURCE_AUDIT_OK

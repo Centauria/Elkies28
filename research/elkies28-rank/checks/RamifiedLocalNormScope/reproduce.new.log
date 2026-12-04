@@ -1,0 +1,31 @@
+scope: one Lean source, then the read-only split-coverage parser
+external: D_K identification and split3 rows; no field-specific import from this parser
+command: sha256sum sources and split3 input
+013b7d4bcbe3178ef225d37d9cb8ca66879751492f60c4edd0d01f33efb901b2  RamifiedLocalNormScope.lean
+bb7abe9a2dc4b5f9edceb38437029588a2e58411fb159900fa160997845af657  verify_local_norm_scope.py
+4e19c195b52b44f90b80823f2bc6d2602fa2bd1e5bc3863fd6502a2d76071aed  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/LeadRankCert/split3.stdout
+command: lean -o RamifiedLocalNormScope.olean RamifiedLocalNormScope.lean
+'Elkies28.RamifiedLocalNormScope.finrank_span_triple_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RamifiedLocalNormScope.prime_big0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RamifiedLocalNormScope.discFactors_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RamifiedLocalNormScope.Dfield_eq_discFactors_prod' depends on axioms: [propext]
+'Elkies28.RamifiedLocalNormScope.mem_discFactors_of_prime_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+command: python3 verify_local_norm_scope.py
+RAMIFIED p=2: f=[1, 1], e=[2, 1]; an e=f=1 split factor exists
+RAMIFIED p=17: f=[1, 1], e=[2, 1]; an e=f=1 split factor exists
+RAMIFIED p=19: f=[1, 1], e=[1, 2]; an e=f=1 split factor exists
+RAMIFIED p=48463: f=[1, 1], e=[2, 1]; an e=f=1 split factor exists
+RAMIFIED p=20650099: f=[1, 1], e=[2, 1]; an e=f=1 split factor exists
+RAMIFIED p=315574902691581877528345013999136728634663121: f=[1, 1], e=[2, 1]; an e=f=1 split factor exists
+RAMIFIED p=376018840263193489397987439236873583997122096511452343225772113000611087671413: f=[1, 1], e=[2, 1]; an e=f=1 split factor exists
+TARGET p=20650099: at q=p use Norm(pi_r)=p*c and the split factor c^-1; at every other ramified q put p in a split factor and 1 elsewhere
+TARGET p=315574902691581877528345013999136728634663121: at q=p use Norm(pi_r)=p*c and the split factor c^-1; at every other ramified q put p in a split factor and 1 elsewhere
+TARGET p=376018840263193489397987439236873583997122096511452343225772113000611087671413: at q=p use Norm(pi_r)=p*c and the split factor c^-1; at every other ramified q put p in a split factor and 1 elsewhere
+At every unramified finite q, each target p is a q-adic unit; use surjectivity of the unramified norm on integral units, componentwise.
+At infinity use one real component (the field is cubic, hence has a real embedding) and 1 in all other components.
+COVERAGE_OK: no local norm-congruence obstruction exists for any of the three targets.
+EXTERNAL_SCOPE: D_K=named Dfield and all ideal splitting rows are existing GP facts, not Lean theorems.
+INPUT split3=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/LeadRankCert/split3.stdout sha256=4e19c195b52b44f90b80823f2bc6d2602fa2bd1e5bc3863fd6502a2d76071aed
+REPRODUCE_OK

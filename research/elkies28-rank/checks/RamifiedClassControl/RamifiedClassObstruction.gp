@@ -1,0 +1,33 @@
+default(parisize,256000000);
+default(echo,0);
+
+print("SECTION 1: exact small-field counterexample; no bnf is computed");
+h0=x^3-2*x-5;
+N0=nfinit(h0);
+p0=643;
+a0=2-3*Mod(x,h0)^2;
+PP0=idealprimedec(N0,p0);
+R0=PP0[1];
+if(!polisirreducible(h0) || !isprime(p0),error("bad small control"));
+if(poldisc(h0)!=-643 || N0.disc!=-643,error("wrong control discriminant"));
+if(vector(#PP0,i,PP0[i][3])!=[2,1] || vector(#PP0,i,PP0[i][4])!=[1,1],error("wrong control splitting"));
+if(nfeltnorm(N0,a0)!=-643,error("wrong control norm"));
+if(idealhnf(N0,a0)!=idealhnf(N0,R0),error("principal identity failed"));
+print("h=",h0," disc=",N0.disc," p=",p0);
+print("h_mod_p=",factor(h0*Mod(1,p0)));
+print("alpha=2-3*theta^2; Norm(alpha)=",nfeltnorm(N0,a0));
+print("(alpha)=R: ",idealhnf(N0,a0)==idealhnf(N0,R0));
+print("common_HNF=",idealhnf(N0,R0));
+print("CONTROL_OK: an e=2,f=1 ramified prime can be principal, hence zero in Cl/2 and every localized quotient");
+
+print("SECTION 2: bounded idealred probes on actual Elkies K28; discovery only");
+h=x^3-35676022072134269484503481261046298223875964999429256003*x-81734190921553911625559669772737848345984148653181341176726216553622238508296306498;
+P=[2,17,19,48463,20650099,376018840263193489397987439236873583997122096511452343225772113000611087671413,315574902691581877528345013999136728634663121];
+D=306857685279835483763547906751169295699723521438004940739313592138718590279183628405386093894635252000652937961768347407095588228329388184;
+K=nfinit([h,P]);
+if(K.disc!=D,error("wrong actual field discriminant"));
+big=[20650099,315574902691581877528345013999136728634663121,376018840263193489397987439236873583997122096511452343225772113000611087671413];
+B=1202639;
+for(j=1,#big,p=big[j]; PP=idealprimedec(K,p); k=1; while(k<=#PP && PP[k][3]!=2,k++); if(k>#PP,error("no ramified ideal")); R=PP[k]; Q=idealred(K,R); n=idealnorm(K,Q); if(idealnorm(K,R)!=p || PP[k][4]!=1,error("wrong ramified degree-one input")); print("p=",p," e=",vector(#PP,i,PP[i][3])," f=",vector(#PP,i,PP[i][4])); print("R_HNF=",idealhnf(K,R)); print("Q_HNF=",idealhnf(K,Q)); print("same_HNF=",idealhnf(K,Q)==idealhnf(K,R)," norm_Q=",n); print("trial_division_to_",B," = ",factor(n,B)););
+print("IDEALRED_PROBE_DONE: no nonvanishing conclusion is asserted");
+quit;

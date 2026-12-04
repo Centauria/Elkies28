@@ -1,0 +1,91 @@
+.ultramath/smx456h43/m4/ScalarNormImage.lean:167:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:170:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:174:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:176:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:182:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:184:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:210:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:217:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:233:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+.ultramath/smx456h43/m4/ScalarNormImage.lean:237:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.ScalarNormImage.scalarSUnitMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.scalarSquareClassMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.finrank_factorField' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.unitNormClass_comp_scalarSquareClassMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.ScalarNormImage.baseUnitToNormRange_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.finrank_base_le_dimUnitNormRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.natCard_baseTorsion_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.finrank_baseUnitSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ScalarNormImage.thirteen_le_dimUnitNormRange' depends on axioms: [propext, Classical.choice, Quot.sound]

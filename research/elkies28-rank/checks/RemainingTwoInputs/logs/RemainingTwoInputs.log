@@ -1,0 +1,67 @@
+RemainingTwoInputs.lean:55:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+RemainingTwoInputs.lean:78:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+theorem Elkies28.E28Norm.rank_elkies28_eq_28_of_primesOver_sum_and_localized_class : ∑ v,
+      Nat.card ↑((↑v).asIdeal.primesOver (ElkiesDescent.e28Normal.ringOfIntegersFactor (𝓞 ℚ) e28Factor)) =
+    26 →
+  classTorsionRank2
+        ↥((FactorPrimesAbove ElkiesDescent.e28Normal (ElkiesDescent.e28Normal.badPrimes (𝓞 ℚ)) e28Factor).integer
+            (AdjoinRoot ↑e28Factor)) ≤
+      12 →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+fun hsum hg =>
+  rank_elkies28_eq_28_of_26_places_and_localized_class
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => _a = 26)
+          (UnitSquares.ncard_primesAbove_eq_sum_primesOver (ElkiesDescent.e28Normal.badPrimes (𝓞 ℚ))
+            (Affine.finite_badPrimes ElkiesDescent.e28Normal (𝓞 ℚ)))))
+      hsum)
+    hg
+theorem Elkies28.E28Norm.rank_elkies28_eq_28_of_under_fibre_sum_and_localized_class : ∑ v,
+      Nat.card { w // HeightOneSpectrum.under (𝓞 ℚ) w = ↑v } =
+    26 →
+  classTorsionRank2
+        ↥((FactorPrimesAbove ElkiesDescent.e28Normal (ElkiesDescent.e28Normal.badPrimes (𝓞 ℚ)) e28Factor).integer
+            (AdjoinRoot ↑e28Factor)) ≤
+      12 →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+fun hsum hg =>
+  rank_elkies28_eq_28_of_26_places_and_localized_class
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => _a = 26)
+          (UnitSquares.ncard_primesAbove_eq_sum_fibres (ElkiesDescent.e28Normal.badPrimes (𝓞 ℚ))
+            (Affine.finite_badPrimes ElkiesDescent.e28Normal (𝓞 ℚ)))))
+      hsum)
+    hg
+'Elkies28.E28Norm.actual_factor_unit_rank_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BadPrimePlaces.thirteen_le_dimUnitNormRange_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.actual_ncard_eq_26_iff_dimE28UnitSquare_eq_29' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.FactorRingTransport.factorIntegersRingEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassLocalization.classTorsionRank2_integer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.e28LocalizedClassRank_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_26_places_and_localized_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_primesOver_sum_and_localized_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_under_fibre_sum_and_localized_class' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

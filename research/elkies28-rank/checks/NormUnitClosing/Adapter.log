@@ -1,0 +1,15 @@
+'Elkies28.E28Norm.dimNormSel_le_sixteen_add_e28LocalizedClassRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.twelve_le_e28LocalizedClassRank_of_unit_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.dimNormSel_le_28_of_localized_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.dimNormSel_eq_28_of_localized_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.e28LocalizedClassRank_eq_12_of_localized_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_localized_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.E28Norm.rank_elkies28_eq_28_of_explicit_localized_data' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
