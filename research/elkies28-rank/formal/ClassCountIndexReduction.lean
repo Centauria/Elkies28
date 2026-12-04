@@ -154,10 +154,8 @@ theorem twoTorsion_zmod_four_eq : (twoTorsion (ZMod 4) : Set (ZMod 4)) = {0, 2} 
 
 /-- The `2`-torsion of `ZMod 4` has two elements. -/
 theorem card_twoTorsion_zmod_four : Nat.card (twoTorsion (ZMod 4)) = 2 := by
-  have h := twoTorsion_zmod_four_eq
-  have hc : Nat.card (twoTorsion (ZMod 4)) = Nat.card ({0, 2} : Set (ZMod 4)) :=
-    Nat.card_congr (Equiv.setCongr h)
-  rw [hc, Nat.card_coe_set_eq, Set.ncard_pair (by decide)]
+  change Nat.card ((twoTorsion (ZMod 4) : Set (ZMod 4))) = 2
+  rw [twoTorsion_zmod_four_eq, Nat.card_coe_set_eq, Set.ncard_pair (by decide)]
 
 /-- `g = 1` for the cyclic group of order `4`. -/
 theorem finrank_twoTorsion_zmod_four :
@@ -179,12 +177,8 @@ theorem card_zmod_four : Nat.card (ZMod 4) = 4 := by
 
 /-- The `2`-adic valuation of `#(ZMod 4) = 4` is `2`, but `twoRank` is `1`. -/
 theorem factorization_card_zmod_four : (Nat.card (ZMod 4)).factorization 2 = 2 := by
-  have h4 : padicValNat 2 4 = 2 := by
-    rw [show (4 : ℕ) = 2 * 2 from rfl,
-      padicValNat.mul (by norm_num) (by norm_num), padicValNat_self]
-  have h : Nat.card (ZMod 4) = 4 := card_zmod_four
-  rw [h]
-  exact h4
+  rw [card_zmod_four, Nat.factorization_def _ (by norm_num), show (4 : ℕ) = 2 * 2 from rfl,
+    Nat.multiplicity_mul (by norm_num) (by norm_num), Nat.Prime.multiplicity_self]
 
 /-- Explicit formal refutation of `g = v_2(h)`: there is a finite abelian group whose
 class-number `2`-adic valuation differs from the `F_2`-dimension of its `2`-torsion. -/
@@ -219,10 +213,7 @@ theorem twoTorsion_eq_top_of_zmod_two (V : Type*) [AddCommGroup V] [Module (ZMod
 /-- For an `F_2`-vector space the `2`-torsion has the same cardinality as the space. -/
 theorem card_twoTorsion_of_zmod_two (V : Type*) [AddCommGroup V] [Module (ZMod 2) V] :
     Nat.card (twoTorsion V) = Nat.card V := by
-  have htop : twoTorsion V = ⊤ := twoTorsion_eq_top_of_zmod_two V
-  have hc : Nat.card (twoTorsion V) = Nat.card (⊤ : AddSubgroup V) :=
-    Nat.card_congr (Equiv.setCongr (congrArg (fun H : AddSubgroup V => (H : Set V)) htop))
-  rw [hc, AddSubgroup.card_top]
+  rw [twoTorsion_eq_top_of_zmod_two V, AddSubgroup.card_top]
 
 /-- For an `F_2`-vector space, `twoRank` is the ordinary dimension. -/
 theorem twoRank_eq_finrank_of_zmod_two (V : Type*) [AddCommGroup V] [Module (ZMod 2) V]
