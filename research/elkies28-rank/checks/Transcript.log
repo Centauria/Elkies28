@@ -1,0 +1,3 @@
+research/elkies28-rank/formal/Transcript.lean:85:11: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

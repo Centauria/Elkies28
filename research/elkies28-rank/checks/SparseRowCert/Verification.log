@@ -1,0 +1,3 @@
+OK payload_sha256 d41a44d0126b8b49b4cd8affad9481678c4ce9086adb52f266b424bd523c94f2 rows 149155 cols 92638
+OK 15520 literal rows, sorted distinct leads; Lean=TSV=CSR
+coverage_all_distinct_leads=True total_distinct_leads=15520

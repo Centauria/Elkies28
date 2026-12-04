@@ -1,0 +1,6 @@
+# rows 149155 columns 92638 nrows 149155 parse 0.16s
+total nnz 2252416 max 22 nonzero rows 149155
+distinct least 15520
+nnz hist [(1, 4), (3, 15511), (11, 6), (12, 149), (13, 1579), (14, 8001), (15, 21857), (16, 35705), (17, 34745), (18, 21275), (19, 8084), (20, 1911)]
+unsorted rows 0
+min col 0 max col 92637

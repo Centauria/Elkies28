@@ -1,0 +1,2 @@
+'Elkies28.PayloadSparseRows.hpivot' depends on axioms: [propext, Quot.sound]
+'Elkies28.PayloadSparseRows.hlt' depends on axioms: [propext]

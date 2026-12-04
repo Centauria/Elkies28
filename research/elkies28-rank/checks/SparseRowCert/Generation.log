@@ -1,0 +1,31 @@
+{
+  "csr": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/FullMatrix/data/RelationReduced.csr",
+  "sha256": "d41a44d0126b8b49b4cd8affad9481678c4ce9086adb52f266b424bd523c94f2",
+  "rows": 149155,
+  "cols": 92638,
+  "selected_rows": 15520,
+  "distinct_leads_all": 15520,
+  "tsv_sha256": "d90f01ffa84ab352b8d21fd30ab4ed09d47f12fb1ffedd70f3370aa0dd397069",
+  "lean": {
+    "PayloadDataOnly.lean": {
+      "bytes": 521430,
+      "sha256": "fc5cc394c094989b057d94d754780d5bd53f3d8314ba98b13267c813f28bc250"
+    },
+    "PayloadSortedOnly.lean": {
+      "bytes": 252,
+      "sha256": "12d9fbd2b25c7cc672f19f03a713538255c35f0f4a754e61d4417ece1d094b09"
+    },
+    "PayloadMinLinear.lean": {
+      "bytes": 287,
+      "sha256": "da7e807e82b197d8dd713cc4aca0f4743db07836b8145fbea244e023e4f0ddf4"
+    },
+    "PayloadOtherLinear.lean": {
+      "bytes": 425,
+      "sha256": "720876c9bd9c37ef2d45c14849e3b7ebc77958e02ea50b40420febf8326ea8ea"
+    },
+    "PayloadSparseFinal.lean": {
+      "bytes": 804,
+      "sha256": "a296713b5030881464e75c9160260ee59b96e592c17aeaba170c9bdc4afdfa8e"
+    }
+  }
+}

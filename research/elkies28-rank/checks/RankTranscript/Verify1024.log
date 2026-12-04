@@ -1,0 +1,7 @@
+OK pivots 1024 distinct_leads 1024 payload_rows 149155
+
+flipbit: FAIL xor equation at pivot 500
+
+dropbit: FAIL xor equation at pivot 700
+
+duplead: FAIL repeated lead 0
