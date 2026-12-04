@@ -121,3 +121,20 @@ backend failures were not treated as mathematical impossibility proofs. Sources
 include KSW arXiv:1606.07178, Elkies arXiv:2608.25406, Shukla–Stoll arXiv:2302.01640,
 Dokchitser–Dokchitser Theorem 1.4, Kato 2004 Theorem 18.4, and Elkies's Burgess
 paper DOI 10.1007/s40993-024-00601-x (zbMATH Zbl 1590.11072).
+
+## Formal draft collection: third follow-up run
+
+The scoped draft run `smx33yab0` completed with four accepted reports and additional
+salvaged compiling artifacts from ended members. It does not change the open target
+status. Its reusable content is a rigorous formal reduction layer: no rational
+2-primary torsion, an exact `F₂` half-saturation kernel and abstract saturation API,
+finite class-count/duality lemmas, correct alternating-radical parity criteria,
+Gram/regulator index scaling, and the mod-2 rank-bound interface.
+
+The seven persistent files are indexed with every remaining hypothesis in
+`formal/README.md`. Coordinator verification is reproducible through
+`checks/verify_draft_collection.py`: all seven source files compile, all 245 explicit
+named theorems/lemmas have standard foundational axioms only, and exact cross-file
+applications elaborate against the pinned curve. Matrix data and the right inverse
+were independently recomputed. The failed height-pairing experiment was excluded.
+No result here discharges `Bounds.upper`, the original unconditional upper bound.

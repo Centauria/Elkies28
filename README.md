@@ -32,6 +32,11 @@ settle this unconditional statement.
   certificate for the 28 published points.
 - `research/elkies28-rank/checks/F2Independence.txt`: output of that exact certificate.
 - `research/elkies28-rank/ledger.md`: Siege claims ledger, still open.
+- `research/elkies28-rank/formal/README.md`: index of seven checked standalone draft
+  reductions, their remaining hypotheses and the still-open upper bound.
+- `research/elkies28-rank/checks/verify_draft_collection.py`: reproducible Lean,
+  cross-file integration and matrix audit; the result is recorded in
+  `checks/FormalDraftCollection.log` and `checks/FormalDraftReview.md`.
 
 ## Local audit
 
@@ -41,7 +46,13 @@ The audit uses the installed Lean 4.33.1 and Mathlib environment:
 lean research/elkies28-rank/checks/StatementAudit.lean
 lean research/elkies28-rank/checks/LowerBoundLocal.lean
 (cd research/elkies28-rank/checks && sage -q F2Independence.sage)
+python3 research/elkies28-rank/checks/verify_draft_collection.py
 ```
+
+The draft-collection audit exits after about 30 seconds unless all seven standalone
+modules (245 named theorems/lemmas), their foundational axioms, cross-file interfaces
+and finite matrix certificate pass. The failed height-pairing experiment is excluded.
+This remains auxiliary verification, not a proof of the exact target.
 
 The full lower-bound Lean check took about 41 seconds and 7.8 GB RAM here. The Sage
 check writes `certificate.txt` in its working directory and takes about 2 seconds.
