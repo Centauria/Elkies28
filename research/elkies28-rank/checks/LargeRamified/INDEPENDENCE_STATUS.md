@@ -36,19 +36,24 @@ chi110 :
    求值都是参数，没有实例化到 K28。
 2. `ClassCharacterDimTwo/Claim.md:151-155` 和 `README.md:56-62` 明确说明外部
    principal-ideal/Kummer/Artin 计算尚未导入 Lean。
-3. 当前 checkout 不含报告所引用的 `chi110.support.txt`、`chi101.support.txt`、
-   生成/核验脚本或完整支持表，故不能从本仓库独立重放那两组外部 Kummer 数据。
+3. 原始外部支持表现已恢复到本地重放目录，并由
+   `src/K28KummerWitnessData.lean` 生成真实 `𝓞 K28Cubic.K` 中的两个显式整数元素及非零定理；
+   但这些元素尚不是 Lean 中的 ideal-square、类特征或独立性证明。
 4. `BigPrimeKummer.lean` 的 `deriv_mem_w`、`deriv_not_mem_w_sq`、
    `deriv_not_mem_u` 只是局部赋值；`largeRamified_hrel` 只给出 `2r+u=0`。二者都未
    被错误地用作独立性的替代证明。
 
-## 上界的额外边界
+## 上界现已形式化
 
-当前 Lean 中同样没有已实例化到真实 `W` 的 `finrank W ≤ 2`。已有
-`CoreRamifiedAdapter.lean` 的 `finrank_span_three_le_two` 需要 `z=x+y`；实际导数
-关系 `r₀+r₁+r₂=0` 目前只在 `DerivativeRelation` 的 GP 证书/报告中，
-`DerivativeRelationNoGo.lean` 也明确没有把它作为数域 Lean 定理导入。
-所以本次没有把“已有上界”当作无需证明的新前提。
+`src/K28LargeRamifiedUpperBound.lean` 现已在真实 K28 上证明：
+
+- `largeRamifiedClass_sum_eq_zero`：三个实际大分歧类之和为零；
+- `largeRamifiedClass_two_eq_add`：第三个类等于前两个类之和；
+- `finrank_largeRamifiedW_le_two : finrank (ZMod 2) ↥largeRamifiedW ≤ 2`。
+
+证明使用真实导数主理想的素理想分解及小素数支持，而非把抽象向量关系或上界作为前提。
+`verification/round2-direct/K28LargeRamifiedUpperBound.log` 给出了完整展开签名；三条定理的
+公理均恰为 `[propext, Classical.choice, Quot.sound]`。仍然缺少的是 `dim W ≥ 2`。
 
 ## 求值顺序
 

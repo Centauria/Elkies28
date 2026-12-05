@@ -1,0 +1,101 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:20:18: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:53:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:54:16: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
+
+Hint: Replace the deprecated name:
+  Ideal.le_pow_ramificationIdx'̲
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:110:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:119:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:38:10: warning: This simp argument is unused:
+  algebraMap_int_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:72:22: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K28Cubic.h, RepeatedFibre.Qr, derivative_add, derivative_mul, derivative_pow, h3, algebraMap_int_eq,
+    eq_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:72:30: warning: This simp argument is unused:
+  algebraMap_int_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K28Cubic.h, RepeatedFibre.Qr, derivative_add, derivative_mul, derivative_pow, h2, h3, eq_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:82:30: warning: This simp argument is unused:
+  algebraMap_int_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [K28Cubic.h, RepeatedFibre.Qs, derivative_add, derivative_mul, derivative_pow, h2, h3, eq_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:136:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:139:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:150:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:136:25: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:139:29: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28LargeRamifiedUpperBound.lean:150:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+theorem Elkies28.LargeRamifiedUpperBound.largeRamifiedClass_sum_eq_zero : Elkies28.LargeRamifiedFactorCover.largeRamifiedClass
+        0 +
+      Elkies28.LargeRamifiedFactorCover.largeRamifiedClass 1 +
+    Elkies28.LargeRamifiedFactorCover.largeRamifiedClass 2 =
+  0
+'Elkies28.LargeRamifiedUpperBound.largeRamifiedClass_sum_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.LargeRamifiedUpperBound.largeRamifiedClass_two_eq_add : Elkies28.LargeRamifiedFactorCover.largeRamifiedClass
+    2 =
+  Elkies28.LargeRamifiedFactorCover.largeRamifiedClass 0 + Elkies28.LargeRamifiedFactorCover.largeRamifiedClass 1
+'Elkies28.LargeRamifiedUpperBound.largeRamifiedClass_two_eq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.LargeRamifiedUpperBound.finrank_largeRamifiedW_le_two : finrank (ZMod 2)
+    ↥Elkies28.LargeRamifiedFactorCover.largeRamifiedW ≤
+  2
+'Elkies28.LargeRamifiedUpperBound.finrank_largeRamifiedW_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

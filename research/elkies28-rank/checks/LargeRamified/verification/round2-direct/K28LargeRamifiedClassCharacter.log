@@ -1,0 +1,75 @@
+def Elkies28.classGroupChar.{u_1, u_2} : {R : Type u_1} →
+  {K : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : IsDedekindDomain R] →
+        [inst_2 : Field K] →
+          [inst_3 : Algebra R K] →
+            [inst_4 : IsFractionRing R K] →
+              (Phi : (FractionalIdeal R⁰ K)ˣ →* Multiplicative (ZMod 2)) →
+                (toPrincipalIdeal R K).range ≤ Phi.ker → ClassGroup R →* Multiplicative (ZMod 2)
+theorem Elkies28.classGroupChar_mk.{u_1, u_2} : ∀ {R : Type u_1} {K : Type u_2} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  (Phi : (FractionalIdeal R⁰ K)ˣ →* Multiplicative (ZMod 2)) (hPhi : (toPrincipalIdeal R K).range ≤ Phi.ker)
+  (I : (FractionalIdeal R⁰ K)ˣ), (Elkies28.classGroupChar Phi hPhi) ((ClassGroup.mk K) I) = Phi I
+def Elkies28.classGroupFunctional.{u_1, u_2} : {R : Type u_1} →
+  {K : Type u_2} →
+    [inst : CommRing R] →
+      [inst_1 : IsDedekindDomain R] →
+        [inst_2 : Field K] →
+          [inst_3 : Algebra R K] →
+            [inst_4 : IsFractionRing R K] →
+              (Phi : (FractionalIdeal R⁰ K)ˣ →* Multiplicative (ZMod 2)) →
+                (toPrincipalIdeal R K).range ≤ Phi.ker →
+                  Additive (ClassGroup R) ⧸ (Elkies28.TwoRankQuotient.twoMap (Additive (ClassGroup R))).range →ₗ[ZMod 2]
+                    ZMod 2
+@[defeq] theorem Elkies28.classGroupFunctional_modTwoQuot.{u_1, u_2} : ∀ {R : Type u_1} {K : Type u_2}
+  [inst : CommRing R] [inst_1 : IsDedekindDomain R] [inst_2 : Field K] [inst_3 : Algebra R K]
+  [inst_4 : IsFractionRing R K] (Phi : (FractionalIdeal R⁰ K)ˣ →* Multiplicative (ZMod 2))
+  (hPhi : (toPrincipalIdeal R K).range ≤ Phi.ker) (c : ClassGroup R),
+  (Elkies28.classGroupFunctional Phi hPhi)
+      ((Elkies28.ClassRankMatrix.modTwoQuot (Additive (ClassGroup R))) (Additive.ofMul c)) =
+    Multiplicative.toAdd ((Elkies28.classGroupChar Phi hPhi) c)
+def Elkies28.LargeRamifiedFactorCover.smallLocalizedFunctional : (Phi :
+    (FractionalIdeal
+          (↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))⁰
+          Elkies28.FactorRingTransport.FactorField)ˣ →*
+      Multiplicative (ZMod 2)) →
+  (toPrincipalIdeal (↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          Elkies28.FactorRingTransport.FactorField).range ≤
+      Phi.ker →
+    Additive
+          (ClassGroup
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField)) ⧸
+        (Elkies28.TwoRankQuotient.twoMap
+            (Additive
+              (ClassGroup
+                ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer
+                    Elkies28.FactorRingTransport.FactorField)))).range →ₗ[ZMod 2]
+      ZMod 2
+@[defeq] theorem Elkies28.LargeRamifiedFactorCover.smallLocalizedFunctional_largeRamifiedClass : ∀
+  (Phi :
+    (FractionalIdeal
+          (↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))⁰
+          Elkies28.FactorRingTransport.FactorField)ˣ →*
+      Multiplicative (ZMod 2))
+  (hPhi :
+    (toPrincipalIdeal
+          (↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          Elkies28.FactorRingTransport.FactorField).range ≤
+      Phi.ker)
+  (i : Fin 3),
+  (Elkies28.LargeRamifiedFactorCover.smallLocalizedFunctional Phi hPhi)
+      (Elkies28.LargeRamifiedFactorCover.largeRamifiedClass i) =
+    Multiplicative.toAdd
+      ((Elkies28.classGroupChar Phi hPhi)
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          (Elkies28.LargeRamifiedFactorCover.vr i).classGroupMk))
+'Elkies28.classGroupChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.classGroupChar_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.classGroupFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.classGroupFunctional_modTwoQuot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.smallLocalizedFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.smallLocalizedFunctional_largeRamifiedClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
