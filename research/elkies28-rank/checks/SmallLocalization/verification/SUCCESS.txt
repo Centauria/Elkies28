@@ -1,0 +1,1 @@
+SUCCESS: actual small-place residue deletion preserves localized class group/rank; not gS=13.

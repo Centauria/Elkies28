@@ -1,0 +1,61 @@
+def Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv.{u_1, u_2} : {R : Type u_1} →
+  [inst : CommRing R] →
+    [inst_1 : IsDedekindDomain R] →
+      (K : Type u_2) →
+        [inst_2 : Field K] →
+          [inst_3 : Algebra R K] →
+            [inst_4 : IsFractionRing R K] →
+              (T : Set (IsDedekindDomain.HeightOneSpectrum R)) →
+                (v₁ v₂ : IsDedekindDomain.HeightOneSpectrum R) →
+                  v₁ ∈ T →
+                    v₁.classGroupMk * v₂.classGroupMk = 1 →
+                      ClassGroup ↥(T.integer K) ≃* ClassGroup ↥((insert v₂ T).integer K)
+'Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28SmallLocalization.transported_under_rationalPlace : ∀ (p : ℕ) (hp : Nat.Prime p)
+  (v : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K28Cubic.K)),
+  v.asIdeal.LiesOver (Ideal.span {↑p}) →
+    IsDedekindDomain.HeightOneSpectrum.under (NumberField.RingOfIntegers ℚ)
+        (Elkies28.FactorRingTransport.factorHeightOneSpectrumEquiv_K28.symm v) =
+      Elkies28.K28SmallLocalization.rationalPlace p hp
+'Elkies28.K28SmallLocalization.transported_under_rationalPlace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28SmallLocalization.smallResidueSix_classTorsionRank2 : SelmerUnitClass.classTorsionRank2
+    ↥(Elkies28.K28SmallLocalization.degreeOneThree.integer Elkies28.FactorRingTransport.FactorField) =
+  SelmerUnitClass.classTorsionRank2
+    ↥(Elkies28.K28SmallLocalization.smallResidueSix.integer Elkies28.FactorRingTransport.FactorField)
+'Elkies28.K28SmallLocalization.smallResidueSix_classTorsionRank2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28SmallLocalization.allBadPlaces_classTorsionRank2_withoutResidueTwo : SelmerUnitClass.classTorsionRank2
+    ↥((Elkies28.K28SmallLocalization.withoutResidueTwo Elkies28.K28SmallLocalization.allBadPlaces).integer
+        Elkies28.FactorRingTransport.FactorField) =
+  SelmerUnitClass.classTorsionRank2
+    ↥(Elkies28.K28SmallLocalization.allBadPlaces.integer Elkies28.FactorRingTransport.FactorField)
+'Elkies28.K28SmallLocalization.allBadPlaces_classTorsionRank2_withoutResidueTwo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28SmallLocalization.smallRationalPrimes_eq_smallRationalPlaces : Elkies28.K28SmallLocalization.smallRationalPrimes =
+  Elkies28.LargeRamifiedFactorCover.smallRationalPlaces
+'Elkies28.K28SmallLocalization.smallRationalPrimes_eq_smallRationalPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28SmallLocalization.smallBadPlaces_eq_smallPlaces : Elkies28.K28SmallLocalization.smallBadPlaces =
+  Elkies28.LargeRamifiedFactorCover.smallPlaces
+'Elkies28.K28SmallLocalization.smallBadPlaces_eq_smallPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28SmallLocalization.withoutResidueTwo_smallPlaces : Elkies28.K28SmallLocalization.withoutResidueTwo
+    Elkies28.LargeRamifiedFactorCover.smallPlaces =
+  Elkies28.LargeRamifiedFactorCover.smallPlaces \
+    {Elkies28.K28SmallResidueTwo.Factor.sevenVTwo, Elkies28.K28SmallResidueTwo.Factor.elevenVTwo,
+      Elkies28.K28SmallResidueTwo.Factor.thirteenVTwo}
+'Elkies28.K28SmallLocalization.withoutResidueTwo_smallPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28SmallLocalization.smallPlaces_sdiff_classTorsionRank2 : SelmerUnitClass.classTorsionRank2
+    ↥((Elkies28.LargeRamifiedFactorCover.smallPlaces \
+            {Elkies28.K28SmallResidueTwo.Factor.sevenVTwo, Elkies28.K28SmallResidueTwo.Factor.elevenVTwo,
+              Elkies28.K28SmallResidueTwo.Factor.thirteenVTwo}).integer
+        Elkies28.FactorRingTransport.FactorField) =
+  SelmerUnitClass.classTorsionRank2
+    ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField)
+'Elkies28.K28SmallLocalization.smallPlaces_sdiff_classTorsionRank2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
