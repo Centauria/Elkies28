@@ -36,9 +36,9 @@ chi110 :
    求值都是参数，没有实例化到 K28。
 2. `ClassCharacterDimTwo/Claim.md:151-155` 和 `README.md:56-62` 明确说明外部
    principal-ideal/Kummer/Artin 计算尚未导入 Lean。
-3. 原始外部支持表现已恢复到本地重放目录，并由
-   `src/K28KummerWitnessData.lean` 生成真实 `𝓞 K28Cubic.K` 中的两个显式整数元素及非零定理；
-   但这些元素尚不是 Lean 中的 ideal-square、类特征或独立性证明。
+3. 原始外部支持表已恢复到本地重放目录；`src/K28KummerWitness.lean` 的真实 K28
+   Kummer witness 基础设施已直接编译。自动生成的大支持表文件仍有确定性 heartbeat
+   超时，未作为成功 Lean 交付；这些数值尚不是 ideal-square、类特征或独立性证明。
 4. `BigPrimeKummer.lean` 的 `deriv_mem_w`、`deriv_not_mem_w_sq`、
    `deriv_not_mem_u` 只是局部赋值；`largeRamified_hrel` 只给出 `2r+u=0`。二者都未
    被错误地用作独立性的替代证明。

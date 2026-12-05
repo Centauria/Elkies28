@@ -10,10 +10,11 @@ Successful checks:
 - `K28LargeRamifiedUpperBound.log`: the actual K28 relation
   `largeRamifiedClass 0 + largeRamifiedClass 1 + largeRamifiedClass 2 = 0` and
   `finrank (ZMod 2) ↥largeRamifiedW ≤ 2`, with full signatures and axioms.
-- `K28KummerWitness.log` and `K28KummerWitness-olean.log`: the real K28 Kummer witness
-  infrastructure.
-- `K28KummerWitnessData.log`: the generated explicit chi110/chi101 integral witnesses and
-  nonzero theorems (only after this direct check exits successfully).
+- `K28KummerWitness-olean.log`: the real K28 Kummer witness infrastructure and its standard
+  three-axiom report.
+
+The generated large support-table file is not listed: its direct check hit deterministic
+heartbeat timeouts, so it is not a verified deliverable.
 
 No file in this directory is evidence that chi110/chi101 class characters, their independent
 evaluations, or `finrank largeRamifiedW = 2` have been constructed. The unfinished Artin bridge
