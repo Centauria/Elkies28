@@ -1,0 +1,334 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:71:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment67.v34]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:74:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment71.v20]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:77:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment83.v43]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:80:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment89.v29]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:83:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment101.v72]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:86:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment103.v90]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:89:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment107.v30]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:92:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment107.v75]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:95:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment107.v2]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:98:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment109.v92]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:101:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment131.v38]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:104:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment131.v15]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:107:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment131.v78]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:110:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment137.v130]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:113:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment137.v23]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:116:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment137.v121]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:119:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment139.v126]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:122:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment157.v49]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:125:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment163.v123]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:128:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment173.v93]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:131:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment181.v135]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:134:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment193.v102]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:137:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment197.v76]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:140:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment211.v194]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:143:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment211.v13]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:146:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment211.v4]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:149:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment227.v138]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:152:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment229.v31]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:155:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment239.v190]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:158:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment251.v210]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:161:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment251.v136]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:164:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment251.v156]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:167:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment257.v215]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:170:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment263.v37]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:173:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment269.v141]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:176:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment269.v57]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:179:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment269.v71]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:182:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment271.v85]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:185:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment271.v177]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment25To64.lean:188:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [rawSegment, residuePrime, translatedRoot, Elkies28.K28RawSegment271.v9]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Elkies28.K28RawSegment25To64.scalar_segment_67_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_71_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_83_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_89_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_101_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_103_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_109_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133649_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_139_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_157_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_163_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_173_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_181_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_193_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_197_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133650_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_227_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_229_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_239_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133651_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_257_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.scalar_segment_263_class_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133652_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133653_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Elkies28.K28RawSegment25To64.rawSegment : Fin 40 → HeightOneSpectrum (𝓞 K28Cubic.K)
+def Elkies28.K28RawSegment25To64.rawColumn : Fin 40 → ℕ
+def Elkies28.K28RawSegment25To64.residuePrime : Fin 40 → ℕ
+def Elkies28.K28RawSegment25To64.rawTag : Fin 40 → ℕ
+def Elkies28.K28RawSegment25To64.translatedRoot : Fin 40 → ℤ
+def Elkies28.K28RawSegment25To64.ordinaryClassSegment : Fin 40 → ClassGroup (𝓞 K28Cubic.K)
+theorem Elkies28.K28RawSegment25To64.rawSegment_mem_primesOver : ∀ (i : Fin 40),
+  (rawSegment i).asIdeal ∈ (Ideal.span {↑(residuePrime i)}).primesOver (𝓞 K28Cubic.K)
+theorem Elkies28.K28RawSegment25To64.rawSegment_eq_span : ∀ (i : Fin 40),
+  (rawSegment i).asIdeal = Ideal.span {↑(residuePrime i), (aeval K28PrimeThree.theta) (X - C (translatedRoot i))}
+theorem Elkies28.K28RawSegment25To64.rawSegment_absNorm : ∀ (i : Fin 40),
+  Ideal.absNorm (rawSegment i).asIdeal = residuePrime i
+theorem Elkies28.K28RawSegment25To64.rawSegment_root_transform : ∀ (i : Fin 40),
+  -(↑K28Cubic.c1 * ↑(rawTag i) + ↑K28Cubic.k) = ↑(translatedRoot i)
+theorem Elkies28.K28RawSegment25To64.rawSegment_rawEval : ∀ (i : Fin 40), rawEval (residuePrime i) ↑(rawTag i) = 0
+theorem Elkies28.K28RawSegment25To64.raw_row_133647_segment : 1 • Additive.ofMul (ordinaryClassSegment 6) +
+      1 • Additive.ofMul (ordinaryClassSegment 7) +
+    1 • Additive.ofMul (ordinaryClassSegment 8) =
+  0
+theorem Elkies28.K28RawSegment25To64.raw_row_133648_segment : 1 • Additive.ofMul (ordinaryClassSegment 10) +
+      1 • Additive.ofMul (ordinaryClassSegment 11) +
+    1 • Additive.ofMul (ordinaryClassSegment 12) =
+  0
+'Elkies28.K28RawSegment25To64.rawSegment_mem_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.rawSegment_inertiaDeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.rawSegment_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.rawSegment_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.rawSegment_root_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.rawSegment_rawEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.rawSegment_hEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133647_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment25To64.raw_row_133648_segment' depends on axioms: [propext, Classical.choice, Quot.sound]

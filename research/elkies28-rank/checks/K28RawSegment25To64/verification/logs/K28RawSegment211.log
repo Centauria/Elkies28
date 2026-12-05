@@ -1,0 +1,71 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:23:40: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:148:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:156:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:164:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:346:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:352:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:358:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28RawSegment25To64/src/K28RawSegment211.lean:374:34: warning: This simp argument is unused:
+  map_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.image_singleton] at hmap
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Elkies28.K28RawSegment211.rawEval_model_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.rawRoot19_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.rawRoot157_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.rawRoot200_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.not_p211_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.h_map_p211' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.primesOver_p211_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.scalar_p211_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.mk0_prime194_mul_prime13_mul_prime4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawSegment211.raw_row_133650_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.raw_row_133650_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.absNorm_prime194' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.absNorm_prime13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawSegment211.absNorm_prime4' depends on axioms: [propext, Classical.choice, Quot.sound]

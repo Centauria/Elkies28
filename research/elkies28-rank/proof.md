@@ -1380,3 +1380,43 @@ The actual remaining work is still:
 In other words, the goal still lacks a proof of $g_S=13$ and $g_S\le13$.
 No final `rank_elkies28` theorem is inferred from these bounded components.
 The ledger gate remains `NOT YET: the goal #1 is open`.
+
+## Raw factor-base columns 25--64: coordinator review of the unfinished member files
+
+The last m3 run in `smxaszk7i` ended abandoned without a submitted solution.
+No artificial verdict was issued for that member. Instead the coordinator
+reviewed its complete unified 40-column segment and independently copied all
+28 modules in its dependency closure into a fresh review directory.
+
+The resulting persistent component is `checks/K28RawSegment25To64/`. Its main
+family is literally
+```lean
+Elkies28.K28RawSegment25To64.rawSegment :
+  Fin 40 → HeightOneSpectrum (𝓞 K28Cubic.K)
+```
+with zero-based raw columns 25--64. Every member is proved to lie over the
+specified rational prime, to have the translated-root ideal-generating form,
+absolute norm equal to that prime and inertia degree one. The raw and translated
+polynomial evaluations and the exact sign convention are proved, not inferred
+from a positionally sorted GP output.
+
+The per-prime files construct complete fibres over 26 rational primes: nineteen
+linear-plus-irreducible-quadratic splittings and seven completely split fibres,
+namely 107, 131, 137, 211, 251, 269 and 271. They prove the ordinary scalar or
+quadratic-complement class relations. The unified segment exports its retained
+versions and the seven scalar rows 133647--133653. All forty source columns
+and all seven row locations were separately compared with
+`checks/FullMatrix/data/Columns.txt` and `RelationInteger.csr`.
+
+Both the independent-copy replay and the canonical package replay completed with
+28 exit-zero builds. The 229 raw axiom reports contain only `propext`,
+`Classical.choice` and `Quot.sound`. The common helper, which lacked an
+independent member success receipt, was freshly rebuilt rather than assumed
+from its old olean. Only the accepted fixed-67 `K28PrimeThree` cache was
+adopted, not rerun; the 1351 raw matrix modules were not rebuilt.
+
+This is a **bounded 40-coordinate proof** (ledger #394, check #395). It supplies
+neither the rest of `Fin 92638`, global zero-column deletion, ordinary
+surjectivity and kernel exactness, BDF generation, small-localized rank nor
+`g_S=13`. The gate still reports `NOT YET: the goal #1 is open`.
+The checkpoint records a stalled bounded claim, not progress on the exact goal.

@@ -1,0 +1,2066 @@
+{
+  "count": 229,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28RawSegment101.log",
+      "name": "Elkies28.K28RawSegment101.rawRoot56_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment101.log",
+      "name": "Elkies28.K28RawSegment101.primesOver_oneHundredOne_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment101.log",
+      "name": "Elkies28.K28RawSegment101.absNorm_prime72",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment101.log",
+      "name": "Elkies28.K28RawSegment101.scalar_oneHundredOne_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment101.log",
+      "name": "Elkies28.K28RawSegment101.scalar_oneHundredOne_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment103.log",
+      "name": "Elkies28.K28RawSegment103.rawRoot32_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment103.log",
+      "name": "Elkies28.K28RawSegment103.primesOver_oneHundredThree_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment103.log",
+      "name": "Elkies28.K28RawSegment103.absNorm_prime90",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment103.log",
+      "name": "Elkies28.K28RawSegment103.scalar_oneHundredThree_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment103.log",
+      "name": "Elkies28.K28RawSegment103.scalar_oneHundredThree_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.rawRoot16_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.rawRoot33_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.rawRoot72_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.not_oneHundredSeven_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.h_map_oneHundredSeven",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.primesOver_oneHundredSeven_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.scalar_oneHundredSeven_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.mk0_prime30_mul_prime75_mul_prime2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.raw_row_133647_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.raw_row_133647_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.absNorm_prime30",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.absNorm_prime75",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment107.log",
+      "name": "Elkies28.K28RawSegment107.absNorm_prime2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment109.log",
+      "name": "Elkies28.K28RawSegment109.rawRoot97_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment109.log",
+      "name": "Elkies28.K28RawSegment109.primesOver_oneHundredNine_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment109.log",
+      "name": "Elkies28.K28RawSegment109.absNorm_prime92",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment109.log",
+      "name": "Elkies28.K28RawSegment109.scalar_oneHundredNine_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment109.log",
+      "name": "Elkies28.K28RawSegment109.scalar_oneHundredNine_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.rawRoot0_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.rawRoot60_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.rawRoot95_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.not_oneHundredThirtyOne_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.h_map_oneHundredThirtyOne",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.primesOver_oneHundredThirtyOne_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.scalar_oneHundredThirtyOne_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.mk0_prime38_mul_prime15_mul_prime78",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.raw_row_133648_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.raw_row_133648_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.absNorm_prime38",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.absNorm_prime15",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment131.log",
+      "name": "Elkies28.K28RawSegment131.absNorm_prime78",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.rawRoot49_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.rawRoot102_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.rawRoot129_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.not_p137_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.h_map_p137",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.primesOver_p137_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.scalar_p137_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.mk0_prime130_mul_prime23_mul_prime121",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.raw_row_133649_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.raw_row_133649_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.absNorm_prime130",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.absNorm_prime23",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment137.log",
+      "name": "Elkies28.K28RawSegment137.absNorm_prime121",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment139.log",
+      "name": "Elkies28.K28RawSegment139.rawRoot48_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment139.log",
+      "name": "Elkies28.K28RawSegment139.primesOver_p139_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment139.log",
+      "name": "Elkies28.K28RawSegment139.absNorm_prime126",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment139.log",
+      "name": "Elkies28.K28RawSegment139.scalar_p139_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment139.log",
+      "name": "Elkies28.K28RawSegment139.scalar_p139_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment157.log",
+      "name": "Elkies28.K28RawSegment157.rawRoot93_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment157.log",
+      "name": "Elkies28.K28RawSegment157.primesOver_p157_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment157.log",
+      "name": "Elkies28.K28RawSegment157.absNorm_prime49",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment157.log",
+      "name": "Elkies28.K28RawSegment157.scalar_p157_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment157.log",
+      "name": "Elkies28.K28RawSegment157.scalar_p157_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment163.log",
+      "name": "Elkies28.K28RawSegment163.rawRoot128_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment163.log",
+      "name": "Elkies28.K28RawSegment163.primesOver_p163_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment163.log",
+      "name": "Elkies28.K28RawSegment163.absNorm_prime123",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment163.log",
+      "name": "Elkies28.K28RawSegment163.scalar_p163_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment163.log",
+      "name": "Elkies28.K28RawSegment163.scalar_p163_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment173.log",
+      "name": "Elkies28.K28RawSegment173.rawRoot133_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment173.log",
+      "name": "Elkies28.K28RawSegment173.primesOver_p173_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment173.log",
+      "name": "Elkies28.K28RawSegment173.absNorm_prime93",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment173.log",
+      "name": "Elkies28.K28RawSegment173.scalar_p173_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment173.log",
+      "name": "Elkies28.K28RawSegment173.scalar_p173_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment181.log",
+      "name": "Elkies28.K28RawSegment181.rawRoot91_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment181.log",
+      "name": "Elkies28.K28RawSegment181.primesOver_p181_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment181.log",
+      "name": "Elkies28.K28RawSegment181.absNorm_prime135",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment181.log",
+      "name": "Elkies28.K28RawSegment181.scalar_p181_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment181.log",
+      "name": "Elkies28.K28RawSegment181.scalar_p181_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment193.log",
+      "name": "Elkies28.K28RawSegment193.rawRoot105_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment193.log",
+      "name": "Elkies28.K28RawSegment193.primesOver_p193_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment193.log",
+      "name": "Elkies28.K28RawSegment193.absNorm_prime102",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment193.log",
+      "name": "Elkies28.K28RawSegment193.scalar_p193_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment193.log",
+      "name": "Elkies28.K28RawSegment193.scalar_p193_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment197.log",
+      "name": "Elkies28.K28RawSegment197.rawRoot164_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment197.log",
+      "name": "Elkies28.K28RawSegment197.primesOver_p197_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment197.log",
+      "name": "Elkies28.K28RawSegment197.absNorm_prime76",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment197.log",
+      "name": "Elkies28.K28RawSegment197.scalar_p197_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment197.log",
+      "name": "Elkies28.K28RawSegment197.scalar_p197_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.rawRoot19_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.rawRoot157_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.rawRoot200_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.not_p211_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.h_map_p211",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.primesOver_p211_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.scalar_p211_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.mk0_prime194_mul_prime13_mul_prime4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.raw_row_133650_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.raw_row_133650_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.absNorm_prime194",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.absNorm_prime13",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment211.log",
+      "name": "Elkies28.K28RawSegment211.absNorm_prime4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment227.log",
+      "name": "Elkies28.K28RawSegment227.rawRoot117_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment227.log",
+      "name": "Elkies28.K28RawSegment227.primesOver_p227_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment227.log",
+      "name": "Elkies28.K28RawSegment227.absNorm_prime138",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment227.log",
+      "name": "Elkies28.K28RawSegment227.scalar_p227_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment227.log",
+      "name": "Elkies28.K28RawSegment227.scalar_p227_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment229.log",
+      "name": "Elkies28.K28RawSegment229.rawRoot45_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment229.log",
+      "name": "Elkies28.K28RawSegment229.primesOver_p229_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment229.log",
+      "name": "Elkies28.K28RawSegment229.absNorm_prime31",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment229.log",
+      "name": "Elkies28.K28RawSegment229.scalar_p229_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment229.log",
+      "name": "Elkies28.K28RawSegment229.scalar_p229_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment239.log",
+      "name": "Elkies28.K28RawSegment239.rawRoot43_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment239.log",
+      "name": "Elkies28.K28RawSegment239.primesOver_p239_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment239.log",
+      "name": "Elkies28.K28RawSegment239.absNorm_prime190",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment239.log",
+      "name": "Elkies28.K28RawSegment239.scalar_p239_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment239.log",
+      "name": "Elkies28.K28RawSegment239.scalar_p239_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.rawRoot23_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.rawRoot103_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.rawRoot156_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.not_p251_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.h_map_p251",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.primesOver_p251_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.scalar_p251_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.mk0_prime210_mul_prime136_mul_prime156",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.raw_row_133651_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.raw_row_133651_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.absNorm_prime210",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.absNorm_prime136",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment251.log",
+      "name": "Elkies28.K28RawSegment251.absNorm_prime156",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment257.log",
+      "name": "Elkies28.K28RawSegment257.rawRoot205_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment257.log",
+      "name": "Elkies28.K28RawSegment257.primesOver_p257_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment257.log",
+      "name": "Elkies28.K28RawSegment257.absNorm_prime215",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment257.log",
+      "name": "Elkies28.K28RawSegment257.scalar_p257_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment257.log",
+      "name": "Elkies28.K28RawSegment257.scalar_p257_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_67_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_71_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_83_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_89_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_101_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_103_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_109_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133649_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_139_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_157_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_163_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_173_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_181_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_193_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_197_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133650_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_227_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_229_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_239_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133651_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_257_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.scalar_segment_263_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133652_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133653_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_mem_primesOver",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_inertiaDeg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_absNorm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_eq_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_root_transform",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_rawEval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.rawSegment_hEval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133647_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment25To64.log",
+      "name": "Elkies28.K28RawSegment25To64.raw_row_133648_segment",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment263.log",
+      "name": "Elkies28.K28RawSegment263.rawRoot23_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment263.log",
+      "name": "Elkies28.K28RawSegment263.primesOver_p263_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment263.log",
+      "name": "Elkies28.K28RawSegment263.absNorm_prime37",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment263.log",
+      "name": "Elkies28.K28RawSegment263.scalar_p263_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment263.log",
+      "name": "Elkies28.K28RawSegment263.scalar_p263_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.rawRoot2_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.rawRoot115_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.rawRoot141_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.not_p269_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.h_map_p269",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.primesOver_p269_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.scalar_p269_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.mk0_prime141_mul_prime57_mul_prime71",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.raw_row_133652_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.raw_row_133652_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.absNorm_prime141",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.absNorm_prime57",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment269.log",
+      "name": "Elkies28.K28RawSegment269.absNorm_prime71",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.rawRoot16_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.rawRoot133_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.rawRoot155_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.not_p271_dvd_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.h_map_p271",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.primesOver_p271_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.scalar_p271_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.mk0_prime85_mul_prime177_mul_prime9",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.raw_row_133653_additive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.raw_row_133653_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.absNorm_prime85",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.absNorm_prime177",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment271.log",
+      "name": "Elkies28.K28RawSegment271.absNorm_prime9",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment67.log",
+      "name": "Elkies28.K28RawSegment67.rawRoot51_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment67.log",
+      "name": "Elkies28.K28RawSegment67.primesOver_sixtySeven_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment67.log",
+      "name": "Elkies28.K28RawSegment67.absNorm_prime34",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment67.log",
+      "name": "Elkies28.K28RawSegment67.scalar_sixtySeven_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment67.log",
+      "name": "Elkies28.K28RawSegment67.scalar_sixtySeven_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment71.log",
+      "name": "Elkies28.K28RawSegment71.rawRoot62_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment71.log",
+      "name": "Elkies28.K28RawSegment71.primesOver_seventyOne_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment71.log",
+      "name": "Elkies28.K28RawSegment71.absNorm_prime20",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment71.log",
+      "name": "Elkies28.K28RawSegment71.scalar_seventyOne_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment71.log",
+      "name": "Elkies28.K28RawSegment71.scalar_seventyOne_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment83.log",
+      "name": "Elkies28.K28RawSegment83.rawRoot16_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment83.log",
+      "name": "Elkies28.K28RawSegment83.primesOver_eightyThree_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment83.log",
+      "name": "Elkies28.K28RawSegment83.absNorm_prime43",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment83.log",
+      "name": "Elkies28.K28RawSegment83.scalar_eightyThree_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment83.log",
+      "name": "Elkies28.K28RawSegment83.scalar_eightyThree_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment89.log",
+      "name": "Elkies28.K28RawSegment89.rawRoot3_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment89.log",
+      "name": "Elkies28.K28RawSegment89.primesOver_eightyNine_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment89.log",
+      "name": "Elkies28.K28RawSegment89.absNorm_prime29",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment89.log",
+      "name": "Elkies28.K28RawSegment89.scalar_eightyNine_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegment89.log",
+      "name": "Elkies28.K28RawSegment89.scalar_eightyNine_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegmentCommon.log",
+      "name": "Elkies28.K28RawSegment.rawEval_model_change",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegmentCommon.log",
+      "name": "Elkies28.K28RawSegment.rawRoot_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawSegmentCommon.log",
+      "name": "Elkies28.K28RawSegment.not_dvd_exponent_of_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+RAW_COLUMNS_25_TO_64_MATCH=PASS (40 columns, 26 rational primes)
+PRIME_ROOT_AND_TRANSLATED_VECTOR_MATCH=PASS
+RAW_SPLIT_RELATIONS_133647_TO_133653=PASS
+FIBRE_COUNTS={67: 1, 71: 1, 83: 1, 89: 1, 101: 1, 103: 1, 107: 3, 109: 1, 131: 3, 137: 3, 139: 1, 157: 1, 163: 1, 173: 1, 181: 1, 193: 1, 197: 1, 211: 3, 227: 1, 229: 1, 239: 1, 251: 3, 257: 1, 263: 1, 269: 3, 271: 3}
+All forty vectors and the seven split scalar rows rechecked against FullMatrix/data, independent of the Lean proof.
