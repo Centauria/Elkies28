@@ -1,0 +1,35 @@
+[meter] request {"utc": "2026-12-05T19:55:27.442964+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28LargeRamifiedFactorCover.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28LargeRamifiedFactorCover.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0050-K28LargeRamifiedFactorCover.log"}
+[meter] spawn {"utc": "2026-12-05T19:55:27.442964+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28LargeRamifiedFactorCover.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28LargeRamifiedFactorCover.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28LargeRamifiedFactorCover.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28LargeRamifiedFactorCover.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedFactorCover.lean:42:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedFactorCover.lean:48:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedFactorCover.lean:91:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedFactorCover.lean:200:60: warning: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+
+Hint: Replace the deprecated name:
+  Set.s̲diff_subset
+'Elkies28.LargeRamifiedFactorCover.newPlaces_eq_sixPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.largeRamified_hcover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.largeRamified_hrel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 53316, "child_exit_code": 0, "wall_seconds": 12.721179400046822, "process_lifetime_seconds": 12.3459464, "peak_rss_bytes": 3392458752, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 9.59375, "cpu_kernel_seconds": 3.09375, "cpu_seconds": 12.6875, "ended_utc": "2026-12-05T19:55:40.164668+00:00", "live_peak_rss_bytes": 3392458752, "status": "ok", "wrapper_exit_code": 0}

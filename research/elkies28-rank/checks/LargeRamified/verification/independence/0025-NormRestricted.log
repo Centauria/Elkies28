@@ -1,0 +1,59 @@
+[meter] request {"utc": "2026-12-05T19:52:30.122684+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormRestricted.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormRestricted.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0025-NormRestricted.log"}
+[meter] spawn {"utc": "2026-12-05T19:52:30.122684+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormRestricted.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormRestricted.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormRestricted.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormRestricted.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:19:0: warning: Definition `Elkies28.KummerNorm.normRestrictedZMod2Module` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:34:0: warning: automatically included section variable(s) unused in theorem `Elkies28.KummerNorm.range_μ_le_normRestricted`:
+  [NumberField F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:65:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:60:0: warning: Definition `Elkies28.KummerNorm.finite_normRestricted` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:60:0: warning: Definition `finite_normRestricted` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:84:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:86:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:87:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormRestricted.lean:88:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.KummerNorm.range_μ_le_normRestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.KummerNorm.rank_le_normRestrictedDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 21012, "child_exit_code": 0, "wall_seconds": 10.353485999978147, "process_lifetime_seconds": 10.1191892, "peak_rss_bytes": 3342831616, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 7.375, "cpu_kernel_seconds": 2.90625, "cpu_seconds": 10.28125, "ended_utc": "2026-12-05T19:52:40.476946+00:00", "live_peak_rss_bytes": 3342831616, "status": "ok", "wrapper_exit_code": 0}

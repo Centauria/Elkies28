@@ -1,0 +1,45 @@
+[meter] request {"utc": "2026-12-05T19:52:47.282699+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28RepeatedRoots.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28RepeatedRoots.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0030-K28RepeatedRoots.log"}
+[meter] spawn {"utc": "2026-12-05T19:52:47.283699+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28RepeatedRoots.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28RepeatedRoots.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28RepeatedRoots.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28RepeatedRoots.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28RepeatedRoots.lean:52:18: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+'Elkies28.K28RepeatedRoots.card_primesOver_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RepeatedRoots.seventeen_sq_dvd_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RepeatedRoots.nineteen_sq_dvd_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28RepeatedRoots.lean:91:37: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+'Elkies28.K28RepeatedRoots.Big48463.not_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RepeatedRoots.Big48463.card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28RepeatedRoots.lean:109:40: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+'Elkies28.K28RepeatedRoots.Big20650099.not_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RepeatedRoots.Big20650099.card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28RepeatedRoots.lean:128:43: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+'Elkies28.K28RepeatedRoots.BigP1.not_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RepeatedRoots.BigP1.card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28RepeatedRoots.lean:148:43: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+'Elkies28.K28RepeatedRoots.BigP2.not_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RepeatedRoots.BigP2.card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 15772, "child_exit_code": 0, "wall_seconds": 10.82178830000339, "process_lifetime_seconds": 10.5896649, "peak_rss_bytes": 3347333120, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 8.03125, "cpu_kernel_seconds": 2.734375, "cpu_seconds": 10.765625, "ended_utc": "2026-12-05T19:52:58.105324+00:00", "live_peak_rss_bytes": 3347333120, "status": "ok", "wrapper_exit_code": 0}

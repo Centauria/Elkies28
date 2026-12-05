@@ -1,0 +1,44 @@
+[meter] request {"utc": "2026-12-05T19:54:43.239129+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\PrimeThreeLiteral.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\PrimeThreeLiteral.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0046-PrimeThreeLiteral.log"}
+[meter] spawn {"utc": "2026-12-05T19:54:43.239129+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\PrimeThreeLiteral.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\PrimeThreeLiteral.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\PrimeThreeLiteral.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\PrimeThreeLiteral.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\PrimeThreeLiteral.lean:22:8: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\PrimeThreeLiteral.lean:23:8: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\PrimeThreeLiteral.lean:30:8: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\PrimeThreeLiteral.lean:31:8: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.PrimeThreeLiteral.primesOverRingEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeThreeLiteral.factorPrimesOverEquiv_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeThreeLiteral.liesOver_iff_span_natGenerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeThreeLiteral.card_underFiber_eq_K28_span_natGenerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.PrimeThreeLiteral.card_underFiber_v3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.PrimeThreeLiteral.card_underFiber_v3bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 9148, "child_exit_code": 0, "wall_seconds": 12.482713799981866, "process_lifetime_seconds": 12.1084782, "peak_rss_bytes": 3349102592, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 9.765625, "cpu_kernel_seconds": 2.71875, "cpu_seconds": 12.484375, "ended_utc": "2026-12-05T19:54:55.722103+00:00", "live_peak_rss_bytes": 3349102592, "status": "ok", "wrapper_exit_code": 0}

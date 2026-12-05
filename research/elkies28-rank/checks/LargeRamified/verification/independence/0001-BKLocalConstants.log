@@ -1,0 +1,31 @@
+[meter] request {"utc": "2026-12-05T19:50:25.588960+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BKLocalConstants.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BKLocalConstants.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0001-BKLocalConstants.log"}
+[meter] spawn {"utc": "2026-12-05T19:50:25.589473+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BKLocalConstants.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BKLocalConstants.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BKLocalConstants.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BKLocalConstants.lean"}
+'ElkiesBK.Δ_lit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.c4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.Δ_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.Δ_toCharNeTwoNF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.vD_2' depends on axioms: [propext]
+'ElkiesBK.vD_P1' depends on axioms: [propext]
+'ElkiesBK.vD_P2' depends on axioms: [propext]
+'ElkiesBK.vC_3' depends on axioms: [propext]
+'ElkiesBK.vC_P2' depends on axioms: [propext]
+'ElkiesBK.PhiM_eq' does not depend on any axioms
+'ElkiesBK.PhiA_eq' does not depend on any axioms
+'ElkiesBK.nConst_eq' depends on axioms: [propext]
+'ElkiesBK.uConst_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.u_add_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.vDisc_all' depends on axioms: [propext]
+'ElkiesBK.vC4_all' depends on axioms: [propext]
+'ElkiesBK.prime_smallPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.prime_dvd_prod_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.prime_dvd_ΔZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.red_classification' does not depend on any axioms
+'ElkiesBK.even_valuation_list' does not depend on any axioms
+'ElkiesBK.bk_bound_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.bkBound_eq_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.dimSel_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.classRank_ge_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.selmer_finrank_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElkiesBK.rank_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 45028, "child_exit_code": 0, "wall_seconds": 10.72603409999283, "process_lifetime_seconds": 10.5132212, "peak_rss_bytes": 3354292224, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 7.359375, "cpu_kernel_seconds": 3.171875, "cpu_seconds": 10.53125, "ended_utc": "2026-12-05T19:50:36.315019+00:00", "live_peak_rss_bytes": 3354292224, "status": "ok", "wrapper_exit_code": 0}

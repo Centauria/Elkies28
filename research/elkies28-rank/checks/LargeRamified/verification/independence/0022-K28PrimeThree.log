@@ -1,0 +1,28 @@
+[meter] request {"utc": "2026-12-05T19:52:24.235738+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28PrimeThree.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28PrimeThree.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0022-K28PrimeThree.log"}
+[meter] spawn {"utc": "2026-12-05T19:52:24.236739+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28PrimeThree.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28PrimeThree.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28PrimeThree.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28PrimeThree.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28PrimeThree.lean:14:4: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28PrimeThree.lean:134:40: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28PrimeThree.lean:179:6: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+'Elkies28.K28PrimeThree.exponent_dvd_norm_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.minpoly_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.norm_derivative_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.not_three_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.normalizedFactors_h_map_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PrimeThree.card_primesOver_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 42260, "child_exit_code": 0, "wall_seconds": 12.285611400031485, "process_lifetime_seconds": 12.0391359, "peak_rss_bytes": 3361251328, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 9.328125, "cpu_kernel_seconds": 2.84375, "cpu_seconds": 12.171875, "ended_utc": "2026-12-05T19:52:36.521602+00:00", "live_peak_rss_bytes": 3361251328, "status": "ok", "wrapper_exit_code": 0}

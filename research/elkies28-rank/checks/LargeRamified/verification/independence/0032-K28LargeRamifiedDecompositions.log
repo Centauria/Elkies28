@@ -1,0 +1,58 @@
+[meter] request {"utc": "2026-12-05T19:52:58.166569+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28LargeRamifiedDecompositions.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28LargeRamifiedDecompositions.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0032-K28LargeRamifiedDecompositions.log"}
+[meter] spawn {"utc": "2026-12-05T19:52:58.166569+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28LargeRamifiedDecompositions.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28LargeRamifiedDecompositions.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28LargeRamifiedDecompositions.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28LargeRamifiedDecompositions.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedDecompositions.lean:49:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedDecompositions.lean:56:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedDecompositions.lean:62:23: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedDecompositions.lean:131:0: warning: automatically included section variable(s) unused in theorem `Elkies28.RepeatedFibre.w_inertia`:
+  hr
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hr in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28LargeRamifiedDecompositions.lean:137:0: warning: automatically included section variable(s) unused in theorem `Elkies28.RepeatedFibre.u_inertia`:
+  hr
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hr in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Elkies28.LargeRamifiedDecompositions.P1.span_eq_ramified_sq_mul_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P1.classGroupMk_ramified_sq_mul_simple_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P1.two_nsmul_ramified_add_simple_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P1.extendedHom_two_nsmul_ramified_add_simple_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P2.span_eq_ramified_sq_mul_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P2.classGroupMk_ramified_sq_mul_simple_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P2.two_nsmul_ramified_add_simple_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedDecompositions.P2.extendedHom_two_nsmul_ramified_add_simple_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[meter] result {"pid": 21876, "child_exit_code": 0, "wall_seconds": 12.734890700026881, "process_lifetime_seconds": 12.5029503, "peak_rss_bytes": 3371986944, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 9.5625, "cpu_kernel_seconds": 3.15625, "cpu_seconds": 12.71875, "ended_utc": "2026-12-05T19:53:10.902084+00:00", "live_peak_rss_bytes": 3371986944, "status": "ok", "wrapper_exit_code": 0}

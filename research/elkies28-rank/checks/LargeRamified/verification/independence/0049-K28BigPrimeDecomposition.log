@@ -1,0 +1,24 @@
+[meter] request {"utc": "2026-12-05T19:55:17.181105+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28BigPrimeDecomposition.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28BigPrimeDecomposition.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0049-K28BigPrimeDecomposition.log"}
+[meter] spawn {"utc": "2026-12-05T19:55:17.181105+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28BigPrimeDecomposition.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28BigPrimeDecomposition.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\K28BigPrimeDecomposition.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\K28BigPrimeDecomposition.lean"}
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\K28BigPrimeDecomposition.lean:52:34: warning: This simp argument is unused:
+  map_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.image_singleton] at hfactor
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Elkies28.BigPrimeKummer.primesOver_20650099_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BigPrimeKummer.span_20650099_eq_ramified_sq_mul_simple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BigPrimeKummer.classGroupMk_ramified_sq_mul_simple_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BigPrimeKummer.two_nsmul_ramified_add_simple_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BigPrimeKummer.extendedHom_two_nsmul_ramified_add_simple_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[meter] result {"pid": 15840, "child_exit_code": 0, "wall_seconds": 10.203879799984861, "process_lifetime_seconds": 9.8252509, "peak_rss_bytes": 3355799552, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 7.078125, "cpu_kernel_seconds": 3.046875, "cpu_seconds": 10.125, "ended_utc": "2026-12-05T19:55:27.384919+00:00", "live_peak_rss_bytes": 3355799552, "status": "ok", "wrapper_exit_code": 0}

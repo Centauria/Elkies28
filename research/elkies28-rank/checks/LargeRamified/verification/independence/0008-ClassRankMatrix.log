@@ -1,0 +1,25 @@
+[meter] request {"utc": "2026-12-05T19:50:47.171334+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\ClassRankMatrix.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\ClassRankMatrix.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0008-ClassRankMatrix.log"}
+[meter] spawn {"utc": "2026-12-05T19:50:47.172334+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\ClassRankMatrix.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\ClassRankMatrix.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\ClassRankMatrix.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\ClassRankMatrix.lean"}
+'Elkies28.ClassRankMatrix.finrank_le_card_sub_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.finrank_eq_card_sub_rank_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.sum_eq_sum_of_notMem_range_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.sum_restrict_columns_of_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.span_range_modTwoQuot_eq_top_of_twoSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank_of_twoSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_eq_card_sub_rank_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank_of_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank_of_int_twoSpan' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_le_card_sub_of_le_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.twoRank_le_twenty_of_payload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.classRank_le_twenty_of_payload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.classTorsionRank2_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.ClassRankMatrix.rank_of_row_fin_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[meter] result {"pid": 31460, "child_exit_code": 0, "wall_seconds": 10.327523399959318, "process_lifetime_seconds": 10.1198381, "peak_rss_bytes": 3355185152, "peak_rss_source": "GetProcessMemoryInfo.PeakWorkingSetSize after exit", "cpu_user_seconds": 7.546875, "cpu_kernel_seconds": 2.6875, "cpu_seconds": 10.234375, "ended_utc": "2026-12-05T19:50:57.499818+00:00", "live_peak_rss_bytes": 3355185152, "status": "ok", "wrapper_exit_code": 0}
