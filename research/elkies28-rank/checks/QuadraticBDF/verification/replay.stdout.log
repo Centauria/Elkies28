@@ -1,0 +1,14 @@
+2026-12-05T18:08:42Z	AnalyticInterface	0	11
+2026-12-05T18:08:45Z	QuadraticLandauBridge	0	3
+2026-12-05T18:08:49Z	K28QuadraticBackward	0	4
+2026-12-05T18:08:52Z	K28QuadraticInfinity	0	3
+2026-12-05T18:08:55Z	K28QuadraticDegree	0	3
+2026-12-05T18:08:58Z	K28QuadraticFactorization	0	3
+2026-12-05T18:09:02Z	K28QuadraticFrobenius	0	4
+2026-12-05T18:09:05Z	Audit	0	3
+2026-12-05T18:09:08Z	K28QuadraticZeroFree	0	3
+2026-12-05T18:09:11Z	K28BDFQuadraticSelector	0	3
+2026-12-05T18:09:13Z	K28BDFQuadraticZeroFree	0	2
+2026-12-05T18:09:17Z	CompatibilityLayer	0	4
+QUADRATIC_CFT_ANALYTIC_REPLAY_OK: 12 fresh modules including AnalyticInterface; 68 clean axiom reports
+SUCCESS: actual quadratic CFT/Landau generators with Re>31/32 only; BDF/half-plane and hg remain open.

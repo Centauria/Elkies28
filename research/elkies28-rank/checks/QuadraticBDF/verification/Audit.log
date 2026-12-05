@@ -1,0 +1,101 @@
+K28Backward.ideleClassHom_ker : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K],
+  (K28Backward.ideleClassHom K).ker = New.principalIdele.range ⊔ New.idelesUnitOff ∅
+K28Backward.ideleClassHom_uniformizer : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K] (v : New.FinPlace K),
+  (K28Backward.ideleClassHom K) ((New.locIdele v) (New.uniformizer v)) =
+    IsDedekindDomain.HeightOneSpectrum.classGroupMk v
+K28Backward.ideleClassHom_surjective : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K],
+  Function.Surjective ⇑(K28Backward.ideleClassHom K)
+@K28Backward.galoisQZOfClassCharacter_apply : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  (κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ) (a : (New.𝔸f K)ˣ) (g : Gal(New.Ω/K)),
+  (New.artinMap Gal(New.Ω/K)) a = ↑g →
+    ↑(K28Backward.galoisQZOfClassCharacter κ) g = Multiplicative.toAdd (κ ((K28Backward.ideleClassHom K) a))
+@K28Backward.galoisQZOfClassCharacter_sq : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  {κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ},
+  κ ^ 2 = 1 → 2 • K28Backward.galoisQZOfClassCharacter κ = 0
+@K28Backward.galoisQZOfClassCharacter_ne_zero : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  {κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ},
+  κ ≠ 1 → K28Backward.galoisQZOfClassCharacter κ ≠ 0
+@K28Backward.galoisQZOfClassCharacter_inertia : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  (κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ) (v : New.FinPlace K),
+  New.inertiaGroup Gal(New.Ω/K) (New.placeOver v) ≤ New.QZChar.ker (K28Backward.galoisQZOfClassCharacter κ)
+@K28Backward.galoisQZOfClassCharacter_complexConj : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  (κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ) {c : Gal(New.Ω/K)},
+  New.IsComplexConj c → ↑(K28Backward.galoisQZOfClassCharacter κ) c = 0
+@K28Backward.index_ker_eq_two : ∀ {G : Type} [inst : Group G] {κ : G →* Multiplicative New.QZ},
+  κ ^ 2 = 1 → κ ≠ 1 → κ.ker.index = 2
+@K28Backward.finrank_classQuadraticH : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  {κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ},
+  κ ^ 2 = 1 → κ ≠ 1 → Module.finrank K (K28Backward.classQuadraticH κ) = 2
+@K28Backward.isTotallyReal_classQuadraticH : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  [NumberField.IsTotallyReal K] (κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ),
+  NumberField.IsTotallyReal (K28Backward.classQuadraticH κ)
+@K28Backward.artinHeckeChar_prime_eq_classCharacter : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  {κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ},
+  κ ^ 2 = 1 →
+    ∀ (v : New.FinPlace K),
+      (New.QZChar.artinHeckeChar (K28Backward.galoisQZOfClassCharacter κ)) v.asIdeal =
+        ↑(New.qzToComplex (κ (IsDedekindDomain.HeightOneSpectrum.classGroupMk v)))
+@K28Backward.rayClass_modulus_eq_top : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  (κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ), ⋯.choose = ⊤
+@K28Backward.rayClass_nonprincipal : ∀ {K : Type} [inst : Field K] [inst_1 : New.EmbeddedNumberField K]
+  {κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ}, κ ≠ 1 → ¬⋯.choose.IsPrincipal
+@K28Backward.k28_quadratic_artin_factorization : ∀
+  {κ : ClassGroup (NumberField.RingOfIntegers K28Cubic.K) →* Multiplicative New.QZ},
+  κ ^ 2 = 1 →
+    κ ≠ 1 →
+      have x := ⋯;
+      have x := Fintype.ofFinite (Gal(New.Ω/K28Cubic.K) ⧸ ↑(K28Backward.classQuadraticU κ) →* Multiplicative New.QZ);
+      ∃ ψ,
+        ψ ≠ 1 ∧
+          ∀ (s : ℂ),
+            1 < s.re →
+              NumberField.dedekindZeta (K28Backward.classQuadraticH κ) s =
+                NumberField.dedekindZeta K28Cubic.K s *
+                  New.QZChar.artinHeckeL (New.pullbackQZChar (K28Backward.classQuadraticU κ) ψ) s
+@K28Backward.k28_refined_quadratic_factorization : ∀
+  {κ : ClassGroup (NumberField.RingOfIntegers K28Cubic.K) →* Multiplicative New.QZ},
+  κ ^ 2 = 1 →
+    κ ≠ 1 →
+      have x := ⋯;
+      have x := Fintype.ofFinite (Gal(New.Ω/K28Cubic.K) ⧸ ↑(K28Backward.classQuadraticU κ) →* Multiplicative New.QZ);
+      ∃ ψ,
+        ψ ≠ 1 ∧
+          New.pullbackQZChar (K28Backward.classQuadraticU κ) ψ = K28Backward.galoisQZOfClassCharacter κ ∧
+            ∀ (s : ℂ),
+              1 < s.re →
+                NumberField.dedekindZeta (K28Backward.classQuadraticH κ) s =
+                  NumberField.dedekindZeta K28Cubic.K s *
+                    New.QZChar.artinHeckeL (K28Backward.galoisQZOfClassCharacter κ) s
+@K28Backward.k28_ray_class_dictionary : ∀
+  {κ : ClassGroup (NumberField.RingOfIntegers K28Cubic.K) →* Multiplicative New.QZ},
+  κ ^ 2 = 1 →
+    κ ≠ 1 →
+      ∃ m,
+        ∃ (_ : m ≠ ⊥),
+          ∃ χ,
+            m = ⊤ ∧
+              ¬χ.IsPrincipal ∧
+                (∀ (v : New.FinPlace K28Cubic.K),
+                    χ.toFun v.asIdeal = ↑(New.qzToComplex (κ (IsDedekindDomain.HeightOneSpectrum.classGroupMk v)))) ∧
+                  New.entireRayHeckeL K28Cubic.K χ = New.QZChar.artinHeckeL (K28Backward.galoisQZOfClassCharacter κ)
+K28Backward.k28_isTotallyReal_classQuadraticH : ∀
+  (κ : ClassGroup (NumberField.RingOfIntegers K28Cubic.K) →* Multiplicative New.QZ),
+  NumberField.IsTotallyReal (K28Backward.classQuadraticH κ)
+'K28Backward.ideleClassHom_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.ideleClassHom_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.ideleClassHom_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.galoisQZOfClassCharacter_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.galoisQZOfClassCharacter_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.galoisQZOfClassCharacter_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.galoisQZOfClassCharacter_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.galoisQZOfClassCharacter_complexConj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.index_ker_eq_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.finrank_classQuadraticH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.isTotallyReal_classQuadraticH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.artinHeckeChar_prime_eq_classCharacter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.rayClass_modulus_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.rayClass_nonprincipal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.k28_quadratic_artin_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.k28_refined_quadratic_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.k28_ray_class_dictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K28Backward.k28_isTotallyReal_classQuadraticH' depends on axioms: [propext, Classical.choice, Quot.sound]
