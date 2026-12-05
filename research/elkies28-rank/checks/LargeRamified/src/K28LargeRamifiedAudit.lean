@@ -1,0 +1,16 @@
+import K28LargeRamifiedKernel
+
+#print sig Elkies28.LargeRamifiedFactorCover.newPlaces_eq_sixPlaces
+#print sig Elkies28.LargeRamifiedFactorCover.smallPlaces_eq_factorPrimesAbove
+#print sig Elkies28.LargeRamifiedFactorCover.largeRamified_hcover
+#print sig Elkies28.LargeRamifiedFactorCover.largeRamified_hrel
+#print sig Elkies28.LargeRamifiedFactorCover.ker_small_to_full_modTwo
+
+#print axioms Elkies28.LargeRamifiedFactorCover.newPlaces_eq_sixPlaces
+#print axioms Elkies28.LargeRamifiedFactorCover.smallPlaces_eq_factorPrimesAbove
+#print axioms Elkies28.LargeRamifiedFactorCover.full_diff_small
+#print axioms Elkies28.LargeRamifiedFactorCover.sixPlaces_eq_range_union
+#print axioms Elkies28.LargeRamifiedFactorCover.largeRamified_hcover
+#print axioms Elkies28.LargeRamifiedFactorCover.largeRamified_hrel
+#print axioms Elkies28.CoreExact.ker_integer_extension_modTwo_ramified
+#print axioms Elkies28.LargeRamifiedFactorCover.ker_small_to_full_modTwo

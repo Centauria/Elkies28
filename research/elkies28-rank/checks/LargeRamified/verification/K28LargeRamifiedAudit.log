@@ -1,0 +1,57 @@
+theorem Elkies28.LargeRamifiedFactorCover.newPlaces_eq_sixPlaces : Elkies28.LargeRamifiedFactorCover.newPlaces =
+  Elkies28.LargeRamifiedFactorCover.sixPlaces
+theorem Elkies28.LargeRamifiedFactorCover.smallPlaces_eq_factorPrimesAbove : Elkies28.LargeRamifiedFactorCover.smallPlaces =
+  Elkies28.NormalFactor.FactorPrimesAbove ElkiesDescent.e28Normal Elkies28.LargeRamifiedFactorCover.smallRationalPlaces
+    Elkies28.E28Norm.e28Factor
+theorem Elkies28.LargeRamifiedFactorCover.largeRamified_hcover : (fun v =>
+      Additive.ofMul
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          v.classGroupMk)) ''
+    (Elkies28.LargeRamifiedFactorCover.fullPlaces \ Elkies28.LargeRamifiedFactorCover.smallPlaces) =
+  (Set.range fun i =>
+      Additive.ofMul
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          (Elkies28.LargeRamifiedFactorCover.vr i).classGroupMk)) ∪
+    Set.range fun i =>
+      Additive.ofMul
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          (Elkies28.LargeRamifiedFactorCover.vu i).classGroupMk)
+theorem Elkies28.LargeRamifiedFactorCover.largeRamified_hrel : ∀ (i : Fin 3),
+  2 •
+        Additive.ofMul
+          ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+              ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+            (Elkies28.LargeRamifiedFactorCover.vr i).classGroupMk) +
+      Additive.ofMul
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          (Elkies28.LargeRamifiedFactorCover.vu i).classGroupMk) =
+    0
+theorem Elkies28.LargeRamifiedFactorCover.ker_small_to_full_modTwo : (AddMonoidHom.toZModLinearMap 2
+      (Elkies28.CoreExact.inducedMap
+        (MonoidHom.toAdditive
+          (Elkies28.CoreExact.integerClassExtension Elkies28.FactorRingTransport.FactorField
+            Elkies28.LargeRamifiedFactorCover.smallPlaces_subset_full)))).ker =
+  Submodule.span (ZMod 2)
+    (Set.range fun i =>
+      (Elkies28.ClassRankMatrix.modTwoQuot
+          (Additive
+            (ClassGroup
+              ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))))
+        (Additive.ofMul
+          ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+              ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+            (Elkies28.LargeRamifiedFactorCover.vr i).classGroupMk)))
+'Elkies28.LargeRamifiedFactorCover.newPlaces_eq_sixPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.smallPlaces_eq_factorPrimesAbove' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.full_diff_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.sixPlaces_eq_range_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.largeRamified_hcover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.largeRamified_hrel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.CoreExact.ker_integer_extension_modTwo_ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.LargeRamifiedFactorCover.ker_small_to_full_modTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
