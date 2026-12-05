@@ -1,0 +1,86 @@
+theorem Elkies28.BDF.extendedHom_classGroupMk_eq_one.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  (S : Set (IsDedekindDomain.HeightOneSpectrum R)),
+  ∀ v ∈ S, (ClassGroup.extendedHom R ↥(S.integer K)) v.classGroupMk = 1
+def Elkies28.BDFExact.integerInclusion.{u_1, u_2} : {R : Type u_1} →
+  [inst : CommRing R] →
+    [inst_1 : IsDedekindDomain R] →
+      (K : Type u_2) →
+        [inst_2 : Field K] →
+          [inst_3 : Algebra R K] →
+            [inst_4 : IsFractionRing R K] →
+              {S₀ S : Set (IsDedekindDomain.HeightOneSpectrum R)} → S₀ ⊆ S → ↥(S₀.integer K) →ₐ[R] ↥(S.integer K)
+theorem Elkies28.BDFExact.integerClassExtension_eq_extendedHom.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ S : Set (IsDedekindDomain.HeightOneSpectrum R)} (h : S₀ ⊆ S),
+  Elkies28.BDFExact.integerClassExtension K h = ClassGroup.extendedHom ↥(S₀.integer K) ↥(S.integer K)
+theorem Elkies28.BDFExact.integer_extendedHom_surjective.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ S : Set (IsDedekindDomain.HeightOneSpectrum R)} (h : S₀ ⊆ S),
+  Function.Surjective ⇑(Elkies28.BDFExact.integerClassExtension K h)
+theorem Elkies28.BDFExact.ker_integer_extension_eq_diff.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ S : Set (IsDedekindDomain.HeightOneSpectrum R)} (h : S₀ ⊆ S),
+  (Elkies28.BDFExact.integerClassExtension K h).ker =
+    Subgroup.closure ((fun v => (ClassGroup.extendedHom R ↥(S₀.integer K)) v.classGroupMk) '' (S \ S₀))
+theorem Elkies28.BDFExact.extendedHom_classGroupMk_eq_one.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ : Set (IsDedekindDomain.HeightOneSpectrum R)},
+  ∀ v ∈ S₀, (ClassGroup.extendedHom R ↥(S₀.integer K)) v.classGroupMk = 1
+theorem Elkies28.BDFExact.ker_inducedMap_linear.{u_1, u_2} : ∀ {C : Type u_1} {D : Type u_2} [inst : AddCommGroup C]
+  [inst_1 : AddCommGroup D] (e : C →+ D),
+  Function.Surjective ⇑e →
+    ∀ (G : Set C),
+      e.ker = AddSubgroup.closure G →
+        (AddMonoidHom.toZModLinearMap 2 (Elkies28.BDFExact.inducedMap e)).ker =
+          Submodule.span (ZMod 2) (⇑(Elkies28.ClassRankMatrix.modTwoQuot C) '' G)
+theorem Elkies28.BDFExact.ker_integer_extension_modTwo.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ S : Set (IsDedekindDomain.HeightOneSpectrum R)} (h : S₀ ⊆ S),
+  (AddMonoidHom.toZModLinearMap 2
+        (Elkies28.BDFExact.inducedMap (MonoidHom.toAdditive (Elkies28.BDFExact.integerClassExtension K h)))).ker =
+    Submodule.span (ZMod 2)
+      (⇑(Elkies28.ClassRankMatrix.modTwoQuot (Additive (ClassGroup ↥(S₀.integer K)))) ''
+        (fun v => Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) v.classGroupMk)) '' (S \ S₀))
+theorem Elkies28.BDFExact.ker_integer_extension_modTwo_ramified.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ S : Set (IsDedekindDomain.HeightOneSpectrum R)} {n : ℕ} (h : S₀ ⊆ S)
+  (vr vu : Fin n → IsDedekindDomain.HeightOneSpectrum R),
+  ((fun v => Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) v.classGroupMk)) '' (S \ S₀) =
+      (Set.range fun i => Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) (vr i).classGroupMk)) ∪
+        Set.range fun i => Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) (vu i).classGroupMk)) →
+    (∀ (i : Fin n),
+        2 • Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) (vr i).classGroupMk) +
+            Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) (vu i).classGroupMk) =
+          0) →
+      (AddMonoidHom.toZModLinearMap 2
+            (Elkies28.BDFExact.inducedMap (MonoidHom.toAdditive (Elkies28.BDFExact.integerClassExtension K h)))).ker =
+        Submodule.span (ZMod 2)
+          (Set.range fun i =>
+            (Elkies28.ClassRankMatrix.modTwoQuot (Additive (ClassGroup ↥(S₀.integer K))))
+              (Additive.ofMul ((ClassGroup.extendedHom R ↥(S₀.integer K)) (vr i).classGroupMk)))
+theorem Elkies28.BDFExact.modTwoQuot_eq_zero_of_two_nsmul_add_eq_zero.{u_1} : ∀ {C : Type u_1} [inst : AddCommGroup C]
+  (r u : C), 2 • r + u = 0 → (Elkies28.ClassRankMatrix.modTwoQuot C) u = 0
+theorem Elkies28.BDFExact.finrank_span_three_le_two.{u_3} : ∀ {V : Type u_3} [inst : AddCommGroup V]
+  [inst_1 : Module (ZMod 2) V] (x y z : V),
+  z = x + y → Module.finrank (ZMod 2) ↥(Submodule.span (ZMod 2) (Set.range ![x, y, z])) ≤ 2
+def Elkies28.BDFExact.smallPrimeClasses.{u_1} : (K : Type u_1) →
+  [inst : Field K] → [NumberField K] → ℕ → Set (ClassGroup (NumberField.RingOfIntegers K))
+theorem Elkies28.BDFExact.twoSpan_of_bdf_small_prime_generation.{u_1} : ∀ {K : Type u_1} [inst : Field K]
+  [inst_1 : NumberField K] (T : ℕ) (B : Set (ClassGroup (NumberField.RingOfIntegers K))),
+  Subgroup.closure (Elkies28.BDFExact.smallPrimeClasses K T) = ⊤ →
+    Elkies28.BDFExact.smallPrimeClasses K T ⊆ ↑(Subgroup.closure B) →
+      Elkies28.F2Duality.twoSpan (Additive (ClassGroup (NumberField.RingOfIntegers K))) (⇑Additive.ofMul '' B) = ⊤
+'Elkies28.BDF.extendedHom_classGroupMk_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.integerClassExtension_eq_extendedHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.integer_extendedHom_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.ker_integer_extension_eq_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.extendedHom_classGroupMk_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.ker_inducedMap_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.ker_integer_extension_modTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.ker_integer_extension_modTwo_ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.modTwoQuot_eq_zero_of_two_nsmul_add_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BDFExact.finrank_span_three_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.twoSpan_of_bdf_small_prime_generation' depends on axioms: [propext, Classical.choice, Quot.sound]

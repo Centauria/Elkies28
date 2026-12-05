@@ -1,0 +1,868 @@
+[
+  {
+    "module": "logs/Audit.log",
+    "declaration": "Elkies28.K28BFDCoverage.classGroupMk_exists_primeNorm_mul_eq_one_of_absNorm_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Audit.log",
+    "declaration": "Elkies28.K28BFDCoverage.classGroupMk_eq_one_of_absNorm_cube",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Audit.log",
+    "declaration": "Elkies28.K28BFDCoverage.smallPrimeClasses_subset_closure_primeNorm",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BDFAdapter.log",
+    "declaration": "Elkies28.BDFExact.twoSpan_of_bdf_small_prime_generation",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.\u0394_lit",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.c4_eq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.\u0394_pos",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.\u0394_toCharNeTwoNF",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vD_2",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vD_P1",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vD_P2",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vC_3",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vC_P2",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.nConst_eq",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.uConst_eq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.u_add_n",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vDisc_all",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.vC4_all",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.prime_smallPairs",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.prime_dvd_prod_pow",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.prime_dvd_\u0394Z",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.bk_bound_tight",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.bkBound_eq_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.dimSel_le_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.classRank_ge_20",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.selmer_finrank_le_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/BKLocalConstants.log",
+    "declaration": "ElkiesBK.rank_le_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDF.extendedHom_classGroupMk_eq_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.integerClassExtension_eq_extendedHom",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.integer_extendedHom_surjective",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension_eq_diff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.extendedHom_classGroupMk_eq_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.ker_inducedMap_linear",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension_modTwo",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension_modTwo_ramified",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.modTwoQuot_eq_zero_of_two_nsmul_add_eq_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.finrank_span_three_le_two",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/Certificate.log",
+    "declaration": "Elkies28.BDFExact.twoSpan_of_bdf_small_prime_generation",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.ClassCount.two_pow_twoRank_dvd_card",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.ClassCount.twoRank_le_twentyone_of_card_lt",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.ClassCount.exists_twoRank_ne_factorization",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.ClassCount.exists_card_lt_two_pow_22_twoRank_eq_21",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.ClassCount.rank_eq_twentyeight_of_card_lt_two_pow_22",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.F2Duality.span_eq_top_iff_forall_dual_apply_eq_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.F2Duality.twoSpan_eq_top_iff_forall_char",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.F2Duality.heckeSum_eq_card_of_trivial",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.IndexRegulator.classNumber_eq_card_subgroup_mul_index",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.IndexRegulator.classUnitIndex_identity",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.IndexRegulator.saturation_factor_wrong",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.IndexRegulator.regulator_bound_insufficient",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.IndexRegulator.no_uniform_bound_of_regulator",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.TwoRankQuotient.finrank_quotient_range_eq_twoRank",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.TwoRankQuotient.twoRank_le_card_of_generates",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.Reduction.rank_eq_twentyeight_of_inputs",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.Reduction.regulatorData_identity",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.Reduction.factorBase_generates_iff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassCountIndexReduction.log",
+    "declaration": "Elkies28.Reduction.twoRank_le_card_of_generates",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.finrank_le_card_sub_rank",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.finrank_eq_card_sub_rank_iff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.sum_eq_sum_of_notMem_range_eq_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.sum_restrict_columns_of_empty",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.span_range_modTwoQuot_eq_top_of_twoSpan",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank_of_twoSpan",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_eq_card_sub_rank_iff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank_of_int",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_le_card_sub_rank_of_int_twoSpan",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_le_card_sub_of_le_rank",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.twoRank_le_twenty_of_payload",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.classRank_le_twenty_of_payload",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.classTorsionRank2_shape",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ClassRankMatrix.log",
+    "declaration": "Elkies28.ClassRankMatrix.rank_of_row_fin_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ExactW.log",
+    "declaration": "Elkies28.BDFExact.ker_inducedMap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ExactW.log",
+    "declaration": "Elkies28.BDFExact.ker_inducedMap_linear",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ExactW.log",
+    "declaration": "Elkies28.BDFExact.modTwoQuot_eq_zero_of_two_nsmul_add_eq_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ExactWClass.log",
+    "declaration": "Elkies28.BDFExact.ker_integerExtension_toAdditive",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ExactWClass.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension_modTwo",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ExactWClass.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension_modTwo_ramified",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/HKill.log",
+    "declaration": "Elkies28.BDF.extendedHom_classGroupMk_eq_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/HKill.log",
+    "declaration": "Elkies28.BDF.integer_map_asIdeal_eq_top",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/K28CubicCoverage.log",
+    "declaration": "Elkies28.K28BFDCoverage.classGroupMk_exists_primeNorm_mul_eq_one_of_absNorm_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/K28CubicCoverage.log",
+    "declaration": "Elkies28.K28BFDCoverage.classGroupMk_eq_one_of_absNorm_cube",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/K28CubicCoverage.log",
+    "declaration": "Elkies28.K28BFDCoverage.smallPrimeClasses_subset_closure_primeNorm",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/LocalizationAdapter.log",
+    "declaration": "Elkies28.BDFExact.integerClassExtension_eq_extendedHom",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/LocalizationAdapter.log",
+    "declaration": "Elkies28.BDFExact.integer_extendedHom_surjective",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/LocalizationAdapter.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/LocalizationAdapter.log",
+    "declaration": "Elkies28.BDFExact.extendedHom_classGroupMk_eq_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/LocalizationAdapter.log",
+    "declaration": "Elkies28.BDFExact.ker_integer_extension_eq_diff",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.mem_of_prime_dvd_prod",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.lucas_primality_of_list",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.prime_315574902691581877528345013999136728634663121",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.prime_376018840263193489397987439236873583997122096511452343225772113000611087671413",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.prime_P1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.prime_P2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/PrattCertificates.log",
+    "declaration": "Elkies28.Pratt.prime_dvd_\u0394Z",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/RamifiedAdapter.log",
+    "declaration": "Elkies28.BDFExact.ker_inducedMap_eq_span_ramified",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/RamifiedAdapter.log",
+    "declaration": "Elkies28.BDFExact.finrank_span_three_le_two",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "logs/ThresholdAudit.log",
+    "declaration": "Elkies28.K28BFDCoverage.threshold_200440",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+]

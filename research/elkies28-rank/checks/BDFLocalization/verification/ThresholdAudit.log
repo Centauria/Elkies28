@@ -1,0 +1,3 @@
+theorem Elkies28.K28BFDCoverage.threshold_200440 : BDFExact.smallPrimeClasses K28Cubic.K 200440 ⊆
+  ↑(Subgroup.closure (primeNormSmallPrimeClasses K28Cubic.K 200440))
+'Elkies28.K28BFDCoverage.threshold_200440' depends on axioms: [propext, Classical.choice, Quot.sound]

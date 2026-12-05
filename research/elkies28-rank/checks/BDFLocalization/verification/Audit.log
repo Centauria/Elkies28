@@ -1,0 +1,27 @@
+theorem Elkies28.K28BFDCoverage.classGroupMk_exists_primeNorm_mul_eq_one_of_absNorm_sq : ∀
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  Ideal.absNorm v.asIdeal = Ideal.absNorm (Ideal.under ℤ v.asIdeal) ^ 2 →
+    ∃ w, Ideal.absNorm w.asIdeal = Ideal.absNorm (Ideal.under ℤ v.asIdeal) ∧ v.classGroupMk * w.classGroupMk = 1
+theorem Elkies28.K28BFDCoverage.classGroupMk_eq_one_of_absNorm_cube : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  Ideal.absNorm v.asIdeal = Ideal.absNorm (Ideal.under ℤ v.asIdeal) ^ 3 → v.classGroupMk = 1
+def Elkies28.K28BFDCoverage.primeNormSmallPrimeClasses.{u_1} : (K : Type u_1) →
+  [inst : Field K] → [NumberField K] → ℕ → Set (ClassGroup (𝓞 K))
+theorem Elkies28.K28BFDCoverage.smallPrimeClasses_subset_closure_primeNorm : ∀ (T : ℕ),
+  Elkies28.BDFExact.smallPrimeClasses K28Cubic.K T ⊆
+    ↑(Subgroup.closure (Elkies28.K28BFDCoverage.primeNormSmallPrimeClasses K28Cubic.K T))
+Elkies28.K28BFDCoverage.classGroupMk_exists_primeNorm_mul_eq_one_of_absNorm_sq : ∀
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  Ideal.absNorm v.asIdeal = Ideal.absNorm (Ideal.under ℤ v.asIdeal) ^ 2 →
+    ∃ w, Ideal.absNorm w.asIdeal = Ideal.absNorm (Ideal.under ℤ v.asIdeal) ∧ v.classGroupMk * w.classGroupMk = 1
+Elkies28.K28BFDCoverage.classGroupMk_eq_one_of_absNorm_cube : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  Ideal.absNorm v.asIdeal = Ideal.absNorm (Ideal.under ℤ v.asIdeal) ^ 3 → v.classGroupMk = 1
+Elkies28.K28BFDCoverage.smallPrimeClasses_subset_closure_primeNorm : ∀ (T : ℕ),
+  Elkies28.BDFExact.smallPrimeClasses K28Cubic.K T ⊆
+    ↑(Subgroup.closure (Elkies28.K28BFDCoverage.primeNormSmallPrimeClasses K28Cubic.K T))
+'Elkies28.K28BFDCoverage.classGroupMk_exists_primeNorm_mul_eq_one_of_absNorm_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28BFDCoverage.classGroupMk_eq_one_of_absNorm_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28BFDCoverage.smallPrimeClasses_subset_closure_primeNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

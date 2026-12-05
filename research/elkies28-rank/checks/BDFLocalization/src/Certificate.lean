@@ -1,0 +1,29 @@
+import HKill
+import BDFAdapter
+import ExactWClass
+
+#print sig Elkies28.BDF.extendedHom_classGroupMk_eq_one
+#print sig Elkies28.BDFExact.integerInclusion
+#print sig Elkies28.BDFExact.integerClassExtension_eq_extendedHom
+#print sig Elkies28.BDFExact.integer_extendedHom_surjective
+#print sig Elkies28.BDFExact.ker_integer_extension_eq_diff
+#print sig Elkies28.BDFExact.extendedHom_classGroupMk_eq_one
+#print sig Elkies28.BDFExact.ker_inducedMap_linear
+#print sig Elkies28.BDFExact.ker_integer_extension_modTwo
+#print sig Elkies28.BDFExact.ker_integer_extension_modTwo_ramified
+#print sig Elkies28.BDFExact.modTwoQuot_eq_zero_of_two_nsmul_add_eq_zero
+#print sig Elkies28.BDFExact.finrank_span_three_le_two
+#print sig Elkies28.BDFExact.smallPrimeClasses
+#print sig Elkies28.BDFExact.twoSpan_of_bdf_small_prime_generation
+
+#print axioms Elkies28.BDF.extendedHom_classGroupMk_eq_one
+#print axioms Elkies28.BDFExact.integerClassExtension_eq_extendedHom
+#print axioms Elkies28.BDFExact.integer_extendedHom_surjective
+#print axioms Elkies28.BDFExact.ker_integer_extension_eq_diff
+#print axioms Elkies28.BDFExact.extendedHom_classGroupMk_eq_one
+#print axioms Elkies28.BDFExact.ker_inducedMap_linear
+#print axioms Elkies28.BDFExact.ker_integer_extension_modTwo
+#print axioms Elkies28.BDFExact.ker_integer_extension_modTwo_ramified
+#print axioms Elkies28.BDFExact.modTwoQuot_eq_zero_of_two_nsmul_add_eq_zero
+#print axioms Elkies28.BDFExact.finrank_span_three_le_two
+#print axioms Elkies28.BDFExact.twoSpan_of_bdf_small_prime_generation
