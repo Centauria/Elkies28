@@ -1,0 +1,28 @@
+def Elkies28.K28RowSixteen.scaledRaw : ℤ → ℤ → NumberField.RingOfIntegers K28Cubic.K :=
+fun a b => ↑(a * K28Cubic.c1 - b * K28Cubic.k) - ↑b * Elkies28.K28PrimeThree.theta
+def Elkies28.K28RowSixteen.row16 : NumberField.RingOfIntegers K28Cubic.K :=
+↑Elkies28.K28RowSixteen.row16Constant - Elkies28.K28PrimeThree.theta
+def Elkies28.K28RowSixteen.row16Norm : ℤ :=
+Elkies28.K28RowSixteen.row16Constant ^ 3 + K28Cubic.cubA * Elkies28.K28RowSixteen.row16Constant + K28Cubic.cubC
+Elkies28.K28RowSixteen.row16_eq_scaledRaw : Elkies28.K28RowSixteen.row16 =
+  Elkies28.K28RowSixteen.scaledRaw (-14788602452739) 1
+Elkies28.K28RowSixteen.row16_mem_prime9 : Elkies28.K28RowSixteen.row16 ∈ ↑Elkies28.K28ScalarRelations.prime9
+Elkies28.K28RowSixteen.row16_not_mem_prime0 : Elkies28.K28RowSixteen.row16 ∉ ↑Elkies28.K28ScalarRelations.prime0
+Elkies28.K28RowSixteen.row16_not_mem_prime32 : Elkies28.K28RowSixteen.row16 ∉ ↑Elkies28.K28ScalarRelations.prime32
+Elkies28.K28RowSixteen.norm_subRoot_rat : ∀ (a : ℚ),
+  (Algebra.norm ℚ) (↑a - AdjoinRoot.root K28Cubic.hQ) = a ^ 3 + ↑K28Cubic.cubA * a + ↑K28Cubic.cubC
+Elkies28.K28RowSixteen.norm_row16 : (Algebra.norm ℤ) Elkies28.K28RowSixteen.row16 = Elkies28.K28RowSixteen.row16Norm
+Elkies28.K28RowSixteen.absNorm_prime9 : Ideal.absNorm ↑Elkies28.K28ScalarRelations.prime9 = 41
+Elkies28.K28RowSixteen.row16_not_mem_prime9_sq : Elkies28.K28RowSixteen.row16 ∉ ↑Elkies28.K28ScalarRelations.prime9 ^ 2
+Elkies28.K28RowSixteen.prime9_exact_order_row16 : ↑Elkies28.K28ScalarRelations.prime9 ∣
+    Ideal.span {Elkies28.K28RowSixteen.row16} ∧
+  ¬↑Elkies28.K28ScalarRelations.prime9 ^ 2 ∣ Ideal.span {Elkies28.K28RowSixteen.row16}
+'Elkies28.K28RowSixteen.row16_eq_scaledRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.row16_mem_prime9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.row16_not_mem_prime0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.row16_not_mem_prime32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.norm_subRoot_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.norm_row16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.absNorm_prime9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.row16_not_mem_prime9_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RowSixteen.prime9_exact_order_row16' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+SUCCESS: p=41/p=59, dyadic and raw row semantics reproduced with real principal/class relations; not a global factor-base.

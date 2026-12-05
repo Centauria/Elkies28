@@ -1,0 +1,48 @@
+theorem Elkies28.K28ScalarRelations.not_fortyOne_dvd_exponent : ¬41 ∣
+    RingOfIntegers.exponent Elkies28.K28PrimeThree.theta
+theorem Elkies28.K28ScalarRelations.prime0_eq_span : ↑Elkies28.K28ScalarRelations.prime0 =
+  Ideal.span {41, (aeval Elkies28.K28PrimeThree.theta) Elkies28.K28ScalarRelations.Q0}
+theorem Elkies28.K28ScalarRelations.prime9_eq_span : ↑Elkies28.K28ScalarRelations.prime9 =
+  Ideal.span {41, (aeval Elkies28.K28PrimeThree.theta) Elkies28.K28ScalarRelations.Q9}
+theorem Elkies28.K28ScalarRelations.prime32_eq_span : ↑Elkies28.K28ScalarRelations.prime32 =
+  Ideal.span {41, (aeval Elkies28.K28PrimeThree.theta) Elkies28.K28ScalarRelations.Q32}
+theorem Elkies28.K28ScalarRelations.prime0_ramification : (↑Elkies28.K28ScalarRelations.prime0).ramificationIdx ℤ = 1
+theorem Elkies28.K28ScalarRelations.prime0_inertia : (↑Elkies28.K28ScalarRelations.prime0).inertiaDeg ℤ = 1
+theorem Elkies28.K28ScalarRelations.primesOver_fortyOne_eq : (Ideal.span {41}).primesOver (𝓞 K28Cubic.K) =
+  {↑Elkies28.K28ScalarRelations.prime0, ↑Elkies28.K28ScalarRelations.prime9, ↑Elkies28.K28ScalarRelations.prime32}
+theorem Elkies28.K28ScalarRelations.scalar_fortyOne_factorization : Ideal.span {41} =
+  ↑Elkies28.K28ScalarRelations.prime0 * ↑Elkies28.K28ScalarRelations.prime9 * ↑Elkies28.K28ScalarRelations.prime32
+theorem Elkies28.K28ScalarRelations.mk0_prime0_mul_prime9_mul_prime32 : ClassGroup.mk0
+        ⟨↑Elkies28.K28ScalarRelations.prime0, ⋯⟩ *
+      ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime9, ⋯⟩ *
+    ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime32, ⋯⟩ =
+  1
+theorem Elkies28.K28ScalarRelations.raw_row_133645_additive : 1 •
+        Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime0, ⋯⟩) +
+      1 • Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime9, ⋯⟩) +
+    1 • Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime32, ⋯⟩) =
+  0
+Elkies28.K28ScalarRelations.scalar_fortyOne_factorization : Ideal.span {41} =
+  ↑Elkies28.K28ScalarRelations.prime0 * ↑Elkies28.K28ScalarRelations.prime9 * ↑Elkies28.K28ScalarRelations.prime32
+Elkies28.K28ScalarRelations.raw_row_133645_additive : 1 •
+        Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime0, ⋯⟩) +
+      1 • Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime9, ⋯⟩) +
+    1 • Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28ScalarRelations.prime32, ⋯⟩) =
+  0
+'Elkies28.K28ScalarRelations.not_fortyOne_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.h_map_fortyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime0_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime9_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime32_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime0_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime9_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime32_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime0_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime9_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.prime32_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.primesOver_fortyOne_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.scalar_fortyOne_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarRelations.mk0_prime0_mul_prime9_mul_prime32' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ScalarRelations.raw_row_133645_additive' depends on axioms: [propext, Classical.choice, Quot.sound]

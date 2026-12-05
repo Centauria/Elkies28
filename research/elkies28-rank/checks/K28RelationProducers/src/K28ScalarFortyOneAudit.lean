@@ -1,0 +1,34 @@
+import K28ScalarFortyOne
+
+open Polynomial NumberField IsDedekindDomain
+open scoped nonZeroDivisors
+
+#print sig Elkies28.K28ScalarRelations.not_fortyOne_dvd_exponent
+#print sig Elkies28.K28ScalarRelations.prime0_eq_span
+#print sig Elkies28.K28ScalarRelations.prime9_eq_span
+#print sig Elkies28.K28ScalarRelations.prime32_eq_span
+#print sig Elkies28.K28ScalarRelations.prime0_ramification
+#print sig Elkies28.K28ScalarRelations.prime0_inertia
+#print sig Elkies28.K28ScalarRelations.primesOver_fortyOne_eq
+#print sig Elkies28.K28ScalarRelations.scalar_fortyOne_factorization
+#print sig Elkies28.K28ScalarRelations.mk0_prime0_mul_prime9_mul_prime32
+#print sig Elkies28.K28ScalarRelations.raw_row_133645_additive
+
+#check @Elkies28.K28ScalarRelations.scalar_fortyOne_factorization
+#check @Elkies28.K28ScalarRelations.raw_row_133645_additive
+
+#print axioms Elkies28.K28ScalarRelations.not_fortyOne_dvd_exponent
+#print axioms Elkies28.K28ScalarRelations.h_map_fortyOne
+#print axioms Elkies28.K28ScalarRelations.prime0_eq_span
+#print axioms Elkies28.K28ScalarRelations.prime9_eq_span
+#print axioms Elkies28.K28ScalarRelations.prime32_eq_span
+#print axioms Elkies28.K28ScalarRelations.prime0_ramification
+#print axioms Elkies28.K28ScalarRelations.prime9_ramification
+#print axioms Elkies28.K28ScalarRelations.prime32_ramification
+#print axioms Elkies28.K28ScalarRelations.prime0_inertia
+#print axioms Elkies28.K28ScalarRelations.prime9_inertia
+#print axioms Elkies28.K28ScalarRelations.prime32_inertia
+#print axioms Elkies28.K28ScalarRelations.primesOver_fortyOne_eq
+#print axioms Elkies28.K28ScalarRelations.scalar_fortyOne_factorization
+#print axioms Elkies28.K28ScalarRelations.mk0_prime0_mul_prime9_mul_prime32
+#print axioms Elkies28.K28ScalarRelations.raw_row_133645_additive

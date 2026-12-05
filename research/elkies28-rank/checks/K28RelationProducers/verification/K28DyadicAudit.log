@@ -1,0 +1,28 @@
+Elkies28.K28DyadicRelation.dyadicThetaIdeal : Ideal (NumberField.RingOfIntegers K28Cubic.K)
+def Elkies28.K28DyadicRelation.dyadicThetaIdeal : Ideal (NumberField.RingOfIntegers K28Cubic.K) :=
+Ideal.span {2, Elkies28.K28PrimeThree.theta}
+Elkies28.K28DyadicRelation.absNorm_dyadicThetaIdeal : Ideal.absNorm Elkies28.K28DyadicRelation.dyadicThetaIdeal = 2
+Elkies28.K28DyadicRelation.isPrime_dyadicThetaIdeal : Elkies28.K28DyadicRelation.dyadicThetaIdeal.IsPrime
+Elkies28.K28DyadicRelation.dyadicThetaIdeal_mem_primesOver_two : Elkies28.K28DyadicRelation.dyadicThetaIdeal ∈
+  (Ideal.span {2}).primesOver (NumberField.RingOfIntegers K28Cubic.K)
+Elkies28.K28DyadicRelation.span_theta_factorization : ∃ J,
+  Ideal.span {Elkies28.K28PrimeThree.theta} = Elkies28.K28DyadicRelation.dyadicThetaIdeal * J ∧
+    ¬Elkies28.K28DyadicRelation.dyadicThetaIdeal ∣ J
+Elkies28.K28DyadicRelation.dyadicThetaPrime : IsDedekindDomain.HeightOneSpectrum (NumberField.RingOfIntegers K28Cubic.K)
+def Elkies28.K28DyadicRelation.dyadicThetaPrime : IsDedekindDomain.HeightOneSpectrum
+  (NumberField.RingOfIntegers K28Cubic.K) :=
+{ asIdeal := Elkies28.K28DyadicRelation.dyadicThetaIdeal,
+  isPrime := Elkies28.K28DyadicRelation.isPrime_dyadicThetaIdeal,
+  ne_bot := Elkies28.K28DyadicRelation.dyadicThetaIdeal_ne_bot }
+Elkies28.K28DyadicRelation.span_theta_class_relation : ∃ J,
+  ClassGroup.mk0 ⟨Elkies28.K28DyadicRelation.dyadicThetaIdeal, ⋯⟩ = (ClassGroup.mk0 J)⁻¹ ∧
+    ¬Elkies28.K28DyadicRelation.dyadicThetaIdeal ∣ ↑J
+'Elkies28.K28DyadicRelation.absNorm_dyadicThetaIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28DyadicRelation.isPrime_dyadicThetaIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28DyadicRelation.dyadicThetaIdeal_mem_primesOver_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28DyadicRelation.span_theta_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28DyadicRelation.dyadicThetaPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28DyadicRelation.dyadicThetaPrime_asIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28DyadicRelation.span_theta_class_relation' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,91 @@
+theorem Elkies28.K28RawColumns59.rawEval_model_change : ∀ (r t : ZMod 59),
+  -(↑K28Cubic.c1 * r + ↑K28Cubic.k) = t →
+    ↑K28Cubic.c1 ^ 3 * Elkies28.K28RawColumns59.rawEval r = -↑K28Cubic.c1 * Elkies28.K28RawColumns59.hEval t
+theorem Elkies28.K28RawColumns59.rawRoot22_model_change : -(↑K28Cubic.c1 * Elkies28.K28RawColumns59.rawRoot22 +
+      ↑K28Cubic.k) =
+  ↑Elkies28.K28RawColumns59.t22
+theorem Elkies28.K28RawColumns59.rawRoot42_model_change : -(↑K28Cubic.c1 * Elkies28.K28RawColumns59.rawRoot42 +
+      ↑K28Cubic.k) =
+  ↑Elkies28.K28RawColumns59.t42
+theorem Elkies28.K28RawColumns59.rawRoot58_model_change : -(↑K28Cubic.c1 * Elkies28.K28RawColumns59.rawRoot58 +
+      ↑K28Cubic.k) =
+  ↑Elkies28.K28RawColumns59.t58
+theorem Elkies28.K28RawColumns59.rawRoot22_is_root : Elkies28.K28RawColumns59.rawEval
+    Elkies28.K28RawColumns59.rawRoot22 =
+  0
+theorem Elkies28.K28RawColumns59.rawRoot42_is_root : Elkies28.K28RawColumns59.rawEval
+    Elkies28.K28RawColumns59.rawRoot42 =
+  0
+theorem Elkies28.K28RawColumns59.rawRoot58_is_root : Elkies28.K28RawColumns59.rawEval
+    Elkies28.K28RawColumns59.rawRoot58 =
+  0
+theorem Elkies28.K28RawColumns59.not_fiftyNine_dvd_exponent : ¬59 ∣ RingOfIntegers.exponent Elkies28.K28PrimeThree.theta
+theorem Elkies28.K28RawColumns59.prime22_eq_span : ↑Elkies28.K28RawColumns59.prime22 =
+  Ideal.span {59, (aeval Elkies28.K28PrimeThree.theta) Elkies28.K28RawColumns59.Q22}
+theorem Elkies28.K28RawColumns59.prime42_eq_span : ↑Elkies28.K28RawColumns59.prime42 =
+  Ideal.span {59, (aeval Elkies28.K28PrimeThree.theta) Elkies28.K28RawColumns59.Q42}
+theorem Elkies28.K28RawColumns59.prime58_eq_span : ↑Elkies28.K28RawColumns59.prime58 =
+  Ideal.span {59, (aeval Elkies28.K28PrimeThree.theta) Elkies28.K28RawColumns59.Q58}
+theorem Elkies28.K28RawColumns59.prime22_ramification : (↑Elkies28.K28RawColumns59.prime22).ramificationIdx ℤ = 1
+theorem Elkies28.K28RawColumns59.prime22_inertia : (↑Elkies28.K28RawColumns59.prime22).inertiaDeg ℤ = 1
+theorem Elkies28.K28RawColumns59.primesOver_fiftyNine_eq : (Ideal.span {59}).primesOver (𝓞 K28Cubic.K) =
+  {↑Elkies28.K28RawColumns59.prime22, ↑Elkies28.K28RawColumns59.prime42, ↑Elkies28.K28RawColumns59.prime58}
+theorem Elkies28.K28RawColumns59.scalar_fiftyNine_factorization : Ideal.span {59} =
+  ↑Elkies28.K28RawColumns59.prime22 * ↑Elkies28.K28RawColumns59.prime42 * ↑Elkies28.K28RawColumns59.prime58
+theorem Elkies28.K28RawColumns59.mk0_prime22_mul_prime42_mul_prime58 : ClassGroup.mk0
+        ⟨↑Elkies28.K28RawColumns59.prime22, ⋯⟩ *
+      ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime42, ⋯⟩ *
+    ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime58, ⋯⟩ =
+  1
+theorem Elkies28.K28RawColumns59.raw_row_133646_additive : 1 •
+        Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime22, ⋯⟩) +
+      1 • Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime42, ⋯⟩) +
+    1 • Additive.ofMul (ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime58, ⋯⟩) =
+  0
+def Elkies28.K28RawColumns59.rawFibre59 : Fin 3 → HeightOneSpectrum (𝓞 K28Cubic.K)
+def Elkies28.K28RawColumns59.rawOriginalColumn59 : Fin 3 → ℕ
+def Elkies28.K28RawColumns59.rawTag59 : Fin 3 → ℕ
+theorem Elkies28.K28RawColumns59.raw_row_133646_family : 1 •
+        Additive.ofMul (Elkies28.K28RawColumns59.rawFibre59 0).classGroupMk +
+      1 • Additive.ofMul (Elkies28.K28RawColumns59.rawFibre59 1).classGroupMk +
+    1 • Additive.ofMul (Elkies28.K28RawColumns59.rawFibre59 2).classGroupMk =
+  0
+Elkies28.K28RawColumns59.rawEval_model_change : ∀ (r t : ZMod 59),
+  -(↑K28Cubic.c1 * r + ↑K28Cubic.k) = t →
+    ↑K28Cubic.c1 ^ 3 * Elkies28.K28RawColumns59.rawEval r = -↑K28Cubic.c1 * Elkies28.K28RawColumns59.hEval t
+Elkies28.K28RawColumns59.rawRoot22_is_root : Elkies28.K28RawColumns59.rawEval Elkies28.K28RawColumns59.rawRoot22 = 0
+Elkies28.K28RawColumns59.scalar_fiftyNine_factorization : Ideal.span {59} =
+  ↑Elkies28.K28RawColumns59.prime22 * ↑Elkies28.K28RawColumns59.prime42 * ↑Elkies28.K28RawColumns59.prime58
+Elkies28.K28RawColumns59.mk0_prime22_mul_prime42_mul_prime58 : ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime22, ⋯⟩ *
+      ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime42, ⋯⟩ *
+    ClassGroup.mk0 ⟨↑Elkies28.K28RawColumns59.prime58, ⋯⟩ =
+  1
+Elkies28.K28RawColumns59.raw_row_133646_family : 1 •
+        Additive.ofMul (Elkies28.K28RawColumns59.rawFibre59 0).classGroupMk +
+      1 • Additive.ofMul (Elkies28.K28RawColumns59.rawFibre59 1).classGroupMk +
+    1 • Additive.ofMul (Elkies28.K28RawColumns59.rawFibre59 2).classGroupMk =
+  0
+'Elkies28.K28RawColumns59.rawEval_model_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.rawRoot22_model_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.rawRoot42_model_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.rawRoot58_model_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.rawRoot22_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.rawRoot42_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.rawRoot58_is_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.not_fiftyNine_dvd_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime22_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime42_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime58_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime22_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime42_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime58_ramification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime22_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime42_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.prime58_inertia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.primesOver_fiftyNine_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.scalar_fiftyNine_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.mk0_prime22_mul_prime42_mul_prime58' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawColumns59.raw_row_133646_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawColumns59.raw_row_133646_family' depends on axioms: [propext, Classical.choice, Quot.sound]
