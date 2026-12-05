@@ -1,0 +1,4209 @@
+{
+  "axiom_exports": {
+    "Elkies28.Certificate.map_project_columns": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.Certificate.rank_lower_of_permuted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.Certificate.rank_lower_of_projected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.Certificate.rank_permute_columns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.lead_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.lead_priority": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.rank_projected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.rank_restricted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.scan_fin": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.scan_join": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.scan_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.FlatLead.slot_eq_digit": [
+      "propext"
+    ],
+    "Elkies28.PackedCSR.decode_pack": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.exact_keep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.keep_injective_of_inv_keep": [],
+    "Elkies28.PackedCSR.lookup_eq_signed_of_mem": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.lookup_eq_zero_of_notMem": [
+      "propext"
+    ],
+    "Elkies28.PackedCSR.project_mask_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.project_parity_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.project_sparse_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.raw_parity_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.rowOK_unique": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.PackedCSR.signed_encodeField": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.RankCert2.rank_ge_of_witness_cert": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.RankCert2.rank_ge_two_of_combined_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.RankCert2.row_lead_format_capped": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.RankCert2.witness_without_rowspace_says_nothing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00000.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00001.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00002.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00003.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00004.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00005.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00006.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00007.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00008.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00009.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00010.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00011.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00012.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00013.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00014.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00015.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00016.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00017.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00018.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00019.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00020.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00021.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00022.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00023.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00024.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00025.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00026.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00027.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00028.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00029.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00030.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00031.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00032.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00033.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00034.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00035.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00036.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00037.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00038.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00039.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00040.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00041.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00042.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00043.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00044.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00045.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00046.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00047.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00048.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00049.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00050.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00051.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00052.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00053.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00054.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00055.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00056.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00057.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00058.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00059.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00060.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00061.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00062.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00063.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00064.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00065.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00066.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00067.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00068.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00069.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00070.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00071.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00072.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00073.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00074.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00075.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00076.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00077.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00078.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00079.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00080.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00081.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00082.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00083.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00084.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00085.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00086.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00087.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00088.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00089.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00090.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00091.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00092.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00093.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00094.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00095.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Hits.G00096.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00000.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00001.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00002.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00003.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00004.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00005.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00006.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00007.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00008.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00009.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00010.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00011.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00012.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00013.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00014.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00015.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00016.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00017.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00018.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00019.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00020.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00021.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00022.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00023.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00024.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00025.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00026.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00027.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00028.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00029.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00030.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00031.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00032.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00033.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00034.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00035.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00036.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00037.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00038.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00039.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00040.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00041.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00042.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00043.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00044.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00045.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00046.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00047.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00048.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00049.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00050.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00051.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00052.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00053.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00054.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00055.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00056.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00057.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00058.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00059.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00060.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00061.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00062.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00063.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00064.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00065.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00066.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00067.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00068.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00069.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00070.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00071.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00072.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00073.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00074.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00075.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00076.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00077.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00078.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00079.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00080.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00081.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00082.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00083.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00084.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00085.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00086.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00087.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00088.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00089.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00090.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00091.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00092.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00093.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00094.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00095.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.RoundTrip.G00096.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00000.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00001.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00002.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00003.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00004.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00005.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00006.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00007.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00008.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00009.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00010.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00011.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00012.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00013.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00014.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00015.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00016.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00017.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00018.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00019.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00020.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00021.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00022.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00023.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00024.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00025.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00026.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00027.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00028.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00029.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00030.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00031.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00032.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00033.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00034.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00035.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00036.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00037.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00038.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00039.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00040.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00041.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00042.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00043.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00044.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00045.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00046.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00047.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00048.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00049.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00050.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00051.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00052.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00053.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00054.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00055.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00056.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00057.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00058.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00059.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00060.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00061.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00062.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00063.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00064.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00065.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00066.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00067.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00068.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00069.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00070.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00071.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00072.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00073.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00074.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00075.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00076.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00077.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00078.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00079.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00080.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00081.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00082.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00083.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00084.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00085.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00086.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00087.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00088.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00089.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00090.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00091.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00092.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00093.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00094.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00095.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00096.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00097.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00098.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00099.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00100.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00101.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00102.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00103.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00104.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00105.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00106.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00107.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00108.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00109.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00110.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00111.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00112.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00113.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00114.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00115.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00116.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00117.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00118.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00119.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00120.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00121.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00122.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00123.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00124.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00125.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00126.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00127.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00128.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00129.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00130.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00131.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00132.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00133.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00134.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00135.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00136.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00137.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00138.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00139.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00140.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00141.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00142.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00143.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00144.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00145.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00146.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00147.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00148.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00149.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00150.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00151.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00152.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00153.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00154.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.Rows.G00155.scanned": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.exact_full_check": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.exact_hits_all": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.exact_round_trip_all": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactChecks.exact_rows_all": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactLogic.checkHit_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactLogic.checkWords_sound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ExactLogic.covers_of_allowed": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ProjectionChecksPPV1.checkedKeepDirect": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ProjectionChecksPPV1.keep_injective_direct": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.ProjectionChecksPPV1.scannedDirect": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.full_check_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.inv_keep": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.keep_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullData.keep_injective": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "cpu_seconds_sum_of_lean_processes": 8520.328125,
+  "module_counts": {
+    "FlatLead": 1,
+    "FullData": 359,
+    "PackedCSR": 1,
+    "RankCert2": 1,
+    "RankTransport": 1
+  },
+  "module_measurements": {
+    "FlatLead": {
+      "cpu_seconds": 12.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0004-FlatLead.log",
+      "peak_rss_bytes": 3329794048,
+      "source_bytes": 5748,
+      "wall_seconds": 12.396973699971568
+    },
+    "FullData.Exact": {
+      "cpu_seconds": 9.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0363-FullData.Exact.log",
+      "peak_rss_bytes": 3336581120,
+      "source_bytes": 486,
+      "wall_seconds": 9.308071299979929
+    },
+    "FullData.ExactChecks": {
+      "cpu_seconds": 9.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0362-FullData.ExactChecks.log",
+      "peak_rss_bytes": 3361058816,
+      "source_bytes": 73563,
+      "wall_seconds": 9.929342799994629
+    },
+    "FullData.ExactChecks.Hits.G00000": {
+      "cpu_seconds": 16.515625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0265-FullData.ExactChecks.Hits.G00000.log",
+      "peak_rss_bytes": 3475746816,
+      "source_bytes": 5693,
+      "wall_seconds": 16.43058290000772
+    },
+    "FullData.ExactChecks.Hits.G00001": {
+      "cpu_seconds": 17.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0266-FullData.ExactChecks.Hits.G00001.log",
+      "peak_rss_bytes": 3473534976,
+      "source_bytes": 5751,
+      "wall_seconds": 17.118859299982432
+    },
+    "FullData.ExactChecks.Hits.G00002": {
+      "cpu_seconds": 17.15625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0267-FullData.ExactChecks.Hits.G00002.log",
+      "peak_rss_bytes": 3471417344,
+      "source_bytes": 5758,
+      "wall_seconds": 16.95308530004695
+    },
+    "FullData.ExactChecks.Hits.G00003": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0268-FullData.ExactChecks.Hits.G00003.log",
+      "peak_rss_bytes": 3471306752,
+      "source_bytes": 5758,
+      "wall_seconds": 16.95872990001226
+    },
+    "FullData.ExactChecks.Hits.G00004": {
+      "cpu_seconds": 16.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0269-FullData.ExactChecks.Hits.G00004.log",
+      "peak_rss_bytes": 3474690048,
+      "source_bytes": 5758,
+      "wall_seconds": 16.382558899989817
+    },
+    "FullData.ExactChecks.Hits.G00005": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0270-FullData.ExactChecks.Hits.G00005.log",
+      "peak_rss_bytes": 3472601088,
+      "source_bytes": 5758,
+      "wall_seconds": 16.89893739996478
+    },
+    "FullData.ExactChecks.Hits.G00006": {
+      "cpu_seconds": 16.859375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0271-FullData.ExactChecks.Hits.G00006.log",
+      "peak_rss_bytes": 3472265216,
+      "source_bytes": 5758,
+      "wall_seconds": 16.839524299954064
+    },
+    "FullData.ExactChecks.Hits.G00007": {
+      "cpu_seconds": 16.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0272-FullData.ExactChecks.Hits.G00007.log",
+      "peak_rss_bytes": 3473043456,
+      "source_bytes": 5758,
+      "wall_seconds": 16.80926339997677
+    },
+    "FullData.ExactChecks.Hits.G00008": {
+      "cpu_seconds": 16.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0273-FullData.ExactChecks.Hits.G00008.log",
+      "peak_rss_bytes": 3471335424,
+      "source_bytes": 5758,
+      "wall_seconds": 16.29610789997969
+    },
+    "FullData.ExactChecks.Hits.G00009": {
+      "cpu_seconds": 16.765625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0274-FullData.ExactChecks.Hits.G00009.log",
+      "peak_rss_bytes": 3471392768,
+      "source_bytes": 5758,
+      "wall_seconds": 16.83601039997302
+    },
+    "FullData.ExactChecks.Hits.G00010": {
+      "cpu_seconds": 16.96875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0275-FullData.ExactChecks.Hits.G00010.log",
+      "peak_rss_bytes": 3472084992,
+      "source_bytes": 5783,
+      "wall_seconds": 16.97384550003335
+    },
+    "FullData.ExactChecks.Hits.G00011": {
+      "cpu_seconds": 16.828125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0276-FullData.ExactChecks.Hits.G00011.log",
+      "peak_rss_bytes": 3473059840,
+      "source_bytes": 5806,
+      "wall_seconds": 16.78394330001902
+    },
+    "FullData.ExactChecks.Hits.G00012": {
+      "cpu_seconds": 16.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0277-FullData.ExactChecks.Hits.G00012.log",
+      "peak_rss_bytes": 3475845120,
+      "source_bytes": 5806,
+      "wall_seconds": 16.357098900014535
+    },
+    "FullData.ExactChecks.Hits.G00013": {
+      "cpu_seconds": 16.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0278-FullData.ExactChecks.Hits.G00013.log",
+      "peak_rss_bytes": 3474198528,
+      "source_bytes": 5806,
+      "wall_seconds": 16.650429200031795
+    },
+    "FullData.ExactChecks.Hits.G00014": {
+      "cpu_seconds": 16.59375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0279-FullData.ExactChecks.Hits.G00014.log",
+      "peak_rss_bytes": 3473760256,
+      "source_bytes": 5806,
+      "wall_seconds": 16.623505499970634
+    },
+    "FullData.ExactChecks.Hits.G00015": {
+      "cpu_seconds": 16.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0280-FullData.ExactChecks.Hits.G00015.log",
+      "peak_rss_bytes": 3474329600,
+      "source_bytes": 5806,
+      "wall_seconds": 16.69921069999691
+    },
+    "FullData.ExactChecks.Hits.G00016": {
+      "cpu_seconds": 16.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0281-FullData.ExactChecks.Hits.G00016.log",
+      "peak_rss_bytes": 3472900096,
+      "source_bytes": 5806,
+      "wall_seconds": 16.252170599997044
+    },
+    "FullData.ExactChecks.Hits.G00017": {
+      "cpu_seconds": 16.890625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0282-FullData.ExactChecks.Hits.G00017.log",
+      "peak_rss_bytes": 3470774272,
+      "source_bytes": 5806,
+      "wall_seconds": 16.85384639998665
+    },
+    "FullData.ExactChecks.Hits.G00018": {
+      "cpu_seconds": 17.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0283-FullData.ExactChecks.Hits.G00018.log",
+      "peak_rss_bytes": 3472347136,
+      "source_bytes": 5806,
+      "wall_seconds": 16.862252199964132
+    },
+    "FullData.ExactChecks.Hits.G00019": {
+      "cpu_seconds": 16.734375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0284-FullData.ExactChecks.Hits.G00019.log",
+      "peak_rss_bytes": 3471413248,
+      "source_bytes": 5806,
+      "wall_seconds": 16.696985999995377
+    },
+    "FullData.ExactChecks.Hits.G00020": {
+      "cpu_seconds": 16.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0285-FullData.ExactChecks.Hits.G00020.log",
+      "peak_rss_bytes": 3472637952,
+      "source_bytes": 5806,
+      "wall_seconds": 16.09016189997783
+    },
+    "FullData.ExactChecks.Hits.G00021": {
+      "cpu_seconds": 16.6875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0286-FullData.ExactChecks.Hits.G00021.log",
+      "peak_rss_bytes": 3471335424,
+      "source_bytes": 5806,
+      "wall_seconds": 16.734561900026165
+    },
+    "FullData.ExactChecks.Hits.G00022": {
+      "cpu_seconds": 17.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0287-FullData.ExactChecks.Hits.G00022.log",
+      "peak_rss_bytes": 3473575936,
+      "source_bytes": 5806,
+      "wall_seconds": 16.73762849997729
+    },
+    "FullData.ExactChecks.Hits.G00023": {
+      "cpu_seconds": 16.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0288-FullData.ExactChecks.Hits.G00023.log",
+      "peak_rss_bytes": 3471216640,
+      "source_bytes": 5806,
+      "wall_seconds": 16.783788100001402
+    },
+    "FullData.ExactChecks.Hits.G00024": {
+      "cpu_seconds": 16.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0289-FullData.ExactChecks.Hits.G00024.log",
+      "peak_rss_bytes": 3473362944,
+      "source_bytes": 5806,
+      "wall_seconds": 16.333523100009188
+    },
+    "FullData.ExactChecks.Hits.G00025": {
+      "cpu_seconds": 16.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0290-FullData.ExactChecks.Hits.G00025.log",
+      "peak_rss_bytes": 3472404480,
+      "source_bytes": 5806,
+      "wall_seconds": 16.907662999990862
+    },
+    "FullData.ExactChecks.Hits.G00026": {
+      "cpu_seconds": 16.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0291-FullData.ExactChecks.Hits.G00026.log",
+      "peak_rss_bytes": 3470860288,
+      "source_bytes": 5806,
+      "wall_seconds": 16.91353059996618
+    },
+    "FullData.ExactChecks.Hits.G00027": {
+      "cpu_seconds": 16.796875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0292-FullData.ExactChecks.Hits.G00027.log",
+      "peak_rss_bytes": 3471220736,
+      "source_bytes": 5806,
+      "wall_seconds": 16.745001000002958
+    },
+    "FullData.ExactChecks.Hits.G00028": {
+      "cpu_seconds": 16.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0293-FullData.ExactChecks.Hits.G00028.log",
+      "peak_rss_bytes": 3472797696,
+      "source_bytes": 5806,
+      "wall_seconds": 16.07898859999841
+    },
+    "FullData.ExactChecks.Hits.G00029": {
+      "cpu_seconds": 16.53125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0294-FullData.ExactChecks.Hits.G00029.log",
+      "peak_rss_bytes": 3473305600,
+      "source_bytes": 5806,
+      "wall_seconds": 16.591075100004673
+    },
+    "FullData.ExactChecks.Hits.G00030": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0295-FullData.ExactChecks.Hits.G00030.log",
+      "peak_rss_bytes": 3471630336,
+      "source_bytes": 5806,
+      "wall_seconds": 16.593454099958763
+    },
+    "FullData.ExactChecks.Hits.G00031": {
+      "cpu_seconds": 16.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0296-FullData.ExactChecks.Hits.G00031.log",
+      "peak_rss_bytes": 3473833984,
+      "source_bytes": 5806,
+      "wall_seconds": 16.55507210001815
+    },
+    "FullData.ExactChecks.Hits.G00032": {
+      "cpu_seconds": 16.171875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0297-FullData.ExactChecks.Hits.G00032.log",
+      "peak_rss_bytes": 3470172160,
+      "source_bytes": 5806,
+      "wall_seconds": 16.05213119997643
+    },
+    "FullData.ExactChecks.Hits.G00033": {
+      "cpu_seconds": 16.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0298-FullData.ExactChecks.Hits.G00033.log",
+      "peak_rss_bytes": 3474743296,
+      "source_bytes": 5806,
+      "wall_seconds": 16.57968309998978
+    },
+    "FullData.ExactChecks.Hits.G00034": {
+      "cpu_seconds": 16.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0299-FullData.ExactChecks.Hits.G00034.log",
+      "peak_rss_bytes": 3471802368,
+      "source_bytes": 5806,
+      "wall_seconds": 16.637020500027575
+    },
+    "FullData.ExactChecks.Hits.G00035": {
+      "cpu_seconds": 16.53125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0300-FullData.ExactChecks.Hits.G00035.log",
+      "peak_rss_bytes": 3475439616,
+      "source_bytes": 5806,
+      "wall_seconds": 16.66720580001129
+    },
+    "FullData.ExactChecks.Hits.G00036": {
+      "cpu_seconds": 16.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0301-FullData.ExactChecks.Hits.G00036.log",
+      "peak_rss_bytes": 3471835136,
+      "source_bytes": 5806,
+      "wall_seconds": 16.076626599999145
+    },
+    "FullData.ExactChecks.Hits.G00037": {
+      "cpu_seconds": 17.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0302-FullData.ExactChecks.Hits.G00037.log",
+      "peak_rss_bytes": 3476402176,
+      "source_bytes": 5806,
+      "wall_seconds": 17.29375950002577
+    },
+    "FullData.ExactChecks.Hits.G00038": {
+      "cpu_seconds": 16.984375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0303-FullData.ExactChecks.Hits.G00038.log",
+      "peak_rss_bytes": 3475390464,
+      "source_bytes": 5806,
+      "wall_seconds": 17.372402300010435
+    },
+    "FullData.ExactChecks.Hits.G00039": {
+      "cpu_seconds": 16.953125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0304-FullData.ExactChecks.Hits.G00039.log",
+      "peak_rss_bytes": 3470913536,
+      "source_bytes": 5806,
+      "wall_seconds": 17.2075737999985
+    },
+    "FullData.ExactChecks.Hits.G00040": {
+      "cpu_seconds": 16.90625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0305-FullData.ExactChecks.Hits.G00040.log",
+      "peak_rss_bytes": 3470778368,
+      "source_bytes": 5806,
+      "wall_seconds": 17.168164899980184
+    },
+    "FullData.ExactChecks.Hits.G00041": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0306-FullData.ExactChecks.Hits.G00041.log",
+      "peak_rss_bytes": 3470438400,
+      "source_bytes": 5806,
+      "wall_seconds": 16.74339640000835
+    },
+    "FullData.ExactChecks.Hits.G00042": {
+      "cpu_seconds": 16.71875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0307-FullData.ExactChecks.Hits.G00042.log",
+      "peak_rss_bytes": 3475484672,
+      "source_bytes": 5806,
+      "wall_seconds": 16.679796800017357
+    },
+    "FullData.ExactChecks.Hits.G00043": {
+      "cpu_seconds": 16.671875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0308-FullData.ExactChecks.Hits.G00043.log",
+      "peak_rss_bytes": 3472703488,
+      "source_bytes": 5806,
+      "wall_seconds": 16.65417419996811
+    },
+    "FullData.ExactChecks.Hits.G00044": {
+      "cpu_seconds": 16.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0309-FullData.ExactChecks.Hits.G00044.log",
+      "peak_rss_bytes": 3475660800,
+      "source_bytes": 5806,
+      "wall_seconds": 16.14880429999903
+    },
+    "FullData.ExactChecks.Hits.G00045": {
+      "cpu_seconds": 16.703125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0310-FullData.ExactChecks.Hits.G00045.log",
+      "peak_rss_bytes": 3472072704,
+      "source_bytes": 5806,
+      "wall_seconds": 16.796196099952795
+    },
+    "FullData.ExactChecks.Hits.G00046": {
+      "cpu_seconds": 16.71875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0311-FullData.ExactChecks.Hits.G00046.log",
+      "peak_rss_bytes": 3471953920,
+      "source_bytes": 5806,
+      "wall_seconds": 16.81145659997128
+    },
+    "FullData.ExactChecks.Hits.G00047": {
+      "cpu_seconds": 16.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0312-FullData.ExactChecks.Hits.G00047.log",
+      "peak_rss_bytes": 3474804736,
+      "source_bytes": 5806,
+      "wall_seconds": 16.684544899966568
+    },
+    "FullData.ExactChecks.Hits.G00048": {
+      "cpu_seconds": 16.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0313-FullData.ExactChecks.Hits.G00048.log",
+      "peak_rss_bytes": 3474472960,
+      "source_bytes": 5806,
+      "wall_seconds": 16.178709900006652
+    },
+    "FullData.ExactChecks.Hits.G00049": {
+      "cpu_seconds": 16.71875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0314-FullData.ExactChecks.Hits.G00049.log",
+      "peak_rss_bytes": 3472584704,
+      "source_bytes": 5806,
+      "wall_seconds": 16.82307869999204
+    },
+    "FullData.ExactChecks.Hits.G00050": {
+      "cpu_seconds": 16.671875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0315-FullData.ExactChecks.Hits.G00050.log",
+      "peak_rss_bytes": 3471269888,
+      "source_bytes": 5806,
+      "wall_seconds": 16.815071399963927
+    },
+    "FullData.ExactChecks.Hits.G00051": {
+      "cpu_seconds": 16.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0316-FullData.ExactChecks.Hits.G00051.log",
+      "peak_rss_bytes": 3474477056,
+      "source_bytes": 5806,
+      "wall_seconds": 16.801211099955253
+    },
+    "FullData.ExactChecks.Hits.G00052": {
+      "cpu_seconds": 16.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0317-FullData.ExactChecks.Hits.G00052.log",
+      "peak_rss_bytes": 3473465344,
+      "source_bytes": 5806,
+      "wall_seconds": 16.234739299979992
+    },
+    "FullData.ExactChecks.Hits.G00053": {
+      "cpu_seconds": 16.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0318-FullData.ExactChecks.Hits.G00053.log",
+      "peak_rss_bytes": 3475353600,
+      "source_bytes": 5806,
+      "wall_seconds": 16.685042300028726
+    },
+    "FullData.ExactChecks.Hits.G00054": {
+      "cpu_seconds": 16.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0319-FullData.ExactChecks.Hits.G00054.log",
+      "peak_rss_bytes": 3474464768,
+      "source_bytes": 5806,
+      "wall_seconds": 16.702857199998107
+    },
+    "FullData.ExactChecks.Hits.G00055": {
+      "cpu_seconds": 16.6875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0320-FullData.ExactChecks.Hits.G00055.log",
+      "peak_rss_bytes": 3473575936,
+      "source_bytes": 5806,
+      "wall_seconds": 16.676235900027677
+    },
+    "FullData.ExactChecks.Hits.G00056": {
+      "cpu_seconds": 16.234375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0321-FullData.ExactChecks.Hits.G00056.log",
+      "peak_rss_bytes": 3468599296,
+      "source_bytes": 5806,
+      "wall_seconds": 16.224340400018264
+    },
+    "FullData.ExactChecks.Hits.G00057": {
+      "cpu_seconds": 16.5625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0322-FullData.ExactChecks.Hits.G00057.log",
+      "peak_rss_bytes": 3474706432,
+      "source_bytes": 5806,
+      "wall_seconds": 16.663177100010216
+    },
+    "FullData.ExactChecks.Hits.G00058": {
+      "cpu_seconds": 16.90625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0323-FullData.ExactChecks.Hits.G00058.log",
+      "peak_rss_bytes": 3473608704,
+      "source_bytes": 5806,
+      "wall_seconds": 16.73005239997292
+    },
+    "FullData.ExactChecks.Hits.G00059": {
+      "cpu_seconds": 16.484375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0324-FullData.ExactChecks.Hits.G00059.log",
+      "peak_rss_bytes": 3473453056,
+      "source_bytes": 5806,
+      "wall_seconds": 16.628088800003752
+    },
+    "FullData.ExactChecks.Hits.G00060": {
+      "cpu_seconds": 16.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0325-FullData.ExactChecks.Hits.G00060.log",
+      "peak_rss_bytes": 3473424384,
+      "source_bytes": 5806,
+      "wall_seconds": 16.222490300016943
+    },
+    "FullData.ExactChecks.Hits.G00061": {
+      "cpu_seconds": 16.78125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0326-FullData.ExactChecks.Hits.G00061.log",
+      "peak_rss_bytes": 3473391616,
+      "source_bytes": 5806,
+      "wall_seconds": 16.803331799979787
+    },
+    "FullData.ExactChecks.Hits.G00062": {
+      "cpu_seconds": 16.75,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0327-FullData.ExactChecks.Hits.G00062.log",
+      "peak_rss_bytes": 3473080320,
+      "source_bytes": 5806,
+      "wall_seconds": 16.72595489997184
+    },
+    "FullData.ExactChecks.Hits.G00063": {
+      "cpu_seconds": 16.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0328-FullData.ExactChecks.Hits.G00063.log",
+      "peak_rss_bytes": 3471425536,
+      "source_bytes": 5806,
+      "wall_seconds": 16.722588900011033
+    },
+    "FullData.ExactChecks.Hits.G00064": {
+      "cpu_seconds": 16.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0329-FullData.ExactChecks.Hits.G00064.log",
+      "peak_rss_bytes": 3474440192,
+      "source_bytes": 5806,
+      "wall_seconds": 16.4046798000345
+    },
+    "FullData.ExactChecks.Hits.G00065": {
+      "cpu_seconds": 16.78125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0330-FullData.ExactChecks.Hits.G00065.log",
+      "peak_rss_bytes": 3473014784,
+      "source_bytes": 5806,
+      "wall_seconds": 16.581828999973368
+    },
+    "FullData.ExactChecks.Hits.G00066": {
+      "cpu_seconds": 16.890625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0331-FullData.ExactChecks.Hits.G00066.log",
+      "peak_rss_bytes": 3472117760,
+      "source_bytes": 5806,
+      "wall_seconds": 16.744976599991787
+    },
+    "FullData.ExactChecks.Hits.G00067": {
+      "cpu_seconds": 16.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0332-FullData.ExactChecks.Hits.G00067.log",
+      "peak_rss_bytes": 3473412096,
+      "source_bytes": 5806,
+      "wall_seconds": 16.671029899967834
+    },
+    "FullData.ExactChecks.Hits.G00068": {
+      "cpu_seconds": 16.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0333-FullData.ExactChecks.Hits.G00068.log",
+      "peak_rss_bytes": 3472539648,
+      "source_bytes": 5806,
+      "wall_seconds": 16.347501999989618
+    },
+    "FullData.ExactChecks.Hits.G00069": {
+      "cpu_seconds": 17.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0334-FullData.ExactChecks.Hits.G00069.log",
+      "peak_rss_bytes": 3473215488,
+      "source_bytes": 5806,
+      "wall_seconds": 17.513923200021964
+    },
+    "FullData.ExactChecks.Hits.G00070": {
+      "cpu_seconds": 16.703125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0335-FullData.ExactChecks.Hits.G00070.log",
+      "peak_rss_bytes": 3472490496,
+      "source_bytes": 5806,
+      "wall_seconds": 17.357592099986505
+    },
+    "FullData.ExactChecks.Hits.G00071": {
+      "cpu_seconds": 16.78125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0336-FullData.ExactChecks.Hits.G00071.log",
+      "peak_rss_bytes": 3470352384,
+      "source_bytes": 5806,
+      "wall_seconds": 17.28805370000191
+    },
+    "FullData.ExactChecks.Hits.G00072": {
+      "cpu_seconds": 16.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0337-FullData.ExactChecks.Hits.G00072.log",
+      "peak_rss_bytes": 3468943360,
+      "source_bytes": 5806,
+      "wall_seconds": 16.45514890004415
+    },
+    "FullData.ExactChecks.Hits.G00073": {
+      "cpu_seconds": 16.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0338-FullData.ExactChecks.Hits.G00073.log",
+      "peak_rss_bytes": 3471249408,
+      "source_bytes": 5806,
+      "wall_seconds": 16.847050999989733
+    },
+    "FullData.ExactChecks.Hits.G00074": {
+      "cpu_seconds": 16.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0339-FullData.ExactChecks.Hits.G00074.log",
+      "peak_rss_bytes": 3470483456,
+      "source_bytes": 5806,
+      "wall_seconds": 16.895201899984386
+    },
+    "FullData.ExactChecks.Hits.G00075": {
+      "cpu_seconds": 16.75,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0340-FullData.ExactChecks.Hits.G00075.log",
+      "peak_rss_bytes": 3470970880,
+      "source_bytes": 5806,
+      "wall_seconds": 16.865780499996617
+    },
+    "FullData.ExactChecks.Hits.G00076": {
+      "cpu_seconds": 16.65625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0341-FullData.ExactChecks.Hits.G00076.log",
+      "peak_rss_bytes": 3471142912,
+      "source_bytes": 5806,
+      "wall_seconds": 16.634597400028724
+    },
+    "FullData.ExactChecks.Hits.G00077": {
+      "cpu_seconds": 16.796875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0342-FullData.ExactChecks.Hits.G00077.log",
+      "peak_rss_bytes": 3470340096,
+      "source_bytes": 5806,
+      "wall_seconds": 16.8687144999858
+    },
+    "FullData.ExactChecks.Hits.G00078": {
+      "cpu_seconds": 17.015625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0343-FullData.ExactChecks.Hits.G00078.log",
+      "peak_rss_bytes": 3471785984,
+      "source_bytes": 5806,
+      "wall_seconds": 16.913401899975725
+    },
+    "FullData.ExactChecks.Hits.G00079": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0344-FullData.ExactChecks.Hits.G00079.log",
+      "peak_rss_bytes": 3470794752,
+      "source_bytes": 5806,
+      "wall_seconds": 16.816355100017972
+    },
+    "FullData.ExactChecks.Hits.G00080": {
+      "cpu_seconds": 16.5625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0345-FullData.ExactChecks.Hits.G00080.log",
+      "peak_rss_bytes": 3474796544,
+      "source_bytes": 5806,
+      "wall_seconds": 16.56736569997156
+    },
+    "FullData.ExactChecks.Hits.G00081": {
+      "cpu_seconds": 16.96875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0346-FullData.ExactChecks.Hits.G00081.log",
+      "peak_rss_bytes": 3471036416,
+      "source_bytes": 5806,
+      "wall_seconds": 16.941916200041305
+    },
+    "FullData.ExactChecks.Hits.G00082": {
+      "cpu_seconds": 17.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0347-FullData.ExactChecks.Hits.G00082.log",
+      "peak_rss_bytes": 3470192640,
+      "source_bytes": 5806,
+      "wall_seconds": 16.932656899967697
+    },
+    "FullData.ExactChecks.Hits.G00083": {
+      "cpu_seconds": 16.828125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0348-FullData.ExactChecks.Hits.G00083.log",
+      "peak_rss_bytes": 3471138816,
+      "source_bytes": 5806,
+      "wall_seconds": 16.863338500028476
+    },
+    "FullData.ExactChecks.Hits.G00084": {
+      "cpu_seconds": 16.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0349-FullData.ExactChecks.Hits.G00084.log",
+      "peak_rss_bytes": 3475742720,
+      "source_bytes": 5806,
+      "wall_seconds": 16.61770229996182
+    },
+    "FullData.ExactChecks.Hits.G00085": {
+      "cpu_seconds": 16.703125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0350-FullData.ExactChecks.Hits.G00085.log",
+      "peak_rss_bytes": 3474198528,
+      "source_bytes": 5806,
+      "wall_seconds": 16.896096599986777
+    },
+    "FullData.ExactChecks.Hits.G00086": {
+      "cpu_seconds": 16.703125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0351-FullData.ExactChecks.Hits.G00086.log",
+      "peak_rss_bytes": 3471749120,
+      "source_bytes": 5806,
+      "wall_seconds": 16.895877700007986
+    },
+    "FullData.ExactChecks.Hits.G00087": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0352-FullData.ExactChecks.Hits.G00087.log",
+      "peak_rss_bytes": 3474374656,
+      "source_bytes": 5806,
+      "wall_seconds": 17.020620099967346
+    },
+    "FullData.ExactChecks.Hits.G00088": {
+      "cpu_seconds": 16.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0353-FullData.ExactChecks.Hits.G00088.log",
+      "peak_rss_bytes": 3471728640,
+      "source_bytes": 5806,
+      "wall_seconds": 16.639919200039003
+    },
+    "FullData.ExactChecks.Hits.G00089": {
+      "cpu_seconds": 16.8125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0354-FullData.ExactChecks.Hits.G00089.log",
+      "peak_rss_bytes": 3473235968,
+      "source_bytes": 5806,
+      "wall_seconds": 16.952801699982956
+    },
+    "FullData.ExactChecks.Hits.G00090": {
+      "cpu_seconds": 16.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0355-FullData.ExactChecks.Hits.G00090.log",
+      "peak_rss_bytes": 3472101376,
+      "source_bytes": 5806,
+      "wall_seconds": 16.975948099978268
+    },
+    "FullData.ExactChecks.Hits.G00091": {
+      "cpu_seconds": 16.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0356-FullData.ExactChecks.Hits.G00091.log",
+      "peak_rss_bytes": 3472015360,
+      "source_bytes": 5806,
+      "wall_seconds": 16.814259100006893
+    },
+    "FullData.ExactChecks.Hits.G00092": {
+      "cpu_seconds": 16.515625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0357-FullData.ExactChecks.Hits.G00092.log",
+      "peak_rss_bytes": 3474485248,
+      "source_bytes": 5806,
+      "wall_seconds": 16.579640299954917
+    },
+    "FullData.ExactChecks.Hits.G00093": {
+      "cpu_seconds": 17.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0358-FullData.ExactChecks.Hits.G00093.log",
+      "peak_rss_bytes": 3474497536,
+      "source_bytes": 5806,
+      "wall_seconds": 17.167247299978044
+    },
+    "FullData.ExactChecks.Hits.G00094": {
+      "cpu_seconds": 17.03125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0359-FullData.ExactChecks.Hits.G00094.log",
+      "peak_rss_bytes": 3474415616,
+      "source_bytes": 5806,
+      "wall_seconds": 16.95674960000906
+    },
+    "FullData.ExactChecks.Hits.G00095": {
+      "cpu_seconds": 16.984375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0360-FullData.ExactChecks.Hits.G00095.log",
+      "peak_rss_bytes": 3472433152,
+      "source_bytes": 5806,
+      "wall_seconds": 16.85520250000991
+    },
+    "FullData.ExactChecks.Hits.G00096": {
+      "cpu_seconds": 13.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0361-FullData.ExactChecks.Hits.G00096.log",
+      "peak_rss_bytes": 3470557184,
+      "source_bytes": 2974,
+      "wall_seconds": 13.041969000012614
+    },
+    "FullData.ExactChecks.RoundTrip.G00000": {
+      "cpu_seconds": 14.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0012-FullData.ExactChecks.RoundTrip.G00000.log",
+      "peak_rss_bytes": 3415654400,
+      "source_bytes": 5991,
+      "wall_seconds": 14.519814100000076
+    },
+    "FullData.ExactChecks.RoundTrip.G00001": {
+      "cpu_seconds": 15.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0013-FullData.ExactChecks.RoundTrip.G00001.log",
+      "peak_rss_bytes": 3416621056,
+      "source_bytes": 6049,
+      "wall_seconds": 15.410676700004842
+    },
+    "FullData.ExactChecks.RoundTrip.G00002": {
+      "cpu_seconds": 15.671875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0014-FullData.ExactChecks.RoundTrip.G00002.log",
+      "peak_rss_bytes": 3416260608,
+      "source_bytes": 6056,
+      "wall_seconds": 15.63469019997865
+    },
+    "FullData.ExactChecks.RoundTrip.G00003": {
+      "cpu_seconds": 14.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0015-FullData.ExactChecks.RoundTrip.G00003.log",
+      "peak_rss_bytes": 3420696576,
+      "source_bytes": 6056,
+      "wall_seconds": 15.118248800048605
+    },
+    "FullData.ExactChecks.RoundTrip.G00004": {
+      "cpu_seconds": 15.53125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0016-FullData.ExactChecks.RoundTrip.G00004.log",
+      "peak_rss_bytes": 3415891968,
+      "source_bytes": 6056,
+      "wall_seconds": 15.410580900032073
+    },
+    "FullData.ExactChecks.RoundTrip.G00005": {
+      "cpu_seconds": 15.484375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0017-FullData.ExactChecks.RoundTrip.G00005.log",
+      "peak_rss_bytes": 3416416256,
+      "source_bytes": 6056,
+      "wall_seconds": 15.207391300005838
+    },
+    "FullData.ExactChecks.RoundTrip.G00006": {
+      "cpu_seconds": 15.890625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0018-FullData.ExactChecks.RoundTrip.G00006.log",
+      "peak_rss_bytes": 3416707072,
+      "source_bytes": 6056,
+      "wall_seconds": 15.850305700034369
+    },
+    "FullData.ExactChecks.RoundTrip.G00007": {
+      "cpu_seconds": 15.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0019-FullData.ExactChecks.RoundTrip.G00007.log",
+      "peak_rss_bytes": 3405111296,
+      "source_bytes": 6056,
+      "wall_seconds": 15.354925799998455
+    },
+    "FullData.ExactChecks.RoundTrip.G00008": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0020-FullData.ExactChecks.RoundTrip.G00008.log",
+      "peak_rss_bytes": 3415420928,
+      "source_bytes": 6056,
+      "wall_seconds": 12.171383399982005
+    },
+    "FullData.ExactChecks.RoundTrip.G00009": {
+      "cpu_seconds": 12.015625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0021-FullData.ExactChecks.RoundTrip.G00009.log",
+      "peak_rss_bytes": 3386208256,
+      "source_bytes": 6056,
+      "wall_seconds": 12.079874799994286
+    },
+    "FullData.ExactChecks.RoundTrip.G00010": {
+      "cpu_seconds": 12.15625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0022-FullData.ExactChecks.RoundTrip.G00010.log",
+      "peak_rss_bytes": 3415871488,
+      "source_bytes": 6081,
+      "wall_seconds": 12.219516399956774
+    },
+    "FullData.ExactChecks.RoundTrip.G00011": {
+      "cpu_seconds": 12.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0023-FullData.ExactChecks.RoundTrip.G00011.log",
+      "peak_rss_bytes": 3415986176,
+      "source_bytes": 6104,
+      "wall_seconds": 12.326132499962114
+    },
+    "FullData.ExactChecks.RoundTrip.G00012": {
+      "cpu_seconds": 12.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0024-FullData.ExactChecks.RoundTrip.G00012.log",
+      "peak_rss_bytes": 3414720512,
+      "source_bytes": 6104,
+      "wall_seconds": 12.240615000016987
+    },
+    "FullData.ExactChecks.RoundTrip.G00013": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0025-FullData.ExactChecks.RoundTrip.G00013.log",
+      "peak_rss_bytes": 3414556672,
+      "source_bytes": 6104,
+      "wall_seconds": 12.108377799973823
+    },
+    "FullData.ExactChecks.RoundTrip.G00014": {
+      "cpu_seconds": 12.265625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0026-FullData.ExactChecks.RoundTrip.G00014.log",
+      "peak_rss_bytes": 3415674880,
+      "source_bytes": 6104,
+      "wall_seconds": 12.142947199987248
+    },
+    "FullData.ExactChecks.RoundTrip.G00015": {
+      "cpu_seconds": 12.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0027-FullData.ExactChecks.RoundTrip.G00015.log",
+      "peak_rss_bytes": 3415924736,
+      "source_bytes": 6104,
+      "wall_seconds": 12.25157439999748
+    },
+    "FullData.ExactChecks.RoundTrip.G00016": {
+      "cpu_seconds": 12.1875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0028-FullData.ExactChecks.RoundTrip.G00016.log",
+      "peak_rss_bytes": 3415498752,
+      "source_bytes": 6104,
+      "wall_seconds": 12.26461549999658
+    },
+    "FullData.ExactChecks.RoundTrip.G00017": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0029-FullData.ExactChecks.RoundTrip.G00017.log",
+      "peak_rss_bytes": 3385147392,
+      "source_bytes": 6104,
+      "wall_seconds": 12.092617199989036
+    },
+    "FullData.ExactChecks.RoundTrip.G00018": {
+      "cpu_seconds": 12.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0030-FullData.ExactChecks.RoundTrip.G00018.log",
+      "peak_rss_bytes": 3410382848,
+      "source_bytes": 6104,
+      "wall_seconds": 12.07205110002542
+    },
+    "FullData.ExactChecks.RoundTrip.G00019": {
+      "cpu_seconds": 12.125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0031-FullData.ExactChecks.RoundTrip.G00019.log",
+      "peak_rss_bytes": 3415851008,
+      "source_bytes": 6104,
+      "wall_seconds": 12.103537900024094
+    },
+    "FullData.ExactChecks.RoundTrip.G00020": {
+      "cpu_seconds": 12.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0032-FullData.ExactChecks.RoundTrip.G00020.log",
+      "peak_rss_bytes": 3386753024,
+      "source_bytes": 6104,
+      "wall_seconds": 12.09652239998104
+    },
+    "FullData.ExactChecks.RoundTrip.G00021": {
+      "cpu_seconds": 12.109375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0033-FullData.ExactChecks.RoundTrip.G00021.log",
+      "peak_rss_bytes": 3415838720,
+      "source_bytes": 6104,
+      "wall_seconds": 12.137552800006233
+    },
+    "FullData.ExactChecks.RoundTrip.G00022": {
+      "cpu_seconds": 12.234375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0034-FullData.ExactChecks.RoundTrip.G00022.log",
+      "peak_rss_bytes": 3387113472,
+      "source_bytes": 6104,
+      "wall_seconds": 11.853906700038351
+    },
+    "FullData.ExactChecks.RoundTrip.G00023": {
+      "cpu_seconds": 12.125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0035-FullData.ExactChecks.RoundTrip.G00023.log",
+      "peak_rss_bytes": 3416158208,
+      "source_bytes": 6104,
+      "wall_seconds": 12.055171500018332
+    },
+    "FullData.ExactChecks.RoundTrip.G00024": {
+      "cpu_seconds": 12.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0036-FullData.ExactChecks.RoundTrip.G00024.log",
+      "peak_rss_bytes": 3414159360,
+      "source_bytes": 6104,
+      "wall_seconds": 12.133078999991994
+    },
+    "FullData.ExactChecks.RoundTrip.G00025": {
+      "cpu_seconds": 12.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0037-FullData.ExactChecks.RoundTrip.G00025.log",
+      "peak_rss_bytes": 3414446080,
+      "source_bytes": 6104,
+      "wall_seconds": 12.119653600035235
+    },
+    "FullData.ExactChecks.RoundTrip.G00026": {
+      "cpu_seconds": 12.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0038-FullData.ExactChecks.RoundTrip.G00026.log",
+      "peak_rss_bytes": 3410722816,
+      "source_bytes": 6104,
+      "wall_seconds": 11.955153400020208
+    },
+    "FullData.ExactChecks.RoundTrip.G00027": {
+      "cpu_seconds": 12.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0039-FullData.ExactChecks.RoundTrip.G00027.log",
+      "peak_rss_bytes": 3415175168,
+      "source_bytes": 6104,
+      "wall_seconds": 12.062103200005367
+    },
+    "FullData.ExactChecks.RoundTrip.G00028": {
+      "cpu_seconds": 12.140625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0040-FullData.ExactChecks.RoundTrip.G00028.log",
+      "peak_rss_bytes": 3414831104,
+      "source_bytes": 6104,
+      "wall_seconds": 12.221925700025167
+    },
+    "FullData.ExactChecks.RoundTrip.G00029": {
+      "cpu_seconds": 11.953125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0041-FullData.ExactChecks.RoundTrip.G00029.log",
+      "peak_rss_bytes": 3415207936,
+      "source_bytes": 6104,
+      "wall_seconds": 12.224088700022548
+    },
+    "FullData.ExactChecks.RoundTrip.G00030": {
+      "cpu_seconds": 11.53125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0042-FullData.ExactChecks.RoundTrip.G00030.log",
+      "peak_rss_bytes": 3386568704,
+      "source_bytes": 6104,
+      "wall_seconds": 11.997311799961608
+    },
+    "FullData.ExactChecks.RoundTrip.G00031": {
+      "cpu_seconds": 11.8125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0043-FullData.ExactChecks.RoundTrip.G00031.log",
+      "peak_rss_bytes": 3386339328,
+      "source_bytes": 6104,
+      "wall_seconds": 12.081176800013054
+    },
+    "FullData.ExactChecks.RoundTrip.G00032": {
+      "cpu_seconds": 12.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0044-FullData.ExactChecks.RoundTrip.G00032.log",
+      "peak_rss_bytes": 3415920640,
+      "source_bytes": 6104,
+      "wall_seconds": 12.333817599981558
+    },
+    "FullData.ExactChecks.RoundTrip.G00033": {
+      "cpu_seconds": 12.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0045-FullData.ExactChecks.RoundTrip.G00033.log",
+      "peak_rss_bytes": 3415777280,
+      "source_bytes": 6104,
+      "wall_seconds": 12.286885500012431
+    },
+    "FullData.ExactChecks.RoundTrip.G00034": {
+      "cpu_seconds": 12.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0046-FullData.ExactChecks.RoundTrip.G00034.log",
+      "peak_rss_bytes": 3387375616,
+      "source_bytes": 6104,
+      "wall_seconds": 12.110344099986833
+    },
+    "FullData.ExactChecks.RoundTrip.G00035": {
+      "cpu_seconds": 12.171875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0047-FullData.ExactChecks.RoundTrip.G00035.log",
+      "peak_rss_bytes": 3386781696,
+      "source_bytes": 6104,
+      "wall_seconds": 12.15276399999857
+    },
+    "FullData.ExactChecks.RoundTrip.G00036": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0048-FullData.ExactChecks.RoundTrip.G00036.log",
+      "peak_rss_bytes": 3386249216,
+      "source_bytes": 6104,
+      "wall_seconds": 12.188055600039661
+    },
+    "FullData.ExactChecks.RoundTrip.G00037": {
+      "cpu_seconds": 12.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0049-FullData.ExactChecks.RoundTrip.G00037.log",
+      "peak_rss_bytes": 3415187456,
+      "source_bytes": 6104,
+      "wall_seconds": 12.206452800019179
+    },
+    "FullData.ExactChecks.RoundTrip.G00038": {
+      "cpu_seconds": 12.296875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0050-FullData.ExactChecks.RoundTrip.G00038.log",
+      "peak_rss_bytes": 3384950784,
+      "source_bytes": 6104,
+      "wall_seconds": 12.170045499980915
+    },
+    "FullData.ExactChecks.RoundTrip.G00039": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0051-FullData.ExactChecks.RoundTrip.G00039.log",
+      "peak_rss_bytes": 3386986496,
+      "source_bytes": 6104,
+      "wall_seconds": 12.166302900004666
+    },
+    "FullData.ExactChecks.RoundTrip.G00040": {
+      "cpu_seconds": 12.234375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0052-FullData.ExactChecks.RoundTrip.G00040.log",
+      "peak_rss_bytes": 3384373248,
+      "source_bytes": 6104,
+      "wall_seconds": 12.265327099943534
+    },
+    "FullData.ExactChecks.RoundTrip.G00041": {
+      "cpu_seconds": 12.1875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0053-FullData.ExactChecks.RoundTrip.G00041.log",
+      "peak_rss_bytes": 3386417152,
+      "source_bytes": 6104,
+      "wall_seconds": 12.232615299988538
+    },
+    "FullData.ExactChecks.RoundTrip.G00042": {
+      "cpu_seconds": 12.46875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0054-FullData.ExactChecks.RoundTrip.G00042.log",
+      "peak_rss_bytes": 3410690048,
+      "source_bytes": 6104,
+      "wall_seconds": 12.241466999985278
+    },
+    "FullData.ExactChecks.RoundTrip.G00043": {
+      "cpu_seconds": 12.15625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0055-FullData.ExactChecks.RoundTrip.G00043.log",
+      "peak_rss_bytes": 3414908928,
+      "source_bytes": 6104,
+      "wall_seconds": 12.09846100001596
+    },
+    "FullData.ExactChecks.RoundTrip.G00044": {
+      "cpu_seconds": 12.03125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0056-FullData.ExactChecks.RoundTrip.G00044.log",
+      "peak_rss_bytes": 3416358912,
+      "source_bytes": 6104,
+      "wall_seconds": 12.33341580000706
+    },
+    "FullData.ExactChecks.RoundTrip.G00045": {
+      "cpu_seconds": 12.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0057-FullData.ExactChecks.RoundTrip.G00045.log",
+      "peak_rss_bytes": 3387371520,
+      "source_bytes": 6104,
+      "wall_seconds": 12.438165899948217
+    },
+    "FullData.ExactChecks.RoundTrip.G00046": {
+      "cpu_seconds": 12.34375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0058-FullData.ExactChecks.RoundTrip.G00046.log",
+      "peak_rss_bytes": 3385892864,
+      "source_bytes": 6104,
+      "wall_seconds": 12.482114200014621
+    },
+    "FullData.ExactChecks.RoundTrip.G00047": {
+      "cpu_seconds": 11.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0059-FullData.ExactChecks.RoundTrip.G00047.log",
+      "peak_rss_bytes": 3384864768,
+      "source_bytes": 6104,
+      "wall_seconds": 12.001768500020262
+    },
+    "FullData.ExactChecks.RoundTrip.G00048": {
+      "cpu_seconds": 12.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0060-FullData.ExactChecks.RoundTrip.G00048.log",
+      "peak_rss_bytes": 3385012224,
+      "source_bytes": 6104,
+      "wall_seconds": 12.118855700013228
+    },
+    "FullData.ExactChecks.RoundTrip.G00049": {
+      "cpu_seconds": 11.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0061-FullData.ExactChecks.RoundTrip.G00049.log",
+      "peak_rss_bytes": 3415023616,
+      "source_bytes": 6104,
+      "wall_seconds": 12.002227999968454
+    },
+    "FullData.ExactChecks.RoundTrip.G00050": {
+      "cpu_seconds": 11.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0062-FullData.ExactChecks.RoundTrip.G00050.log",
+      "peak_rss_bytes": 3385057280,
+      "source_bytes": 6104,
+      "wall_seconds": 12.092835300019942
+    },
+    "FullData.ExactChecks.RoundTrip.G00051": {
+      "cpu_seconds": 12.171875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0063-FullData.ExactChecks.RoundTrip.G00051.log",
+      "peak_rss_bytes": 3386855424,
+      "source_bytes": 6104,
+      "wall_seconds": 12.30162049998762
+    },
+    "FullData.ExactChecks.RoundTrip.G00052": {
+      "cpu_seconds": 12.109375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0064-FullData.ExactChecks.RoundTrip.G00052.log",
+      "peak_rss_bytes": 3416113152,
+      "source_bytes": 6104,
+      "wall_seconds": 12.191852600022685
+    },
+    "FullData.ExactChecks.RoundTrip.G00053": {
+      "cpu_seconds": 11.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0065-FullData.ExactChecks.RoundTrip.G00053.log",
+      "peak_rss_bytes": 3385102336,
+      "source_bytes": 6104,
+      "wall_seconds": 12.168916700000409
+    },
+    "FullData.ExactChecks.RoundTrip.G00054": {
+      "cpu_seconds": 12.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0066-FullData.ExactChecks.RoundTrip.G00054.log",
+      "peak_rss_bytes": 3415109632,
+      "source_bytes": 6104,
+      "wall_seconds": 12.040085299988277
+    },
+    "FullData.ExactChecks.RoundTrip.G00055": {
+      "cpu_seconds": 11.828125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0067-FullData.ExactChecks.RoundTrip.G00055.log",
+      "peak_rss_bytes": 3415379968,
+      "source_bytes": 6104,
+      "wall_seconds": 11.991364700021222
+    },
+    "FullData.ExactChecks.RoundTrip.G00056": {
+      "cpu_seconds": 12.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0068-FullData.ExactChecks.RoundTrip.G00056.log",
+      "peak_rss_bytes": 3416641536,
+      "source_bytes": 6104,
+      "wall_seconds": 12.422840799961705
+    },
+    "FullData.ExactChecks.RoundTrip.G00057": {
+      "cpu_seconds": 12.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0069-FullData.ExactChecks.RoundTrip.G00057.log",
+      "peak_rss_bytes": 3415429120,
+      "source_bytes": 6104,
+      "wall_seconds": 12.468663100036792
+    },
+    "FullData.ExactChecks.RoundTrip.G00058": {
+      "cpu_seconds": 12.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0070-FullData.ExactChecks.RoundTrip.G00058.log",
+      "peak_rss_bytes": 3415580672,
+      "source_bytes": 6104,
+      "wall_seconds": 12.451623900036793
+    },
+    "FullData.ExactChecks.RoundTrip.G00059": {
+      "cpu_seconds": 12.171875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0071-FullData.ExactChecks.RoundTrip.G00059.log",
+      "peak_rss_bytes": 3415576576,
+      "source_bytes": 6104,
+      "wall_seconds": 12.279671100026462
+    },
+    "FullData.ExactChecks.RoundTrip.G00060": {
+      "cpu_seconds": 11.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0072-FullData.ExactChecks.RoundTrip.G00060.log",
+      "peak_rss_bytes": 3387039744,
+      "source_bytes": 6104,
+      "wall_seconds": 12.037271399982274
+    },
+    "FullData.ExactChecks.RoundTrip.G00061": {
+      "cpu_seconds": 11.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0073-FullData.ExactChecks.RoundTrip.G00061.log",
+      "peak_rss_bytes": 3386187776,
+      "source_bytes": 6104,
+      "wall_seconds": 11.915264100010972
+    },
+    "FullData.ExactChecks.RoundTrip.G00062": {
+      "cpu_seconds": 11.859375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0074-FullData.ExactChecks.RoundTrip.G00062.log",
+      "peak_rss_bytes": 3410763776,
+      "source_bytes": 6104,
+      "wall_seconds": 11.962089299981017
+    },
+    "FullData.ExactChecks.RoundTrip.G00063": {
+      "cpu_seconds": 12.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0075-FullData.ExactChecks.RoundTrip.G00063.log",
+      "peak_rss_bytes": 3386945536,
+      "source_bytes": 6104,
+      "wall_seconds": 12.072804399998859
+    },
+    "FullData.ExactChecks.RoundTrip.G00064": {
+      "cpu_seconds": 12.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0076-FullData.ExactChecks.RoundTrip.G00064.log",
+      "peak_rss_bytes": 3387555840,
+      "source_bytes": 6104,
+      "wall_seconds": 12.278896800009534
+    },
+    "FullData.ExactChecks.RoundTrip.G00065": {
+      "cpu_seconds": 12.109375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0077-FullData.ExactChecks.RoundTrip.G00065.log",
+      "peak_rss_bytes": 3415638016,
+      "source_bytes": 6104,
+      "wall_seconds": 12.23682029999327
+    },
+    "FullData.ExactChecks.RoundTrip.G00066": {
+      "cpu_seconds": 12.171875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0078-FullData.ExactChecks.RoundTrip.G00066.log",
+      "peak_rss_bytes": 3415973888,
+      "source_bytes": 6104,
+      "wall_seconds": 12.19082519999938
+    },
+    "FullData.ExactChecks.RoundTrip.G00067": {
+      "cpu_seconds": 12.296875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0079-FullData.ExactChecks.RoundTrip.G00067.log",
+      "peak_rss_bytes": 3416952832,
+      "source_bytes": 6104,
+      "wall_seconds": 12.185511799994856
+    },
+    "FullData.ExactChecks.RoundTrip.G00068": {
+      "cpu_seconds": 12.15625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0080-FullData.ExactChecks.RoundTrip.G00068.log",
+      "peak_rss_bytes": 3384270848,
+      "source_bytes": 6104,
+      "wall_seconds": 12.22432439995464
+    },
+    "FullData.ExactChecks.RoundTrip.G00069": {
+      "cpu_seconds": 12.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0081-FullData.ExactChecks.RoundTrip.G00069.log",
+      "peak_rss_bytes": 3385311232,
+      "source_bytes": 6104,
+      "wall_seconds": 12.159831100027077
+    },
+    "FullData.ExactChecks.RoundTrip.G00070": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0082-FullData.ExactChecks.RoundTrip.G00070.log",
+      "peak_rss_bytes": 3416334336,
+      "source_bytes": 6104,
+      "wall_seconds": 12.17586640000809
+    },
+    "FullData.ExactChecks.RoundTrip.G00071": {
+      "cpu_seconds": 12.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0083-FullData.ExactChecks.RoundTrip.G00071.log",
+      "peak_rss_bytes": 3416281088,
+      "source_bytes": 6104,
+      "wall_seconds": 12.106238300038967
+    },
+    "FullData.ExactChecks.RoundTrip.G00072": {
+      "cpu_seconds": 11.75,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0084-FullData.ExactChecks.RoundTrip.G00072.log",
+      "peak_rss_bytes": 3386888192,
+      "source_bytes": 6104,
+      "wall_seconds": 12.284054599993397
+    },
+    "FullData.ExactChecks.RoundTrip.G00073": {
+      "cpu_seconds": 11.59375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0085-FullData.ExactChecks.RoundTrip.G00073.log",
+      "peak_rss_bytes": 3384512512,
+      "source_bytes": 6104,
+      "wall_seconds": 12.458372700028121
+    },
+    "FullData.ExactChecks.RoundTrip.G00074": {
+      "cpu_seconds": 11.890625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0086-FullData.ExactChecks.RoundTrip.G00074.log",
+      "peak_rss_bytes": 3415842816,
+      "source_bytes": 6104,
+      "wall_seconds": 12.21223150001606
+    },
+    "FullData.ExactChecks.RoundTrip.G00075": {
+      "cpu_seconds": 11.75,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0087-FullData.ExactChecks.RoundTrip.G00075.log",
+      "peak_rss_bytes": 3385528320,
+      "source_bytes": 6104,
+      "wall_seconds": 12.011571400042158
+    },
+    "FullData.ExactChecks.RoundTrip.G00076": {
+      "cpu_seconds": 12.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0088-FullData.ExactChecks.RoundTrip.G00076.log",
+      "peak_rss_bytes": 3415683072,
+      "source_bytes": 6104,
+      "wall_seconds": 12.126797300006729
+    },
+    "FullData.ExactChecks.RoundTrip.G00077": {
+      "cpu_seconds": 12.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0089-FullData.ExactChecks.RoundTrip.G00077.log",
+      "peak_rss_bytes": 3415408640,
+      "source_bytes": 6104,
+      "wall_seconds": 12.10757619998185
+    },
+    "FullData.ExactChecks.RoundTrip.G00078": {
+      "cpu_seconds": 12.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0090-FullData.ExactChecks.RoundTrip.G00078.log",
+      "peak_rss_bytes": 3415142400,
+      "source_bytes": 6104,
+      "wall_seconds": 12.37508660001913
+    },
+    "FullData.ExactChecks.RoundTrip.G00079": {
+      "cpu_seconds": 12.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0091-FullData.ExactChecks.RoundTrip.G00079.log",
+      "peak_rss_bytes": 3410616320,
+      "source_bytes": 6104,
+      "wall_seconds": 11.893905400007498
+    },
+    "FullData.ExactChecks.RoundTrip.G00080": {
+      "cpu_seconds": 12.171875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0092-FullData.ExactChecks.RoundTrip.G00080.log",
+      "peak_rss_bytes": 3415642112,
+      "source_bytes": 6104,
+      "wall_seconds": 12.377864799986128
+    },
+    "FullData.ExactChecks.RoundTrip.G00081": {
+      "cpu_seconds": 12.09375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0093-FullData.ExactChecks.RoundTrip.G00081.log",
+      "peak_rss_bytes": 3415531520,
+      "source_bytes": 6104,
+      "wall_seconds": 12.091720800031908
+    },
+    "FullData.ExactChecks.RoundTrip.G00082": {
+      "cpu_seconds": 12.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0094-FullData.ExactChecks.RoundTrip.G00082.log",
+      "peak_rss_bytes": 3415138304,
+      "source_bytes": 6104,
+      "wall_seconds": 12.140053300012369
+    },
+    "FullData.ExactChecks.RoundTrip.G00083": {
+      "cpu_seconds": 11.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0095-FullData.ExactChecks.RoundTrip.G00083.log",
+      "peak_rss_bytes": 3414966272,
+      "source_bytes": 6104,
+      "wall_seconds": 11.85476399998879
+    },
+    "FullData.ExactChecks.RoundTrip.G00084": {
+      "cpu_seconds": 11.953125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0096-FullData.ExactChecks.RoundTrip.G00084.log",
+      "peak_rss_bytes": 3411025920,
+      "source_bytes": 6104,
+      "wall_seconds": 11.936129300040193
+    },
+    "FullData.ExactChecks.RoundTrip.G00085": {
+      "cpu_seconds": 11.90625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0097-FullData.ExactChecks.RoundTrip.G00085.log",
+      "peak_rss_bytes": 3414700032,
+      "source_bytes": 6104,
+      "wall_seconds": 11.879321600019466
+    },
+    "FullData.ExactChecks.RoundTrip.G00086": {
+      "cpu_seconds": 11.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0098-FullData.ExactChecks.RoundTrip.G00086.log",
+      "peak_rss_bytes": 3385376768,
+      "source_bytes": 6104,
+      "wall_seconds": 11.937991700018756
+    },
+    "FullData.ExactChecks.RoundTrip.G00087": {
+      "cpu_seconds": 11.96875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0099-FullData.ExactChecks.RoundTrip.G00087.log",
+      "peak_rss_bytes": 3415625728,
+      "source_bytes": 6104,
+      "wall_seconds": 11.969089800026268
+    },
+    "FullData.ExactChecks.RoundTrip.G00088": {
+      "cpu_seconds": 11.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0100-FullData.ExactChecks.RoundTrip.G00088.log",
+      "peak_rss_bytes": 3385237504,
+      "source_bytes": 6104,
+      "wall_seconds": 12.05666330002714
+    },
+    "FullData.ExactChecks.RoundTrip.G00089": {
+      "cpu_seconds": 12.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0101-FullData.ExactChecks.RoundTrip.G00089.log",
+      "peak_rss_bytes": 3410841600,
+      "source_bytes": 6104,
+      "wall_seconds": 12.238295499992091
+    },
+    "FullData.ExactChecks.RoundTrip.G00090": {
+      "cpu_seconds": 11.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0102-FullData.ExactChecks.RoundTrip.G00090.log",
+      "peak_rss_bytes": 3414695936,
+      "source_bytes": 6104,
+      "wall_seconds": 11.999616699991748
+    },
+    "FullData.ExactChecks.RoundTrip.G00091": {
+      "cpu_seconds": 11.703125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0103-FullData.ExactChecks.RoundTrip.G00091.log",
+      "peak_rss_bytes": 3410849792,
+      "source_bytes": 6104,
+      "wall_seconds": 11.730062999995425
+    },
+    "FullData.ExactChecks.RoundTrip.G00092": {
+      "cpu_seconds": 12.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0104-FullData.ExactChecks.RoundTrip.G00092.log",
+      "peak_rss_bytes": 3385077760,
+      "source_bytes": 6104,
+      "wall_seconds": 12.097513600019738
+    },
+    "FullData.ExactChecks.RoundTrip.G00093": {
+      "cpu_seconds": 11.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0105-FullData.ExactChecks.RoundTrip.G00093.log",
+      "peak_rss_bytes": 3415064576,
+      "source_bytes": 6104,
+      "wall_seconds": 12.141491999966092
+    },
+    "FullData.ExactChecks.RoundTrip.G00094": {
+      "cpu_seconds": 11.71875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0106-FullData.ExactChecks.RoundTrip.G00094.log",
+      "peak_rss_bytes": 3385192448,
+      "source_bytes": 6104,
+      "wall_seconds": 12.14131679997081
+    },
+    "FullData.ExactChecks.RoundTrip.G00095": {
+      "cpu_seconds": 12.109375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0107-FullData.ExactChecks.RoundTrip.G00095.log",
+      "peak_rss_bytes": 3415052288,
+      "source_bytes": 6104,
+      "wall_seconds": 12.160662700014655
+    },
+    "FullData.ExactChecks.RoundTrip.G00096": {
+      "cpu_seconds": 11.71875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0108-FullData.ExactChecks.RoundTrip.G00096.log",
+      "peak_rss_bytes": 3381317632,
+      "source_bytes": 5112,
+      "wall_seconds": 11.626865400001407
+    },
+    "FullData.ExactChecks.Rows.G00000": {
+      "cpu_seconds": 28.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0109-FullData.ExactChecks.Rows.G00000.log",
+      "peak_rss_bytes": 3710513152,
+      "source_bytes": 5693,
+      "wall_seconds": 28.548700599989388
+    },
+    "FullData.ExactChecks.Rows.G00001": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0110-FullData.ExactChecks.Rows.G00001.log",
+      "peak_rss_bytes": 3671187456,
+      "source_bytes": 5751,
+      "wall_seconds": 28.56404010002734
+    },
+    "FullData.ExactChecks.Rows.G00002": {
+      "cpu_seconds": 28.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0111-FullData.ExactChecks.Rows.G00002.log",
+      "peak_rss_bytes": 3672002560,
+      "source_bytes": 5758,
+      "wall_seconds": 28.391781399957836
+    },
+    "FullData.ExactChecks.Rows.G00003": {
+      "cpu_seconds": 28.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0112-FullData.ExactChecks.Rows.G00003.log",
+      "peak_rss_bytes": 3674963968,
+      "source_bytes": 5758,
+      "wall_seconds": 28.333596599986777
+    },
+    "FullData.ExactChecks.Rows.G00004": {
+      "cpu_seconds": 28.46875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0113-FullData.ExactChecks.Rows.G00004.log",
+      "peak_rss_bytes": 3675230208,
+      "source_bytes": 5758,
+      "wall_seconds": 28.416512699972373
+    },
+    "FullData.ExactChecks.Rows.G00005": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0114-FullData.ExactChecks.Rows.G00005.log",
+      "peak_rss_bytes": 3674083328,
+      "source_bytes": 5758,
+      "wall_seconds": 28.688160599966068
+    },
+    "FullData.ExactChecks.Rows.G00006": {
+      "cpu_seconds": 28.46875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0115-FullData.ExactChecks.Rows.G00006.log",
+      "peak_rss_bytes": 3669434368,
+      "source_bytes": 5758,
+      "wall_seconds": 28.520189700007904
+    },
+    "FullData.ExactChecks.Rows.G00007": {
+      "cpu_seconds": 28.53125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0116-FullData.ExactChecks.Rows.G00007.log",
+      "peak_rss_bytes": 3671945216,
+      "source_bytes": 5758,
+      "wall_seconds": 28.418802400003187
+    },
+    "FullData.ExactChecks.Rows.G00008": {
+      "cpu_seconds": 28.109375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0117-FullData.ExactChecks.Rows.G00008.log",
+      "peak_rss_bytes": 3674828800,
+      "source_bytes": 5758,
+      "wall_seconds": 28.43863789999159
+    },
+    "FullData.ExactChecks.Rows.G00009": {
+      "cpu_seconds": 28.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0118-FullData.ExactChecks.Rows.G00009.log",
+      "peak_rss_bytes": 3666739200,
+      "source_bytes": 5758,
+      "wall_seconds": 28.495601499977056
+    },
+    "FullData.ExactChecks.Rows.G00010": {
+      "cpu_seconds": 28.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0119-FullData.ExactChecks.Rows.G00010.log",
+      "peak_rss_bytes": 3672317952,
+      "source_bytes": 5783,
+      "wall_seconds": 28.53813749999972
+    },
+    "FullData.ExactChecks.Rows.G00011": {
+      "cpu_seconds": 28.8125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0120-FullData.ExactChecks.Rows.G00011.log",
+      "peak_rss_bytes": 3676446720,
+      "source_bytes": 5806,
+      "wall_seconds": 28.72159010003088
+    },
+    "FullData.ExactChecks.Rows.G00012": {
+      "cpu_seconds": 28.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0121-FullData.ExactChecks.Rows.G00012.log",
+      "peak_rss_bytes": 3675357184,
+      "source_bytes": 5806,
+      "wall_seconds": 28.49402949999785
+    },
+    "FullData.ExactChecks.Rows.G00013": {
+      "cpu_seconds": 28.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0122-FullData.ExactChecks.Rows.G00013.log",
+      "peak_rss_bytes": 3706699776,
+      "source_bytes": 5806,
+      "wall_seconds": 28.594311199965887
+    },
+    "FullData.ExactChecks.Rows.G00014": {
+      "cpu_seconds": 28.234375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0123-FullData.ExactChecks.Rows.G00014.log",
+      "peak_rss_bytes": 3666042880,
+      "source_bytes": 5806,
+      "wall_seconds": 28.35975150001468
+    },
+    "FullData.ExactChecks.Rows.G00015": {
+      "cpu_seconds": 28.34375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0124-FullData.ExactChecks.Rows.G00015.log",
+      "peak_rss_bytes": 3676606464,
+      "source_bytes": 5806,
+      "wall_seconds": 28.44031009997707
+    },
+    "FullData.ExactChecks.Rows.G00016": {
+      "cpu_seconds": 28.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0125-FullData.ExactChecks.Rows.G00016.log",
+      "peak_rss_bytes": 3666284544,
+      "source_bytes": 5806,
+      "wall_seconds": 28.514302499999758
+    },
+    "FullData.ExactChecks.Rows.G00017": {
+      "cpu_seconds": 28.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0126-FullData.ExactChecks.Rows.G00017.log",
+      "peak_rss_bytes": 3671203840,
+      "source_bytes": 5806,
+      "wall_seconds": 28.51940430002287
+    },
+    "FullData.ExactChecks.Rows.G00018": {
+      "cpu_seconds": 28.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0127-FullData.ExactChecks.Rows.G00018.log",
+      "peak_rss_bytes": 3675668480,
+      "source_bytes": 5806,
+      "wall_seconds": 28.527320499997586
+    },
+    "FullData.ExactChecks.Rows.G00019": {
+      "cpu_seconds": 28.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0128-FullData.ExactChecks.Rows.G00019.log",
+      "peak_rss_bytes": 3667603456,
+      "source_bytes": 5806,
+      "wall_seconds": 28.49866219999967
+    },
+    "FullData.ExactChecks.Rows.G00020": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0129-FullData.ExactChecks.Rows.G00020.log",
+      "peak_rss_bytes": 3670720512,
+      "source_bytes": 5806,
+      "wall_seconds": 28.488128299999516
+    },
+    "FullData.ExactChecks.Rows.G00021": {
+      "cpu_seconds": 28.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0130-FullData.ExactChecks.Rows.G00021.log",
+      "peak_rss_bytes": 3673673728,
+      "source_bytes": 5806,
+      "wall_seconds": 28.57529569999315
+    },
+    "FullData.ExactChecks.Rows.G00022": {
+      "cpu_seconds": 28.53125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0131-FullData.ExactChecks.Rows.G00022.log",
+      "peak_rss_bytes": 3676573696,
+      "source_bytes": 5806,
+      "wall_seconds": 28.71810870000627
+    },
+    "FullData.ExactChecks.Rows.G00023": {
+      "cpu_seconds": 28.5625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0132-FullData.ExactChecks.Rows.G00023.log",
+      "peak_rss_bytes": 3662573568,
+      "source_bytes": 5806,
+      "wall_seconds": 28.688552899984643
+    },
+    "FullData.ExactChecks.Rows.G00024": {
+      "cpu_seconds": 28.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0133-FullData.ExactChecks.Rows.G00024.log",
+      "peak_rss_bytes": 3675168768,
+      "source_bytes": 5806,
+      "wall_seconds": 28.51717369997641
+    },
+    "FullData.ExactChecks.Rows.G00025": {
+      "cpu_seconds": 28.234375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0134-FullData.ExactChecks.Rows.G00025.log",
+      "peak_rss_bytes": 3675590656,
+      "source_bytes": 5806,
+      "wall_seconds": 28.553286199981812
+    },
+    "FullData.ExactChecks.Rows.G00026": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0135-FullData.ExactChecks.Rows.G00026.log",
+      "peak_rss_bytes": 3672739840,
+      "source_bytes": 5806,
+      "wall_seconds": 28.673543900018558
+    },
+    "FullData.ExactChecks.Rows.G00027": {
+      "cpu_seconds": 28.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0136-FullData.ExactChecks.Rows.G00027.log",
+      "peak_rss_bytes": 3671552000,
+      "source_bytes": 5806,
+      "wall_seconds": 28.55341110000154
+    },
+    "FullData.ExactChecks.Rows.G00028": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0137-FullData.ExactChecks.Rows.G00028.log",
+      "peak_rss_bytes": 3676340224,
+      "source_bytes": 5806,
+      "wall_seconds": 28.538559799955692
+    },
+    "FullData.ExactChecks.Rows.G00029": {
+      "cpu_seconds": 28.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0138-FullData.ExactChecks.Rows.G00029.log",
+      "peak_rss_bytes": 3710099456,
+      "source_bytes": 5806,
+      "wall_seconds": 28.64555349998409
+    },
+    "FullData.ExactChecks.Rows.G00030": {
+      "cpu_seconds": 28.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0139-FullData.ExactChecks.Rows.G00030.log",
+      "peak_rss_bytes": 3675058176,
+      "source_bytes": 5806,
+      "wall_seconds": 28.63071029999992
+    },
+    "FullData.ExactChecks.Rows.G00031": {
+      "cpu_seconds": 28.234375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0140-FullData.ExactChecks.Rows.G00031.log",
+      "peak_rss_bytes": 3675123712,
+      "source_bytes": 5806,
+      "wall_seconds": 28.532625599997118
+    },
+    "FullData.ExactChecks.Rows.G00032": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0141-FullData.ExactChecks.Rows.G00032.log",
+      "peak_rss_bytes": 3675127808,
+      "source_bytes": 5806,
+      "wall_seconds": 28.5616136000026
+    },
+    "FullData.ExactChecks.Rows.G00033": {
+      "cpu_seconds": 28.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0142-FullData.ExactChecks.Rows.G00033.log",
+      "peak_rss_bytes": 3688861696,
+      "source_bytes": 5806,
+      "wall_seconds": 28.577601100027096
+    },
+    "FullData.ExactChecks.Rows.G00034": {
+      "cpu_seconds": 28.296875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0143-FullData.ExactChecks.Rows.G00034.log",
+      "peak_rss_bytes": 3671982080,
+      "source_bytes": 5806,
+      "wall_seconds": 28.55765239999164
+    },
+    "FullData.ExactChecks.Rows.G00035": {
+      "cpu_seconds": 28.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0144-FullData.ExactChecks.Rows.G00035.log",
+      "peak_rss_bytes": 3676479488,
+      "source_bytes": 5806,
+      "wall_seconds": 28.637450099980924
+    },
+    "FullData.ExactChecks.Rows.G00036": {
+      "cpu_seconds": 28.65625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0145-FullData.ExactChecks.Rows.G00036.log",
+      "peak_rss_bytes": 3671126016,
+      "source_bytes": 5806,
+      "wall_seconds": 28.588715200021397
+    },
+    "FullData.ExactChecks.Rows.G00037": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0146-FullData.ExactChecks.Rows.G00037.log",
+      "peak_rss_bytes": 3672629248,
+      "source_bytes": 5806,
+      "wall_seconds": 28.48141890001716
+    },
+    "FullData.ExactChecks.Rows.G00038": {
+      "cpu_seconds": 28.34375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0147-FullData.ExactChecks.Rows.G00038.log",
+      "peak_rss_bytes": 3675312128,
+      "source_bytes": 5806,
+      "wall_seconds": 28.58778280002298
+    },
+    "FullData.ExactChecks.Rows.G00039": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0148-FullData.ExactChecks.Rows.G00039.log",
+      "peak_rss_bytes": 3666837504,
+      "source_bytes": 5806,
+      "wall_seconds": 28.496983900025953
+    },
+    "FullData.ExactChecks.Rows.G00040": {
+      "cpu_seconds": 28.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0149-FullData.ExactChecks.Rows.G00040.log",
+      "peak_rss_bytes": 3665690624,
+      "source_bytes": 5806,
+      "wall_seconds": 28.60852619999787
+    },
+    "FullData.ExactChecks.Rows.G00041": {
+      "cpu_seconds": 28.59375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0150-FullData.ExactChecks.Rows.G00041.log",
+      "peak_rss_bytes": 3672850432,
+      "source_bytes": 5806,
+      "wall_seconds": 28.594851800007746
+    },
+    "FullData.ExactChecks.Rows.G00042": {
+      "cpu_seconds": 28.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0151-FullData.ExactChecks.Rows.G00042.log",
+      "peak_rss_bytes": 3672616960,
+      "source_bytes": 5806,
+      "wall_seconds": 28.59045169997262
+    },
+    "FullData.ExactChecks.Rows.G00043": {
+      "cpu_seconds": 28.65625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0152-FullData.ExactChecks.Rows.G00043.log",
+      "peak_rss_bytes": 3669856256,
+      "source_bytes": 5806,
+      "wall_seconds": 28.647542100050487
+    },
+    "FullData.ExactChecks.Rows.G00044": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0153-FullData.ExactChecks.Rows.G00044.log",
+      "peak_rss_bytes": 3692081152,
+      "source_bytes": 5806,
+      "wall_seconds": 28.59292630001437
+    },
+    "FullData.ExactChecks.Rows.G00045": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0154-FullData.ExactChecks.Rows.G00045.log",
+      "peak_rss_bytes": 3665895424,
+      "source_bytes": 5806,
+      "wall_seconds": 28.700344499957282
+    },
+    "FullData.ExactChecks.Rows.G00046": {
+      "cpu_seconds": 28.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0155-FullData.ExactChecks.Rows.G00046.log",
+      "peak_rss_bytes": 3670171648,
+      "source_bytes": 5806,
+      "wall_seconds": 28.539893299981486
+    },
+    "FullData.ExactChecks.Rows.G00047": {
+      "cpu_seconds": 28.5625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0156-FullData.ExactChecks.Rows.G00047.log",
+      "peak_rss_bytes": 3671228416,
+      "source_bytes": 5806,
+      "wall_seconds": 28.778158300032374
+    },
+    "FullData.ExactChecks.Rows.G00048": {
+      "cpu_seconds": 28.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0157-FullData.ExactChecks.Rows.G00048.log",
+      "peak_rss_bytes": 3667058688,
+      "source_bytes": 5806,
+      "wall_seconds": 28.6008761000121
+    },
+    "FullData.ExactChecks.Rows.G00049": {
+      "cpu_seconds": 28.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0158-FullData.ExactChecks.Rows.G00049.log",
+      "peak_rss_bytes": 3669921792,
+      "source_bytes": 5806,
+      "wall_seconds": 28.594534300034866
+    },
+    "FullData.ExactChecks.Rows.G00050": {
+      "cpu_seconds": 28.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0159-FullData.ExactChecks.Rows.G00050.log",
+      "peak_rss_bytes": 3666018304,
+      "source_bytes": 5806,
+      "wall_seconds": 28.445885099994484
+    },
+    "FullData.ExactChecks.Rows.G00051": {
+      "cpu_seconds": 28.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0160-FullData.ExactChecks.Rows.G00051.log",
+      "peak_rss_bytes": 3671109632,
+      "source_bytes": 5806,
+      "wall_seconds": 28.626389599987306
+    },
+    "FullData.ExactChecks.Rows.G00052": {
+      "cpu_seconds": 28.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0161-FullData.ExactChecks.Rows.G00052.log",
+      "peak_rss_bytes": 3671216128,
+      "source_bytes": 5806,
+      "wall_seconds": 28.598162099951878
+    },
+    "FullData.ExactChecks.Rows.G00053": {
+      "cpu_seconds": 28.046875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0162-FullData.ExactChecks.Rows.G00053.log",
+      "peak_rss_bytes": 3671199744,
+      "source_bytes": 5806,
+      "wall_seconds": 28.545964999997523
+    },
+    "FullData.ExactChecks.Rows.G00054": {
+      "cpu_seconds": 28.0,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0163-FullData.ExactChecks.Rows.G00054.log",
+      "peak_rss_bytes": 3670294528,
+      "source_bytes": 5806,
+      "wall_seconds": 28.345111100003123
+    },
+    "FullData.ExactChecks.Rows.G00055": {
+      "cpu_seconds": 28.34375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0164-FullData.ExactChecks.Rows.G00055.log",
+      "peak_rss_bytes": 3670024192,
+      "source_bytes": 5806,
+      "wall_seconds": 28.56798870000057
+    },
+    "FullData.ExactChecks.Rows.G00056": {
+      "cpu_seconds": 28.5625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0165-FullData.ExactChecks.Rows.G00056.log",
+      "peak_rss_bytes": 3675860992,
+      "source_bytes": 5806,
+      "wall_seconds": 28.540147499996237
+    },
+    "FullData.ExactChecks.Rows.G00057": {
+      "cpu_seconds": 28.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0166-FullData.ExactChecks.Rows.G00057.log",
+      "peak_rss_bytes": 3673460736,
+      "source_bytes": 5806,
+      "wall_seconds": 28.56912460003514
+    },
+    "FullData.ExactChecks.Rows.G00058": {
+      "cpu_seconds": 28.59375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0167-FullData.ExactChecks.Rows.G00058.log",
+      "peak_rss_bytes": 3710418944,
+      "source_bytes": 5806,
+      "wall_seconds": 28.57747419999214
+    },
+    "FullData.ExactChecks.Rows.G00059": {
+      "cpu_seconds": 28.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0168-FullData.ExactChecks.Rows.G00059.log",
+      "peak_rss_bytes": 3675435008,
+      "source_bytes": 5806,
+      "wall_seconds": 28.602200099965557
+    },
+    "FullData.ExactChecks.Rows.G00060": {
+      "cpu_seconds": 28.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0169-FullData.ExactChecks.Rows.G00060.log",
+      "peak_rss_bytes": 3671633920,
+      "source_bytes": 5806,
+      "wall_seconds": 28.716424599988386
+    },
+    "FullData.ExactChecks.Rows.G00061": {
+      "cpu_seconds": 28.453125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0170-FullData.ExactChecks.Rows.G00061.log",
+      "peak_rss_bytes": 3667472384,
+      "source_bytes": 5806,
+      "wall_seconds": 28.57014700002037
+    },
+    "FullData.ExactChecks.Rows.G00062": {
+      "cpu_seconds": 28.515625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0171-FullData.ExactChecks.Rows.G00062.log",
+      "peak_rss_bytes": 3670302720,
+      "source_bytes": 5806,
+      "wall_seconds": 28.740153600054327
+    },
+    "FullData.ExactChecks.Rows.G00063": {
+      "cpu_seconds": 28.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0172-FullData.ExactChecks.Rows.G00063.log",
+      "peak_rss_bytes": 3670814720,
+      "source_bytes": 5806,
+      "wall_seconds": 28.66868760000216
+    },
+    "FullData.ExactChecks.Rows.G00064": {
+      "cpu_seconds": 28.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0173-FullData.ExactChecks.Rows.G00064.log",
+      "peak_rss_bytes": 3678195712,
+      "source_bytes": 5806,
+      "wall_seconds": 28.46641609998187
+    },
+    "FullData.ExactChecks.Rows.G00065": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0174-FullData.ExactChecks.Rows.G00065.log",
+      "peak_rss_bytes": 3672682496,
+      "source_bytes": 5806,
+      "wall_seconds": 28.518622200004756
+    },
+    "FullData.ExactChecks.Rows.G00066": {
+      "cpu_seconds": 28.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0175-FullData.ExactChecks.Rows.G00066.log",
+      "peak_rss_bytes": 3672543232,
+      "source_bytes": 5806,
+      "wall_seconds": 28.48198520002188
+    },
+    "FullData.ExactChecks.Rows.G00067": {
+      "cpu_seconds": 28.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0176-FullData.ExactChecks.Rows.G00067.log",
+      "peak_rss_bytes": 3675578368,
+      "source_bytes": 5806,
+      "wall_seconds": 28.547632800007705
+    },
+    "FullData.ExactChecks.Rows.G00068": {
+      "cpu_seconds": 28.515625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0177-FullData.ExactChecks.Rows.G00068.log",
+      "peak_rss_bytes": 3665965056,
+      "source_bytes": 5806,
+      "wall_seconds": 28.697397999989334
+    },
+    "FullData.ExactChecks.Rows.G00069": {
+      "cpu_seconds": 28.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0178-FullData.ExactChecks.Rows.G00069.log",
+      "peak_rss_bytes": 3670994944,
+      "source_bytes": 5806,
+      "wall_seconds": 28.70842509996146
+    },
+    "FullData.ExactChecks.Rows.G00070": {
+      "cpu_seconds": 28.421875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0179-FullData.ExactChecks.Rows.G00070.log",
+      "peak_rss_bytes": 3675131904,
+      "source_bytes": 5806,
+      "wall_seconds": 28.536741799965966
+    },
+    "FullData.ExactChecks.Rows.G00071": {
+      "cpu_seconds": 28.46875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0180-FullData.ExactChecks.Rows.G00071.log",
+      "peak_rss_bytes": 3672576000,
+      "source_bytes": 5806,
+      "wall_seconds": 28.663198099995498
+    },
+    "FullData.ExactChecks.Rows.G00072": {
+      "cpu_seconds": 28.734375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0181-FullData.ExactChecks.Rows.G00072.log",
+      "peak_rss_bytes": 3665858560,
+      "source_bytes": 5806,
+      "wall_seconds": 28.74895529996138
+    },
+    "FullData.ExactChecks.Rows.G00073": {
+      "cpu_seconds": 28.734375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0182-FullData.ExactChecks.Rows.G00073.log",
+      "peak_rss_bytes": 3677356032,
+      "source_bytes": 5806,
+      "wall_seconds": 28.719108599994797
+    },
+    "FullData.ExactChecks.Rows.G00074": {
+      "cpu_seconds": 28.453125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0183-FullData.ExactChecks.Rows.G00074.log",
+      "peak_rss_bytes": 3672383488,
+      "source_bytes": 5806,
+      "wall_seconds": 28.54370989999734
+    },
+    "FullData.ExactChecks.Rows.G00075": {
+      "cpu_seconds": 28.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0184-FullData.ExactChecks.Rows.G00075.log",
+      "peak_rss_bytes": 3675336704,
+      "source_bytes": 5806,
+      "wall_seconds": 28.64563739998266
+    },
+    "FullData.ExactChecks.Rows.G00076": {
+      "cpu_seconds": 28.9375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0185-FullData.ExactChecks.Rows.G00076.log",
+      "peak_rss_bytes": 3676352512,
+      "source_bytes": 5806,
+      "wall_seconds": 29.01364449999528
+    },
+    "FullData.ExactChecks.Rows.G00077": {
+      "cpu_seconds": 28.59375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0186-FullData.ExactChecks.Rows.G00077.log",
+      "peak_rss_bytes": 3676344320,
+      "source_bytes": 5806,
+      "wall_seconds": 28.872741000028327
+    },
+    "FullData.ExactChecks.Rows.G00078": {
+      "cpu_seconds": 28.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0187-FullData.ExactChecks.Rows.G00078.log",
+      "peak_rss_bytes": 3678023680,
+      "source_bytes": 5806,
+      "wall_seconds": 28.885798000032082
+    },
+    "FullData.ExactChecks.Rows.G00079": {
+      "cpu_seconds": 28.78125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0188-FullData.ExactChecks.Rows.G00079.log",
+      "peak_rss_bytes": 3709489152,
+      "source_bytes": 5806,
+      "wall_seconds": 28.82044360000873
+    },
+    "FullData.ExactChecks.Rows.G00080": {
+      "cpu_seconds": 28.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0189-FullData.ExactChecks.Rows.G00080.log",
+      "peak_rss_bytes": 3676237824,
+      "source_bytes": 5806,
+      "wall_seconds": 28.657133399974555
+    },
+    "FullData.ExactChecks.Rows.G00081": {
+      "cpu_seconds": 28.265625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0190-FullData.ExactChecks.Rows.G00081.log",
+      "peak_rss_bytes": 3670020096,
+      "source_bytes": 5806,
+      "wall_seconds": 28.547210999997333
+    },
+    "FullData.ExactChecks.Rows.G00082": {
+      "cpu_seconds": 28.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0191-FullData.ExactChecks.Rows.G00082.log",
+      "peak_rss_bytes": 3670888448,
+      "source_bytes": 5806,
+      "wall_seconds": 28.57423100003507
+    },
+    "FullData.ExactChecks.Rows.G00083": {
+      "cpu_seconds": 28.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0192-FullData.ExactChecks.Rows.G00083.log",
+      "peak_rss_bytes": 3670769664,
+      "source_bytes": 5806,
+      "wall_seconds": 28.428939700010233
+    },
+    "FullData.ExactChecks.Rows.G00084": {
+      "cpu_seconds": 28.59375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0193-FullData.ExactChecks.Rows.G00084.log",
+      "peak_rss_bytes": 3676086272,
+      "source_bytes": 5806,
+      "wall_seconds": 28.655839999963064
+    },
+    "FullData.ExactChecks.Rows.G00085": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0194-FullData.ExactChecks.Rows.G00085.log",
+      "peak_rss_bytes": 3673067520,
+      "source_bytes": 5806,
+      "wall_seconds": 28.51274099998409
+    },
+    "FullData.ExactChecks.Rows.G00086": {
+      "cpu_seconds": 28.484375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0195-FullData.ExactChecks.Rows.G00086.log",
+      "peak_rss_bytes": 3675226112,
+      "source_bytes": 5806,
+      "wall_seconds": 28.699245299969334
+    },
+    "FullData.ExactChecks.Rows.G00087": {
+      "cpu_seconds": 28.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0196-FullData.ExactChecks.Rows.G00087.log",
+      "peak_rss_bytes": 3665797120,
+      "source_bytes": 5806,
+      "wall_seconds": 28.48378920002142
+    },
+    "FullData.ExactChecks.Rows.G00088": {
+      "cpu_seconds": 28.640625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0197-FullData.ExactChecks.Rows.G00088.log",
+      "peak_rss_bytes": 3677110272,
+      "source_bytes": 5806,
+      "wall_seconds": 28.90101059997687
+    },
+    "FullData.ExactChecks.Rows.G00089": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0198-FullData.ExactChecks.Rows.G00089.log",
+      "peak_rss_bytes": 3690172416,
+      "source_bytes": 5806,
+      "wall_seconds": 28.585895799973514
+    },
+    "FullData.ExactChecks.Rows.G00090": {
+      "cpu_seconds": 28.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0199-FullData.ExactChecks.Rows.G00090.log",
+      "peak_rss_bytes": 3677650944,
+      "source_bytes": 5806,
+      "wall_seconds": 28.589263999951072
+    },
+    "FullData.ExactChecks.Rows.G00091": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0200-FullData.ExactChecks.Rows.G00091.log",
+      "peak_rss_bytes": 3670859776,
+      "source_bytes": 5806,
+      "wall_seconds": 28.63669289997779
+    },
+    "FullData.ExactChecks.Rows.G00092": {
+      "cpu_seconds": 28.65625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0201-FullData.ExactChecks.Rows.G00092.log",
+      "peak_rss_bytes": 3675852800,
+      "source_bytes": 5806,
+      "wall_seconds": 28.688441800011788
+    },
+    "FullData.ExactChecks.Rows.G00093": {
+      "cpu_seconds": 28.6875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0202-FullData.ExactChecks.Rows.G00093.log",
+      "peak_rss_bytes": 3670106112,
+      "source_bytes": 5806,
+      "wall_seconds": 28.606427300022915
+    },
+    "FullData.ExactChecks.Rows.G00094": {
+      "cpu_seconds": 28.8125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0203-FullData.ExactChecks.Rows.G00094.log",
+      "peak_rss_bytes": 3676610560,
+      "source_bytes": 5806,
+      "wall_seconds": 28.642885499983095
+    },
+    "FullData.ExactChecks.Rows.G00095": {
+      "cpu_seconds": 28.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0204-FullData.ExactChecks.Rows.G00095.log",
+      "peak_rss_bytes": 3664822272,
+      "source_bytes": 5806,
+      "wall_seconds": 28.53278730000602
+    },
+    "FullData.ExactChecks.Rows.G00096": {
+      "cpu_seconds": 28.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0205-FullData.ExactChecks.Rows.G00096.log",
+      "peak_rss_bytes": 3676143616,
+      "source_bytes": 5806,
+      "wall_seconds": 28.84428800002206
+    },
+    "FullData.ExactChecks.Rows.G00097": {
+      "cpu_seconds": 27.84375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0206-FullData.ExactChecks.Rows.G00097.log",
+      "peak_rss_bytes": 3675127808,
+      "source_bytes": 5806,
+      "wall_seconds": 28.816050899971742
+    },
+    "FullData.ExactChecks.Rows.G00098": {
+      "cpu_seconds": 28.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0207-FullData.ExactChecks.Rows.G00098.log",
+      "peak_rss_bytes": 3665944576,
+      "source_bytes": 5806,
+      "wall_seconds": 28.51737289997982
+    },
+    "FullData.ExactChecks.Rows.G00099": {
+      "cpu_seconds": 28.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0208-FullData.ExactChecks.Rows.G00099.log",
+      "peak_rss_bytes": 3670933504,
+      "source_bytes": 5806,
+      "wall_seconds": 28.531804499973077
+    },
+    "FullData.ExactChecks.Rows.G00100": {
+      "cpu_seconds": 28.875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0209-FullData.ExactChecks.Rows.G00100.log",
+      "peak_rss_bytes": 3675230208,
+      "source_bytes": 5806,
+      "wall_seconds": 28.862643700034823
+    },
+    "FullData.ExactChecks.Rows.G00101": {
+      "cpu_seconds": 28.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0210-FullData.ExactChecks.Rows.G00101.log",
+      "peak_rss_bytes": 3675762688,
+      "source_bytes": 5806,
+      "wall_seconds": 28.694910300022457
+    },
+    "FullData.ExactChecks.Rows.G00102": {
+      "cpu_seconds": 28.78125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0211-FullData.ExactChecks.Rows.G00102.log",
+      "peak_rss_bytes": 3675037696,
+      "source_bytes": 5806,
+      "wall_seconds": 28.661355200049
+    },
+    "FullData.ExactChecks.Rows.G00103": {
+      "cpu_seconds": 28.671875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0212-FullData.ExactChecks.Rows.G00103.log",
+      "peak_rss_bytes": 3672571904,
+      "source_bytes": 5806,
+      "wall_seconds": 28.77024209999945
+    },
+    "FullData.ExactChecks.Rows.G00104": {
+      "cpu_seconds": 28.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0213-FullData.ExactChecks.Rows.G00104.log",
+      "peak_rss_bytes": 3675664384,
+      "source_bytes": 5843,
+      "wall_seconds": 28.655671200016513
+    },
+    "FullData.ExactChecks.Rows.G00105": {
+      "cpu_seconds": 28.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0214-FullData.ExactChecks.Rows.G00105.log",
+      "peak_rss_bytes": 3670007808,
+      "source_bytes": 5854,
+      "wall_seconds": 28.72344750002958
+    },
+    "FullData.ExactChecks.Rows.G00106": {
+      "cpu_seconds": 28.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0215-FullData.ExactChecks.Rows.G00106.log",
+      "peak_rss_bytes": 3675041792,
+      "source_bytes": 5854,
+      "wall_seconds": 28.78145420004148
+    },
+    "FullData.ExactChecks.Rows.G00107": {
+      "cpu_seconds": 28.28125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0216-FullData.ExactChecks.Rows.G00107.log",
+      "peak_rss_bytes": 3675230208,
+      "source_bytes": 5854,
+      "wall_seconds": 28.476380799955223
+    },
+    "FullData.ExactChecks.Rows.G00108": {
+      "cpu_seconds": 28.484375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0217-FullData.ExactChecks.Rows.G00108.log",
+      "peak_rss_bytes": 3670847488,
+      "source_bytes": 5854,
+      "wall_seconds": 28.55916070000967
+    },
+    "FullData.ExactChecks.Rows.G00109": {
+      "cpu_seconds": 28.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0218-FullData.ExactChecks.Rows.G00109.log",
+      "peak_rss_bytes": 3710377984,
+      "source_bytes": 5854,
+      "wall_seconds": 28.658480999991298
+    },
+    "FullData.ExactChecks.Rows.G00110": {
+      "cpu_seconds": 28.6875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0219-FullData.ExactChecks.Rows.G00110.log",
+      "peak_rss_bytes": 3675627520,
+      "source_bytes": 5854,
+      "wall_seconds": 28.53216750000138
+    },
+    "FullData.ExactChecks.Rows.G00111": {
+      "cpu_seconds": 28.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0220-FullData.ExactChecks.Rows.G00111.log",
+      "peak_rss_bytes": 3668914176,
+      "source_bytes": 5854,
+      "wall_seconds": 28.723912900022697
+    },
+    "FullData.ExactChecks.Rows.G00112": {
+      "cpu_seconds": 28.625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0221-FullData.ExactChecks.Rows.G00112.log",
+      "peak_rss_bytes": 3670904832,
+      "source_bytes": 5854,
+      "wall_seconds": 28.694799999997485
+    },
+    "FullData.ExactChecks.Rows.G00113": {
+      "cpu_seconds": 27.90625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0222-FullData.ExactChecks.Rows.G00113.log",
+      "peak_rss_bytes": 3665866752,
+      "source_bytes": 5854,
+      "wall_seconds": 28.464937399956398
+    },
+    "FullData.ExactChecks.Rows.G00114": {
+      "cpu_seconds": 28.4375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0223-FullData.ExactChecks.Rows.G00114.log",
+      "peak_rss_bytes": 3672739840,
+      "source_bytes": 5854,
+      "wall_seconds": 28.64998149999883
+    },
+    "FullData.ExactChecks.Rows.G00115": {
+      "cpu_seconds": 28.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0224-FullData.ExactChecks.Rows.G00115.log",
+      "peak_rss_bytes": 3671261184,
+      "source_bytes": 5854,
+      "wall_seconds": 28.695454700035043
+    },
+    "FullData.ExactChecks.Rows.G00116": {
+      "cpu_seconds": 28.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0225-FullData.ExactChecks.Rows.G00116.log",
+      "peak_rss_bytes": 3671093248,
+      "source_bytes": 5854,
+      "wall_seconds": 28.48082619998604
+    },
+    "FullData.ExactChecks.Rows.G00117": {
+      "cpu_seconds": 28.46875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0226-FullData.ExactChecks.Rows.G00117.log",
+      "peak_rss_bytes": 3671363584,
+      "source_bytes": 5854,
+      "wall_seconds": 28.475326300016604
+    },
+    "FullData.ExactChecks.Rows.G00118": {
+      "cpu_seconds": 28.15625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0227-FullData.ExactChecks.Rows.G00118.log",
+      "peak_rss_bytes": 3676487680,
+      "source_bytes": 5854,
+      "wall_seconds": 28.34200870001223
+    },
+    "FullData.ExactChecks.Rows.G00119": {
+      "cpu_seconds": 28.484375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0228-FullData.ExactChecks.Rows.G00119.log",
+      "peak_rss_bytes": 3680256000,
+      "source_bytes": 5854,
+      "wall_seconds": 28.498331399983726
+    },
+    "FullData.ExactChecks.Rows.G00120": {
+      "cpu_seconds": 28.703125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0229-FullData.ExactChecks.Rows.G00120.log",
+      "peak_rss_bytes": 3675770880,
+      "source_bytes": 5854,
+      "wall_seconds": 28.920530900009908
+    },
+    "FullData.ExactChecks.Rows.G00121": {
+      "cpu_seconds": 28.015625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0230-FullData.ExactChecks.Rows.G00121.log",
+      "peak_rss_bytes": 3709460480,
+      "source_bytes": 5854,
+      "wall_seconds": 28.408929700031877
+    },
+    "FullData.ExactChecks.Rows.G00122": {
+      "cpu_seconds": 28.65625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0231-FullData.ExactChecks.Rows.G00122.log",
+      "peak_rss_bytes": 3671433216,
+      "source_bytes": 5854,
+      "wall_seconds": 28.694300399976783
+    },
+    "FullData.ExactChecks.Rows.G00123": {
+      "cpu_seconds": 28.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0232-FullData.ExactChecks.Rows.G00123.log",
+      "peak_rss_bytes": 3672723456,
+      "source_bytes": 5854,
+      "wall_seconds": 28.487988399981987
+    },
+    "FullData.ExactChecks.Rows.G00124": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0233-FullData.ExactChecks.Rows.G00124.log",
+      "peak_rss_bytes": 3673169920,
+      "source_bytes": 5854,
+      "wall_seconds": 28.518762399966363
+    },
+    "FullData.ExactChecks.Rows.G00125": {
+      "cpu_seconds": 28.5,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0234-FullData.ExactChecks.Rows.G00125.log",
+      "peak_rss_bytes": 3676352512,
+      "source_bytes": 5854,
+      "wall_seconds": 28.498113000008743
+    },
+    "FullData.ExactChecks.Rows.G00126": {
+      "cpu_seconds": 28.34375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0235-FullData.ExactChecks.Rows.G00126.log",
+      "peak_rss_bytes": 3674587136,
+      "source_bytes": 5854,
+      "wall_seconds": 28.5097355999751
+    },
+    "FullData.ExactChecks.Rows.G00127": {
+      "cpu_seconds": 28.390625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0236-FullData.ExactChecks.Rows.G00127.log",
+      "peak_rss_bytes": 3670077440,
+      "source_bytes": 5854,
+      "wall_seconds": 28.47360749996733
+    },
+    "FullData.ExactChecks.Rows.G00128": {
+      "cpu_seconds": 28.328125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0237-FullData.ExactChecks.Rows.G00128.log",
+      "peak_rss_bytes": 3666305024,
+      "source_bytes": 5854,
+      "wall_seconds": 28.48595820000628
+    },
+    "FullData.ExactChecks.Rows.G00129": {
+      "cpu_seconds": 28.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0238-FullData.ExactChecks.Rows.G00129.log",
+      "peak_rss_bytes": 3659071488,
+      "source_bytes": 5854,
+      "wall_seconds": 28.346234900003765
+    },
+    "FullData.ExactChecks.Rows.G00130": {
+      "cpu_seconds": 28.453125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0239-FullData.ExactChecks.Rows.G00130.log",
+      "peak_rss_bytes": 3661639680,
+      "source_bytes": 5854,
+      "wall_seconds": 28.477071700035594
+    },
+    "FullData.ExactChecks.Rows.G00131": {
+      "cpu_seconds": 28.484375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0240-FullData.ExactChecks.Rows.G00131.log",
+      "peak_rss_bytes": 3671252992,
+      "source_bytes": 5854,
+      "wall_seconds": 28.487037700018845
+    },
+    "FullData.ExactChecks.Rows.G00132": {
+      "cpu_seconds": 28.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0241-FullData.ExactChecks.Rows.G00132.log",
+      "peak_rss_bytes": 3675820032,
+      "source_bytes": 5854,
+      "wall_seconds": 28.453279999957886
+    },
+    "FullData.ExactChecks.Rows.G00133": {
+      "cpu_seconds": 28.109375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0242-FullData.ExactChecks.Rows.G00133.log",
+      "peak_rss_bytes": 3670765568,
+      "source_bytes": 5854,
+      "wall_seconds": 28.17630580003606
+    },
+    "FullData.ExactChecks.Rows.G00134": {
+      "cpu_seconds": 28.140625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0243-FullData.ExactChecks.Rows.G00134.log",
+      "peak_rss_bytes": 3668447232,
+      "source_bytes": 5854,
+      "wall_seconds": 28.233513800019864
+    },
+    "FullData.ExactChecks.Rows.G00135": {
+      "cpu_seconds": 27.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0244-FullData.ExactChecks.Rows.G00135.log",
+      "peak_rss_bytes": 3671699456,
+      "source_bytes": 5854,
+      "wall_seconds": 27.666182500019204
+    },
+    "FullData.ExactChecks.Rows.G00136": {
+      "cpu_seconds": 27.671875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0245-FullData.ExactChecks.Rows.G00136.log",
+      "peak_rss_bytes": 3665981440,
+      "source_bytes": 5854,
+      "wall_seconds": 27.76355519995559
+    },
+    "FullData.ExactChecks.Rows.G00137": {
+      "cpu_seconds": 27.96875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0246-FullData.ExactChecks.Rows.G00137.log",
+      "peak_rss_bytes": 3674505216,
+      "source_bytes": 5854,
+      "wall_seconds": 27.745379100029822
+    },
+    "FullData.ExactChecks.Rows.G00138": {
+      "cpu_seconds": 27.828125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0247-FullData.ExactChecks.Rows.G00138.log",
+      "peak_rss_bytes": 3671040000,
+      "source_bytes": 5854,
+      "wall_seconds": 27.767711199994665
+    },
+    "FullData.ExactChecks.Rows.G00139": {
+      "cpu_seconds": 19.578125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0248-FullData.ExactChecks.Rows.G00139.log",
+      "peak_rss_bytes": 3676340224,
+      "source_bytes": 5854,
+      "wall_seconds": 19.656990399991628
+    },
+    "FullData.ExactChecks.Rows.G00140": {
+      "cpu_seconds": 17.40625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0249-FullData.ExactChecks.Rows.G00140.log",
+      "peak_rss_bytes": 3500879872,
+      "source_bytes": 5854,
+      "wall_seconds": 17.23717989999568
+    },
+    "FullData.ExactChecks.Rows.G00141": {
+      "cpu_seconds": 17.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0250-FullData.ExactChecks.Rows.G00141.log",
+      "peak_rss_bytes": 3500675072,
+      "source_bytes": 5854,
+      "wall_seconds": 17.117384599987417
+    },
+    "FullData.ExactChecks.Rows.G00142": {
+      "cpu_seconds": 17.125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0251-FullData.ExactChecks.Rows.G00142.log",
+      "peak_rss_bytes": 3499245568,
+      "source_bytes": 5854,
+      "wall_seconds": 17.0840637999936
+    },
+    "FullData.ExactChecks.Rows.G00143": {
+      "cpu_seconds": 17.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0252-FullData.ExactChecks.Rows.G00143.log",
+      "peak_rss_bytes": 3499257856,
+      "source_bytes": 5854,
+      "wall_seconds": 17.147279700031504
+    },
+    "FullData.ExactChecks.Rows.G00144": {
+      "cpu_seconds": 17.421875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0253-FullData.ExactChecks.Rows.G00144.log",
+      "peak_rss_bytes": 3500478464,
+      "source_bytes": 5854,
+      "wall_seconds": 17.565201900026295
+    },
+    "FullData.ExactChecks.Rows.G00145": {
+      "cpu_seconds": 17.375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0254-FullData.ExactChecks.Rows.G00145.log",
+      "peak_rss_bytes": 3498307584,
+      "source_bytes": 5854,
+      "wall_seconds": 17.565510200045537
+    },
+    "FullData.ExactChecks.Rows.G00146": {
+      "cpu_seconds": 17.25,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0255-FullData.ExactChecks.Rows.G00146.log",
+      "peak_rss_bytes": 3500711936,
+      "source_bytes": 5854,
+      "wall_seconds": 17.2974825000274
+    },
+    "FullData.ExactChecks.Rows.G00147": {
+      "cpu_seconds": 17.21875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0256-FullData.ExactChecks.Rows.G00147.log",
+      "peak_rss_bytes": 3499409408,
+      "source_bytes": 5854,
+      "wall_seconds": 17.17113110003993
+    },
+    "FullData.ExactChecks.Rows.G00148": {
+      "cpu_seconds": 17.140625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0257-FullData.ExactChecks.Rows.G00148.log",
+      "peak_rss_bytes": 3498127360,
+      "source_bytes": 5854,
+      "wall_seconds": 17.21018069999991
+    },
+    "FullData.ExactChecks.Rows.G00149": {
+      "cpu_seconds": 17.265625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0258-FullData.ExactChecks.Rows.G00149.log",
+      "peak_rss_bytes": 3499569152,
+      "source_bytes": 5854,
+      "wall_seconds": 17.273472500033677
+    },
+    "FullData.ExactChecks.Rows.G00150": {
+      "cpu_seconds": 17.3125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0259-FullData.ExactChecks.Rows.G00150.log",
+      "peak_rss_bytes": 3502030848,
+      "source_bytes": 5854,
+      "wall_seconds": 17.318200699985027
+    },
+    "FullData.ExactChecks.Rows.G00151": {
+      "cpu_seconds": 17.453125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0260-FullData.ExactChecks.Rows.G00151.log",
+      "peak_rss_bytes": 3499896832,
+      "source_bytes": 5854,
+      "wall_seconds": 17.2076878999942
+    },
+    "FullData.ExactChecks.Rows.G00152": {
+      "cpu_seconds": 17.359375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0261-FullData.ExactChecks.Rows.G00152.log",
+      "peak_rss_bytes": 3499368448,
+      "source_bytes": 5854,
+      "wall_seconds": 17.38268399995286
+    },
+    "FullData.ExactChecks.Rows.G00153": {
+      "cpu_seconds": 17.203125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0262-FullData.ExactChecks.Rows.G00153.log",
+      "peak_rss_bytes": 3499802624,
+      "source_bytes": 5854,
+      "wall_seconds": 17.21694050001679
+    },
+    "FullData.ExactChecks.Rows.G00154": {
+      "cpu_seconds": 17.265625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0263-FullData.ExactChecks.Rows.G00154.log",
+      "peak_rss_bytes": 3499925504,
+      "source_bytes": 5854,
+      "wall_seconds": 17.20478740002727
+    },
+    "FullData.ExactChecks.Rows.G00155": {
+      "cpu_seconds": 12.296875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0264-FullData.ExactChecks.Rows.G00155.log",
+      "peak_rss_bytes": 3463331840,
+      "source_bytes": 2289,
+      "wall_seconds": 12.365551099996082
+    },
+    "FullData.ExactDigits": {
+      "cpu_seconds": 15.546875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0006-FullData.ExactDigits.log",
+      "peak_rss_bytes": 3401445376,
+      "source_bytes": 805412,
+      "wall_seconds": 15.724398399994243
+    },
+    "FullData.ExactInput": {
+      "cpu_seconds": 10.609375,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0011-FullData.ExactInput.log",
+      "peak_rss_bytes": 3328290816,
+      "source_bytes": 3789,
+      "wall_seconds": 10.569672800018452
+    },
+    "FullData.ExactLogic": {
+      "cpu_seconds": 13.0625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0005-FullData.ExactLogic.log",
+      "peak_rss_bytes": 3327578112,
+      "source_bytes": 4675,
+      "wall_seconds": 13.167151000001468
+    },
+    "FullData.Matrix": {
+      "cpu_seconds": 10.265625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0010-FullData.Matrix.log",
+      "peak_rss_bytes": 3318939648,
+      "source_bytes": 698,
+      "wall_seconds": 10.313079499988817
+    },
+    "FullData.Payload": {
+      "cpu_seconds": 71.5625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0007-FullData.Payload.log",
+      "peak_rss_bytes": 3793457152,
+      "source_bytes": 22453719,
+      "wall_seconds": 71.71403560001636
+    },
+    "FullData.Projection": {
+      "cpu_seconds": 16.671875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0008-FullData.Projection.log",
+      "peak_rss_bytes": 3415195648,
+      "source_bytes": 1038037,
+      "wall_seconds": 16.713416200014763
+    },
+    "FullData.ProjectionChecks": {
+      "cpu_seconds": 1272.078125,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0009-FullData.ProjectionChecks.log",
+      "peak_rss_bytes": 6330380288,
+      "source_bytes": 721070,
+      "wall_seconds": 763.8740319000208
+    },
+    "PackedCSR": {
+      "cpu_seconds": 4.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0001-PackedCSR.log",
+      "peak_rss_bytes": 1140740096,
+      "source_bytes": 19543,
+      "wall_seconds": 4.890765800024383
+    },
+    "RankCert2": {
+      "cpu_seconds": 13.921875,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0002-RankCert2.log",
+      "peak_rss_bytes": 3347771392,
+      "source_bytes": 10105,
+      "wall_seconds": 13.880200400017202
+    },
+    "RankTransport": {
+      "cpu_seconds": 5.15625,
+      "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0003-RankTransport.log",
+      "peak_rss_bytes": 1351155712,
+      "source_bytes": 1956,
+      "wall_seconds": 5.178189700003713
+    }
+  },
+  "modules": 363,
+  "peak_rss_per_lean_process": [
+    [
+      "FullData.ProjectionChecks",
+      {
+        "cpu_seconds": 1272.078125,
+        "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0009-FullData.ProjectionChecks.log",
+        "peak_rss_bytes": 6330380288,
+        "source_bytes": 721070,
+        "wall_seconds": 763.8740319000208
+      }
+    ],
+    [
+      "FullData.Payload",
+      {
+        "cpu_seconds": 71.5625,
+        "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0007-FullData.Payload.log",
+        "peak_rss_bytes": 3793457152,
+        "source_bytes": 22453719,
+        "wall_seconds": 71.71403560001636
+      }
+    ],
+    [
+      "FullData.ExactChecks.Rows.G00000",
+      {
+        "cpu_seconds": 28.546875,
+        "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0109-FullData.ExactChecks.Rows.G00000.log",
+        "peak_rss_bytes": 3710513152,
+        "source_bytes": 5693,
+        "wall_seconds": 28.548700599989388
+      }
+    ],
+    [
+      "FullData.ExactChecks.Rows.G00058",
+      {
+        "cpu_seconds": 28.59375,
+        "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0167-FullData.ExactChecks.Rows.G00058.log",
+        "peak_rss_bytes": 3710418944,
+        "source_bytes": 5806,
+        "wall_seconds": 28.57747419999214
+      }
+    ],
+    [
+      "FullData.ExactChecks.Rows.G00109",
+      {
+        "cpu_seconds": 28.578125,
+        "log": "OUTPUT\\REPRO\\193_EXACT_FULL\\0218-FullData.ExactChecks.Rows.G00109.log",
+        "peak_rss_bytes": 3710377984,
+        "source_bytes": 5854,
+        "wall_seconds": 28.658480999991298
+      }
+    ]
+  ],
+  "source_bytes": 27193178,
+  "stages": [
+    {
+      "compiled": 363,
+      "inherited": 0,
+      "jobs": 4,
+      "lean_memory_mib": 12000,
+      "mode": "clean",
+      "receipt": "OUTPUT\\REPRO\\193_EXACT_FULL\\run.jsonl",
+      "rejected_failures": [],
+      "sha256": "da218f5e9241dc5356045b384540322a698cf49c2279c5d9bf7b44eb2b106dae",
+      "targets": [
+        "FullData.Exact"
+      ],
+      "wall_seconds": 2696.856823
+    }
+  ],
+  "status": "accepted_semantic_build_and_axioms",
+  "theorem": "FullData.keep_exact",
+  "theorem_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "wall_seconds_sum_of_stage_intervals": 2696.856823
+}

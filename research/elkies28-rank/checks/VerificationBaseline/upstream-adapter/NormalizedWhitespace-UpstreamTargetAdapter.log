@@ -1,0 +1,21 @@
+theorem Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13_upstreamTargetType : classTorsionRank2
+      ↥((FactorPrimesAbove ElkiesDescent.e28Normal (ElkiesDescent.e28Normal.badPrimes (𝓞 ℚ)) E28Norm.e28Factor).integer
+          (AdjoinRoot ↑E28Norm.e28Factor)) ≤
+    13 →
+  finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+fun hg => rank_elkies28_eq_28_of_localized_class13 hg
+'Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13_upstreamTargetType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.RealSignClosure.rank_elkies28_eq_28_of_localized_class13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticCurveRank.WeierstrassCurve.elkies28' depends on axioms: [propext, Quot.sound]
+'EllipticCurveRank.WeierstrassCurve.Δ_elkies28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EllipticCurveRank.WeierstrassCurve.elkies28IsElliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+EllipticCurveRank.WeierstrassCurve.rank_elkies28 : finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+theorem EllipticCurveRank.WeierstrassCurve.rank_elkies28 : finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point =
+  28 :=
+sorry
+'EllipticCurveRank.WeierstrassCurve.rank_elkies28' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
