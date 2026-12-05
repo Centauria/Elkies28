@@ -1,0 +1,58 @@
+import FinalInput
+
+set_option maxRecDepth 16000
+set_option maxHeartbeats 6000000
+
+namespace Elkies28.FinalProof
+
+private theorem pivotGroup036_leaf00 : FlatLead.scan pivotCheck 34560 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf01 : FlatLead.scan pivotCheck 34640 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf02 : FlatLead.scan pivotCheck 34720 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf03 : FlatLead.scan pivotCheck 34800 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf04 : FlatLead.scan pivotCheck 34880 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf05 : FlatLead.scan pivotCheck 34960 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf06 : FlatLead.scan pivotCheck 35040 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf07 : FlatLead.scan pivotCheck 35120 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf08 : FlatLead.scan pivotCheck 35200 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf09 : FlatLead.scan pivotCheck 35280 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf10 : FlatLead.scan pivotCheck 35360 80 = true := by
+  decide +kernel
+
+private theorem pivotGroup036_leaf11 : FlatLead.scan pivotCheck 35440 80 = true := by
+  decide +kernel
+
+theorem pivotGroup036 : FlatLead.scan pivotCheck 34560 960 = true :=
+  (FlatLead.scan_join (check := pivotCheck) (start := 34560) (left := 480) (right := 480)
+    (FlatLead.scan_join (check := pivotCheck) (start := 34560) (left := 240) (right := 240)
+    (FlatLead.scan_join (check := pivotCheck) (start := 34560) (left := 80) (right := 160)
+    pivotGroup036_leaf00 (FlatLead.scan_join (check := pivotCheck) (start := 34640) (left := 80) (right := 80)
+    pivotGroup036_leaf01 pivotGroup036_leaf02)) (FlatLead.scan_join (check := pivotCheck) (start := 34800) (left := 80) (right := 160)
+    pivotGroup036_leaf03 (FlatLead.scan_join (check := pivotCheck) (start := 34880) (left := 80) (right := 80)
+    pivotGroup036_leaf04 pivotGroup036_leaf05))) (FlatLead.scan_join (check := pivotCheck) (start := 35040) (left := 240) (right := 240)
+    (FlatLead.scan_join (check := pivotCheck) (start := 35040) (left := 80) (right := 160)
+    pivotGroup036_leaf06 (FlatLead.scan_join (check := pivotCheck) (start := 35120) (left := 80) (right := 80)
+    pivotGroup036_leaf07 pivotGroup036_leaf08)) (FlatLead.scan_join (check := pivotCheck) (start := 35280) (left := 80) (right := 160)
+    pivotGroup036_leaf09 (FlatLead.scan_join (check := pivotCheck) (start := 35360) (left := 80) (right := 80)
+    pivotGroup036_leaf10 pivotGroup036_leaf11))))
+
+end Elkies28.FinalProof

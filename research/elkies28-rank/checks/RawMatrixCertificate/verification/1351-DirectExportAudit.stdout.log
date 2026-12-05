@@ -1,0 +1,23 @@
+FullData.A : Matrix (Fin 149155) (Fin 92638) ℤ
+def FullData.A : Matrix (Fin 149155) (Fin 92638) ℤ :=
+Elkies28.PackedCSR.project 131072 32 FullData.rowCode FullData.keep
+Elkies28.FinalProof.rank_ge_92618 : 92618 ≤ (FullData.A.map ⇑(Int.castRingHom (ZMod 2))).rank
+'Elkies28.FinalProof.rank_ge_92618' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FinalProof.rank_ge_of_checked_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.FinalProof.partition_all' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.pivot_agreement_all' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.pivots_all' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.residuals_all' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.circuit_pivots_all' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.circuit_residuals_all' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.circuit_of_scans' depends on axioms: [propext]
+'Elkies28.FinalProof.observation_verified' depends on axioms: [propext]
+'Elkies28.FinalProof.r_size_verified' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.p_size_verified' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.pade_verified' depends on axioms: [propext, Quot.sound]
+'Elkies28.FinalProof.bezout_verified' depends on axioms: [propext, Quot.sound]
+'Elkies28.QuotientCircuit.rank_ge_of_circuit_bits_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.QuotientCircuit.circuitOK_sound_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KrylovCert.shifted_linearIndependent_of_pade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullData.keep_injective' depends on axioms: [propext, Quot.sound]
+'FullData.inv_keep' depends on axioms: [propext, Quot.sound]
