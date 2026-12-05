@@ -1,0 +1,69 @@
+{
+  "count": 7,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.primesOver_two_eq_dyadic_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.dyadicRootRepresentative_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.smallDyadicPair_source",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.factorClassGroupEquiv_smallDyadicPair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.smallDyadicPair_ncard_range",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.smallDyadicPair_range_subset_smallPlaces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SmallDyadicFibre.log",
+      "name": "Elkies28.K28SmallDyadicFibre.smallDyadicPair_extendedHom_eq_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

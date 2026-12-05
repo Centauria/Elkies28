@@ -1,0 +1,249 @@
+{
+  "count": 27,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.card_primesOver_seventeen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.card_primesOver_seventeen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.card_primesOver_nineteen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.not_seventeen_dvd_exponent_delta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.not_nineteen_dvd_exponent_delta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.norm_delta_derivative_int",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.minpoly_delta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "IntermediateFibres.log",
+      "name": "Elkies28.IntermediatePrimes.delta_generates",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.primesOver_eq_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.span_eq_ramified_sq_mul_simple",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.fibre_eq_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.fibre_subset_smallPlaces",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.factor_class_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.simple_mem_twoSpan_empty",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.twoSpan_insert_simple",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.small_extendedHom_relation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28SeventeenTransport.log",
+      "name": "Elkies28.SeventeenFibre.Factor.small_simple_mem_twoSpan_empty",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.twoSpan_restrict_range_comp_eq_top_of_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.twoSpan_restrict_range_comp_eq_top_of_surjective_of_kill",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.sum_restrict_columns_map",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.classTorsionRank2_integer_le_card_sub_of_le_rank_of_restricted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.classTorsionRank2_integer_le_fifteen_of_restricted_payload",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.classTorsionRank2_integer_le_card_sub_of_le_rank_of_local_relations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.classTorsionRank2_integer_le_twelve_of_three_extra_relations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.twoSpan_insert_eq_of_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.mem_twoSpan_singleton_of_add_eq_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "LocalizedClassInterface.log",
+      "name": "Elkies28.LocalizedClassInterface.mem_twoSpan_empty_of_two_nsmul_add_eq_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

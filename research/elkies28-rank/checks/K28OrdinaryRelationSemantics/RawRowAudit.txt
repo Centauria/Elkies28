@@ -1,0 +1,17 @@
+External evidence only; Lean compilation, not this file, is acceptance evidence.
+Raw columns use file order exactly; no GP sorting.
+column 17 41 r17
+column 18 41 r19
+column 19 41 r21
+column 22 59 r22
+column 23 59 r42
+column 24 59 r58
+# rows 149155 columns 92945
+zero-based row 133645 17:1 18:1 19:1
+zero-based row 133646 22:1 23:1 24:1
+RelationInput scalar witnesses:
+zero-based row 133645 [41,0,68921,1]
+zero-based row 133646 [59,0,205379,1]
+e3579c2ac6db3a8a5259958df7ce59e01fb4b805182a79aa69175a52033e32eb  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/FullMatrix/data/Columns.txt
+a7b522a226bfed89bc7838319e67659ed98627b79948dae868b5e5c432072145  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/FullMatrix/data/RelationInput.txt
+c01b1a3931033323b9679b7893641e5406df6b74b1a7ea80d908ee76a1a596a1  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/FullMatrix/data/RelationInteger.csr

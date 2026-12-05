@@ -1,0 +1,22 @@
+import K28BDFPrimePower
+
+open scoped NumberField
+open IsDedekindDomain
+open New
+open Elkies28.BDFExact
+
+#check @bdfPrimePowerSum
+#check @bdfRayPrimePowerSum
+#print sig vonMangoldtRay_eq_vonMangoldtK_of_small
+#print sig k28_vonMangoldtRay_eq_200440
+#print sig k28_200440_vonMangoldtRay_of_quadraticClassObstructor
+#print sig bdfRayPrimePowerSum_eq_of_small
+#print sig k28_bdfRayPrimePowerSum_eq_200440
+#print sig k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor
+
+#print axioms vonMangoldtRay_eq_vonMangoldtK_of_small
+#print axioms k28_vonMangoldtRay_eq_200440
+#print axioms k28_200440_vonMangoldtRay_of_quadraticClassObstructor
+#print axioms bdfRayPrimePowerSum_eq_of_small
+#print axioms k28_bdfRayPrimePowerSum_eq_200440
+#print axioms k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor

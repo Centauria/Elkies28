@@ -1,0 +1,259 @@
+{
+  "count": 29,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.threshold",
+      "axioms": []
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.bdfPrimePowerTerm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicNorm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicNorm_eq_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicExponents",
+      "axioms": []
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicPrimePowerSum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.mem_dyadicExponents_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logTwoLower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logTwoUpper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logThresholdLower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logTwoLower_lt_log_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.log_two_lt_logTwoUpper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logTwoLower_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logThresholdLower_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logTwoLower_add_third_le_log_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.logThresholdLower_le_log_threshold",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicSqrtUpper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicLowerTerm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicCertifiedSum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.sqrt_two_le_three_halves",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.sqrt_two_pow_even",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.sqrt_two_pow_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicSqrtUpper_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.sqrt_two_pow_le_dyadicSqrtUpper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.two_pow_log_ratio_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicLowerTerm_pos_of_le_seventeen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicLowerTerm_le_bdf_term",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.dyadicCertifiedSum_gt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Audit.log",
+      "name": "Elkies28.K28BDFDyadicCertificate.k28_dyadic_bdf_primePowerSum_gt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

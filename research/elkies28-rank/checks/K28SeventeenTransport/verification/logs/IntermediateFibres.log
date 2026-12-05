@@ -1,0 +1,29 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/IntermediateFibres.lean:26:18: warning: This simp argument is unused:
+  C_1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [C_0, zero_mul, add_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/IntermediateFibres.lean:80:6: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/IntermediateFibres.lean:85:6: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+'Elkies28.IntermediatePrimes.card_primesOver_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IntermediatePrimes.card_primesOver_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IntermediatePrimes.card_primesOver_nineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IntermediatePrimes.not_seventeen_dvd_exponent_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.IntermediatePrimes.not_nineteen_dvd_exponent_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IntermediatePrimes.norm_delta_derivative_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IntermediatePrimes.minpoly_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.IntermediatePrimes.delta_generates' depends on axioms: [propext, Classical.choice, Quot.sound]

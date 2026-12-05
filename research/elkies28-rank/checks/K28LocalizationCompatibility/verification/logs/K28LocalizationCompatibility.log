@@ -1,0 +1,172 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28LocalizationCompatibility/src/K28LocalizationCompatibility.lean:39:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28LocalizationCompatibility/src/K28LocalizationCompatibility.lean:41:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28LocalizationCompatibility/src/K28LocalizationCompatibility.lean:43:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28LocalizationCompatibility/src/K28LocalizationCompatibility.lean:45:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28LocalizationCompatibility/src/K28LocalizationCompatibility.lean:47:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+theorem Elkies28.K28SmallLocalization.integerExtension_comp_extendedHom.{u_1, u_2} : ∀ {R : Type u_1}
+  [inst : CommRing R] [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K]
+  [inst_4 : IsFractionRing R K] {S₀ S : Set (HeightOneSpectrum R)} (h : S₀ ⊆ S),
+  (Elkies28.K28SmallLocalization.integerExtension K h).comp (ClassGroup.extendedHom R ↥(S₀.integer K)) =
+    ClassGroup.extendedHom R ↥(S.integer K)
+theorem Elkies28.K28SmallLocalization.integerExtension_extendedHom.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {S₀ S : Set (HeightOneSpectrum R)} (h : S₀ ⊆ S) (x : ClassGroup R),
+  (Elkies28.K28SmallLocalization.integerExtension K h) ((ClassGroup.extendedHom R ↥(S₀.integer K)) x) =
+    (ClassGroup.extendedHom R ↥(S.integer K)) x
+theorem Elkies28.K28SmallLocalization.extendedHom_cast_of_set_eq.{u_1, u_2} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K] [inst_4 : IsFractionRing R K]
+  {U V : Set (HeightOneSpectrum R)} (h : U = V) (x : ClassGroup R),
+  h ▸ (ClassGroup.extendedHom R ↥(U.integer K)) x = (ClassGroup.extendedHom R ↥(V.integer K)) x
+theorem Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv_extendedHom.{u_1, u_2} : ∀ {R : Type u_1}
+  [inst : CommRing R] [inst_1 : IsDedekindDomain R] (K : Type u_2) [inst_2 : Field K] [inst_3 : Algebra R K]
+  [inst_4 : IsFractionRing R K] (T : Set (HeightOneSpectrum R)) (v₁ v₂ : HeightOneSpectrum R) (hv₁ : v₁ ∈ T)
+  (hrel : v₁.classGroupMk * v₂.classGroupMk = 1) (x : ClassGroup R),
+  (Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv K T v₁ v₂ hv₁ hrel)
+      ((ClassGroup.extendedHom R ↥(T.integer K)) x) =
+    (ClassGroup.extendedHom R ↥((insert v₂ T).integer K)) x
+theorem Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_extendedHom : ∀
+  (x : ClassGroup Elkies28.FactorRingTransport.FactorIntegers),
+  Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv
+      ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+          ↥(Elkies28.K28SmallLocalization.degreeOneThree.integer Elkies28.FactorRingTransport.FactorField))
+        x) =
+    (ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+        ↥(Elkies28.K28SmallLocalization.smallResidueSix.integer Elkies28.FactorRingTransport.FactorField))
+      x
+theorem Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_comp_extendedHom : Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv.toMonoidHom.comp
+    (ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+      ↥(Elkies28.K28SmallLocalization.degreeOneThree.integer Elkies28.FactorRingTransport.FactorField)) =
+  ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+    ↥(Elkies28.K28SmallLocalization.smallResidueSix.integer Elkies28.FactorRingTransport.FactorField)
+theorem Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom : ∀
+  (U : Set (HeightOneSpectrum Elkies28.FactorRingTransport.FactorIntegers))
+  (h7one : Elkies28.K28SmallResidueTwo.Factor.sevenVOne ∈ U)
+  (h11one : Elkies28.K28SmallResidueTwo.Factor.elevenVOne ∈ U)
+  (h13one : Elkies28.K28SmallResidueTwo.Factor.thirteenVOne ∈ U) (h7 : Elkies28.K28SmallResidueTwo.Factor.sevenVTwo ∈ U)
+  (h11 : Elkies28.K28SmallResidueTwo.Factor.elevenVTwo ∈ U) (h13 : Elkies28.K28SmallResidueTwo.Factor.thirteenVTwo ∈ U)
+  (x : ClassGroup Elkies28.FactorRingTransport.FactorIntegers),
+  (Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv U h7one h11one h13one h7 h11 h13)
+      ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+          ↥((Elkies28.K28SmallLocalization.withoutResidueTwo U).integer Elkies28.FactorRingTransport.FactorField))
+        x) =
+    (ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+        ↥((insert Elkies28.K28SmallResidueTwo.Factor.thirteenVTwo
+                (insert Elkies28.K28SmallResidueTwo.Factor.elevenVTwo
+                  (insert Elkies28.K28SmallResidueTwo.Factor.sevenVTwo
+                    (Elkies28.K28SmallLocalization.withoutResidueTwo U)))).integer
+            Elkies28.FactorRingTransport.FactorField))
+      x
+theorem Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom_original : ∀
+  (U : Set (HeightOneSpectrum Elkies28.FactorRingTransport.FactorIntegers))
+  (h7one : Elkies28.K28SmallResidueTwo.Factor.sevenVOne ∈ U)
+  (h11one : Elkies28.K28SmallResidueTwo.Factor.elevenVOne ∈ U)
+  (h13one : Elkies28.K28SmallResidueTwo.Factor.thirteenVOne ∈ U) (h7 : Elkies28.K28SmallResidueTwo.Factor.sevenVTwo ∈ U)
+  (h11 : Elkies28.K28SmallResidueTwo.Factor.elevenVTwo ∈ U) (h13 : Elkies28.K28SmallResidueTwo.Factor.thirteenVTwo ∈ U)
+  (x : ClassGroup Elkies28.FactorRingTransport.FactorIntegers),
+  ⋯ ▸
+      (Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv U h7one h11one h13one h7 h11 h13)
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥((Elkies28.K28SmallLocalization.withoutResidueTwo U).integer Elkies28.FactorRingTransport.FactorField))
+          x) =
+    (ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+        ↥(U.integer Elkies28.FactorRingTransport.FactorField))
+      x
+theorem Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom : ∀
+  (x : ClassGroup Elkies28.FactorRingTransport.FactorIntegers),
+  (Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv Elkies28.K28SmallLocalization.smallBadPlaces
+        Elkies28.K28SmallLocalization.sevenVOne_mem_smallBadPlaces
+        Elkies28.K28SmallLocalization.elevenVOne_mem_smallBadPlaces
+        Elkies28.K28SmallLocalization.thirteenVOne_mem_smallBadPlaces
+        Elkies28.K28SmallLocalization.sevenVTwo_mem_smallBadPlaces
+        Elkies28.K28SmallLocalization.elevenVTwo_mem_smallBadPlaces
+        Elkies28.K28SmallLocalization.thirteenVTwo_mem_smallBadPlaces)
+      ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+          ↥((Elkies28.K28SmallLocalization.withoutResidueTwo Elkies28.K28SmallLocalization.smallBadPlaces).integer
+              Elkies28.FactorRingTransport.FactorField))
+        x) =
+    (ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+        ↥((insert Elkies28.K28SmallResidueTwo.Factor.thirteenVTwo
+                (insert Elkies28.K28SmallResidueTwo.Factor.elevenVTwo
+                  (insert Elkies28.K28SmallResidueTwo.Factor.sevenVTwo
+                    (Elkies28.K28SmallLocalization.withoutResidueTwo
+                      Elkies28.K28SmallLocalization.smallBadPlaces)))).integer
+            Elkies28.FactorRingTransport.FactorField))
+      x
+theorem Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom_original : ∀
+  (x : ClassGroup Elkies28.FactorRingTransport.FactorIntegers),
+  ⋯ ▸
+      (Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv Elkies28.K28SmallLocalization.smallBadPlaces
+          Elkies28.K28SmallLocalization.sevenVOne_mem_smallBadPlaces
+          Elkies28.K28SmallLocalization.elevenVOne_mem_smallBadPlaces
+          Elkies28.K28SmallLocalization.thirteenVOne_mem_smallBadPlaces
+          Elkies28.K28SmallLocalization.sevenVTwo_mem_smallBadPlaces
+          Elkies28.K28SmallLocalization.elevenVTwo_mem_smallBadPlaces
+          Elkies28.K28SmallLocalization.thirteenVTwo_mem_smallBadPlaces)
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥((Elkies28.K28SmallLocalization.withoutResidueTwo Elkies28.K28SmallLocalization.smallBadPlaces).integer
+                Elkies28.FactorRingTransport.FactorField))
+          x) =
+    (ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+        ↥(Elkies28.K28SmallLocalization.smallBadPlaces.integer Elkies28.FactorRingTransport.FactorField))
+      x
+'Elkies28.K28SmallLocalization.integerExtension_comp_extendedHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.integerExtension_extendedHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28SmallLocalization.extendedHom_cast_of_set_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv_extendedHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_extendedHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_comp_extendedHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

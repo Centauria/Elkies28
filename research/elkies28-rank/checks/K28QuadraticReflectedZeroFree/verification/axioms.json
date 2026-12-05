@@ -1,0 +1,60 @@
+{
+  "count": 6,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28QuadraticReflectedZeroFree.log",
+      "name": "ElkiesAnalyticInterface.P_ne_zero_of_re_pos_of_re_lt_one_div_32",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28QuadraticReflectedZeroFree.log",
+      "name": "ElkiesAnalyticInterface.criticalStrip_zero_re_bounds_of_pinned",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28QuadraticReflectedZeroFree.log",
+      "name": "K28Backward.k28_classQuadraticH_poleRemovedZeta_ne_zero_of_re_pos_lt_one_div_32",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28QuadraticReflectedZeroFree.log",
+      "name": "K28Backward.k28_classQuadraticH_critical_zero_re_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28QuadraticReflectedZeroFree.log",
+      "name": "K28Backward.k28_classCharacter_artinHeckeL_ne_zero_of_re_pos_lt_one_div_32",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28QuadraticReflectedZeroFree.log",
+      "name": "K28Backward.k28_ray_class_nonvanishing_of_re_pos_lt_one_div_32",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "count": 16,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawEval41_model_change",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.raw17_to_translated32",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.raw19_to_translated0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.raw21_to_translated9",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawRoot17_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawRoot19_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawRoot21_is_root",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.ordinaryPi6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawMatrix2x6_relations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.raw_row_133645_raw_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.ordinaryPi6_rawRow133645",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.ordinaryPi6_rawRow133646",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawMatrix2x6_linearIndependent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawMatrix2x6_linearIndependent_modTwo",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.rawRelationSubmodule_le_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRelationSemantics.log",
+      "name": "Elkies28.K28OrdinaryRelationSemantics.ordinaryPresentedPi6",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

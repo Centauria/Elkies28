@@ -1289,3 +1289,94 @@ standard-only axiom reports and five expanded signatures, recorded as ledger
 entry 377 and checks 378–379. The character roster/conductor dictionary and
 integral normalization remain unfinished; this is a bounded local theorem, not
 classical Brumer–Stark or the original rank goal.
+
+## Actual arithmetic fibres, BDF finite terms, and localized class compatibility (December 5)
+
+**This section adds seven bounded compiled components, not a proof of the rank target.**
+The independent Kimi queue `smxaszk7i` had eight assigned directions. Seven reports
+were accepted only after independent source copying, semantic review, fresh Lean
+4.36 compilation, source/artifact hashes and raw axiom checks. The remaining D1
+factor-base producer is a separate report and is not counted here. No work was
+accepted for the remote-owned `dim W = 2` direction, and no agent report was
+promoted to a theorem merely because it claimed to compile.
+
+1. `checks/BDFDyadicCertificate/` proves the complete 17-term contribution at
+   $T=200440$ for the actual maximal-order prime `dyadicThetaPrime` exceeds
+   $13/5$. It uses precise rational logarithm and square-root bounds and the
+   BDF equation (14) shape, including strict norm-power cutoff. This is one
+   prime's full contribution, not the other 18,283 numerical summands or the
+   full $S(200440)>D(K)$ inequality. Fresh replay: two modules, 29 standard-only
+   axiom reports; ledger #380, check #381.
+2. `checks/K28SeventeenTransport/` constructs the actual prime decomposition
+   $(17)=\mathfrak w^2\mathfrak u$, proves the normalized-factor fibre is
+   exactly the two transported primes, and proves their ordinary and small-
+   localized class/stabilizer relations. It supplies a complete 17-fibre, not
+   ordinary generation. Fresh replay: three modules (including the two
+   byte-identical canonical helpers), 27 standard-only reports; #382, #383.
+3. `checks/K28QuadraticReflectedZeroFree/` proves $P(F,s)\ne0$ in the reflected
+   strip $0<\Re s<1/32$ and confines pinned critical zeros to
+   $1/32\le\Re\rho\le31/32$. It specializes to the actual quadratic K28
+   Artin–Hecke and backward-dictionary ray characters. It does not prove the
+   still-needed band $1/2<\Re s\le31/32$, GRH or BDF generation. One fresh
+   module, six standard-only reports; #384, #385.
+4. `checks/K28SmallDyadicFibre/` proves the two root-indexed maximal-order
+   primes above 2 are distinct and exhaustive, with $\theta$ and $\theta+1$
+   explicit membership predicates. The normalized-factor `Fin 2` family is
+   injective, has range cardinal two, has literal `classGroupMk` transport
+   and is killed by actual `extendedHom` to small-localized rings. This is
+   two of the seventeen small class/decomposition inputs only. One fresh
+   module, seven standard-only reports; #386, #387.
+5. `checks/K28OrdinaryRelationSemantics/` supplies the genuine six-column
+   ordinary-class relation semantics for the raw scalar rows 133645 and
+   133646. In particular the 41 roots are explicitly mapped
+   $r17\mapsto r32$, $r19\mapsto r0$, $r21\mapsto r9$, so the raw prime order
+   is `[v32,v0,v9]`. Integral and mod-two independence and the quotient lift
+   are proved, but neither surjectivity nor the reverse kernel inclusion.
+   One fresh module, 16 standard-only reports; #388, #389.
+6. `checks/K28BDFPrimePower/` uses the actual quadratic obstructor to produce
+   its genuine modulus-one nonprincipal ray character and proves equality
+   of the entire finite twisted and untwisted BDF prime-power sums below
+   200440. The calculation retains every prime ideal above `n.minFac`,
+   prime-power multiplicity, factor two, tent and square-root weights. The
+   quadratic Weil/critical-line zero sum and the positive full $S-D$ remain
+   missing. Two fresh modules, 12 standard-only reports (six declarations
+   and their separate Audit reports); #390, #391.
+7. `checks/K28LocalizationCompatibility/` proves the class-level residue
+   deletion/reinsertion compatibility squares with `ClassGroup.extendedHom`,
+   including the original-place set cast and a Consumer application to every
+   literal `v.classGroupMk`. This does not identify the ordinary dual
+   coordinates or complete a presentation. Two fresh modules, 20 standard-only
+   reports; #392, #393.
+
+All seven packages' canonical `replay.sh` runs exited 0, and their current
+`SOURCE.sha256` and `Receipt.sha256` checks passed. The raw original logs and
+canonical fresh logs are explicitly distinguished; adopted caches were not
+rebuilt as new work.
+
+### Integration limitation and exact open obligations
+
+A joint consumer importing all seven new modules was attempted. The first
+attempt was made before the last outputs existed and correctly failed with
+an unknown module prefix; it was rerun only after every required olean was
+present. That completed-input run failed while importing
+`DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant` because
+`Matrix.det_blockDiagonal'` was already present from `LowerBoundLocal`. Removing
+the extra old TauCeti cache did not change this known dependency conflict.
+No library/dependency renaming was performed and no successful all-seven joint
+import is claimed. The failed diagnostics and Consumer source are preserved at
+`.scratch/elkies28-combined-audit/`. Each new package separately compiles and
+passes its own axiom receipt.
+
+The actual remaining work is still:
+
+1. the complete ordinary `Fin 92638` factor-base class family, every actual
+   principal relation, generation/surjectivity and reverse kernel inclusion;
+2. the complete genuine small-localized rank computation $g_{S_0}=15$;
+3. the separate remotely owned proof that $\dim W=2$;
+4. BDF obstruction elimination, including the required analytic critical-line
+   input and the exact complete inequality $S(200440)>D(K)$, not just its
+   finite prime-power identity or one ideal's 17-term subcertificate.
+
+In other words, the goal still lacks a proof of $g_S=13$ and $g_S\le13$.
+No final `rank_elkies28` theorem is inferred from these bounded components.
+The ledger gate remains `NOT YET: the goal #1 is open`.

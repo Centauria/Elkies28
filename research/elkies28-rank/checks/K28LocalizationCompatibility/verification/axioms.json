@@ -1,0 +1,186 @@
+{
+  "count": 20,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.integerExtension_comp_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.integerExtension_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.extendedHom_cast_of_set_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_comp_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "Consumer.log",
+      "name": "Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.integerExtension_comp_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.integerExtension_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.extendedHom_cast_of_set_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.redundantPrimeClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.smallResidueSixClassGroupEquiv_comp_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.withoutResidueTwoClassGroupEquiv_extendedHom_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28LocalizationCompatibility.log",
+      "name": "Elkies28.K28SmallLocalization.smallBadPlaces_withoutResidueTwoClassGroupEquiv_extendedHom_original",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

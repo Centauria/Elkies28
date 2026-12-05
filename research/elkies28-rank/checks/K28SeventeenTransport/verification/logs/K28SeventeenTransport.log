@@ -1,0 +1,66 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/K28SeventeenTransport.lean:48:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/K28SeventeenTransport.lean:55:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/K28SeventeenTransport.lean:107:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/K28SeventeenTransport/src/K28SeventeenTransport.lean:107:26: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+theorem Elkies28.SeventeenFibre.primesOver_eq_pair : (Ideal.span {17}).primesOver (𝓞 K28Cubic.K) =
+  {Elkies28.SeventeenFibre.w.asIdeal, Elkies28.SeventeenFibre.u.asIdeal}
+theorem Elkies28.SeventeenFibre.span_eq_ramified_sq_mul_simple : Ideal.span {17} =
+  Elkies28.SeventeenFibre.w.asIdeal ^ 2 * Elkies28.SeventeenFibre.u.asIdeal
+theorem Elkies28.SeventeenFibre.Factor.fibre_eq_pair : Elkies28.SeventeenFibre.Factor.fibre =
+  {Elkies28.SeventeenFibre.Factor.fw, Elkies28.SeventeenFibre.Factor.fu}
+theorem Elkies28.SeventeenFibre.Factor.fibre_subset_smallPlaces : Elkies28.SeventeenFibre.Factor.fibre ⊆
+  Elkies28.LargeRamifiedFactorCover.smallPlaces
+theorem Elkies28.SeventeenFibre.Factor.factor_class_relation : Elkies28.SeventeenFibre.Factor.fw.classGroupMk ^ 2 *
+    Elkies28.SeventeenFibre.Factor.fu.classGroupMk =
+  1
+theorem Elkies28.SeventeenFibre.Factor.simple_mem_twoSpan_empty : Additive.ofMul
+    Elkies28.SeventeenFibre.Factor.fu.classGroupMk ∈
+  Elkies28.F2Duality.twoSpan (Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers)) ∅
+theorem Elkies28.SeventeenFibre.Factor.twoSpan_insert_simple : ∀
+  (T : Set (Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers))),
+  Elkies28.F2Duality.twoSpan (Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers))
+      (insert (Additive.ofMul Elkies28.SeventeenFibre.Factor.fu.classGroupMk) T) =
+    Elkies28.F2Duality.twoSpan (Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers)) T
+theorem Elkies28.SeventeenFibre.Factor.small_extendedHom_relation : 2 •
+      Additive.ofMul
+        ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+            ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+          Elkies28.SeventeenFibre.Factor.fw.classGroupMk) +
+    Additive.ofMul
+      ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+          ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+        Elkies28.SeventeenFibre.Factor.fu.classGroupMk) =
+  0
+theorem Elkies28.SeventeenFibre.Factor.small_simple_mem_twoSpan_empty : Additive.ofMul
+    ((ClassGroup.extendedHom Elkies28.FactorRingTransport.FactorIntegers
+        ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField))
+      Elkies28.SeventeenFibre.Factor.fu.classGroupMk) ∈
+  Elkies28.F2Duality.twoSpan
+    (Additive
+      (ClassGroup ↥(Elkies28.LargeRamifiedFactorCover.smallPlaces.integer Elkies28.FactorRingTransport.FactorField)))
+    ∅
+'Elkies28.SeventeenFibre.primesOver_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.span_eq_ramified_sq_mul_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.fibre_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.fibre_subset_smallPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.factor_class_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.simple_mem_twoSpan_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.twoSpan_insert_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.small_extendedHom_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.SeventeenFibre.Factor.small_simple_mem_twoSpan_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

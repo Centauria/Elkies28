@@ -1,0 +1,46 @@
+bdfPrimePowerSum : (K : Type) → [inst : Field K] → [NumberField K] → ℕ → ℝ
+bdfRayPrimePowerSum : (K : Type) →
+  [inst : Field K] → [inst_1 : NumberField K] → {m : Ideal (𝓞 K)} → DedekindZetaZeroFree.RayClassCharacter K m → ℕ → ℂ
+theorem Elkies28.BDFExact.vonMangoldtRay_eq_vonMangoldtK_of_small : ∀ (K : Type) [inst : Field K]
+  [inst_1 : NumberField K] {m : Ideal (𝓞 K)} (χ : DedekindZetaZeroFree.RayClassCharacter K m) (T n : ℕ),
+  (∀ (v : FinPlace K), Ideal.absNorm v.asIdeal < T → χ.toFun v.asIdeal = 1) →
+    n < T → vonMangoldtRay K χ n = ↑(vonMangoldtK K n)
+theorem Elkies28.BDFExact.k28_vonMangoldtRay_eq_200440 : ∀ {m : Ideal (𝓞 K28Cubic.K)}
+  (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
+  (∀ (v : FinPlace K28Cubic.K), Ideal.absNorm v.asIdeal < 200440 → χ.toFun v.asIdeal = 1) →
+    ∀ {n : ℕ}, n < 200440 → vonMangoldtRay K28Cubic.K χ n = ↑(vonMangoldtK K28Cubic.K n)
+theorem Elkies28.BDFExact.k28_200440_vonMangoldtRay_of_quadraticClassObstructor : ∀
+  {κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative QZ},
+  κ ^ 2 = 1 →
+    κ ≠ 1 →
+      (∀ (v : FinPlace K28Cubic.K), Ideal.absNorm v.asIdeal < 200440 → κ (HeightOneSpectrum.classGroupMk v) = 1) →
+        ∃ m,
+          ∃ (_ : m ≠ ⊥),
+            ∃ χ, m = ⊤ ∧ ¬χ.IsPrincipal ∧ ∀ n < 200440, vonMangoldtRay K28Cubic.K χ n = ↑(vonMangoldtK K28Cubic.K n)
+theorem Elkies28.BDFExact.bdfRayPrimePowerSum_eq_of_small : ∀ (K : Type) [inst : Field K] [inst_1 : NumberField K]
+  {m : Ideal (𝓞 K)} (χ : DedekindZetaZeroFree.RayClassCharacter K m) (T : ℕ),
+  (∀ (v : FinPlace K), Ideal.absNorm v.asIdeal < T → χ.toFun v.asIdeal = 1) →
+    bdfRayPrimePowerSum K χ T = ↑(bdfPrimePowerSum K T)
+theorem Elkies28.BDFExact.k28_bdfRayPrimePowerSum_eq_200440 : ∀ {m : Ideal (𝓞 K28Cubic.K)}
+  (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
+  (∀ (v : FinPlace K28Cubic.K), Ideal.absNorm v.asIdeal < 200440 → χ.toFun v.asIdeal = 1) →
+    bdfRayPrimePowerSum K28Cubic.K χ 200440 = ↑(bdfPrimePowerSum K28Cubic.K 200440)
+theorem Elkies28.BDFExact.k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor : ∀
+  {κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative QZ},
+  κ ^ 2 = 1 →
+    κ ≠ 1 →
+      (∀ (v : FinPlace K28Cubic.K), Ideal.absNorm v.asIdeal < 200440 → κ (HeightOneSpectrum.classGroupMk v) = 1) →
+        ∃ m,
+          ∃ (_ : m ≠ ⊥),
+            ∃ χ,
+              m = ⊤ ∧ ¬χ.IsPrincipal ∧ bdfRayPrimePowerSum K28Cubic.K χ 200440 = ↑(bdfPrimePowerSum K28Cubic.K 200440)
+'Elkies28.BDFExact.vonMangoldtRay_eq_vonMangoldtK_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.k28_vonMangoldtRay_eq_200440' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.k28_200440_vonMangoldtRay_of_quadraticClassObstructor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BDFExact.bdfRayPrimePowerSum_eq_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.k28_bdfRayPrimePowerSum_eq_200440' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BDFExact.k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
