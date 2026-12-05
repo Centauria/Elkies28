@@ -1,0 +1,1 @@
+SUCCESS: fresh K28 maximal-order/index proof fully replayed; 13 modules and 91 standard-only axiom reports.

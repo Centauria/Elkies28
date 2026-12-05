@@ -1,0 +1,799 @@
+[
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.\u0394_lit",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.c4_eq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.\u0394_pos",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.\u0394_toCharNeTwoNF",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vD_2",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vD_P1",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vD_P2",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vC_3",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vC_P2",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.nConst_eq",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.uConst_eq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.u_add_n",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vDisc_all",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.vC4_all",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.prime_smallPairs",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.prime_dvd_prod_pow",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.prime_dvd_\u0394Z",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.bk_bound_tight",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.bkBound_eq_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.dimSel_le_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.classRank_ge_20",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.selmer_finrank_le_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "BKLocalConstants",
+    "declaration": "ElkiesBK.rank_le_28",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.trace_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.trace_etaSq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.trace_halfVec",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.trace_halfVec_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_isIntegral_half_of_odd",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.norm_half_one_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_alpha",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_alpha_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_one_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_one_alpha",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Dyadic",
+    "declaration": "Elkies28.K28MaximalOrder.not_integral_half_one_alpha_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexAudit",
+    "declaration": "Elkies28.K28IndexCertificate.discr_eq_fieldDiscr_mul_thetaIndex_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexAudit",
+    "declaration": "Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_dvd_thetaIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexAudit",
+    "declaration": "Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_dvd_exponent",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexCandidates",
+    "declaration": "Elkies28.K28IndexCertificate.c1_natAbs_eq_prod",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexCandidates",
+    "declaration": "Elkies28.K28IndexCertificate.namedDfield_natAbs_eq_prod",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexCandidates",
+    "declaration": "Elkies28.K28IndexCertificate.polyDisc_natAbs_eq_prod",
+    "axioms": [
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexCandidates",
+    "declaration": "Elkies28.K28IndexCertificate.polyDiscFactors_prime",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexCandidates",
+    "declaration": "Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_sq_dvd",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.theta_generates",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.discr_thetaRatPB",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.powerBasis_discr_eq_fieldDiscr_mul_index_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.discr_eq_fieldDiscr_mul_thetaIndex_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_dvd_thetaIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.exponent_dvd_thetaIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28IndexField",
+    "declaration": "Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_dvd_exponent",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasis",
+    "declaration": "Elkies28.K28MaximalOrder.maximalBasis_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasis",
+    "declaration": "Elkies28.K28MaximalOrder.maximalBasis_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasis",
+    "declaration": "Elkies28.K28MaximalOrder.maximalBasis_two",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasis",
+    "declaration": "Elkies28.K28MaximalOrder.discr_maximalBasis",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.discr_eq_fieldDiscr_mul_candidateIndex_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.eq_two_of_prime_dvd_candidateIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.two_not_dvd_candidateIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.candidateIndex_eq_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.lattice_eq_chosenIntegralLattice",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.Dfield_eq_numberField_discr",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.isIntegral_iff_mem_lattice",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.coe_maximalIntBasis",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.maximalIntBasis_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.maximalIntBasis_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.maximalIntBasis_two",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalBasisAudit",
+    "declaration": "Elkies28.K28MaximalOrder.discr_maximalIntBasis",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.discr_eq_fieldDiscr_mul_candidateIndex_sq",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.eq_two_of_prime_dvd_candidateIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.two_not_dvd_candidateIndex",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.candidateIndex_eq_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.lattice_eq_chosenIntegralLattice",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.Dfield_eq_numberField_discr",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.isIntegral_iff_mem_lattice",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.coe_maximalIntBasis",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.maximalIntBasis_zero",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.maximalIntBasis_one",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.maximalIntBasis_two",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalClosure",
+    "declaration": "Elkies28.K28MaximalOrder.discr_maximalIntBasis",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalOrder",
+    "declaration": "Elkies28.K28MaximalOrder.eta_aeval_polyQ",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalOrder",
+    "declaration": "Elkies28.K28MaximalOrder.isIntegral_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalOrder",
+    "declaration": "Elkies28.K28MaximalOrder.minpoly_eta",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28MaximalOrder",
+    "declaration": "Elkies28.K28MaximalOrder.eta_generates",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "K28Maximality",
+    "declaration": "Elkies28.K28MaximalOrder.dyadic_saturated",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.mem_of_prime_dvd_prod",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.lucas_primality_of_list",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.prime_315574902691581877528345013999136728634663121",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.prime_376018840263193489397987439236873583997122096511452343225772113000611087671413",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.prime_P1",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.prime_P2",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "module": "PrattCertificates",
+    "declaration": "Elkies28.Pratt.prime_dvd_\u0394Z",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+]

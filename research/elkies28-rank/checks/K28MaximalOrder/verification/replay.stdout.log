@@ -1,0 +1,16 @@
+2026-12-05T16:31:22Z	BKLocalConstants	0	3
+2026-12-05T16:31:26Z	PrattCertificates	0	4
+2026-12-05T16:31:29Z	K28Cubic	0	3
+2026-12-05T16:31:32Z	K28IndexCandidates	0	3
+2026-12-05T16:31:37Z	K28IndexField	0	5
+2026-12-05T16:31:39Z	K28IndexAudit	0	2
+2026-12-05T16:31:43Z	K28MaximalOrder	0	4
+2026-12-05T16:31:46Z	K28MaximalBasis	0	3
+2026-12-05T16:31:52Z	K28Dyadic	0	6
+2026-12-05T16:31:56Z	K28Maximality	0	4
+2026-12-05T16:31:58Z	K28Discriminant	0	2
+2026-12-05T16:32:01Z	K28MaximalClosure	0	3
+2026-12-05T16:32:04Z	K28MaximalBasisAudit	0	3
+K28_MAXIMAL_ORDER_REPLAY_OK: 13 fresh modules, 91 standard-only axiom reports, no ignored-source/cache dependency
+SUCCESS: fresh K28 maximal-order/index proof fully replayed; 13 modules and 91 standard-only axiom reports.
+ARTIFACTS latest: OUT=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/k28-maximal-order-replay-v1

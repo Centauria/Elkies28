@@ -1,0 +1,39 @@
+theta : @RingOfIntegers.{0} K28Cubic.K
+  (@AdjoinRoot.instField.{0} Rat Rat.instField K28Cubic.hQ K28Cubic.instFactIrreduciblePolynomialRatHQ)
+thetaIndex : Nat
+discr_eq_fieldDiscr_mul_thetaIndex_sq : @Eq.{1} Int
+  (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+    (@HPow.hPow.{0, 0, 0} Int Nat Int
+      (@instHPow.{0, 0} Int Nat (@NPow.toPow.{0} Int (@Monoid.toNPow.{0} Int Int.instMonoid))) K28Cubic.c1
+      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+    K28Cubic.Dfield)
+  (@HMul.hMul.{0, 0, 0} Int Int Int (@instHMul.{0} Int Int.instMul)
+    (@NumberField.discr.{0} K28Cubic.K
+      (@AdjoinRoot.instField.{0} Rat Rat.instField K28Cubic.hQ K28Cubic.instFactIrreduciblePolynomialRatHQ)
+      K28Cubic.instNumberFieldK)
+    (@HPow.hPow.{0, 0, 0} Int Nat Int
+      (@instHPow.{0, 0} Int Nat (@NPow.toPow.{0} Int (@Monoid.toNPow.{0} Int Int.instMonoid)))
+      (@Nat.cast.{0} Int instNatCastInt thetaIndex) (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))
+@mem_indexPrimeCandidates_of_prime_dvd_thetaIndex : ∀ {p : Nat},
+  Nat.Prime p →
+    @Dvd.dvd.{0} Nat Nat.instDvd p thetaIndex →
+      @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat) indexPrimeCandidates p
+@mem_indexPrimeCandidates_of_prime_dvd_exponent : ∀ {p : Nat},
+  Nat.Prime p →
+    @Dvd.dvd.{0} Nat Nat.instDvd p
+        (@RingOfIntegers.exponent.{0} K28Cubic.K
+          (@AdjoinRoot.instField.{0} Rat Rat.instField K28Cubic.hQ K28Cubic.instFactIrreduciblePolynomialRatHQ) theta) →
+      @Membership.mem.{0, 0} Nat (List.{0} Nat) (@List.instMembership.{0} Nat) indexPrimeCandidates p
+def Elkies28.K28IndexCertificate.theta : 𝓞 K28Cubic.K :=
+⟨AdjoinRoot.root K28Cubic.hQ, isIntegral_root_int⟩
+def Elkies28.K28IndexCertificate.thetaIndex : ℕ :=
+(Subalgebra.toSubmodule ℤ[theta]).toAddSubgroup.index
+'Elkies28.K28IndexCertificate.discr_eq_fieldDiscr_mul_thetaIndex_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_dvd_thetaIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IndexCertificate.mem_indexPrimeCandidates_of_prime_dvd_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
