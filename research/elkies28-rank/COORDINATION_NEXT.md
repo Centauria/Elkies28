@@ -27,7 +27,7 @@
 
 **目标：** 构造真实 K28 的保留理想族和纪律化 `Fin 92638` 索引，将每一保留行证明为真最大阶主理想，并连接原矩阵到这个类群的精确呈现。
 
-1. 从 `Column.txt` / RelationInput 逐列恢复真 `HeightOneSpectrum` 对象，使用 `p=41`、`p=59`、dyadic 的已验证模式，不能套用 mod-h 分解下标到最大阶指数位置。
+1. 从 `Columns.txt` / RelationInput 逐列恢复真 `HeightOneSpectrum` 对象，使用 `p=41`、`p=59`、dyadic 的已验证模式，不能套用 mod-h 分解下标到最大阶指数位置。
 2. 行/列编号与 `Path` 信息须在 Lean 内可见；`rank>=92618` 只能给出关系空间的下界。请明确区分 `\pi` 是否满射、原始关系空间的大小和 `ker \pi`。
 3. 若得到类生成，利用矩阵秩给出普通类群模二秩 `≤20`；若有另外的 `≥20`，才得到精确呈现。不得直接用 `hgen` 作为前提把精确性再包一层。
 4. "149155 个真实关系"如果只是外部 PARI/HNF 计算记录，不等于它的 Lean 算术制造完成。README 中已经记录的处理历史不能补足此步。
@@ -44,7 +44,7 @@
 
 **起点：** `checks/SmallLocalization/`，以及小 dual 的现有数据和 `FullMatrix` 关系／右核证书。最终要与 T3 无关的 `smallPlaces` 对接，而不是同构名称不同的替代集合。
 
-## 任务 T3 — 三个大分歧类的独立性 `dim W = 2`（owner下文 dim-W）
+## 任务 T3 — 三个大分歧类的独立性 `dim W = 2`（owner: dim-W）
 
 **目标：** 在 `LargeRamified` 的真实模二局部化 `smallPlaces` 环境下证明
 $\dim\langle \mathfrak r_1,\mathfrak r_2,\mathfrak r_3\rangle=2$。
