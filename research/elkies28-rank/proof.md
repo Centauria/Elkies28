@@ -1447,3 +1447,36 @@ compiled under pinned Lean 4.36.0. All 19 raw axiom reports use only
 may be consumed by later global producers but must not be counted as closure
 of ordinary generation or kernel exactness. The original rank gate remains
 `NOT YET: the goal #1 is open`.
+
+## Unconditional ordinary generation at the Minkowski cutoff
+
+A further scoped component is now in `checks/OrdinaryMinkowskiGeneration`
+(ledger #398, check #399). For every number field, it proves that the prime
+ideals below strict floor-plus-one of the actual Minkowski bound generate the
+ordinary class group. The proof uses the integral Minkowski representative and
+leaves no GRH or `hgen` premise: a supporting prime divides that ideal, so its
+absolute norm divides the ideal norm and is strictly below the integer cutoff.
+
+For the genuine K28 maximal order, the component shows that all prime ideals
+and their degree-one/prime-norm replacements have equal integral closures and
+equal `F2Duality.twoSpan` at every cutoff. The latter equality retains the
+entire doubled-class set on both sides and is not merely a subgroup-name
+rewrite. Degree-two primes get a genuine inverse prime-norm cofactor; degree
+three primes are principal. Therefore these degree-one primes at the huge
+Minkowski cutoff generate the ordinary class group and its mod-square
+quotient unconditionally.
+
+This is a real global generation theorem, but **not** the desired retained
+factor-base theorem. It does not reduce the cutoff to 200440, instantiate a
+literal `Fin 92638` class family, produce every row or prove integral kernel
+exactness. The small BDF critical-line/step and retained-range semantic cover
+remain separate unproved obligations, as do lattice saturation and any odd
+Sylow component needed for integral exactness.
+
+The independent copy and the canonical package both compiled with exit code 0
+under pinned Lean 4.36.0. All six raw `#print axioms` reports use only
+`propext`, `Classical.choice` and `Quot.sound`. An initially erroneous Receipt
+packaging step was rejected, corrected by hashing actual file paths, and then
+passed by rerunning the canonical replay and `sha256sum -c`; no successful
+receipt was inferred from a bare success string. The original goal gate is
+unchanged: `NOT YET: the goal #1 is open`.

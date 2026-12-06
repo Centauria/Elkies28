@@ -1,0 +1,41 @@
+def Elkies28.OrdinaryGeneration.minkowskiBound.{u_1} : (K : Type u_1) → [inst : Field K] → [NumberField K] → ℝ
+def Elkies28.OrdinaryGeneration.minkowskiCutoff.{u_1} : (K : Type u_1) → [inst : Field K] → [NumberField K] → ℕ
+theorem Elkies28.OrdinaryGeneration.closure_smallPrimeClasses_minkowskiCutoff.{u_1} : ∀ (K : Type u_1) [inst : Field K]
+  [inst_1 : NumberField K], Subgroup.closure (BDFExact.smallPrimeClasses K (minkowskiCutoff K)) = ⊤
+'Elkies28.OrdinaryGeneration.closure_smallPrimeClasses_minkowskiCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.OrdinaryGeneration.twoSpan_image_ofMul_eq_of_closure.{u_1} : ∀ {C : Type u_1} [inst : CommGroup C]
+  {A B : Set C},
+  Subgroup.closure A = Subgroup.closure B →
+    F2Duality.twoSpan (Additive C) (⇑Additive.ofMul '' A) = F2Duality.twoSpan (Additive C) (⇑Additive.ofMul '' B)
+'Elkies28.OrdinaryGeneration.twoSpan_image_ofMul_eq_of_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.OrdinaryGeneration.k28_closure_smallPrimeClasses_eq_primeNorm : ∀ (T : ℕ),
+  Subgroup.closure (BDFExact.smallPrimeClasses K28Cubic.K T) =
+    Subgroup.closure (K28BFDCoverage.primeNormSmallPrimeClasses K28Cubic.K T)
+'Elkies28.OrdinaryGeneration.k28_closure_smallPrimeClasses_eq_primeNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.OrdinaryGeneration.k28_twoSpan_smallPrimeClasses_eq_primeNorm : ∀ (T : ℕ),
+  F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+      (⇑Additive.ofMul '' BDFExact.smallPrimeClasses K28Cubic.K T) =
+    F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+      (⇑Additive.ofMul '' K28BFDCoverage.primeNormSmallPrimeClasses K28Cubic.K T)
+'Elkies28.OrdinaryGeneration.k28_twoSpan_smallPrimeClasses_eq_primeNorm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.OrdinaryGeneration.k28_closure_primeNormSmall_minkowskiCutoff : Subgroup.closure
+    (K28BFDCoverage.primeNormSmallPrimeClasses K28Cubic.K (minkowskiCutoff K28Cubic.K)) =
+  ⊤
+'Elkies28.OrdinaryGeneration.k28_closure_primeNormSmall_minkowskiCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.OrdinaryGeneration.k28_twoSpan_primeNormSmall_minkowskiCutoff : F2Duality.twoSpan
+    (Additive (ClassGroup (𝓞 K28Cubic.K)))
+    (⇑Additive.ofMul '' K28BFDCoverage.primeNormSmallPrimeClasses K28Cubic.K (minkowskiCutoff K28Cubic.K)) =
+  ⊤
+'Elkies28.OrdinaryGeneration.k28_twoSpan_primeNormSmall_minkowskiCutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
