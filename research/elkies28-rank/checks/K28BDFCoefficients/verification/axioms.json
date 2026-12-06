@@ -1,0 +1,294 @@
+{
+  "count": 32,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.catalanConstant_lt_twentyThree_twentyFifths",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.log_K28_discriminant_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.eulerConstant_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.log_threshold_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.k28_bdfDiscriminantConstant_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.k28_bdfRealPlaceCorrection_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFConstantCertificate.k28_bdf_nonPrimeConstants_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.cast_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_scaled_log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.coefficient_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.weightedTerm_prime_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.weightedTerm_nonneg_of_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.sum_le_bdfPrimePowerSum_of_pointwise",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFFactorCoefficient.factorOfMem_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFFactorCoefficient.factorOfMem_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFAudit.log",
+      "name": "Elkies28.K28BDFFactorCoefficient.coefficient_eq_polynomialCoefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.catalanConstant_lt_twentyThree_twentyFifths",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.log_K28_discriminant_upper",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.eulerConstant_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.log_threshold_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.k28_bdfDiscriminantConstant_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.k28_bdfRealPlaceCorrection_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFConstantCertificate.log",
+      "name": "Elkies28.K28BDFConstantCertificate.k28_bdf_nonPrimeConstants_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFFactorCoefficient.log",
+      "name": "Elkies28.K28BDFFactorCoefficient.factorOfMem_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFFactorCoefficient.log",
+      "name": "Elkies28.K28BDFFactorCoefficient.factorOfMem_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFFactorCoefficient.log",
+      "name": "Elkies28.K28BDFFactorCoefficient.coefficient_eq_polynomialCoefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFPrimeCoefficient.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFPrimeCoefficient.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_scaled_log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFPrimeCoefficient.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.weightedTerm_prime_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFPrimeCoefficient.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.weightedTerm_nonneg_of_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28BDFPrimeCoefficient.log",
+      "name": "Elkies28.K28BDFPrimeCoefficient.sum_le_bdfPrimePowerSum_of_pointwise",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

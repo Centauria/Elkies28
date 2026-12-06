@@ -1,0 +1,52 @@
+import K28BDFConstantCertificate
+import K28BDFFactorCoefficient
+
+#print sig Elkies28.K28BDFConstantCertificate.catalanConstant
+#print sig Elkies28.K28BDFConstantCertificate.catalanConstant_lt_twentyThree_twentyFifths
+#print sig Elkies28.K28BDFConstantCertificate.bdfDiscriminantConstant
+#print sig Elkies28.K28BDFConstantCertificate.log_K28_discriminant_upper
+#print sig Elkies28.K28BDFConstantCertificate.eulerConstant_lower
+#print sig Elkies28.K28BDFConstantCertificate.bdfRealPlaceCorrection
+#print sig Elkies28.K28BDFConstantCertificate.log_threshold_lower
+#print sig Elkies28.K28BDFConstantCertificate.k28_bdfDiscriminantConstant_lt
+#print sig Elkies28.K28BDFConstantCertificate.k28_bdfRealPlaceCorrection_lt
+#print sig Elkies28.K28BDFConstantCertificate.k28_bdf_nonPrimeConstants_lt
+
+#print axioms Elkies28.K28BDFConstantCertificate.catalanConstant_lt_twentyThree_twentyFifths
+#print axioms Elkies28.K28BDFConstantCertificate.log_K28_discriminant_upper
+#print axioms Elkies28.K28BDFConstantCertificate.eulerConstant_lower
+#print axioms Elkies28.K28BDFConstantCertificate.log_threshold_lower
+#print axioms Elkies28.K28BDFConstantCertificate.k28_bdfDiscriminantConstant_lt
+#print axioms Elkies28.K28BDFConstantCertificate.k28_bdfRealPlaceCorrection_lt
+#print axioms Elkies28.K28BDFConstantCertificate.k28_bdf_nonPrimeConstants_lt
+
+#print sig Elkies28.K28BDFPrimeCoefficient.coefficient
+#print sig Elkies28.K28BDFPrimeCoefficient.cast_coefficient
+#print sig Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_coefficient
+#print sig Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_scaled_log
+#print sig Elkies28.K28BDFPrimeCoefficient.coefficient_one
+#print sig Elkies28.K28BDFPrimeCoefficient.weightedTerm
+#print sig Elkies28.K28BDFPrimeCoefficient.weightedTerm_prime_pow
+#print sig Elkies28.K28BDFPrimeCoefficient.weightedTerm_nonneg_of_lt
+#print sig Elkies28.K28BDFPrimeCoefficient.sum_le_bdfPrimePowerSum_of_pointwise
+
+#print axioms Elkies28.K28BDFPrimeCoefficient.cast_coefficient
+#print axioms Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_coefficient
+#print axioms Elkies28.K28BDFPrimeCoefficient.vonMangoldtK_prime_pow_eq_scaled_log
+#print axioms Elkies28.K28BDFPrimeCoefficient.coefficient_one
+#print axioms Elkies28.K28BDFPrimeCoefficient.weightedTerm_prime_pow
+#print axioms Elkies28.K28BDFPrimeCoefficient.weightedTerm_nonneg_of_lt
+#print axioms Elkies28.K28BDFPrimeCoefficient.sum_le_bdfPrimePowerSum_of_pointwise
+
+#print sig Elkies28.K28BDFFactorCoefficient.overOfMem
+#print sig Elkies28.K28BDFFactorCoefficient.factorOfMem
+#print sig Elkies28.K28BDFFactorCoefficient.factorOfMem_mem
+#print sig Elkies28.K28BDFFactorCoefficient.factorOfMem_inertiaDeg
+#print sig Elkies28.K28BDFFactorCoefficient.factorOfMem_injective
+#print sig Elkies28.K28BDFFactorCoefficient.factorOfMem_surjective
+#print sig Elkies28.K28BDFFactorCoefficient.polynomialCoefficient
+#print sig Elkies28.K28BDFFactorCoefficient.coefficient_eq_polynomialCoefficient
+
+#print axioms Elkies28.K28BDFFactorCoefficient.factorOfMem_injective
+#print axioms Elkies28.K28BDFFactorCoefficient.factorOfMem_surjective
+#print axioms Elkies28.K28BDFFactorCoefficient.coefficient_eq_polynomialCoefficient

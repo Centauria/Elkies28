@@ -1610,3 +1610,26 @@ Ordinary generation therefore still needs a real critical-line theorem, a
 different tested positive transform, or a quantitative contribution estimate.
 The independently replayed report has seven standard-only axiom reports and
 introduces no new semantic premises. The overall rank goal stays open.
+
+## BDF exact constants and filtered inertia coefficients
+
+The accepted `checks/K28BDFCoefficients` package (ledger #416, check #417)
+discharges analytic constants used by the threshold: Catalan's constant by an
+alternating-sum bound, a certified discriminant/gamma bound, and the real-place
+correction. Its definitions use the actual maximal-order field discriminant and
+three real places, not an approximate external class group record.
+
+For the prime-power terms the package proves the filtered inertia coefficient,
+its scaled-log formula, nonnegative weighted summands and pointwise-to-total
+lower-sum comparison. It preserves the `f ∣ e` restriction; a false uniform
+first-power `3 log p` shortcut was identified and excluded. A second component
+reindexes that coefficient as a filtered sum of natural degrees of the actual
+`RingOfIntegers.monicFactorsMod` records, with finite-place injection and
+surjection proved. This supplies a semantic handle for a later complete
+splitting certificate.
+
+Five freshly replayed modules, including the joint audit, produced 32
+standard-only axiom reports. They do **not** yet analyze all 18,300 summands
+or prove $S(200440)>D(K28)$; hence they do not generate the class group or
+close the integer kernel criterion. Approximate external matching terms remain
+supporting evidence, not new Lean facts.

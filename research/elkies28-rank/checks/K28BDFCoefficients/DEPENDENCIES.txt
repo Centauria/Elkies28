@@ -1,0 +1,19 @@
+Toolchain: elan run leanprover/lean4:v4.36.0 (commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9).
+The 14-entry LEAN_PATH is generated at replay time by lake env printenv LEAN_PATH in .scratch/dk-sw-layer-36/source.
+
+Freshly compiled from this directory:
+  adopted/TotalRealK28.lean (byte-identical to research/elkies28-rank/formal/TotalRealK28.lean)
+  src/K28BDFConstantCertificate.lean
+  src/K28BDFPrimeCoefficient.lean
+  src/K28BDFFactorCoefficient.lean
+  src/K28BDFAudit.lean
+
+Adopted verified olean caches (read-only, not rebuilt in this replay):
+  .scratch/elkies28-canonical-accepted-v1/K28BDFPrimePower/out
+  .scratch/k28-maximal-order-replay-v1/out
+  .scratch/quadratic-bdf-replay-v1/out
+  .scratch/bdf-localization-replay-v2/out
+  .scratch/review-real-sign-fixed-v2/olean
+
+Direct cache anchors are hashed in DEPENDENCY_OLEANS.sha256. Expanded signatures and all
+32 raw axiom reports are in verification/logs/K28BDFAudit.log and verification/logs/*.log.
