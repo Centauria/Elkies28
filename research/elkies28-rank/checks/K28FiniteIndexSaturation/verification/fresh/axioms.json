@@ -1,0 +1,59 @@
+{
+  "count": 6,
+  "allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected": [],
+  "reports": [
+    {
+      "name": "Elkies28.K28FiniteIndexSaturation.two_nsmul_mem_of_pi_single",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28FiniteIndexSaturation.exists_integral_relation_rawRowModTwoHom_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28FiniteIndexSaturation.exists_raw_relation_add_two_nsmul_of_mem_modTwoRelations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28FiniteIndexSaturation.actual_kernel_eq_of_modTwo_decomposition_of_doubled_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28FiniteIndexSaturation.actual_kernel_eq_of_modTwo_decomposition_of_doubling",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28FiniteIndexSaturation.actual_kernel_eq_of_modTwoRelations_of_doubled_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

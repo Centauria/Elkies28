@@ -1,0 +1,67 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:79:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:85:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:79:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:85:24: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:104:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:111:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:104:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m1-review/src/K28AnalyticClassNumber.lean:111:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+theorem Elkies28.K28AnalyticClassNumber.torsionOrder_K28 : Units.torsionOrder K28Cubic.K = 2
+theorem Elkies28.K28AnalyticClassNumber.sqrt_Dfield_pos : 0 < √↑K28Cubic.Dfield
+theorem Elkies28.K28AnalyticClassNumber.dedekindZeta_residue_K28 : dedekindZeta_residue K28Cubic.K =
+  4 * Units.regulator K28Cubic.K * ↑(classNumber K28Cubic.K) / √↑K28Cubic.Dfield
+theorem Elkies28.K28AnalyticClassNumber.classNumber_mul_four_regulator : 4 * Units.regulator K28Cubic.K *
+    ↑(classNumber K28Cubic.K) =
+  dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield
+theorem Elkies28.K28AnalyticClassNumber.classNumber_eq_analytic_ratio : ↑(classNumber K28Cubic.K) =
+  dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield / (4 * Units.regulator K28Cubic.K)
+theorem Elkies28.K28AnalyticClassNumber.classNumber_lt_iff_analytic : ∀ (B : ℕ),
+  classNumber K28Cubic.K < B ↔ dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield < 4 * ↑B * Units.regulator K28Cubic.K
+theorem Elkies28.K28AnalyticClassNumber.classNumber_eq_of_analytic_mem_Ico : ∀ {n : ℕ},
+  4 * ↑n * Units.regulator K28Cubic.K ≤ dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield →
+    dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield < 4 * ↑(n + 1) * Units.regulator K28Cubic.K →
+      classNumber K28Cubic.K = n
+theorem Elkies28.K28AnalyticClassNumber.natCard_ordinaryClassGroup : Nat.card (Additive (ClassGroup (𝓞 K28Cubic.K))) =
+  classNumber K28Cubic.K
+theorem Elkies28.K28AnalyticClassNumber.classNumber_lt_two_pow_22_iff_analytic : classNumber K28Cubic.K < 2 ^ 22 ↔
+  dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield < 2 ^ 24 * Units.regulator K28Cubic.K
+theorem Elkies28.K28AnalyticClassNumber.natCard_ordinaryClassGroup_eq_of_analytic_mem_Ico : ∀ {n : ℕ},
+  4 * ↑n * Units.regulator K28Cubic.K ≤ dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield →
+    dedekindZeta_residue K28Cubic.K * √↑K28Cubic.Dfield < 4 * ↑(n + 1) * Units.regulator K28Cubic.K →
+      Nat.card (Additive (ClassGroup (𝓞 K28Cubic.K))) = n
+'Elkies28.K28AnalyticClassNumber.torsionOrder_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28AnalyticClassNumber.sqrt_Dfield_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28AnalyticClassNumber.dedekindZeta_residue_K28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28AnalyticClassNumber.classNumber_mul_four_regulator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28AnalyticClassNumber.classNumber_eq_analytic_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28AnalyticClassNumber.classNumber_lt_iff_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28AnalyticClassNumber.classNumber_eq_of_analytic_mem_Ico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28AnalyticClassNumber.natCard_ordinaryClassGroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28AnalyticClassNumber.classNumber_lt_two_pow_22_iff_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28AnalyticClassNumber.natCard_ordinaryClassGroup_eq_of_analytic_mem_Ico' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

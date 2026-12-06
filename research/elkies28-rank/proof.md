@@ -1633,3 +1633,28 @@ standard-only axiom reports. They do **not** yet analyze all 18,300 summands
 or prove $S(200440)>D(K28)$; hence they do not generate the class group or
 close the integer kernel criterion. Approximate external matching terms remain
 supporting evidence, not new Lean facts.
+
+## Analytic class-number rounding and a two-saturation alternative
+
+The accepted `checks/K28AnalyticClassNumber` package (ledger #418, check #419)
+converts an independently certified interval for residue times square-root of
+the genuine field discriminant into the exact ordinary class number. Its main
+facts include the actual-residue specialization
+$\operatorname{Res}\zeta_K=4R_Kh_K/\sqrt D$, its exact division-free identity,
+natural cardinality identification with `NumberField.classNumber`, and an exact
+integer rounding theorem for
+$4nR_K\le\operatorname{Res}\zeta_K\sqrt D<4(n+1)R_K$. Ten principal axiom
+reports are standard-only, with a fresh `TotalRealK28` and 13 adopted maximal
+cache hashes. There is no residue/regulator/verified-unit computation, hence no
+class-number value yet and no shortcut from mod-two nullity.
+
+Independently, `checks/K28FiniteIndexSaturation` (ledger #420, check #421)
+proves an alternative literal exactness mechanism. Every vector whose reduction
+lies in the existing `fullDataModTwoRelations` has an integral raw-relation lift
+and is resolvable as `r+2z`. If every actual raw row is a class relation, every
+actual kernel vector reduces into the raw F2 span, and all doubled coordinate
+bases belong to the original relation lattice, then that lattice is exactly the
+integer `ordinaryPi` kernel. No class number is needed here, but the crucial
+one-sided kernel containment and the doubled-basis containment remain unproved.
+Six standard-only reports confirm the criterion; no failed sparse/HNF/GP search
+is imported as a proof.

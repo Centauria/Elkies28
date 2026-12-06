@@ -1,0 +1,2 @@
+END_UTC=2026-12-06T18:13:50Z
+SCOPE=actual-literal finite-index saturation criterion only; no generation, all-row relation, class-number, F2-kernel, or unconditional exactness claim

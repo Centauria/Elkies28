@@ -1,0 +1,19 @@
+Pinned Lean environment: /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source
+Generate LEAN_PATH with elan run leanprover/lean4:v4.36.0 lake env printenv LEAN_PATH there; 14 entries required, no /opt layer.
+
+Adopted maximal-order cache (NOT fresh in this member):
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/k28-maximal-order-replay-v1/out
+The 13 .olean basenames and SHA-256 hashes are fixed in DEPENDENCY_OLEANS.sha256.
+The source-level anchors used by the new module are
+  Elkies28.K28MaximalOrder.Dfield_eq_numberField_discr
+  K28Cubic.finrank_K
+The canonical maximal-order source and its independent replay remain under
+research/elkies28-rank/checks/K28MaximalOrder; this member changes neither.
+
+Freshly compiled in replay.sh:
+  src/deps/TotalRealK28.lean (byte-identical to research/elkies28-rank/formal/TotalRealK28.lean)
+  src/K28AnalyticClassNumber.lean (new work)
+TotalRealK28 uses K28Cubic from the adopted maximal-order cache.
+
+Earlier diagnostic build also used an adopted TotalRealK28.olean built by m5;
+that olean is not needed by replay.sh and no success is inferred from its presence.

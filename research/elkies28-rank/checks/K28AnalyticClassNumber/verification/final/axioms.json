@@ -1,0 +1,86 @@
+{
+  "principal_reports": 10,
+  "unexpected": [],
+  "reports": [
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.torsionOrder_K28",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.sqrt_Dfield_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.dedekindZeta_residue_K28",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.classNumber_mul_four_regulator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.classNumber_eq_analytic_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.classNumber_lt_iff_analytic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.classNumber_eq_of_analytic_mem_Ico",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.natCard_ordinaryClassGroup",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.classNumber_lt_two_pow_22_iff_analytic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "Elkies28.K28AnalyticClassNumber.natCard_ordinaryClassGroup_eq_of_analytic_mem_Ico",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}
