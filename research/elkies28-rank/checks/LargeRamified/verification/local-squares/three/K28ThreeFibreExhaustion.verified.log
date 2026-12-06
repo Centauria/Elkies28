@@ -1,0 +1,18 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28ThreeFibreExhaustion.lean:73:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28ThreeFibreExhaustion.lean:77:2: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+theorem Elkies28.K28KummerThree.eq_root_of_liesOver_three : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  v.asIdeal.LiesOver (Ideal.span {3}) →
+    v = K28Evenness.Prime3Root0.v ∨ v = K28Evenness.Prime3Root1.v ∨ v = K28Evenness.Prime3Root2.v
+'Elkies28.K28KummerThree.eq_root_of_liesOver_three' depends on axioms: [propext, Classical.choice, Quot.sound]

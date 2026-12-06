@@ -1,0 +1,4 @@
+theorem Elkies28.K28KummerCertificates.chi110_squareOfThree : squareOnFibre chi110_integral 3
+theorem Elkies28.K28KummerCertificates.chi101_squareOfThree : squareOnFibre chi101_integral 3
+'Elkies28.K28KummerCertificates.chi110_squareOfThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerCertificates.chi101_squareOfThree' depends on axioms: [propext, Classical.choice, Quot.sound]
