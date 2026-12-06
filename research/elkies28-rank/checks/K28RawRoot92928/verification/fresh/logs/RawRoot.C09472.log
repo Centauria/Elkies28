@@ -1,0 +1,4 @@
+'Elkies28.K28CompactRoot.RawRoot.cert09472_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28CompactRoot.RawRoot.cert09472_rawRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28CompactRoot.RawRoot.prime09472_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28CompactRoot.RawRoot.prime09472_inertiaDeg' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,38 @@
+theorem Elkies28.K28RetainedColumns.keep_exact_integer : ∀ (c : Fin 92945),
+  c ∈ Set.range FullData.keep ↔ ∃ i, Elkies28.PackedCSR.raw 131072 32 FullData.rowCode i c ≠ 0
+theorem Elkies28.K28RetainedColumns.keep_strictMono : StrictMono FullData.keep
+def Elkies28.K28RetainedColumns.retainedOrderIso : Fin 92638 ≃o ↑(Set.range FullData.keep)
+@[defeq] theorem Elkies28.K28RetainedColumns.retainedOrderIso_apply : ∀ (j : Fin 92638),
+  ↑(Elkies28.K28RetainedColumns.retainedOrderIso j) = FullData.keep j
+theorem Elkies28.K28RetainedColumns.rawRow_eq_zero_extend : ∀ (i : Fin 149155),
+  (Elkies28.PackedCSR.raw 131072 32 FullData.rowCode).row i = Elkies28.K28RetainedColumns.zeroExtend (FullData.A.row i)
+theorem Elkies28.K28RetainedColumns.dropped_range_exact : Set.range Elkies28.K28RetainedColumns.dropped =
+  (Set.range FullData.keep)ᶜ
+theorem Elkies28.K28RetainedColumns.dropped_column_zero : ∀ (j : Fin 307) (i : Fin 149155),
+  Elkies28.PackedCSR.raw 131072 32 FullData.rowCode i (Elkies28.K28RetainedColumns.dropped j) = 0
+theorem Elkies28.K28RetainedColumns.zero_column_mem_dropped : ∀ (c : Fin 92945),
+  (∀ (i : Fin 149155), Elkies28.PackedCSR.raw 131072 32 FullData.rowCode i c = 0) →
+    c ∈ Set.range Elkies28.K28RetainedColumns.dropped
+theorem Elkies28.K28RetainedColumns.zero_columns_exact : {c |
+    ∀ (i : Fin 149155), Elkies28.PackedCSR.raw 131072 32 FullData.rowCode i c = 0} =
+  Set.range Elkies28.K28RetainedColumns.dropped
+def Elkies28.K28RetainedColumns.droppedZeroEquiv : Fin 307 ≃
+  { c // ∀ (i : Fin 149155), Elkies28.PackedCSR.raw 131072 32 FullData.rowCode i c = 0 }
+theorem Elkies28.K28RetainedColumns.deleted_zero_column_card : Fintype.card
+    { c // ∀ (i : Fin 149155), Elkies28.PackedCSR.raw 131072 32 FullData.rowCode i c = 0 } =
+  307
+theorem Elkies28.K28RetainedColumns.keep_at_first_deletion : FullData.keep ⟨41781, ⋯⟩ = ⟨41781, ⋯⟩ ∧
+  FullData.keep ⟨41782, ⋯⟩ = ⟨41783, ⋯⟩
+theorem Elkies28.K28RetainedColumns.dropped_first : Elkies28.K28RetainedColumns.dropped ⟨0, ⋯⟩ = ⟨41782, ⋯⟩
+'Elkies28.K28RetainedColumns.keep_exact_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.keep_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.retainedOrderIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.rawRow_eq_zero_extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.dropped_range_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.dropped_column_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.zero_column_mem_dropped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.zero_columns_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.droppedZeroEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.deleted_zero_column_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RetainedColumns.keep_at_first_deletion' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28RetainedColumns.dropped_first' depends on axioms: [propext, Quot.sound]

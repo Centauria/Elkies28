@@ -1,0 +1,1030 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:17:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:21:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:25:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:29:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:33:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:37:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:41:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:45:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:49:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:53:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:57:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:61:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:65:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:69:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:73:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:77:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:81:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:85:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:89:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:93:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:97:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:101:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:105:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:109:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:113:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:117:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:121:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:125:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:129:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:133:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:137:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:141:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:145:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:149:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:153:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:157:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:161:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:165:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:169:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:173:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:177:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:181:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:185:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:189:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:193:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:197:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:201:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:205:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:209:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:213:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:217:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:221:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:225:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:229:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:233:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:237:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:241:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:245:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:249:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:253:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:257:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:261:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:265:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:269:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:273:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:277:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:281:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:285:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:289:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:293:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:297:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:301:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:305:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:309:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:313:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:317:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:321:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:325:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:329:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:333:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:337:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:341:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:345:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:349:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:353:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:357:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:361:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:365:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:369:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:373:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:377:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:381:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:385:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:389:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:393:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:397:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:401:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:405:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:409:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:413:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:417:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:421:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:425:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:429:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:433:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:437:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:441:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:445:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:449:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:453:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:457:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:461:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:465:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:469:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:473:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:477:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:481:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:485:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:489:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:493:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:497:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:501:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:505:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:509:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:513:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:517:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:521:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:525:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:529:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:533:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:537:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:541:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:545:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:549:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:553:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:557:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:561:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:565:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:569:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:573:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:577:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:581:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:585:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:589:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:593:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:597:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:601:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:605:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:609:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:613:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:617:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:621:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:625:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:629:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:633:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:637:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:641:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:645:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:649:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:653:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:657:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:661:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:665:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:669:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:673:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:677:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:681:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:685:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:689:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:693:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m7-review/member/src/RawRoot/C42240.lean:697:33: warning: `RingOfIntegers.exponent` has been deprecated: Use `NumberField.RingOfIntegers.exponent` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.exponent` to `NumberField.RingOfIntegers.exponent x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.exponent
+'Elkies28.K28CompactRoot.RawRoot.cert42240_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28CompactRoot.RawRoot.cert42240_rawRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28CompactRoot.RawRoot.prime42240_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28CompactRoot.RawRoot.prime42240_inertiaDeg' depends on axioms: [propext, Classical.choice, Quot.sound]

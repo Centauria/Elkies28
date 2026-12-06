@@ -1,0 +1,2 @@
+'Elkies28.K28Q047.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+RSS_KB=7211344 ELAPSED=7.45

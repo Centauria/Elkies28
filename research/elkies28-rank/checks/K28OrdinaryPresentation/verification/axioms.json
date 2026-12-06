@@ -1,0 +1,2679 @@
+{
+  "count": 297,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "verification/logs/PrattCompact.log",
+      "name": "Elkies28.PrattCompact.prime_of_valid",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/logs/PrattCompact.log",
+      "name": "Elkies28.PrattCompact.prime_of_validFuel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P003.log",
+      "name": "Elkies28.PrattData.prime_38501",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P009.log",
+      "name": "Elkies28.PrattData.prime_117503",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P038.log",
+      "name": "Elkies28.PrattData.prime_645901",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P016.log",
+      "name": "Elkies28.PrattData.prime_230683",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P037.log",
+      "name": "Elkies28.PrattData.prime_625517",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P027.log",
+      "name": "Elkies28.PrattData.prime_432143",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P057.log",
+      "name": "Elkies28.PrattData.prime_1034597",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P005.log",
+      "name": "Elkies28.PrattData.prime_62459",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P036.log",
+      "name": "Elkies28.PrattData.prime_605039",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P034.log",
+      "name": "Elkies28.PrattData.prime_566707",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P063.log",
+      "name": "Elkies28.PrattData.prime_1160057",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P008.log",
+      "name": "Elkies28.PrattData.prime_102647",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P024.log",
+      "name": "Elkies28.PrattData.prime_375059",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P025.log",
+      "name": "Elkies28.PrattData.prime_394187",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P010.log",
+      "name": "Elkies28.PrattData.prime_132491",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P066.log",
+      "name": "Elkies28.PrattData.prime_1202629",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P050.log",
+      "name": "Elkies28.PrattData.prime_889313",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P035.log",
+      "name": "Elkies28.PrattData.prime_585547",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P029.log",
+      "name": "Elkies28.PrattData.prime_470711",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P039.log",
+      "name": "Elkies28.PrattData.prime_666089",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P042.log",
+      "name": "Elkies28.PrattData.prime_726679",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P030.log",
+      "name": "Elkies28.PrattData.prime_489823",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P041.log",
+      "name": "Elkies28.PrattData.prime_706157",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P011.log",
+      "name": "Elkies28.PrattData.prime_147661",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P020.log",
+      "name": "Elkies28.PrattData.prime_301181",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P062.log",
+      "name": "Elkies28.PrattData.prime_1139291",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P028.log",
+      "name": "Elkies28.PrattData.prime_451309",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P013.log",
+      "name": "Elkies28.PrattData.prime_179819",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P055.log",
+      "name": "Elkies28.PrattData.prime_993107",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P000.log",
+      "name": "Elkies28.PrattData.prime_7919",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P021.log",
+      "name": "Elkies28.PrattData.prime_319411",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P040.log",
+      "name": "Elkies28.PrattData.prime_686423",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P044.log",
+      "name": "Elkies28.PrattData.prime_767747",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P018.log",
+      "name": "Elkies28.PrattData.prime_266239",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P052.log",
+      "name": "Elkies28.PrattData.prime_930637",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P022.log",
+      "name": "Elkies28.PrattData.prime_337741",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P051.log",
+      "name": "Elkies28.PrattData.prime_909901",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P002.log",
+      "name": "Elkies28.PrattData.prime_27617",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P048.log",
+      "name": "Elkies28.PrattData.prime_848489",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P056.log",
+      "name": "Elkies28.PrattData.prime_1013843",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P046.log",
+      "name": "Elkies28.PrattData.prime_808153",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P065.log",
+      "name": "Elkies28.PrattData.prime_1202329",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P045.log",
+      "name": "Elkies28.PrattData.prime_787751",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P053.log",
+      "name": "Elkies28.PrattData.prime_951259",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P033.log",
+      "name": "Elkies28.PrattData.prime_547741",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P006.log",
+      "name": "Elkies28.PrattData.prime_75253",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P019.log",
+      "name": "Elkies28.PrattData.prime_283277",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P043.log",
+      "name": "Elkies28.PrattData.prime_747343",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P054.log",
+      "name": "Elkies28.PrattData.prime_972017",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P012.log",
+      "name": "Elkies28.PrattData.prime_163601",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P032.log",
+      "name": "Elkies28.PrattData.prime_528527",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P047.log",
+      "name": "Elkies28.PrattData.prime_827873",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P060.log",
+      "name": "Elkies28.PrattData.prime_1097203",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P026.log",
+      "name": "Elkies28.PrattData.prime_413713",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P031.log",
+      "name": "Elkies28.PrattData.prime_509723",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P059.log",
+      "name": "Elkies28.PrattData.prime_1076329",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P049.log",
+      "name": "Elkies28.PrattData.prime_869053",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P064.log",
+      "name": "Elkies28.PrattData.prime_1181171",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P004.log",
+      "name": "Elkies28.PrattData.prime_50111",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P061.log",
+      "name": "Elkies28.PrattData.prime_1117709",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P001.log",
+      "name": "Elkies28.PrattData.prime_17389",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P058.log",
+      "name": "Elkies28.PrattData.prime_1055893",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P007.log",
+      "name": "Elkies28.PrattData.prime_88873",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P023.log",
+      "name": "Elkies28.PrattData.prime_356449",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P014.log",
+      "name": "Elkies28.PrattData.prime_196499",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P015.log",
+      "name": "Elkies28.PrattData.prime_213557",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/pratt-logs/K28P017.log",
+      "name": "Elkies28.PrattData.prime_248177",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q044.log",
+      "name": "Elkies28.K28Q044.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q048.log",
+      "name": "Elkies28.K28Q048.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R071.log",
+      "name": "Elkies28.K28R071.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z020.log",
+      "name": "Elkies28.K28Z020.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R067.log",
+      "name": "Elkies28.K28R067.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q054.log",
+      "name": "Elkies28.K28Q054.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R051.log",
+      "name": "Elkies28.K28R051.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q065.log",
+      "name": "Elkies28.K28Q065.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z037.log",
+      "name": "Elkies28.K28Z037.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z010.log",
+      "name": "Elkies28.K28Z010.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z032.log",
+      "name": "Elkies28.K28Z032.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q038.log",
+      "name": "Elkies28.K28Q038.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q025.log",
+      "name": "Elkies28.K28Q025.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R079.log",
+      "name": "Elkies28.K28R079.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z019.log",
+      "name": "Elkies28.K28Z019.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q031.log",
+      "name": "Elkies28.K28Q031.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R035.log",
+      "name": "Elkies28.K28R035.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R074.log",
+      "name": "Elkies28.K28R074.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R017.log",
+      "name": "Elkies28.K28R017.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R032.log",
+      "name": "Elkies28.K28R032.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z036.log",
+      "name": "Elkies28.K28Z036.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q069.log",
+      "name": "Elkies28.K28Q069.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z007.log",
+      "name": "Elkies28.K28Z007.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R002.log",
+      "name": "Elkies28.K28R002.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R007.log",
+      "name": "Elkies28.K28R007.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R059.log",
+      "name": "Elkies28.K28R059.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R073.log",
+      "name": "Elkies28.K28R073.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R044.log",
+      "name": "Elkies28.K28R044.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q066.log",
+      "name": "Elkies28.K28Q066.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z025.log",
+      "name": "Elkies28.K28Z025.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q002.log",
+      "name": "Elkies28.K28Q002.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R020.log",
+      "name": "Elkies28.K28R020.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q041.log",
+      "name": "Elkies28.K28Q041.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q029.log",
+      "name": "Elkies28.K28Q029.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q071.log",
+      "name": "Elkies28.K28Q071.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q011.log",
+      "name": "Elkies28.K28Q011.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q040.log",
+      "name": "Elkies28.K28Q040.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R078.log",
+      "name": "Elkies28.K28R078.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q047.log",
+      "name": "Elkies28.K28Q047.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q018.log",
+      "name": "Elkies28.K28Q018.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R081.log",
+      "name": "Elkies28.K28R081.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R006.log",
+      "name": "Elkies28.K28R006.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z002.log",
+      "name": "Elkies28.K28Z002.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R013.log",
+      "name": "Elkies28.K28R013.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z041.log",
+      "name": "Elkies28.K28Z041.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q068.log",
+      "name": "Elkies28.K28Q068.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q012.log",
+      "name": "Elkies28.K28Q012.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q033.log",
+      "name": "Elkies28.K28Q033.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R018.log",
+      "name": "Elkies28.K28R018.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R082.log",
+      "name": "Elkies28.K28R082.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q070.log",
+      "name": "Elkies28.K28Q070.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q052.log",
+      "name": "Elkies28.K28Q052.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R043.log",
+      "name": "Elkies28.K28R043.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R049.log",
+      "name": "Elkies28.K28R049.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R055.log",
+      "name": "Elkies28.K28R055.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z012.log",
+      "name": "Elkies28.K28Z012.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z029.log",
+      "name": "Elkies28.K28Z029.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R086.log",
+      "name": "Elkies28.K28R086.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R075.log",
+      "name": "Elkies28.K28R075.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R001.log",
+      "name": "Elkies28.K28R001.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q055.log",
+      "name": "Elkies28.K28Q055.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R058.log",
+      "name": "Elkies28.K28R058.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R021.log",
+      "name": "Elkies28.K28R021.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z034.log",
+      "name": "Elkies28.K28Z034.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q037.log",
+      "name": "Elkies28.K28Q037.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R039.log",
+      "name": "Elkies28.K28R039.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q022.log",
+      "name": "Elkies28.K28Q022.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R048.log",
+      "name": "Elkies28.K28R048.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R033.log",
+      "name": "Elkies28.K28R033.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q062.log",
+      "name": "Elkies28.K28Q062.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R070.log",
+      "name": "Elkies28.K28R070.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z018.log",
+      "name": "Elkies28.K28Z018.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R080.log",
+      "name": "Elkies28.K28R080.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q049.log",
+      "name": "Elkies28.K28Q049.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R064.log",
+      "name": "Elkies28.K28R064.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z042.log",
+      "name": "Elkies28.K28Z042.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q043.log",
+      "name": "Elkies28.K28Q043.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z009.log",
+      "name": "Elkies28.K28Z009.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R023.log",
+      "name": "Elkies28.K28R023.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z038.log",
+      "name": "Elkies28.K28Z038.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R026.log",
+      "name": "Elkies28.K28R026.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q032.log",
+      "name": "Elkies28.K28Q032.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z013.log",
+      "name": "Elkies28.K28Z013.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R046.log",
+      "name": "Elkies28.K28R046.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z027.log",
+      "name": "Elkies28.K28Z027.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z024.log",
+      "name": "Elkies28.K28Z024.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q050.log",
+      "name": "Elkies28.K28Q050.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q020.log",
+      "name": "Elkies28.K28Q020.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R024.log",
+      "name": "Elkies28.K28R024.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R025.log",
+      "name": "Elkies28.K28R025.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q057.log",
+      "name": "Elkies28.K28Q057.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R031.log",
+      "name": "Elkies28.K28R031.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q039.log",
+      "name": "Elkies28.K28Q039.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R056.log",
+      "name": "Elkies28.K28R056.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q042.log",
+      "name": "Elkies28.K28Q042.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q024.log",
+      "name": "Elkies28.K28Q024.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q001.log",
+      "name": "Elkies28.K28Q001.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q034.log",
+      "name": "Elkies28.K28Q034.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R027.log",
+      "name": "Elkies28.K28R027.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q028.log",
+      "name": "Elkies28.K28Q028.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R045.log",
+      "name": "Elkies28.K28R045.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R010.log",
+      "name": "Elkies28.K28R010.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R003.log",
+      "name": "Elkies28.K28R003.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z021.log",
+      "name": "Elkies28.K28Z021.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R016.log",
+      "name": "Elkies28.K28R016.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q072.log",
+      "name": "Elkies28.K28Q072.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R014.log",
+      "name": "Elkies28.K28R014.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R000.log",
+      "name": "Elkies28.K28R000.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q004.log",
+      "name": "Elkies28.K28Q004.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q056.log",
+      "name": "Elkies28.K28Q056.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z026.log",
+      "name": "Elkies28.K28Z026.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z035.log",
+      "name": "Elkies28.K28Z035.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R012.log",
+      "name": "Elkies28.K28R012.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q036.log",
+      "name": "Elkies28.K28Q036.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z011.log",
+      "name": "Elkies28.K28Z011.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q027.log",
+      "name": "Elkies28.K28Q027.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q015.log",
+      "name": "Elkies28.K28Q015.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R062.log",
+      "name": "Elkies28.K28R062.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R034.log",
+      "name": "Elkies28.K28R034.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R019.log",
+      "name": "Elkies28.K28R019.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q010.log",
+      "name": "Elkies28.K28Q010.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q045.log",
+      "name": "Elkies28.K28Q045.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z040.log",
+      "name": "Elkies28.K28Z040.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q051.log",
+      "name": "Elkies28.K28Q051.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q046.log",
+      "name": "Elkies28.K28Q046.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z016.log",
+      "name": "Elkies28.K28Z016.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R011.log",
+      "name": "Elkies28.K28R011.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q013.log",
+      "name": "Elkies28.K28Q013.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q026.log",
+      "name": "Elkies28.K28Q026.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R009.log",
+      "name": "Elkies28.K28R009.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z044.log",
+      "name": "Elkies28.K28Z044.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q019.log",
+      "name": "Elkies28.K28Q019.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z017.log",
+      "name": "Elkies28.K28Z017.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R076.log",
+      "name": "Elkies28.K28R076.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q023.log",
+      "name": "Elkies28.K28Q023.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z028.log",
+      "name": "Elkies28.K28Z028.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q060.log",
+      "name": "Elkies28.K28Q060.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R036.log",
+      "name": "Elkies28.K28R036.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R042.log",
+      "name": "Elkies28.K28R042.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q007.log",
+      "name": "Elkies28.K28Q007.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q008.log",
+      "name": "Elkies28.K28Q008.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R066.log",
+      "name": "Elkies28.K28R066.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R077.log",
+      "name": "Elkies28.K28R077.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q014.log",
+      "name": "Elkies28.K28Q014.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q016.log",
+      "name": "Elkies28.K28Q016.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R037.log",
+      "name": "Elkies28.K28R037.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q005.log",
+      "name": "Elkies28.K28Q005.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q006.log",
+      "name": "Elkies28.K28Q006.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z031.log",
+      "name": "Elkies28.K28Z031.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z000.log",
+      "name": "Elkies28.K28Z000.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R022.log",
+      "name": "Elkies28.K28R022.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R050.log",
+      "name": "Elkies28.K28R050.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q021.log",
+      "name": "Elkies28.K28Q021.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z014.log",
+      "name": "Elkies28.K28Z014.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R005.log",
+      "name": "Elkies28.K28R005.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z022.log",
+      "name": "Elkies28.K28Z022.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R038.log",
+      "name": "Elkies28.K28R038.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R065.log",
+      "name": "Elkies28.K28R065.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z006.log",
+      "name": "Elkies28.K28Z006.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z001.log",
+      "name": "Elkies28.K28Z001.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z003.log",
+      "name": "Elkies28.K28Z003.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R015.log",
+      "name": "Elkies28.K28R015.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q053.log",
+      "name": "Elkies28.K28Q053.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q058.log",
+      "name": "Elkies28.K28Q058.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R047.log",
+      "name": "Elkies28.K28R047.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R085.log",
+      "name": "Elkies28.K28R085.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z023.log",
+      "name": "Elkies28.K28Z023.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R084.log",
+      "name": "Elkies28.K28R084.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q003.log",
+      "name": "Elkies28.K28Q003.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z039.log",
+      "name": "Elkies28.K28Z039.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R068.log",
+      "name": "Elkies28.K28R068.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R008.log",
+      "name": "Elkies28.K28R008.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z015.log",
+      "name": "Elkies28.K28Z015.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q064.log",
+      "name": "Elkies28.K28Q064.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q000.log",
+      "name": "Elkies28.K28Q000.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q009.log",
+      "name": "Elkies28.K28Q009.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R083.log",
+      "name": "Elkies28.K28R083.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q035.log",
+      "name": "Elkies28.K28Q035.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R072.log",
+      "name": "Elkies28.K28R072.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z033.log",
+      "name": "Elkies28.K28Z033.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R052.log",
+      "name": "Elkies28.K28R052.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z045.log",
+      "name": "Elkies28.K28Z045.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R041.log",
+      "name": "Elkies28.K28R041.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R053.log",
+      "name": "Elkies28.K28R053.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q059.log",
+      "name": "Elkies28.K28Q059.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q063.log",
+      "name": "Elkies28.K28Q063.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z043.log",
+      "name": "Elkies28.K28Z043.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z030.log",
+      "name": "Elkies28.K28Z030.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R028.log",
+      "name": "Elkies28.K28R028.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R060.log",
+      "name": "Elkies28.K28R060.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z008.log",
+      "name": "Elkies28.K28Z008.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R030.log",
+      "name": "Elkies28.K28R030.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q030.log",
+      "name": "Elkies28.K28Q030.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z005.log",
+      "name": "Elkies28.K28Z005.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R054.log",
+      "name": "Elkies28.K28R054.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Z004.log",
+      "name": "Elkies28.K28Z004.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R004.log",
+      "name": "Elkies28.K28R004.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R057.log",
+      "name": "Elkies28.K28R057.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R069.log",
+      "name": "Elkies28.K28R069.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R029.log",
+      "name": "Elkies28.K28R029.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q067.log",
+      "name": "Elkies28.K28Q067.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q061.log",
+      "name": "Elkies28.K28Q061.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q073.log",
+      "name": "Elkies28.K28Q073.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q074.log",
+      "name": "Elkies28.K28Q074.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R040.log",
+      "name": "Elkies28.K28R040.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R063.log",
+      "name": "Elkies28.K28R063.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28R061.log",
+      "name": "Elkies28.K28R061.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/compact-root-logs/K28Q017.log",
+      "name": "Elkies28.K28Q017.prime000",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryPresentation.rawData_rawColumns",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryAudit.ordinaryClass_17",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryAudit.ordinaryClass_18",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryAudit.ordinaryClass_19",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryAudit.ordinaryClass_22",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryAudit.ordinaryClass_23",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryAudit.log",
+      "name": "Elkies28.K28OrdinaryAudit.ordinaryClass_24",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GlobalPrime.log",
+      "name": "Elkies28.K28GlobalPrime.linearLift_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GlobalPrime.log",
+      "name": "Elkies28.K28GlobalPrime.primeOver_eq_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GlobalPrime.log",
+      "name": "Elkies28.K28GlobalPrime.primeOver_inertia",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GlobalPrime.log",
+      "name": "Elkies28.K28GlobalPrime.prime_inertia",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28Special.log",
+      "name": "Elkies28.K28Special.specialData_rawColumns",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28Special.log",
+      "name": "Elkies28.K28Special.specialData",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryPresentation.log",
+      "name": "Elkies28.K28OrdinaryPresentation.rawData_length",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryPresentation.log",
+      "name": "Elkies28.K28OrdinaryPresentation.ordinaryPrime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28OrdinaryPresentation.log",
+      "name": "Elkies28.K28OrdinaryPresentation.ordinaryPi_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GeneralKummer.log",
+      "name": "Elkies28.GeneralKummer.primeQ_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GeneralKummer.log",
+      "name": "Elkies28.GeneralKummer.primeQ_eq_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GeneralKummer.log",
+      "name": "Elkies28.GeneralKummer.primeQ_inertia",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "verification/fresh-final-logs/K28GeneralKummer.log",
+      "name": "Elkies28.GeneralKummer.primeQ_absNorm_of_degree_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

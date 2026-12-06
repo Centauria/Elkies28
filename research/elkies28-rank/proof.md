@@ -1516,3 +1516,54 @@ These are substantive global semantics, not the unresolved arithmetic class
 number, integral surjection, all-row numerical equality, or final rank proof.
 No remote `dim W=2` component is touched, and the main rank gate remains
 `NOT YET: the goal #1 is open`.
+
+## Actual complete retained prime family and exact column deletion
+
+All eight directions of `smxb9nm13` have now been adjudicated. The eight
+acceptances are bounded to their stated semantic tasks; a `solved` full board is
+not a generation or kernel-exactness result. Three substantial data components
+bring this phase beyond the previous bounded prime samples.
+
+`checks/K28RetainedColumns` uses the literal signed matrix, not just parity
+support. Kernel-checked every-entry certificates establish that `FullData.keep`
+retains exactly those original columns with a nonzero integer entry. All actual
+signed rows equal their retained rows zero-extended at exactly 307 dropped
+columns. A typed dropped family and its inverse/complement certificates prove
+zero-column exhaustiveness and cardinality 307, including the first boundary
+41782→41783. Independent fresh compilation completed 164 modules with 187
+standard-only axiom reports: ledger #406 and check #407.
+
+`checks/K28OrdinaryPresentation` constructs the complete ordinary target family
+```lean
+Elkies28.K28OrdinaryPresentation.ordinaryPrime :
+  Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)
+```
+through literal `rawPrime (FullData.keep j)` and uses actual `classGroupMk` in
+`ordinaryClass` and `ordinaryPi`. The generic constructors use explicit
+Kummer–Dedekind, primality/conductor/root certificates and an independently
+shared compact Lucas/Pratt layer for the 92,928 root-labelled original columns,
+with the 17 special j columns constructed separately in the full order. The
+original raw data range is proved by the finite tree. Six critical 41/59 cases
+agree definitionally with the previously accepted actual ordinary classes.
+A fresh full 816-module DAG replay succeeded with 297 standard-only axiom
+reports: #408, #409. This is the complete retained data family, not a generation
+or an integral-kernel theorem.
+
+The independent alternate `checks/K28RawRoot92928` reproduces all original
+r-labelled columns as maximal-order degree-one primes with raw-root semantics,
+inertia degree one, exact norm and an actual class map. Its 377 fresh modules
+and 1485 reports have only the permitted axioms: #410, #411. It makes no separate
+claim about the 17 j-column exceptions or retained restriction; the two larger
+components supply those explicitly instead.
+
+This phase establishes the actual data needed to instantiate principal relation
+and rank semantics. Pending still are genuine class relations for every raw row,
+ordinary mod-square generation, a true class-number/presented-index comparison
+and integral exactness. An attempted joint consumer initially exposed replay
+root/cache choices and then the known old import-name conflict
+`FractionalIdeal.toPrincipalIdeal_eq_one_iff` between TauCeti and
+`LowerBoundLocal`. Successful separate imports retain that boundary explicitly;
+no protected dependency was renamed or an additional hidden assumption allowed.
+The next Kimi campaign `smxbzai3k` is assigned the remaining arithmetic tasks,
+not another factor-base re-enumeration. The gate continues to report
+`NOT YET: the goal #1 is open`.

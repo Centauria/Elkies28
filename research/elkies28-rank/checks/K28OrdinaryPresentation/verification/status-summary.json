@@ -1,0 +1,12 @@
+{
+  "total_source_modules": 816,
+  "fresh_success_records": {
+    "pratt": 67,
+    "compact_roots": 208,
+    "raw_chunks": 465,
+    "aggregation_tree": 68,
+    "critical_final": 7,
+    "pratt_checker": 1
+  },
+  "all_rc_zero": true
+}

@@ -1,0 +1,1519 @@
+{
+  "count": 187,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28RetainedColumns.AllEntriesLogic.log",
+      "name": "Elkies28.K28RetainedColumns.allAllowedWords_sound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.AllEntryChecks.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.all_entries_all",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00000.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00000.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00001.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00001.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00002.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00002.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00003.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00003.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00004.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00004.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00005.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00005.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00006.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00006.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00007.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00007.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00008.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00008.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00009.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00009.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00010.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00010.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00011.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00011.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00012.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00012.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00013.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00013.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00014.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00014.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00015.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00015.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00016.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00016.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00017.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00017.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00018.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00018.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00019.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00019.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00020.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00020.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00021.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00021.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00022.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00022.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00023.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00023.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00024.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00024.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00025.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00025.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00026.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00026.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00027.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00027.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00028.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00028.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00029.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00029.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00030.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00030.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00031.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00031.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00032.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00032.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00033.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00033.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00034.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00034.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00035.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00035.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00036.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00036.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00037.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00037.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00038.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00038.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00039.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00039.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00040.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00040.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00041.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00041.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00042.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00042.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00043.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00043.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00044.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00044.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00045.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00045.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00046.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00046.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00047.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00047.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00048.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00048.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00049.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00049.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00050.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00050.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00051.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00051.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00052.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00052.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00053.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00053.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00054.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00054.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00055.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00055.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00056.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00056.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00057.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00057.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00058.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00058.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00059.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00059.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00060.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00060.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00061.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00061.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00062.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00062.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00063.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00063.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00064.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00064.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00065.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00065.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00066.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00066.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00067.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00067.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00068.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00068.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00069.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00069.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00070.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00070.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00071.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00071.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00072.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00072.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00073.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00073.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00074.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00074.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00075.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00075.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00076.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00076.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00077.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00077.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00078.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00078.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00079.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00079.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00080.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00080.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00081.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00081.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00082.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00082.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00083.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00083.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00084.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00084.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00085.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00085.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00086.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00086.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00087.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00087.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00088.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00088.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00089.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00089.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00090.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00090.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00091.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00091.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00092.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00092.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00093.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00093.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00094.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00094.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00095.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00095.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00096.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00096.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00097.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00097.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00098.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00098.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00099.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00099.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00100.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00100.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00101.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00101.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00102.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00102.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00103.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00103.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00104.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00104.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00105.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00105.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00106.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00106.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00107.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00107.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00108.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00108.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00109.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00109.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00110.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00110.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00111.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00111.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00112.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00112.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00113.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00113.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00114.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00114.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00115.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00115.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00116.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00116.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00117.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00117.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00118.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00118.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00119.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00119.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00120.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00120.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00121.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00121.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00122.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00122.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00123.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00123.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00124.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00124.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00125.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00125.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00126.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00126.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00127.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00127.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00128.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00128.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00129.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00129.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00130.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00130.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00131.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00131.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00132.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00132.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00133.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00133.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00134.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00134.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00135.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00135.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00136.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00136.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00137.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00137.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00138.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00138.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00139.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00139.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00140.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00140.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00141.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00141.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00142.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00142.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00143.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00143.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00144.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00144.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00145.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00145.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00146.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00146.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00147.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00147.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00148.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00148.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00149.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00149.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00150.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00150.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00151.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00151.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00152.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00152.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00153.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00153.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00154.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00154.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.Checks.G00155.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.G00155.scanned",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedChecks.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.dropped_data_all",
+      "axioms": []
+    },
+    {
+      "file": "K28RetainedColumns.DroppedChecks.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.dropped_roundtrip_all",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.droppedOK_parts",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.dropped_injective",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.allowed_true_of_mem_range",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.omitted_iff_dropped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.range_dropped_eq_compl",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.droppedEquivOmitted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.zero_columns_eq_range_dropped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.DroppedSemantics.log",
+      "name": "Elkies28.K28RetainedColumns.zero_column_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.OrderChecks.log",
+      "name": "Elkies28.K28RetainedColumns.Checks.keep_order_all",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.SemanticsCore.log",
+      "name": "Elkies28.K28RetainedColumns.allowed_of_mem_of_allRows",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.SemanticsCore.log",
+      "name": "Elkies28.K28RetainedColumns.mem_range_keep_of_allowed",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.SemanticsCore.log",
+      "name": "Elkies28.K28RetainedColumns.keep_exact_integer_of_allRows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.SemanticsCore.log",
+      "name": "Elkies28.K28RetainedColumns.not_mem_range_iff_zero_of_allRows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.SemanticsCore.log",
+      "name": "Elkies28.K28RetainedColumns.keep_strictMono_of_order",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.SemanticsCore.log",
+      "name": "Elkies28.K28RetainedColumns.rawRow_eq_zeroExtend_of_allRows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.keep_exact_integer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.keep_strictMono",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.retainedOrderIso",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.rawRow_eq_zero_extend",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.dropped_range_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.dropped_column_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.zero_column_mem_dropped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.zero_columns_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.droppedZeroEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.deleted_zero_column_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.keep_at_first_deletion",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RetainedColumns.log",
+      "name": "Elkies28.K28RetainedColumns.dropped_first",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ]
+}
