@@ -1,0 +1,32 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\big-frobenius\BigPrimePrototype.lean:20:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\big-frobenius\BigPrimePrototype.lean:90:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Elkies28.BigFrobenius.two_notMem_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BigFrobenius.integralFactor_prototype_notMem_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BigFrobenius.valuation_integralFactor_prototype_big' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BigFrobenius.hilbertSymbol_integralFactor_prototype_big_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BigFrobenius.not_isSquare_completion_integralFactor_prototype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.BigFrobenius.card_resField_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BigFrobenius.bigResidueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.BigFrobenius.residue_equiv_integralFactor_prototype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

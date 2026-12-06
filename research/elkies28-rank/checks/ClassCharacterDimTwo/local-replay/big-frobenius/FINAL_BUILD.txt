@@ -1,0 +1,21 @@
+Full proof rebuild: PASS
+Command: pwsh -NoProfile -File build_all.ps1
+Background job: pwsh-73bb84b8e7ec4c2a
+BUILD_ALL_EXIT=0
+SOURCE_ASSEMBLY_EXIT=0
+Lean: 4.36.0
+Dependencies: D:\Spaces\Lean\F2_rank_LB\materials\Elkies28LinearCertMaterials\OUTPUT\DEPS via lake env
+
+Recompiled (with -o .olean) GenericLocalEvaluation, NumericPrototype,
+BigPrimePrototype, BigPrimeAggregation, BigPrimeAllChunks, BigPrimeTotals,
+RepeatedPrimeTemplate, RepeatedPrimeAllChunks, RepeatedPrimeTotals.
+Also materialized current K28ActualFunctionals/K28LargeRamifiedDimTwo sources,
+and recompiled FinalBits, LocalizedFrobeniusGeneric,
+LargeRamified/src/K28BigPrimeFrobenius.lean, FinalConsumer.
+Final consumer shows the two vectors (Big,P1,P2), the localized functional
+values and conditional finrank. It uses only standard axioms.
+
+AUDIT_EXIT=0; audited 16 Lean sources and 11 accepted logs
+No sorry/admit/native_decide/axiom declarations; no errors/sorryAx/nonstandard
+axioms in accepted numerical/assembly logs. Linter warnings only.
+No unconditional dimW claim: four explicit heven/hsq arguments remain.
