@@ -1,0 +1,211 @@
+{
+  "count": 25,
+  "allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected": [],
+  "reports": [
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryClass_eq_rankBridgeClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryPi_eq_rankBridgePi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryPi_eq_finitePi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_surjective_ordinaryPiModTwo_iff_twoSpan",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryPiModTwo_fullData_row_of_mem_integral_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_finrank_range_le_twenty_of_raw_relations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryPrime_eq_rawPrime_keep",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_universalPi_finiteExponents",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryPi_eq_zero_of_principalExponents_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_raw_row_mem_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_raw_row_mem_ker_of_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_ordinaryPi_eq_zero_of_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.produced_literal_kernel_criterion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.ordinaryPi_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.surjective_ordinaryPiModTwo_iff_twoSpan",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo_rawRow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo_eq_zero_of_mem_integral_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.rawRowModTwo_fullData_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.fullDataModTwoRelations_eq_matrix_rowSpan",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.rawRowModTwoHom_mem_fullDataModTwoRelations_of_mem_integral_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo_fullData_row_of_mem_integral_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.fullDataModTwoRelations_eq_ker_of_integral_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.K28OrdinarySemanticCompat.finrank_range_ordinaryPiModTwo_le_twenty_of_raw_relations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "Elkies28.FinalProof.rank_ge_92618",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

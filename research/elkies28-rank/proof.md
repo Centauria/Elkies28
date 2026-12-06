@@ -1567,3 +1567,27 @@ no protected dependency was renamed or an additional hidden assumption allowed.
 The next Kimi campaign `smxbzai3k` is assigned the remaining arithmetic tasks,
 not another factor-base re-enumeration. The gate continues to report
 `NOT YET: the goal #1 is open`.
+
+## Compatible semantic environment for the produced ordinary family
+
+`checks/K28OrdinarySemanticCompat` (ledger #412, check #413) validates the
+common semantic layer needed downstream of the complete prime producer. Rather
+than pretending two incompatible old modules can be imported together, it
+re-elaborates the accepted generic rank/principal semantics in a compatible
+namespace and proves genuinely produced-family statements. No protected
+library or module is renamed.
+
+The new declarations prove exact retained-index identities, equality of the
+actual `ordinaryPi` and principal-relation `finitePi`, surjectivity of the actual
+mod-two projection iff its ordinary `twoSpan` is top, and the corresponding
+raw/general field-unit factorization-to-kernel rules. Given actual all-row
+relations it proves `finrank` of the explicit range `≤20`; the class-cardinality
+criterion still needs the independent integral surjection and all-row inputs.
+The previously reported import collision is separately reproduced as an
+expected nonzero diagnostic, not ignored or hidden.
+
+The independent copied-source replay completed with the expected collision
+probe and a real zero exit for the fresh compatibility module; all 25 reports
+use only the standard three axioms. Full ordinary generation, the actual
+149155-row class relations, true class number/integral saturation and final
+kernel exactness remain distinct unfinished tasks in `smxbzai3k`.

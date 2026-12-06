@@ -1,0 +1,2 @@
+END_UTC=2026-12-06T15:57:01Z
+SCOPE=compatible ordinary semantic/principal/rank/kernel-criterion integration only; no generation, FullData row relation, class number, or exactness assertion
