@@ -1,0 +1,13 @@
+Elkies28.IntermediatePrimes.deltaK_cubic :
+  Elkies28.IntermediatePrimes.deltaK ^ 3 +
+          ↑Elkies28.IntermediatePrimes.deltaB * Elkies28.IntermediatePrimes.deltaK ^ 2 +
+        ↑Elkies28.IntermediatePrimes.deltaA * Elkies28.IntermediatePrimes.deltaK +
+      ↑Elkies28.IntermediatePrimes.deltaC =
+    0
+Elkies28.K28EtaGenerator.root_q_xi :
+  Elkies28.K28EtaGenerator.xi ^ 3 + ↑Elkies28.K28EtaGenerator.qA * Elkies28.K28EtaGenerator.xi ^ 2 +
+        ↑Elkies28.K28EtaGenerator.qB * Elkies28.K28EtaGenerator.xi +
+      ↑Elkies28.K28EtaGenerator.qC =
+    0
+'Elkies28.IntermediatePrimes.deltaK_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28EtaGenerator.root_q_xi' depends on axioms: [propext, Classical.choice, Quot.sound]
