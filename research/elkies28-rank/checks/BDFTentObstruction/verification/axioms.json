@@ -1,0 +1,58 @@
+[
+  {
+    "declaration": "Elkies28.BDFTentObstruction.bdfTentPhi_eq_closed",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "declaration": "Elkies28.BDFTentObstruction.bdfTentPhi_re_neg_of_pi_lt",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "declaration": "Elkies28.BDFTentObstruction.k28_bdfTentPhi_offCritical_re_neg",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "declaration": "Elkies28.BDFTentObstruction.k28OffCriticalPoint_re",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "declaration": "Elkies28.BDFTentObstruction.k28_exists_negative_tent_weight_in_proved_zero_region",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "declaration": "Elkies28.BDFTentObstruction.bdfTentPhi_re_criticalLine",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  {
+    "declaration": "Elkies28.BDFTentObstruction.bdfTentPhi_re_criticalLine_nonneg",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m3-review/BDFTentObstruction.lean:273:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m3-review/BDFTentObstruction.lean:273:40: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+theorem Elkies28.BDFTentObstruction.bdfTentPhi_eq_closed : ∀ {L : ℝ} {z : ℂ},
+  L ≠ 0 → z ≠ 0 → Elkies28.BDFTentObstruction.bdfTentPhi L z = 2 * (Complex.cosh (↑L * z) - 1) / (↑L * z ^ 2)
+'Elkies28.BDFTentObstruction.bdfTentPhi_eq_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.BDFTentObstruction.bdfTentPhi_re_neg_of_pi_lt : ∀ {L c : ℝ},
+  0 < L → Real.pi < L * c → (Elkies28.BDFTentObstruction.bdfTentPhi L (↑c + ↑Real.pi / ↑L * Complex.I)).re < 0
+'Elkies28.BDFTentObstruction.bdfTentPhi_re_neg_of_pi_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.BDFTentObstruction.k28_bdfTentPhi_offCritical_re_neg : (Elkies28.BDFTentObstruction.bdfTentPhi
+      (Real.log 200440) (Elkies28.BDFTentObstruction.k28OffCriticalPoint - 1 / 2)).re <
+  0
+'Elkies28.BDFTentObstruction.k28_bdfTentPhi_offCritical_re_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.BDFTentObstruction.k28OffCriticalPoint_re : Elkies28.BDFTentObstruction.k28OffCriticalPoint.re = 5 / 6
+'Elkies28.BDFTentObstruction.k28OffCriticalPoint_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.BDFTentObstruction.k28_exists_negative_tent_weight_in_proved_zero_region : ∃ s,
+  0 < s.re ∧
+    s.re < 1 ∧
+      1 / 32 ≤ s.re ∧ s.re ≤ 31 / 32 ∧ (Elkies28.BDFTentObstruction.bdfTentPhi (Real.log 200440) (s - 1 / 2)).re < 0
+'Elkies28.BDFTentObstruction.k28_exists_negative_tent_weight_in_proved_zero_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.BDFTentObstruction.bdfTentPhi_re_criticalLine : ∀ {L t : ℝ},
+  0 < L →
+    t ≠ 0 → (Elkies28.BDFTentObstruction.bdfTentPhi L (↑t * Complex.I)).re = 2 * (1 - Real.cos (L * t)) / (L * t ^ 2)
+'Elkies28.BDFTentObstruction.bdfTentPhi_re_criticalLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.BDFTentObstruction.bdfTentPhi_re_criticalLine_nonneg : ∀ {L t : ℝ},
+  0 < L → t ≠ 0 → 0 ≤ (Elkies28.BDFTentObstruction.bdfTentPhi L (↑t * Complex.I)).re
+'Elkies28.BDFTentObstruction.bdfTentPhi_re_criticalLine_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

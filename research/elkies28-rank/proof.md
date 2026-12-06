@@ -1591,3 +1591,22 @@ probe and a real zero exit for the fresh compatibility module; all 25 reports
 use only the standard three axioms. Full ordinary generation, the actual
 149155-row class relations, true class number/integral saturation and final
 kernel exactness remain distinct unfinished tasks in `smxbzai3k`.
+
+## Strict analytic limitation of the BDF tent transform
+
+The scoped negative report `checks/BDFTentObstruction` (ledger #414, check #415)
+evaluates the literal BDF integral and proves its closed form, therefore also
+establishing nonnegativity of its critical-line Fourier cosine weight. In
+contrast, at $5/6+i\pi/\log 200440$, a point strictly in the known
+$[1/32,31/32]$ zero-localization interval, its real transform is negative.
+The proof uses the exact sign change $\cosh(q+i\pi)=-\cosh q$ and checks the
+threshold with ordinary real logarithm bounds.
+
+This is not a claimed zero of any L-function and not a counterexample to BDF's
+generation mechanism: BDF still obtains nonnegative weights precisely on the
+critical line. It rules out deriving such nonnegativity merely from the strip
+localization, without critical-location information or another positive test.
+Ordinary generation therefore still needs a real critical-line theorem, a
+different tested positive transform, or a quantitative contribution estimate.
+The independently replayed report has seven standard-only axiom reports and
+introduces no new semantic premises. The overall rank goal stays open.
