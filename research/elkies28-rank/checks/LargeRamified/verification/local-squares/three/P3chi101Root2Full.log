@@ -1,0 +1,1114 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:269:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows000, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:534:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows001, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:799:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows002, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:1064:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows003, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:1329:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows004, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:1594:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows005, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:1859:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows006, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:2124:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows007, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:2389:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows008, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:2654:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows009, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:2919:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows010, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:3184:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows011, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:3449:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows012, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:3714:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows013, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:3979:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows014, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:4244:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows015, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:4509:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows016, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:4774:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows017, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:5039:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows018, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:5304:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows019, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:5569:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows020, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:5834:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows021, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:6099:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows022, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:6364:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows023, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:6629:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows024, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:6894:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows025, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:7159:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows026, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:7424:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows027, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:7689:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows028, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:7954:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows029, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:8219:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows030, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:8484:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows031, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:8749:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows032, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:9014:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows033, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:9279:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows034, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:9544:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows035, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:9809:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows036, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:10074:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows037, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:10339:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows038, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:10604:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows039, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:10869:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows040, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:11134:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows041, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:11399:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows042, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:11664:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows043, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:11929:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows044, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:12194:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows045, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:12459:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows046, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:12724:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows047, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:12989:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows048, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:13254:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows049, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:13519:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows050, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:13784:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows051, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:14049:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows052, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:14314:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows053, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:14579:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows054, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:14844:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows055, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:15109:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows056, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:15374:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows057, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:15639:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows058, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:15904:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows059, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:16169:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows060, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:16434:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows061, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:16699:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows062, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:16964:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows063, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:17229:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows064, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:17494:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows065, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:17759:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows066, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:18024:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows067, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:18289:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows068, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:18554:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows069, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:18819:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows070, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:19084:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows071, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:19349:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows072, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:19614:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows073, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:19879:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows074, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:20144:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows075, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:20409:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows076, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:20674:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows077, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:20939:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows078, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:21204:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows079, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:21469:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows080, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:21734:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows081, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:21999:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows082, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:22264:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows083, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:22529:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows084, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:22794:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows085, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:23059:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows086, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:23324:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows087, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:23589:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows088, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:23854:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows089, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:24119:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows090, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:24384:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows091, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:24649:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows092, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:24914:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows093, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:25179:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows094, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:25444:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows095, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:25709:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows096, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:25974:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows097, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:26239:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows098, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:26504:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows099, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:26769:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows100, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:27034:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows101, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:27299:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows102, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:27564:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows103, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:27829:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows104, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:28094:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows105, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:28359:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows106, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:28624:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows107, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:28889:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows108, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:29154:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows109, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:29419:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows110, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:29684:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows111, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:29949:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows112, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:30214:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows113, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:30479:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows114, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:30744:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows115, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:31009:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows116, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:31274:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows117, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:31539:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows118, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:31804:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows119, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:32069:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows120, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:32334:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows121, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:32599:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows122, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:32864:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows123, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:33129:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows124, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:33394:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows125, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:33659:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows126, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:33924:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows127, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:34189:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows128, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:34454:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows129, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:34719:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows130, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:34984:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows131, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:35249:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows132, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:35514:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows133, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:35779:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows134, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:36044:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows135, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:36309:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows136, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:36574:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows137, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:36839:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows138, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:37104:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows139, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:37369:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows140, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:37634:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows141, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:37899:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows142, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:38164:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows143, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:38429:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows144, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:38694:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows145, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:38959:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows146, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:39224:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows147, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:39489:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows148, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:39754:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows149, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:40019:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows150, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:40284:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows151, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:40549:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows152, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:40814:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows153, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:41079:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows154, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:41344:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows155, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:41609:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows156, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:41628:52: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chi101P3Rows157, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3chi101Root2Full.lean:41795:76: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.forall_mem_flatten, chi101P3Chunks, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Elkies28.PositivityScout.chi101_p3r2_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

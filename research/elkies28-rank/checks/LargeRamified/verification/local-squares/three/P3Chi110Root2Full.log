@@ -1,0 +1,8 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root2Full.lean:41569:76: warning: This simp argument is unused:
+  List.forall_mem_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.forall_mem_flatten, chi110P3Chunks, List.forall_mem_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Elkies28.PositivityScout.chi110_p3r2_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
