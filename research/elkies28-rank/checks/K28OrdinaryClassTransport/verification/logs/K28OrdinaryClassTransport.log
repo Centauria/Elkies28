@@ -1,0 +1,114 @@
+def Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_K28 : Additive
+    (ClassGroup Elkies28.FactorRingTransport.FactorIntegers) ≃+
+  Additive (ClassGroup (𝓞 K28Cubic.K))
+def Elkies28.K28OrdinaryClassTransport.factorPrime.{u_1} : {ι : Type u_1} →
+  (ι → HeightOneSpectrum (𝓞 K28Cubic.K)) → ι → HeightOneSpectrum Elkies28.FactorRingTransport.FactorIntegers
+def Elkies28.K28OrdinaryClassTransport.ordinaryClass.{u_1} : {ι : Type u_1} →
+  (ι → HeightOneSpectrum (𝓞 K28Cubic.K)) → ι → Additive (ClassGroup (𝓞 K28Cubic.K))
+def Elkies28.K28OrdinaryClassTransport.factorClass.{u_1} : {ι : Type u_1} →
+  (ι → HeightOneSpectrum (𝓞 K28Cubic.K)) → ι → Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers)
+theorem Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_factorClass.{u_1} : ∀ {ι : Type u_1}
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (i : ι),
+  Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_K28
+      (Elkies28.K28OrdinaryClassTransport.factorClass prime i) =
+    Elkies28.K28OrdinaryClassTransport.ordinaryClass prime i
+def Elkies28.K28OrdinaryClassTransport.ordinaryPi.{u_1} : {ι : Type u_1} →
+  [Fintype ι] → (ι → HeightOneSpectrum (𝓞 K28Cubic.K)) → (ι → ℤ) →ₗ[ℤ] Additive (ClassGroup (𝓞 K28Cubic.K))
+def Elkies28.K28OrdinaryClassTransport.factorPi.{u_1} : {ι : Type u_1} →
+  [Fintype ι] →
+    (ι → HeightOneSpectrum (𝓞 K28Cubic.K)) →
+      (ι → ℤ) →ₗ[ℤ] Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers)
+theorem Elkies28.K28OrdinaryClassTransport.ordinaryPi_apply.{u_1} : ∀ {ι : Type u_1} [inst : Fintype ι]
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (x : ι → ℤ),
+  (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime) x =
+    ∑ i, x i • Elkies28.K28OrdinaryClassTransport.ordinaryClass prime i
+theorem Elkies28.K28OrdinaryClassTransport.factorPi_apply.{u_1} : ∀ {ι : Type u_1} [inst : Fintype ι]
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (x : ι → ℤ),
+  (Elkies28.K28OrdinaryClassTransport.factorPi prime) x =
+    ∑ i, x i • Elkies28.K28OrdinaryClassTransport.factorClass prime i
+theorem Elkies28.K28OrdinaryClassTransport.ordinaryPi_eq_map_factorPi.{u_1} : ∀ {ι : Type u_1} [inst : Fintype ι]
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (x : ι → ℤ),
+  (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime) x =
+    Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_K28
+      ((Elkies28.K28OrdinaryClassTransport.factorPi prime) x)
+theorem Elkies28.K28OrdinaryClassTransport.ordinaryPi_eq_zero_iff.{u_1} : ∀ {ι : Type u_1} [inst : Fintype ι]
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (x : ι → ℤ),
+  (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime) x = 0 ↔
+    (Elkies28.K28OrdinaryClassTransport.factorPi prime) x = 0
+theorem Elkies28.K28OrdinaryClassTransport.ordinaryPi_ker_eq_factorPi_ker.{u_1} : ∀ {ι : Type u_1} [inst : Fintype ι]
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+  (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime).ker = (Elkies28.K28OrdinaryClassTransport.factorPi prime).ker
+theorem Elkies28.K28OrdinaryClassTransport.ordinaryPi_rows_eq_zero_iff.{u_1, u_2} : ∀ {ι : Type u_1} {ρ : Type u_2}
+  [inst : Fintype ι] (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (rows : ρ → ι → ℤ),
+  (∀ (r : ρ), (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime) (rows r) = 0) ↔
+    ∀ (r : ρ), (Elkies28.K28OrdinaryClassTransport.factorPi prime) (rows r) = 0
+theorem Elkies28.K28OrdinaryClassTransport.twoSpan_range_eq_top_iff_of_addEquiv.{u_1, u_2, u_3} : ∀ {C : Type u_1}
+  {D : Type u_2} [inst : AddCommGroup C] [inst_1 : AddCommGroup D] {ι : Type u_3} (e : C ≃+ D) (f : ι → C),
+  Elkies28.F2Duality.twoSpan D (Set.range fun i => e (f i)) = ⊤ ↔ Elkies28.F2Duality.twoSpan C (Set.range f) = ⊤
+theorem Elkies28.K28OrdinaryClassTransport.ordinary_twoSpan_eq_top_iff_factor.{u_1} : ∀ {ι : Type u_1}
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+  Elkies28.F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+        (Set.range (Elkies28.K28OrdinaryClassTransport.ordinaryClass prime)) =
+      ⊤ ↔
+    Elkies28.F2Duality.twoSpan (Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers))
+        (Set.range (Elkies28.K28OrdinaryClassTransport.factorClass prime)) =
+      ⊤
+def Elkies28.K28OrdinaryClassTransport.rowRelationSubmodule.{u_1, u_2} : {ι : Type u_1} →
+  {ρ : Type u_2} → (ρ → ι → ℤ) → Submodule ℤ (ι → ℤ)
+theorem Elkies28.K28OrdinaryClassTransport.ordinary_exactness_iff_factor_exactness : ∀
+  (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)) (rows : Fin 149155 → Fin 92638 → ℤ),
+  (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime).ker =
+      Elkies28.K28OrdinaryClassTransport.rowRelationSubmodule rows ↔
+    (Elkies28.K28OrdinaryClassTransport.factorPi prime).ker =
+      Elkies28.K28OrdinaryClassTransport.rowRelationSubmodule rows
+theorem Elkies28.K28OrdinaryClassTransport.ordinary_149155_rows_eq_zero_iff_factor : ∀
+  (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)) (rows : Fin 149155 → Fin 92638 → ℤ),
+  (∀ (r : Fin 149155), (Elkies28.K28OrdinaryClassTransport.ordinaryPi prime) (rows r) = 0) ↔
+    ∀ (r : Fin 149155), (Elkies28.K28OrdinaryClassTransport.factorPi prime) (rows r) = 0
+theorem Elkies28.K28OrdinaryClassTransport.ordinary_92638_twoSpan_eq_top_iff_factor : ∀
+  (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)),
+  Elkies28.F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+        (Set.range (Elkies28.K28OrdinaryClassTransport.ordinaryClass prime)) =
+      ⊤ ↔
+    Elkies28.F2Duality.twoSpan (Additive (ClassGroup Elkies28.FactorRingTransport.FactorIntegers))
+        (Set.range (Elkies28.K28OrdinaryClassTransport.factorClass prime)) =
+      ⊤
+'Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_K28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.factorPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.factorClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_factorClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryPi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.factorPi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryPi_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.factorPi_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryPi_eq_map_factorPi' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryPi_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryPi_ker_eq_factorPi_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinaryPi_rows_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.twoSpan_range_eq_top_iff_of_addEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinary_twoSpan_eq_top_iff_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.rowRelationSubmodule' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinary_exactness_iff_factor_exactness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinary_149155_rows_eq_zero_iff_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28OrdinaryClassTransport.ordinary_92638_twoSpan_eq_top_iff_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

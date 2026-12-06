@@ -1420,3 +1420,30 @@ neither the rest of `Fin 92638`, global zero-column deletion, ordinary
 surjectivity and kernel exactness, BDF generation, small-localized rank nor
 `g_S=13`. The gate still reports `NOT YET: the goal #1 is open`.
 The checkpoint records a stalled bounded claim, not progress on the exact goal.
+
+## Ordinary class-presentation transport (new complete-presentation campaign)
+
+The new campaign targets the entire ordinary `Fin 92638` factor-base
+class presentation, not merely another local prime sample. Its first accepted
+supporting component is `checks/K28OrdinaryClassTransport` (ledger #396,
+check #397). For an arbitrary genuine maximal-order prime family, the new
+`ordinaryPi` is defined directly from actual `classGroupMk`. The accepted
+normalized-factor ring equivalence sends corresponding prime classes to each
+other and makes the two integral free-class maps have literally equal kernels.
+The same actual equivalence transports simultaneous row relations and
+mod-square generation in both directions.
+
+For the literal `Fin 92638` and `Fin 149155` input types, row relations,
+generation and integral row-module exactness are therefore proved equivalent
+between the normalized-factor and maximal-order models. This does **not**
+construct the full prime family, produce every raw row, prove ordinary
+surjectivity, calculate a class number or prove integral saturation/exactness;
+the exactness is only an equivalence between two open propositions. Likewise
+it does not use or prove the remote `dim W=2` task.
+
+The independently copied source and the persistent canonical package both
+compiled under pinned Lean 4.36.0. All 19 raw axiom reports use only
+`propext`, `Classical.choice` and `Quot.sound`. This object-normalization result
+may be consumed by later global producers but must not be counted as closure
+of ordinary generation or kernel exactness. The original rank gate remains
+`NOT YET: the goal #1 is open`.

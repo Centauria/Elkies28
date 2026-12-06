@@ -1,0 +1,176 @@
+{
+  "count": 19,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_K28",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.factorPrime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.factorClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.factorClassGroupAddEquiv_factorClass",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryPi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.factorPi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryPi_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.factorPi_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryPi_eq_map_factorPi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryPi_eq_zero_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryPi_ker_eq_factorPi_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinaryPi_rows_eq_zero_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.twoSpan_range_eq_top_iff_of_addEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinary_twoSpan_eq_top_iff_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.rowRelationSubmodule",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinary_exactness_iff_factor_exactness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinary_149155_rows_eq_zero_iff_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryClassTransport.log",
+      "name": "Elkies28.K28OrdinaryClassTransport.ordinary_92638_twoSpan_eq_top_iff_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}
