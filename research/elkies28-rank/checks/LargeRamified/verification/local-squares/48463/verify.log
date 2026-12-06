@@ -1,0 +1,143 @@
+chi110: 40292 rows; e=18; d=8175; root=23326; inverse=30373; supports=18
+chi101: 40202 rows; e=18; d=7491; root=16402; inverse=12980; supports=18
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:111:33: warning: This simp argument is unused:
+  Polynomial.C_0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Polynomial.C_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:169:31: warning: This simp argument is unused:
+  ← IsScalarTower.algebraMap_apply ℤ (𝓞 K28Cubic.K) K28Cubic.K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_mul, algebraMap_int_eq, eq_intCast, map_intCast, theta_coe]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:298:39: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:296:38: warning: This simp argument is unused:
+  List.map_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [count_integralProduct, List.sum_cons] at ih
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:296:53: warning: This simp argument is unused:
+  List.sum_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [count_integralProduct, List.map_cons] at ih
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.v_mem_smallKPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Small48463Simple EXIT 0
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.isSquare_of_chunksStats' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Small48463CertificateCore EXIT 0
+theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.chi110_small48463_simple_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi110_integral))
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.chi110_small48463_simple_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.v_mem_smallKPlaces : v ∈ K28ActualKummerCharacter.smallKPlaces
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.v_mem_smallKPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Small48463CertificateChi110 EXIT 0
+theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.chi101_small48463_simple_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi101_integral))
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.chi101_small48463_simple_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.v_mem_smallKPlaces : v ∈ K28ActualKummerCharacter.smallKPlaces
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.v_mem_smallKPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Small48463CertificateChi101 EXIT 0
+theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.chi110Unit_small48463_simple_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField v)) ↑chi110Unit)
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.chi110Unit_small48463_simple_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.chi101Unit_small48463_simple_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField v)) ↑chi101Unit)
+'Elkies28.K28Small48463.Simple.Prime48463Root36551.chi101Unit_small48463_simple_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Small48463Certificate EXIT 0
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Elkies28.K28Small48463.UniformizerSquare.isSquare_algebraMap_of_uniformizer_pow_normalized_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28Small48463.UniformizerSquare.isSquare_algebraMap_prod_of_row_certificates_uniformizer_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:156:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
+
+Hint: Replace the deprecated name:
+  Ideal.le_pow_ramificationIdx'̲
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:256:44: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+'Elkies28.K28Small48463.Ramified.Prime48463Root5956.w_ramification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28Small48463.Ramified.Prime48463Root5956.pi_intValuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28Small48463.Ramified.Prime48463Root5956.isSquare_of_chunksStats' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Ramified48463CertificateCore EXIT 0
+theorem Elkies28.K28Small48463.Ramified.Prime48463Root5956.chi110_small48463_ramified_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField w)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi110_integral))
+'Elkies28.K28Small48463.Ramified.Prime48463Root5956.chi110_small48463_ramified_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Ramified48463Chi110 EXIT 0
+theorem Elkies28.K28Small48463.Ramified.Prime48463Root5956.chi101_small48463_ramified_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField w)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi101_integral))
+'Elkies28.K28Small48463.Ramified.Prime48463Root5956.chi101_small48463_ramified_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Ramified48463Chi101 EXIT 0
+theorem Elkies28.K28Small48463.All48463.chi110Unit_small48463_ramified_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField Prime48463Root5956.w)) ↑chi110Unit)
+'Elkies28.K28Small48463.All48463.chi110Unit_small48463_ramified_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28Small48463.All48463.chi101Unit_small48463_ramified_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField Prime48463Root5956.w)) ↑chi101Unit)
+'Elkies28.K28Small48463.All48463.chi101Unit_small48463_ramified_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28Small48463.All48463.primesOver_eq_pair : (Ideal.span {48463}).primesOver (𝓞 K28Cubic.K) =
+  {Prime48463Root5956.w.asIdeal, Prime48463Root36551.v.asIdeal}
+'Elkies28.K28Small48463.All48463.primesOver_eq_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28Small48463.All48463.chi110Unit_small48463_isSquare : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  v.asIdeal.LiesOver (Ideal.span {48463}) → IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑chi110Unit)
+'Elkies28.K28Small48463.All48463.chi110Unit_small48463_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28Small48463.All48463.chi101Unit_small48463_isSquare : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  v.asIdeal.LiesOver (Ideal.span {48463}) → IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑chi101Unit)
+'Elkies28.K28Small48463.All48463.chi101Unit_small48463_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28All48463Certificate EXIT 0
+ALL 48463 CERTIFICATE BUILDS EXIT 0
+VERIFY EXIT 0

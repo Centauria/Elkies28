@@ -1,0 +1,6 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\OddAggregateSquare.lean:101:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\OddAggregateSquare.lean:101:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

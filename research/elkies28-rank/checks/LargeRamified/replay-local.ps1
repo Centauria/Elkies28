@@ -1,6 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$Module,
     [string]$SourceDirectory = (Join-Path $PSScriptRoot 'src'),
+    [string]$CachedDependencyDirectory = "",
     [int]$MemoryMiB = 6144
 )
 
@@ -28,18 +29,29 @@ $roots = @(
 )
 $missing = $roots | Where-Object { -not (Test-Path $_ -PathType Container) }
 if ($missing) { throw "Missing known cached dependency directories: $missing" }
+if ($CachedDependencyDirectory) {
+    $cachedPath = (Resolve-Path $CachedDependencyDirectory).Path
+    if (-not (Test-Path $cachedPath -PathType Container)) {
+        throw "Missing explicit verified cache: $cachedPath"
+    }
+    $roots += $cachedPath
+}
 $oldPath = $env:LEAN_PATH
 try {
     $env:LEAN_PATH = [string]::Join(';', ([string[]]$roots))
     $file = Join-Path $sourcePath "$Module.lean"
     $log = Join-Path $sourcePath "$Module.current.log"
+    # Lean can succeed silently; Tee-Object then creates no file.
+    Set-Content -LiteralPath $log -Value "SOURCE: $file" -Encoding utf8
     & lake --dir $deps env lean --threads=1 "--memory=$MemoryMiB" "--root=$sourcePath" "-o" (Join-Path $sourcePath "$Module.olean") $file 2>&1 |
         Tee-Object -FilePath $log
     if ($LASTEXITCODE -ne 0) { throw "Lean failed for ${Module}: exit=$LASTEXITCODE, log=$log" }
     if (Select-String -Path $log -Pattern 'error:|sorryAx|admit|native_decide' -Quiet) {
         throw "Unacceptable diagnostic in log: $log"
     }
-    "Verified ${Module}: exit=0, log=$log"
+    $artifact = Get-Item -LiteralPath (Join-Path $sourcePath "$Module.olean")
+    if ($artifact.Length -eq 0) { throw "Empty olean: $($artifact.FullName)" }
+    "Verified ${Module}: exit=0, log=$log, olean_bytes=$($artifact.Length)"
 }
 finally {
     if ($null -eq $oldPath) { Remove-Item Env:LEAN_PATH -ErrorAction SilentlyContinue }

@@ -1,0 +1,9 @@
+SOURCE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463Chi101.lean
+SHA256 AC415560A8EDCE5C5C85D6B4BE3DB8ED960F9F8285CD6C3E9031BB8569390809
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+theorem Elkies28.K28Small48463.Ramified.Prime48463Root5956.chi101_small48463_ramified_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField w)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi101_integral))
+'Elkies28.K28Small48463.Ramified.Prime48463Root5956.chi101_small48463_ramified_isSquare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE K28Ramified48463Chi101 EXIT 0
