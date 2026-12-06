@@ -1,0 +1,17 @@
+lake --dir D:\Spaces\Lean\F2_rank_LB\materials\Elkies28LinearCertMaterials\OUTPUT\DEPS env lean --memory=6144 --threads=1 --root=D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full -o D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full\build-resumable\K28NormCertTree110Leaf156.partial.olean D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full\K28NormCertTree110Leaf156.lean
+time: 244ms
+time: 24ms
+time: 3751ms
+time: 8478ms
+'Elkies28.K28NormCert.Tree110.Leaf156.rows_exact' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf156.rows_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf156.stream_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf156.stream_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+time: 75ms
+time: 10ms
+time: 1435ms
+time: 2966ms
+'Elkies28.K28NormCert.Tree110.Leaf157.rows_exact' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf157.rows_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf157.stream_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf157.stream_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

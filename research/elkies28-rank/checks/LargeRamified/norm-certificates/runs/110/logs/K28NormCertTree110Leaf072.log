@@ -1,0 +1,33 @@
+lake --dir D:\Spaces\Lean\F2_rank_LB\materials\Elkies28LinearCertMaterials\OUTPUT\DEPS env lean --memory=6144 --threads=1 --root=D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full -o D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full\build-resumable\K28NormCertTree110Leaf072.partial.olean D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full\K28NormCertTree110Leaf072.lean
+time: 263ms
+time: 26ms
+time: 3889ms
+time: 8535ms
+'Elkies28.K28NormCert.Tree110.Leaf072.rows_exact' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf072.rows_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf072.stream_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf072.stream_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+time: 215ms
+time: 24ms
+time: 3820ms
+time: 8477ms
+'Elkies28.K28NormCert.Tree110.Leaf073.rows_exact' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf073.rows_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf073.stream_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf073.stream_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+time: 202ms
+time: 25ms
+time: 3821ms
+time: 8510ms
+'Elkies28.K28NormCert.Tree110.Leaf074.rows_exact' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf074.rows_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf074.stream_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf074.stream_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+time: 184ms
+time: 27ms
+time: 3751ms
+time: 8425ms
+'Elkies28.K28NormCert.Tree110.Leaf075.rows_exact' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf075.rows_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf075.stream_checked' depends on axioms: [propext]
+'Elkies28.K28NormCert.Tree110.Leaf075.stream_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -24,6 +24,11 @@ Copy-Item (Join-Path $rankRoot "checks\ClassCharacterDimTwo\local-replay\big-fro
 Copy-Item (Join-Path $rankRoot "checks\BDFLocalization\src\TauCeti") $source -Recurse
 Copy-Item (Join-Path $here "vendor\Lib") $source -Recurse
 Copy-Item (Join-Path $here "src\*.lean") $source
+# Include the complete norm-certificate trees, rather than rebuilt .oleans.
+Copy-Item (Join-Path $here "norm-certificates\*.lean") $source
+foreach ($chi in "110", "101") {
+    Copy-Item (Join-Path $here "norm-certificates\generated-tree-$chi-full\*.lean") $source
+}
 
 $builder = Join-Path $DependencyPackage "OUTPUT\SCRIPTS\build_lean_graph.py"
 Push-Location $DependencyPackage

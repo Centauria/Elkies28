@@ -1,0 +1,10 @@
+{
+  "module": "K28NormCertTree101D03Node008",
+  "source_sha256": "3b6362a8380fa4f388433323b4a5f3b107c3219e740622365bd1fd45e4871e03",
+  "lean": "4.36.0",
+  "exit_status": 0,
+  "olean_sha256": "bbd64ee3cfcfb6c78ae1999ac5eeb6965637c6416ba210191f82353dbb811746",
+  "log_sha256": "b55d98c5428dd81416b0e7f963c000161e16084d328452ad9ac437f6d4f4b795",
+  "seconds": 58.932,
+  "olean_bytes": 4772952
+}

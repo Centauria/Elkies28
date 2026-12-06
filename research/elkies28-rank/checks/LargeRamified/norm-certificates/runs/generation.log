@@ -1,0 +1,17 @@
+Environment: uv --offline --no-project --python 3.12.14 python -I
+Command: generate_tree.py --character CHI --all --output-dir local-replay/norm-source-regeneration/CHI
+Regeneration job: pwsh-374ba67542304afc, exit 0.
+
+chi110: source_modules=84; chunks=158; rows=40292; row_terms=485893;
+  unique_keys=68074; odd_keys=0; partitions=32; depth=8;
+  max_merge_input_per_partition=2184; max_merge_output_per_partition=1102;
+  source_bytes=30877986; regenerated=84; SHA256_mismatches=0.
+chi101: source_modules=84; chunks=158; rows=40202; row_terms=484808;
+  unique_keys=68118; odd_keys=0; partitions=32; depth=8;
+  max_merge_input_per_partition=2185; max_merge_output_per_partition=1105;
+  source_bytes=30832441; regenerated=84; SHA256_mismatches=0.
+
+The Python computation supplies candidate certificates only. The independently
+compiled Lean watershed is K28ActualEvenValuations.current.log; the two
+heven theorems there report exactly propext, Classical.choice and Quot.sound.
+These figures do not assert the missing small-place local-square proofs or dimW=2.

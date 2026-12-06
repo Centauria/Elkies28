@@ -1,0 +1,10 @@
+{
+  "module": "K28NormCertCore",
+  "source_sha256": "9508f14dafc51eac7b9bb5eb730acfdad82542664624bea8b49d54818ddfc4f2",
+  "lean": "4.36.0",
+  "exit_status": 0,
+  "olean_sha256": "919e7f989a206c22373569893f51299024c776bf8364d037f4d43284b6b0cb64",
+  "log_sha256": "a1997fe241908bbe866dedca6599e235c8c60a91b0c6af17b4a8a2eb798eabc6",
+  "seconds": 14.357,
+  "olean_bytes": 271368
+}
