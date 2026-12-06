@@ -11,6 +11,7 @@ $sourcePath = (Resolve-Path $SourceDirectory).Path
 $deps = 'D:/Spaces/Lean/F2_rank_LB/materials/Elkies28LinearCertMaterials/OUTPUT/DEPS'
 $roots = @(
     $sourcePath,
+    (Join-Path $root 'src'),
     (Join-Path $root 'local-replay/norm-parity'),
     (Join-Path $root 'local-replay/cft-oleans'),
     (Join-Path $root 'verification/round2-direct'),
@@ -42,10 +43,13 @@ try {
     $file = Join-Path $sourcePath "$Module.lean"
     $log = Join-Path $sourcePath "$Module.current.log"
     # Lean can succeed silently; Tee-Object then creates no file.
-    Set-Content -LiteralPath $log -Value "SOURCE: $file" -Encoding utf8
+    $sourceHash = (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash.ToLowerInvariant()
+    Set-Content -LiteralPath $log -Value "SOURCE: $file SHA256: $sourceHash" -Encoding utf8
     & lake --dir $deps env lean --threads=1 "--memory=$MemoryMiB" "--root=$sourcePath" "-o" (Join-Path $sourcePath "$Module.olean") $file 2>&1 |
         Tee-Object -FilePath $log
     if ($LASTEXITCODE -ne 0) { throw "Lean failed for ${Module}: exit=$LASTEXITCODE, log=$log" }
+    $sourceEndHash = (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash.ToLowerInvariant()
+    if ($sourceEndHash -ne $sourceHash) { throw "Source changed during compilation: $file" }
     if (Select-String -Path $log -Pattern 'error:|sorryAx|admit|native_decide' -Quiet) {
         throw "Unacceptable diagnostic in log: $log"
     }
