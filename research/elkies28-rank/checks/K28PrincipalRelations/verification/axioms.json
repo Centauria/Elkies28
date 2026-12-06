@@ -1,0 +1,155 @@
+{
+  "count": 16,
+  "allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.c1_mul_rawElement",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.rawElement_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.rawPrincipalExponents_mem_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.raw_row_mem_ker_finitePi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.scalarPrincipalExponents_mem_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.coe_scaledRaw",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.spanSingleton_scaledRawUnit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.scaledRawExponents_mem_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28RawPrincipalRelations.log",
+      "name": "Elkies28.K28RawPrincipalRelations.raw_row_mem_ker_finitePi_of_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.prod_classGroupMk_principalExponents",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.principalExponents_mem_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.sum_zsmul_classGroupMk_principalExponents",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.principalExponents_eq_of_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.universalPi_finiteExponents",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.finitePi_eq_zero_of_principalExponents_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28UniversalPrincipalRelations.log",
+      "name": "Elkies28.K28UniversalPrincipalRelations.finitePi_eq_proj",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

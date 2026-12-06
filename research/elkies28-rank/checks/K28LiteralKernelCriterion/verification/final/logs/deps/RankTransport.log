@@ -1,0 +1,4 @@
+'Elkies28.Certificate.rank_permute_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Certificate.map_project_columns' depends on axioms: [propext, Quot.sound]
+'Elkies28.Certificate.rank_lower_of_permuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.Certificate.rank_lower_of_projected' depends on axioms: [propext, Classical.choice, Quot.sound]

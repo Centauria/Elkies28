@@ -1,0 +1,62 @@
+def Elkies28.K28RawPrincipalRelations.rawAlpha : K28Cubic.K
+def Elkies28.K28RawPrincipalRelations.rawElement : ℤ → ℤ → K28Cubic.K
+theorem Elkies28.K28RawPrincipalRelations.c1_mul_rawElement : ∀ (a b : ℤ),
+  ↑K28Cubic.c1 * Elkies28.K28RawPrincipalRelations.rawElement a b =
+    ↑(a * K28Cubic.c1 - b * K28Cubic.k) - ↑b * ↑Elkies28.K28PrimeThree.theta
+theorem Elkies28.K28RawPrincipalRelations.rawElement_ne_zero : ∀ {a b : ℤ},
+  a ≠ 0 ∨ b ≠ 0 → Elkies28.K28RawPrincipalRelations.rawElement a b ≠ 0
+def Elkies28.K28RawPrincipalRelations.rawPrincipalExponents : (a b : ℤ) →
+  a ≠ 0 ∨ b ≠ 0 → HeightOneSpectrum (𝓞 K28Cubic.K) →₀ ℤ
+theorem Elkies28.K28RawPrincipalRelations.rawPrincipalExponents_apply : ∀ (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0)
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  (Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) v =
+    FractionalIdeal.count K28Cubic.K v
+      ((FractionalIdeal.spanSingleton (𝓞 K28Cubic.K)⁰) (Elkies28.K28RawPrincipalRelations.rawElement a b))
+theorem Elkies28.K28RawPrincipalRelations.rawPrincipalExponents_mem_ker : ∀ (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0),
+  Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab ∈
+    Elkies28.K28UniversalPrincipalRelations.universalPi.ker
+theorem Elkies28.K28RawPrincipalRelations.raw_row_mem_ker_finitePi.{u_1} : ∀ {ι : Type u_1} [inst : Fintype ι]
+  (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (row : ι → ℤ) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0),
+  Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab =
+      Elkies28.K28UniversalPrincipalRelations.finiteExponents prime row →
+    row ∈ (Elkies28.K28UniversalPrincipalRelations.finitePi prime).ker
+theorem Elkies28.K28RawPrincipalRelations.scalarPrincipalExponents_mem_ker : ∀ (p : ℤ) (hp : p ≠ 0),
+  Elkies28.K28RawPrincipalRelations.rawPrincipalExponents p 0 ⋯ ∈
+    Elkies28.K28UniversalPrincipalRelations.universalPi.ker
+'Elkies28.K28RawPrincipalRelations.c1_mul_rawElement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawPrincipalRelations.rawElement_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawPrincipalRelations.rawPrincipalExponents_mem_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawPrincipalRelations.raw_row_mem_ker_finitePi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawPrincipalRelations.scalarPrincipalExponents_mem_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28RawPrincipalRelations.coe_scaledRaw : ∀ (a b : ℤ),
+  ↑(Elkies28.K28RowSixteen.scaledRaw a b) = ↑K28Cubic.c1 * Elkies28.K28RawPrincipalRelations.rawElement a b
+def Elkies28.K28RawPrincipalRelations.scaledRawUnit : (a b : ℤ) → a ≠ 0 ∨ b ≠ 0 → K28Cubic.Kˣ
+theorem Elkies28.K28RawPrincipalRelations.spanSingleton_scaledRawUnit : ∀ (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0),
+  (FractionalIdeal.spanSingleton (𝓞 K28Cubic.K)⁰) ↑(Elkies28.K28RawPrincipalRelations.scaledRawUnit a b hab) =
+    ↑(Ideal.span {Elkies28.K28RowSixteen.scaledRaw a b})
+theorem Elkies28.K28RawPrincipalRelations.scaledRawExponents_apply : ∀ (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0)
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  (Elkies28.K28RawPrincipalRelations.scaledRawExponents a b hab) v =
+    FractionalIdeal.count K28Cubic.K v ↑(Ideal.span {Elkies28.K28RowSixteen.scaledRaw a b})
+theorem Elkies28.K28RawPrincipalRelations.scaledRawExponents_mem_ker : ∀ (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0),
+  Elkies28.K28RawPrincipalRelations.scaledRawExponents a b hab ∈ Elkies28.K28UniversalPrincipalRelations.universalPi.ker
+'Elkies28.K28RawPrincipalRelations.coe_scaledRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawPrincipalRelations.spanSingleton_scaledRawUnit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawPrincipalRelations.scaledRawExponents_mem_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28RawPrincipalRelations.raw_row_mem_ker_finitePi_of_factorization.{u_1} : ∀ {ι : Type u_1}
+  [inst : Fintype ι] (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (row : ι → ℤ) (a b : ℤ),
+  a ≠ 0 ∨ b ≠ 0 →
+    ((FractionalIdeal.spanSingleton (𝓞 K28Cubic.K)⁰) (Elkies28.K28RawPrincipalRelations.rawElement a b) =
+        (Elkies28.K28UniversalPrincipalRelations.finiteExponents prime row).prod fun v n => ↑v.asIdeal ^ n) →
+      row ∈ (Elkies28.K28UniversalPrincipalRelations.finitePi prime).ker
+'Elkies28.K28RawPrincipalRelations.raw_row_mem_ker_finitePi_of_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,11 @@
+Fresh component: src/K28OrdinaryRankBridge.lean only.
+Pinned base: repo/.scratch/dk-sw-layer-36/source (lake env printenv LEAN_PATH, exactly 14 entries).
+Accepted raw matrix cache (read-only): repo/.scratch/review-elkies28-final/own-replay/olean
+  endpoint DirectFinalProof.olean; upstream receipt checks/RawMatrixCertificate/{SUCCESS.json,VERIFICATION.md}.
+Accepted BDF cache (read-only): repo/.scratch/bdf-localization-replay-v2/out
+  endpoints ClassRankMatrix.olean, K28Cubic.olean, TauCeti/RingTheory/ClassGroup/Basic.olean;
+  upstream receipt checks/BDFLocalization/verification.
+The remaining base LEAN_PATH entries include vendored class-field theory and pinned Mathlib, never /opt.
+SOURCE.sha256 authenticates the new source and direct dependency sources.
+DEPENDENCY_OLEANS.sha256 authenticates the adopted compiled endpoints.
+The adopted caches were not freshly rebuilt by this component.

@@ -1,0 +1,12 @@
+src/K28IntegralKernelObstruction.lean: OK
+src/K28LiteralRowKernelCriterion.lean: OK
+deps/FlatLead.lean: OK
+deps/K28Cubic.lean: OK
+deps/PackedCSR.lean: OK
+deps/RankCert2.lean: OK
+deps/RankTransport.lean: OK
+deps/FullData/Matrix.lean: OK
+deps/FullData/Payload.lean: OK
+deps/FullData/Projection.lean: OK
+deps/FullData/ProjectionChecks.lean: OK
+replay.sh: OK

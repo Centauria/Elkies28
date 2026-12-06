@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+BEGIN_UTC=2026-12-06T04:22:27Z
+COMPONENT=K28OrdinaryRankBridge
+FRESH_MODULES=K28OrdinaryRankBridge
+ADOPTED_CACHES_NOT_FRESH=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/review-elkies28-final/own-replay/olean
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/bdf-localization-replay-v2/out
+LEAN_PATH_BASE_ENTRIES=14
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/Cli/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/batteries/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/Qq/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/aesop/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/plausible/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/TauCeti/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/vendor/class-field-theory/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/.elan/toolchains/leanprover--lean4---v4.36.0/lib/lean
+Fresh component: src/K28OrdinaryRankBridge.lean only.
+Pinned base: repo/.scratch/dk-sw-layer-36/source (lake env printenv LEAN_PATH, exactly 14 entries).
+Accepted raw matrix cache (read-only): repo/.scratch/review-elkies28-final/own-replay/olean
+  endpoint DirectFinalProof.olean; upstream receipt checks/RawMatrixCertificate/{SUCCESS.json,VERIFICATION.md}.
+Accepted BDF cache (read-only): repo/.scratch/bdf-localization-replay-v2/out
+  endpoints ClassRankMatrix.olean, K28Cubic.olean, TauCeti/RingTheory/ClassGroup/Basic.olean;
+  upstream receipt checks/BDFLocalization/verification.
+The remaining base LEAN_PATH entries include vendored class-field theory and pinned Mathlib, never /opt.
+SOURCE.sha256 authenticates the new source and direct dependency sources.
+DEPENDENCY_OLEANS.sha256 authenticates the adopted compiled endpoints.
+The adopted caches were not freshly rebuilt by this component.
+8832e005cef9259a3d7b5d5e57b69bdae7288aaffc1301629946f5cf6f3da1b4  src/K28OrdinaryRankBridge.lean
+57f5f796f18798c54d3653ffdefb88b42d1e1e7a059443fcb0afc60557bd0cc1  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/RawMatrixCertificate/src/DirectFinalProof.lean
+294fdc0dd7442f4a47730ba5ed326c2073acc1c9720f069b1d4a92622a75ef76  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/BDFLocalization/src/ClassRankMatrix.lean
+ed03fbceb64d5bebb54cf86a73ae5ae97724152b22b0b9c5fe6221fe6d8225ad  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/research/elkies28-rank/checks/BDFLocalization/src/K28Cubic.lean
+9924d008bad3bf53518c07dcd858232df2ee4794e405f15263f9f8ef791be1dd  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/TauCeti/TauCeti/RingTheory/ClassGroup/Basic.lean
+f7ff38f12265fa4fdb0ffed107ad867af94d51b6dd7ffd5497addb31c651587a  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/review-elkies28-final/own-replay/olean/DirectFinalProof.olean
+c609b701d4961994d9df7afa91ba0f22f733b0d0f3c8fa83769416667b8c3b27  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/bdf-localization-replay-v2/out/ClassRankMatrix.olean
+c427f0824a031617ee83fb97f2a9c057a29d5df0a6ad4e2ce1861e6d6ae47fc6  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/bdf-localization-replay-v2/out/K28Cubic.olean
+24152f826911cdffd21739c1d284ba4708b04a121ce509486212f4c3c40d29a3  /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/bdf-localization-replay-v2/out/TauCeti/RingTheory/ClassGroup/Basic.olean

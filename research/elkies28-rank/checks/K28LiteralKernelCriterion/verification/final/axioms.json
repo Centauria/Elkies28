@@ -1,0 +1,361 @@
+{
+  "all_reports": 42,
+  "principal_reports": 9,
+  "unexpected": [],
+  "reports": [
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.ordinary_kernel_eq_ker_iff_presented_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.toyPi_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.toyRows_modTwo_two_eq_four",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.toyRows_modTwo_rank_two_eq_four",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.toyRelations_two_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.toyRelations_four_not_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28IntegralKernelObstruction.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.modTwo_certificates_do_not_imply_integral_kernel_exactness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28LiteralRowKernelCriterion.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.fullMatrixRelations_le_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/K28LiteralRowKernelCriterion.log",
+      "declaration": "Elkies28.K28IntegralKernelObstruction.literal_fullMatrix_kernel_eq_ker_iff_class_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.slot_eq_digit",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.scan_sound",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.scan_join",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.scan_fin",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.lead_mem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.lead_priority",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.rank_restricted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FlatLead.log",
+      "declaration": "Elkies28.FlatLead.rank_projected",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FullData.Matrix.log",
+      "declaration": "FullData.ProjectionChecksPPV1.checkedKeepDirect",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FullData.Matrix.log",
+      "declaration": "FullData.inv_keep",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FullData.Matrix.log",
+      "declaration": "FullData.keep_injective",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FullData.ProjectionChecks.log",
+      "declaration": "FullData.ProjectionChecksPPV1.scannedDirect",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FullData.ProjectionChecks.log",
+      "declaration": "FullData.ProjectionChecksPPV1.checkedKeepDirect",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/FullData.ProjectionChecks.log",
+      "declaration": "FullData.ProjectionChecksPPV1.keep_injective_direct",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.signed_encodeField",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.decode_pack",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.lookup_eq_signed_of_mem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.lookup_eq_zero_of_notMem",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.rowOK_unique",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.raw_parity_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.project_parity_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.keep_injective_of_inv_keep",
+      "axioms": []
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.project_sparse_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.exact_keep",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/PackedCSR.log",
+      "declaration": "Elkies28.PackedCSR.project_mask_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankCert2.log",
+      "declaration": "Elkies28.RankCert2.rank_ge_of_witness_cert",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankCert2.log",
+      "declaration": "Elkies28.RankCert2.row_lead_format_capped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankCert2.log",
+      "declaration": "Elkies28.RankCert2.rank_ge_two_of_combined_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankCert2.log",
+      "declaration": "Elkies28.RankCert2.witness_without_rowspace_says_nothing",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankTransport.log",
+      "declaration": "Elkies28.Certificate.rank_permute_columns",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankTransport.log",
+      "declaration": "Elkies28.Certificate.map_project_columns",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankTransport.log",
+      "declaration": "Elkies28.Certificate.rank_lower_of_permuted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "log": "logs/deps/RankTransport.log",
+      "declaration": "Elkies28.Certificate.rank_lower_of_projected",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

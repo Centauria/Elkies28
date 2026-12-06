@@ -1,0 +1,2 @@
+END_UTC=2026-12-06T04:21:44Z
+SCOPE=universal_and_raw_principal_relation_producers_only; no full CSR, generation, class number, or integral exactness claim

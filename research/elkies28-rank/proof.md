@@ -1480,3 +1480,39 @@ packaging step was rejected, corrected by hashing actual file paths, and then
 passed by rerunning the canonical replay and `sha256sum -c`; no successful
 receipt was inferred from a bare success string. The original goal gate is
 unchanged: `NOT YET: the goal #1 is open`.
+
+## Global producers and the remaining arithmetic inputs
+
+The complete-presentation campaign now has three further checked semantic
+components, but not yet the final ordinary generation/integral-kernel theorem.
+
+`checks/K28PrincipalRelations` proves for any such principal fractional ideal
+that its complete valuation vector gives an ordinary class relation; finite
+explicit ideal factorizations produce the corresponding finite-row kernel
+membership. For K28 it proves all nonzero `(a,b)` give nonzero raw elements and
+that clearing denominators lands exactly on the previously accepted integral
+`scaledRaw` principal ideal. The numerical CSR/count equalities for all
+149155 rows are still needed. Two canonical modules, sixteen standard-only
+axiom reports: ledger #400, check #401.
+
+`checks/K28LiteralKernelCriterion` uses the literal `FullData.A`. If every raw
+row is a genuine class relation and the class map is integrally surjective,
+then exactness of the integral row relation module is equivalent to matching
+the presented quotient cardinal with the true ordinary class number. Its
+formal countermodel with `[2]` versus `[4]` has identical F2 matrices/ranks,
+the same integral surjection, but opposite exactness verdicts. Thus even exact
+F2 information cannot yield integral exactness by itself. Eleven copied/freshly
+rebuilt modules, 42 standard-only reports: #402, #403.
+
+`checks/K28OrdinaryRankBridge` connects the literal reduced `FullData.A` to
+actual ordinary class maps. It gives surjectivity iff ordinary `twoSpan=top`,
+and from actual all-row relations gets `finrank(range ordinaryPiModTwo)≤20`.
+A separate proof still must establish generation to extend this range bound
+to the full class group. Integral surjectivity plus integral exactness implies
+the reduced kernel, not conversely. One module with an endpoint audit, 12
+standard-only reports: #404, #405.
+
+These are substantive global semantics, not the unresolved arithmetic class
+number, integral surjection, all-row numerical equality, or final rank proof.
+No remote `dim W=2` component is touched, and the main rank gate remains
+`NOT YET: the goal #1 is open`.

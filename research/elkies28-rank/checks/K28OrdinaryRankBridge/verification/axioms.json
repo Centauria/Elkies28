@@ -1,0 +1,114 @@
+{
+  "count": 12,
+  "unexpected": [],
+  "reports": [
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.ordinaryPi_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.ordinaryPiModTwo_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.surjective_ordinaryPiModTwo_iff_twoSpan",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.ordinaryPiModTwo_rawRow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.ordinaryPiModTwo_eq_zero_of_mem_integral_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.rawRowModTwo_fullData_row",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.fullDataModTwoRelations_eq_matrix_rowSpan",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.rawRowModTwoHom_mem_fullDataModTwoRelations_of_mem_integral_span",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.ordinaryPiModTwo_fullData_row_of_mem_integral_ker",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.fullDataModTwoRelations_eq_ker_of_integral_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.K28OrdinaryRankBridge.finrank_range_ordinaryPiModTwo_le_twenty_of_raw_relations",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "file": "K28OrdinaryRankBridge.log",
+      "name": "Elkies28.FinalProof.rank_ge_92618",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

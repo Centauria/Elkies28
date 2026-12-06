@@ -1,0 +1,41 @@
+@[reducible] def Elkies28.K28IntegralKernelObstruction.OrdinaryClassGroup28 : Type :=
+Additive (ClassGroup (𝓞 K28Cubic.K))
+@[reducible] def Elkies28.K28IntegralKernelObstruction.OrdinaryCoordinates : Type :=
+Fin 92638 → ℤ
+theorem Elkies28.K28IntegralKernelObstruction.ordinary_kernel_eq_ker_iff_presented_card : ∀
+  (ordinaryPi : OrdinaryCoordinates →ₗ[ℤ] OrdinaryClassGroup28),
+  ∀ relations ≤ ordinaryPi.ker,
+    Function.Surjective ⇑ordinaryPi →
+      (relations = ordinaryPi.ker ↔ Nat.card (OrdinaryCoordinates ⧸ relations) = Nat.card OrdinaryClassGroup28)
+theorem Elkies28.K28IntegralKernelObstruction.toyPi_surjective : Function.Surjective ⇑toyPi
+theorem Elkies28.K28IntegralKernelObstruction.toyRows_modTwo_two_eq_four : (toyRows 2).map ⇑(Int.castRingHom (ZMod 2)) =
+  (toyRows 4).map ⇑(Int.castRingHom (ZMod 2))
+theorem Elkies28.K28IntegralKernelObstruction.toyRows_modTwo_rank_two_eq_four : ((toyRows 2).map
+      ⇑(Int.castRingHom (ZMod 2))).rank =
+  ((toyRows 4).map ⇑(Int.castRingHom (ZMod 2))).rank
+theorem Elkies28.K28IntegralKernelObstruction.toyRelations_two_exact : toyRelations 2 = toyPi.ker
+theorem Elkies28.K28IntegralKernelObstruction.toyRelations_four_not_exact : toyRelations 4 ≠ toyPi.ker
+theorem Elkies28.K28IntegralKernelObstruction.modTwo_certificates_do_not_imply_integral_kernel_exactness : Function.Surjective
+    ⇑toyPi ∧
+  (toyRows 2).map ⇑(Int.castRingHom (ZMod 2)) = (toyRows 4).map ⇑(Int.castRingHom (ZMod 2)) ∧
+    ((toyRows 2).map ⇑(Int.castRingHom (ZMod 2))).rank = ((toyRows 4).map ⇑(Int.castRingHom (ZMod 2))).rank ∧
+      toyRelations 2 ≤ toyPi.ker ∧ toyRelations 4 ≤ toyPi.ker ∧ toyRelations 2 = toyPi.ker ∧ toyRelations 4 ≠ toyPi.ker
+'Elkies28.K28IntegralKernelObstruction.ordinary_kernel_eq_ker_iff_presented_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IntegralKernelObstruction.toyPi_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28IntegralKernelObstruction.toyRows_modTwo_two_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IntegralKernelObstruction.toyRows_modTwo_rank_two_eq_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IntegralKernelObstruction.toyRelations_two_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IntegralKernelObstruction.toyRelations_four_not_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28IntegralKernelObstruction.modTwo_certificates_do_not_imply_integral_kernel_exactness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

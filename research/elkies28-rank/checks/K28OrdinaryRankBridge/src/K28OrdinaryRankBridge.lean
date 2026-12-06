@@ -1,0 +1,294 @@
+import DirectFinalProof
+import ClassRankMatrix
+import K28Cubic
+import TauCeti.RingTheory.ClassGroup.Basic
+
+set_option maxRecDepth 40000
+
+/-!
+Semantics connecting the literal retained integer matrix to the genuine
+ordinary class-group map. This file deliberately proves no generation or
+kernel-exactness assertion. Those require the actual global prime and row
+producers. In particular, the implication from integral relations to their
+mod-two images is one-way.
+-/
+
+open NumberField IsDedekindDomain
+
+namespace Elkies28.K28OrdinaryRankBridge
+
+noncomputable section
+
+/-- The genuine ordinary ideal-class group of the K28 maximal order. -/
+abbrev OrdinaryClassGroup :=
+  Additive (ClassGroup (NumberField.RingOfIntegers K28Cubic.K))
+
+/-- The ordinary class of any height-one prime of the genuine maximal order. -/
+noncomputable def ordinaryClassOfPrime
+    (v : HeightOneSpectrum (𝓞 K28Cubic.K)) : OrdinaryClassGroup :=
+  Additive.ofMul v.classGroupMk
+
+/-- The ordinary classes attached to a literal retained-prime family. -/
+noncomputable def ordinaryClass
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)) :
+    Fin 92638 → OrdinaryClassGroup :=
+  fun j => ordinaryClassOfPrime (prime j)
+
+/-- The integral free-class map on all 92,638 retained columns. -/
+noncomputable def ordinaryPi
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)) :
+    (Fin 92638 → ℤ) →ₗ[ℤ] OrdinaryClassGroup :=
+  ∑ j, (LinearMap.proj j).smulRight (ordinaryClass prime j)
+
+lemma ordinaryPi_apply
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    (x : Fin 92638 → ℤ) :
+    ordinaryPi prime x = ∑ j, x j • ordinaryClass prime j := by
+  simp [ordinaryPi]
+
+/-- Reduce an integral coefficient vector to the literal mod-two vector. -/
+def rawRowModTwo (x : Fin 92638 → ℤ) : Fin 92638 → ZMod 2 :=
+  fun j => (x j : ZMod 2)
+
+/-- The same reduction, packaged as an additive homomorphism. -/
+def rawRowModTwoHom : (Fin 92638 → ℤ) →+ (Fin 92638 → ZMod 2) where
+  toFun := rawRowModTwo
+  map_zero' := rfl
+  map_add' x y := by
+    funext j
+    simp [rawRowModTwo]
+
+/-- The direct mod-two free-class map, before imposing any relation exactness. -/
+noncomputable def ordinaryPiModTwo
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)) :
+    (Fin 92638 → ZMod 2) →ₗ[ZMod 2]
+      (OrdinaryClassGroup ⧸ (TwoRankQuotient.twoMap OrdinaryClassGroup).range) :=
+  Fintype.linearCombination (ZMod 2)
+    (fun j => ClassRankMatrix.modTwoQuot OrdinaryClassGroup (ordinaryClass prime j))
+
+lemma ordinaryPiModTwo_apply
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    (x : Fin 92638 → ZMod 2) :
+    ordinaryPiModTwo prime x =
+      ∑ j, x j • ClassRankMatrix.modTwoQuot OrdinaryClassGroup (ordinaryClass prime j) := by
+  simp [ordinaryPiModTwo, Fintype.linearCombination_apply]
+
+/-- Surjectivity of the direct free-class map is exactly ordinary generation
+modulo squares. This is an equivalence, not an assertion of generation. -/
+theorem surjective_ordinaryPiModTwo_iff_twoSpan
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)) :
+    Function.Surjective (ordinaryPiModTwo prime) ↔
+      F2Duality.twoSpan OrdinaryClassGroup (Set.range (ordinaryClass prime)) = ⊤ := by
+  let q : OrdinaryClassGroup →+
+      (OrdinaryClassGroup ⧸ (TwoRankQuotient.twoMap OrdinaryClassGroup).range) :=
+    ClassRankMatrix.modTwoQuot OrdinaryClassGroup
+  let f : Fin 92638 →
+      (OrdinaryClassGroup ⧸ (TwoRankQuotient.twoMap OrdinaryClassGroup).range) :=
+    fun j => q (ordinaryClass prime j)
+  have hspan_iff : Submodule.span (ZMod 2) (Set.range f) = ⊤ ↔
+      Function.Surjective (ordinaryPiModTwo prime) := by
+    rw [← LinearMap.range_eq_top]
+    rw [ordinaryPiModTwo, Fintype.range_linearCombination]
+  rw [← hspan_iff]
+  constructor
+  · intro hspan
+    rw [F2Duality.twoSpan_eq_top_iff_forall_char]
+    intro χ hχ
+    let χq : (OrdinaryClassGroup ⧸
+        (TwoRankQuotient.twoMap OrdinaryClassGroup).range) →+ ZMod 2 :=
+      QuotientAddGroup.lift (TwoRankQuotient.twoMap OrdinaryClassGroup).range χ (by
+        rintro _ ⟨z, rfl⟩
+        change χ ((2 : ℕ) • z) = 0
+        rw [map_nsmul, nsmul_eq_mul]
+        exact mul_eq_zero.mpr (Or.inl (by decide : (2 : ZMod 2) = 0)))
+    let χl := χq.toZModLinearMap 2
+    have hker : LinearMap.ker χl = ⊤ := by
+      apply top_unique
+      rw [← hspan, Submodule.span_le]
+      rintro _ ⟨j, rfl⟩
+      change χq (q (ordinaryClass prime j)) = 0
+      exact hχ (ordinaryClass prime j) ⟨j, rfl⟩
+    have hzero : χl = 0 := by
+      ext y
+      have hy : y ∈ LinearMap.ker χl := by rw [hker]; trivial
+      exact hy
+    ext x
+    have hx := LinearMap.congr_fun hzero (q x)
+    exact hx
+  · intro hgen
+    exact ClassRankMatrix.span_range_modTwoQuot_eq_top_of_twoSpan
+      OrdinaryClassGroup (ordinaryClass prime) hgen
+
+/-- On an integral vector, the direct mod-two class map is just reduction of
+`ordinaryPi`. This is the semantic compatibility needed by the CSR bridge. -/
+theorem ordinaryPiModTwo_rawRow
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    (x : Fin 92638 → ℤ) :
+    ordinaryPiModTwo prime (rawRowModTwo x) =
+      ClassRankMatrix.modTwoQuot OrdinaryClassGroup (ordinaryPi prime x) := by
+  rw [ordinaryPiModTwo_apply, ordinaryPi_apply, map_sum]
+  apply Finset.sum_congr rfl
+  intro j hj
+  simp [rawRowModTwo, map_zsmul, Int.cast_smul_eq_zsmul]
+
+/-- An actual integral ordinary relation gives a relation of its mod-two image.
+No converse is asserted: such a converse would confuse the induced `F2` kernel
+with the integral kernel. -/
+theorem ordinaryPiModTwo_eq_zero_of_mem_integral_ker
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    {x : Fin 92638 → ℤ} (hx : x ∈ LinearMap.ker (ordinaryPi prime)) :
+    ordinaryPiModTwo prime (rawRowModTwo x) = 0 := by
+  rw [ordinaryPiModTwo_rawRow]
+  change ordinaryPi prime x = 0 at hx
+  rw [hx, map_zero]
+
+/-- The reduced vector of a literal CSR row is definitionally the corresponding
+row of the stored matrix's mod-two map. -/
+lemma rawRowModTwo_fullData_row (i : Fin 149155) :
+    rawRowModTwo (FullData.A.row i) =
+      (FullData.A.map (Int.castRingHom (ZMod 2))).row i := by
+  rfl
+
+/-- The literal `F2` relation lattice generated by all reduced raw rows. -/
+def fullDataModTwoRelations : Submodule (ZMod 2) (Fin 92638 → ZMod 2) :=
+  Submodule.span (ZMod 2) (Set.range (fun i : Fin 149155 => rawRowModTwoHom (FullData.A i)))
+
+/-- The literal `F2` relation lattice is also the row span of the stored
+mod-two matrix. -/
+lemma fullDataModTwoRelations_eq_matrix_rowSpan :
+    fullDataModTwoRelations = Submodule.span (ZMod 2)
+      (Set.range (FullData.A.map (Int.castRingHom (ZMod 2))).row) := by
+  unfold fullDataModTwoRelations
+  congr 1
+
+/-- Reduction sends the integral row lattice into the literal `F2` relation
+lattice. This lemma is membership-based and requires no class semantics. -/
+lemma rawRowModTwoHom_mem_fullDataModTwoRelations_of_mem_integral_span
+    {x : Fin 92638 → ℤ} (hx : x ∈ Submodule.span ℤ (Set.range FullData.A)) :
+    rawRowModTwoHom x ∈ fullDataModTwoRelations := by
+  induction hx using Submodule.span_induction with
+  | mem x hx =>
+      obtain ⟨i, rfl⟩ := hx
+      exact Submodule.subset_span ⟨i, rfl⟩
+  | zero => simp
+  | add x y hx hy ihx ihy =>
+      simpa using fullDataModTwoRelations.add_mem ihx ihy
+  | smul a x hx ih =>
+      simpa only [map_zsmul, Int.cast_smul_eq_zsmul] using
+        fullDataModTwoRelations.smul_mem (a : ZMod 2) ih
+
+/-- Row-level integral semantics, expressed directly with the literal matrix and
+induced mod-two map. -/
+theorem ordinaryPiModTwo_fullData_row_of_mem_integral_ker
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    (i : Fin 149155) (hi : FullData.A.row i ∈ LinearMap.ker (ordinaryPi prime)) :
+    ordinaryPiModTwo prime ((FullData.A.map (Int.castRingHom (ZMod 2))).row i) = 0 := by
+  rw [← rawRowModTwo_fullData_row]
+  exact ordinaryPiModTwo_eq_zero_of_mem_integral_ker prime hi
+
+/-- **Integral exactness induces mod-two kernel exactness.** Under integral
+surjectivity and exactness of the literal integral row lattice, the reduced
+rows generate the entire kernel of the induced `F2` class map. Neither missing
+hypothesis is asserted for K28 here. In particular, this theorem is not a
+converse to the one-way row conversion above, nor a proof of integral
+exactness from mod-two rank data. -/
+theorem fullDataModTwoRelations_eq_ker_of_integral_exact
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    (hpi : Function.Surjective (ordinaryPi prime))
+    (hexact : Submodule.span ℤ (Set.range FullData.A) =
+      LinearMap.ker (ordinaryPi prime)) :
+    fullDataModTwoRelations = LinearMap.ker (ordinaryPiModTwo prime) := by
+  apply le_antisymm
+  · rw [fullDataModTwoRelations, Submodule.span_le]
+    rintro _ ⟨i, rfl⟩
+    apply ordinaryPiModTwo_eq_zero_of_mem_integral_ker
+    rw [← hexact]
+    exact Submodule.subset_span ⟨i, rfl⟩
+  · intro x hx
+    change ordinaryPiModTwo prime x = 0 at hx
+    let y : Fin 92638 → ℤ := fun j => ((x j).val : ℤ)
+    have hy : rawRowModTwoHom y = x := by
+      funext j
+      exact ZMod.intCast_zmod_cast (x j)
+    have hq : ClassRankMatrix.modTwoQuot OrdinaryClassGroup (ordinaryPi prime y) = 0 := by
+      rw [← ordinaryPiModTwo_rawRow]
+      change ordinaryPiModTwo prime (rawRowModTwoHom y) = 0
+      rw [hy]
+      exact hx
+    have hdouble : ordinaryPi prime y ∈
+        (TwoRankQuotient.twoMap OrdinaryClassGroup).range := by
+      rw [ClassRankMatrix.modTwoQuot, ← AddMonoidHom.mem_ker,
+        QuotientAddGroup.ker_mk'] at hq
+      exact hq
+    obtain ⟨z, hz⟩ := hdouble
+    change (2 : ℕ) • z = ordinaryPi prime y at hz
+    obtain ⟨w, hw⟩ := hpi z
+    have hvker : y - (2 : ℕ) • w ∈ LinearMap.ker (ordinaryPi prime) := by
+      change ordinaryPi prime (y - (2 : ℕ) • w) = 0
+      rw [map_sub, map_nsmul, hw, ← hz, sub_self]
+    have hvspan : y - (2 : ℕ) • w ∈ Submodule.span ℤ (Set.range FullData.A) := by
+      rw [hexact]
+      exact hvker
+    have hm := rawRowModTwoHom_mem_fullDataModTwoRelations_of_mem_integral_span hvspan
+    have heq : rawRowModTwoHom (y - (2 : ℕ) • w) = x := by
+      rw [map_sub, map_nsmul, hy]
+      have hzero : (2 : ℕ) • rawRowModTwoHom w = 0 := by
+        funext j
+        change (2 : ℕ) • rawRowModTwoHom w j = 0
+        rw [nsmul_eq_mul]
+        exact mul_eq_zero.mpr (Or.inl (by decide : (2 : ZMod 2) = 0))
+      rw [hzero, sub_zero]
+    rw [heq] at hm
+    exact hm
+
+/-- A generation-free rank consequence of actual all-row integral semantics:
+the mod-two span of the retained ordinary classes has dimension at most 20.
+This is a statement about `LinearMap.range`, not yet about the whole ordinary
+class group. Whole-group generation must be supplied separately. -/
+theorem finrank_range_ordinaryPiModTwo_le_twenty_of_raw_relations
+    (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K))
+    (hrows : ∀ i, ordinaryPi prime (FullData.A i) = 0) :
+    Module.finrank (ZMod 2) (LinearMap.range (ordinaryPiModTwo prime)) ≤ 20 := by
+  have hle : fullDataModTwoRelations ≤ LinearMap.ker (ordinaryPiModTwo prime) := by
+    rw [fullDataModTwoRelations, Submodule.span_le]
+    rintro _ ⟨i, rfl⟩
+    exact ordinaryPiModTwo_eq_zero_of_mem_integral_ker prime (hrows i)
+  have hrowrank : (FullData.A.map (Int.castRingHom (ZMod 2))).rank =
+      Module.finrank (ZMod 2) fullDataModTwoRelations := by
+    rw [fullDataModTwoRelations_eq_matrix_rowSpan, ← Matrix.rank_eq_finrank_span_row]
+  have hker : 92618 ≤ Module.finrank (ZMod 2)
+      (LinearMap.ker (ordinaryPiModTwo prime)) := by
+    calc
+      92618 ≤ (FullData.A.map (Int.castRingHom (ZMod 2))).rank :=
+        Elkies28.FinalProof.rank_ge_92618
+      _ = Module.finrank (ZMod 2) fullDataModTwoRelations := hrowrank
+      _ ≤ Module.finrank (ZMod 2) (LinearMap.ker (ordinaryPiModTwo prime)) :=
+        Submodule.finrank_mono hle
+  have hdecomp := LinearMap.finrank_range_add_finrank_ker (ordinaryPiModTwo prime)
+  rw [Module.finrank_fintype_fun_eq_card, Fintype.card_fin] at hdecomp
+  omega
+
+#print sig ordinaryClassOfPrime
+#print sig ordinaryClass
+#print sig ordinaryPi
+#print sig ordinaryPiModTwo
+#print sig surjective_ordinaryPiModTwo_iff_twoSpan
+#print sig ordinaryPiModTwo_rawRow
+#print sig fullDataModTwoRelations_eq_matrix_rowSpan
+#print sig fullDataModTwoRelations_eq_ker_of_integral_exact
+#print sig finrank_range_ordinaryPiModTwo_le_twenty_of_raw_relations
+#print axioms ordinaryPi_apply
+#print axioms ordinaryPiModTwo_apply
+#print axioms surjective_ordinaryPiModTwo_iff_twoSpan
+#print axioms ordinaryPiModTwo_rawRow
+#print axioms ordinaryPiModTwo_eq_zero_of_mem_integral_ker
+#print axioms rawRowModTwo_fullData_row
+#print axioms fullDataModTwoRelations_eq_matrix_rowSpan
+#print axioms rawRowModTwoHom_mem_fullDataModTwoRelations_of_mem_integral_span
+#print axioms ordinaryPiModTwo_fullData_row_of_mem_integral_ker
+#print axioms fullDataModTwoRelations_eq_ker_of_integral_exact
+#print axioms finrank_range_ordinaryPiModTwo_le_twenty_of_raw_relations
+#print axioms Elkies28.FinalProof.rank_ge_92618
+
+end
+end Elkies28.K28OrdinaryRankBridge

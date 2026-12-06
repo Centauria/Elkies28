@@ -1,0 +1,11 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m8-review/deps/RankCert2.lean:179:61: warning: This simp argument is unused:
+  toyW0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [toyLead, toyV, toyW1, Mtoy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Elkies28.RankCert2.rank_ge_of_witness_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RankCert2.row_lead_format_capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RankCert2.rank_ge_two_of_combined_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RankCert2.witness_without_rowspace_says_nothing' depends on axioms: [propext, Classical.choice, Quot.sound]
