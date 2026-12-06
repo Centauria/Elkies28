@@ -1,0 +1,8 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerFieldWitnesses.lean:40703:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'product', which is 'noncomputable'
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerFieldWitnesses.lean:81312:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'product', which is 'noncomputable'
+def Elkies28.K28KummerFieldWitnesses.chi110 : K28Cubic.K
+def Elkies28.K28KummerFieldWitnesses.chi110Unit : K28Cubic.Kˣ
+'Elkies28.K28KummerFieldWitnesses.chi110_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Elkies28.K28KummerFieldWitnesses.chi101 : K28Cubic.K
+def Elkies28.K28KummerFieldWitnesses.chi101Unit : K28Cubic.Kˣ
+'Elkies28.K28KummerFieldWitnesses.chi101_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

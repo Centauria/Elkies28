@@ -1,6 +1,8 @@
 param(
     [string]$DependencyPackage = "D:\Spaces\Lean\F2_rank_LB\materials\Elkies28LinearCertMaterials",
-    [int]$Jobs = 4
+    [int]$Jobs = 4,
+    [string]$Target = "K28LargeRamifiedW",
+    [string]$VerificationDirectory = "independence"
 )
 
 $ErrorActionPreference = "Stop"
@@ -17,6 +19,10 @@ New-Item -ItemType Directory -Path $source | Out-Null
 Copy-Item (Join-Path $rankRoot "formal\*.lean") $source
 Copy-Item (Join-Path $rankRoot "checks\VerificationBaseline\migration-sources\repairs\*.lean") $source
 Copy-Item (Join-Path $rankRoot "checks\LowerBoundLocal.lean") $source
+Copy-Item (Join-Path $rankRoot "checks\ClassCharacterDimTwo\ClassCharacterDimTwo.lean") $source
+Copy-Item (Join-Path $rankRoot "checks\ClassCharacterDimTwo\local-replay\big-frobenius\*.lean") $source
+Copy-Item (Join-Path $rankRoot "checks\BDFLocalization\src\TauCeti") $source -Recurse
+Copy-Item (Join-Path $here "vendor\Lib") $source -Recurse
 Copy-Item (Join-Path $here "src\*.lean") $source
 
 $builder = Join-Path $DependencyPackage "OUTPUT\SCRIPTS\build_lean_graph.py"
@@ -24,7 +30,7 @@ Push-Location $DependencyPackage
 try {
     & uv run --offline --no-project --python 3.12.14 python -I $builder `
         --source $source --build $build --logs $logs --jobs $Jobs `
-        --memory-mib 12000 K28LargeRamifiedW
+        --memory-mib 12000 $Target
     if ($LASTEXITCODE -ne 0) {
         throw "Lean graph build failed with exit code $LASTEXITCODE"
     }
@@ -33,7 +39,7 @@ finally {
     Pop-Location
 }
 
-$verification = Join-Path $here "verification\independence"
+$verification = Join-Path (Join-Path $here "verification") $VerificationDirectory
 New-Item -ItemType Directory -Path $verification -Force | Out-Null
 Copy-Item (Join-Path $logs "*") $verification -Recurse -Force
 Write-Output "Replay logs: $verification"

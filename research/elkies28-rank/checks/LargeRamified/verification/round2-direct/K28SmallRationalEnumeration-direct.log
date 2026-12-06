@@ -1,0 +1,37 @@
+theorem Elkies28.K28SmallRamifiedScout.mem_smallRationalPlaces_iff_natGenerator : ∀ (q : HeightOneSpectrum (𝓞 ℚ)),
+  q ∈ smallRationalPlaces ↔
+    Rat.HeightOneSpectrum.natGenerator q = 2 ∨
+      Rat.HeightOneSpectrum.natGenerator q = 3 ∨
+        Rat.HeightOneSpectrum.natGenerator q = 5 ∨
+          Rat.HeightOneSpectrum.natGenerator q = 7 ∨
+            Rat.HeightOneSpectrum.natGenerator q = 11 ∨
+              Rat.HeightOneSpectrum.natGenerator q = 13 ∨
+                Rat.HeightOneSpectrum.natGenerator q = 17 ∨
+                  Rat.HeightOneSpectrum.natGenerator q = 19 ∨ Rat.HeightOneSpectrum.natGenerator q = 48463
+theorem Elkies28.K28SmallRamifiedScout.mem_smallKPlaces_iff_under : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  v ∈ smallKPlaces ↔ HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v) ∈ smallRationalPlaces
+theorem Elkies28.K28SmallRamifiedScout.mem_smallKPlaces_iff_natGenerator_under : ∀
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  v ∈ smallKPlaces ↔
+    Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 2 ∨
+      Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 3 ∨
+        Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 5 ∨
+          Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 7 ∨
+            Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 11 ∨
+              Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 13 ∨
+                Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 17 ∨
+                  Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 19 ∨
+                    Rat.HeightOneSpectrum.natGenerator (HeightOneSpectrum.under (𝓞 ℚ) (ofK28 v)) = 48463
+theorem Elkies28.K28SmallRamifiedScout.place_mem_smallRationalPlaces : ∀ (p : ℕ) (hp : Nat.Prime p),
+  p = 2 ∨ p = 3 ∨ p = 5 ∨ p = 7 ∨ p = 11 ∨ p = 13 ∨ p = 17 ∨ p = 19 ∨ p = 48463 →
+    K28RepeatedLiteral.place p hp ∈ smallRationalPlaces
+'Elkies28.K28SmallRamifiedScout.mem_smallRationalPlaces_iff_natGenerator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallRamifiedScout.mem_smallKPlaces_iff_under' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28SmallRamifiedScout.mem_smallKPlaces_iff_natGenerator_under' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28SmallRamifiedScout.place_mem_smallRationalPlaces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

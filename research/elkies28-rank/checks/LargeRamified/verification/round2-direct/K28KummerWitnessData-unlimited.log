@@ -1,0 +1,18 @@
+theorem Elkies28.K28KummerWitnessData.coe_integralFactor : ∀ (a : ℤ) (n : ℕ),
+  ↑(Elkies28.K28KummerWitnessData.integralFactor a n) = ↑K28Cubic.c1 * Elkies28.K28KummerWitness.relationFactor (↑a) n
+theorem Elkies28.K28KummerWitnessData.integralProduct_ne_zero : ∀ (data : List (ℤ × ℕ)),
+  Elkies28.K28KummerWitnessData.integralProduct data ≠ 0
+def Elkies28.K28KummerWitnessData.chi110_chunks : List (List (ℤ × ℕ))
+def Elkies28.K28KummerWitnessData.chi110_data : List (ℤ × ℕ)
+def Elkies28.K28KummerWitnessData.chi110_integral : 𝓞 K28Cubic.K
+theorem Elkies28.K28KummerWitnessData.chi110_integral_ne_zero : Elkies28.K28KummerWitnessData.chi110_integral ≠ 0
+def Elkies28.K28KummerWitnessData.chi101_chunks : List (List (ℤ × ℕ))
+def Elkies28.K28KummerWitnessData.chi101_data : List (ℤ × ℕ)
+def Elkies28.K28KummerWitnessData.chi101_integral : 𝓞 K28Cubic.K
+theorem Elkies28.K28KummerWitnessData.chi101_integral_ne_zero : Elkies28.K28KummerWitnessData.chi101_integral ≠ 0
+'Elkies28.K28KummerWitnessData.coe_integralFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerWitnessData.integralProduct_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerWitnessData.chi110_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerWitnessData.chi110_integral_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerWitnessData.chi101_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerWitnessData.chi101_integral_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

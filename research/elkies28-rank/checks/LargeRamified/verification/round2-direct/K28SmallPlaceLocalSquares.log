@@ -1,0 +1,31 @@
+D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28SmallPlaceLocalSquares.lean:61:13: warning: This simp argument is unused:
+  integralProduct
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_map] at hxmem
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+theorem Elkies28.K28ActualKummerCharacter.smallPlaceLocalSquareCertificate_of_list : ∀ (u : K28Cubic.Kˣ)
+  (places : List (HeightOneSpectrum (𝓞 K28Cubic.K))),
+  smallKPlaces = {v | v ∈ places} →
+    (∀ v ∈ places, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑u)) → SmallPlaceLocalSquareCertificate u
+theorem Elkies28.K28ActualKummerCharacter.isSquare_algebraMap_list_prod : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K))
+  (xs : List (𝓞 K28Cubic.K)),
+  (∀ x ∈ xs, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) x))) →
+    IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) xs.prod))
+theorem Elkies28.K28ActualKummerCharacter.isSquare_integralProduct_of_odd_mem_sub_one : ∀
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  2 ∉ v.asIdeal →
+    ∀ (data : List (ℤ × ℕ)),
+      (∀ p ∈ data, integralFactor p.1 p.2 - 1 ∈ v.asIdeal) →
+        IsSquare
+          ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) (integralProduct data)))
+'Elkies28.K28ActualKummerCharacter.smallPlaceLocalSquareCertificate_of_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ActualKummerCharacter.isSquare_algebraMap_list_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ActualKummerCharacter.isSquare_integralProduct_of_odd_mem_sub_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

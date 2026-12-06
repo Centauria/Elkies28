@@ -1,0 +1,34 @@
+def Elkies28.K28ActualFunctionals.chi110Functional : (∀ v ∉ smallKPlaces,
+    Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑chi110Unit).log) →
+  (∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑chi110Unit)) →
+    Additive (ClassGroup ↥(smallPlaces.integer FactorField)) ⧸
+        (TwoRankQuotient.twoMap (Additive (ClassGroup ↥(smallPlaces.integer FactorField)))).range →ₗ[ZMod 2]
+      ZMod 2
+def Elkies28.K28ActualFunctionals.chi101Functional : (∀ v ∉ smallKPlaces,
+    Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑chi101Unit).log) →
+  (∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑chi101Unit)) →
+    Additive (ClassGroup ↥(smallPlaces.integer FactorField)) ⧸
+        (TwoRankQuotient.twoMap (Additive (ClassGroup ↥(smallPlaces.integer FactorField)))).range →ₗ[ZMod 2]
+      ZMod 2
+theorem Elkies28.K28ActualFunctionals.chi110Functional_largeRamifiedClass : ∀
+  (heven : ∀ v ∉ smallKPlaces, Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑chi110Unit).log)
+  (hsq : ∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑chi110Unit)) (i : Fin 3),
+  (chi110Functional heven hsq) (largeRamifiedClass i) =
+    Multiplicative.toAdd
+      ((factorCharacter chi110Unit chi110Unit_totallyPositive two_notMem_of_notMem_smallKPlaces heven hsq)
+        (vr i).classGroupMk)
+theorem Elkies28.K28ActualFunctionals.chi101Functional_largeRamifiedClass : ∀
+  (heven : ∀ v ∉ smallKPlaces, Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑chi101Unit).log)
+  (hsq : ∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑chi101Unit)) (i : Fin 3),
+  (chi101Functional heven hsq) (largeRamifiedClass i) =
+    Multiplicative.toAdd
+      ((factorCharacter chi101Unit chi101Unit_totallyPositive two_notMem_of_notMem_smallKPlaces heven hsq)
+        (vr i).classGroupMk)
+'Elkies28.K28ActualFunctionals.chi110Functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ActualFunctionals.chi101Functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ActualFunctionals.chi110Functional_largeRamifiedClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ActualFunctionals.chi101Functional_largeRamifiedClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

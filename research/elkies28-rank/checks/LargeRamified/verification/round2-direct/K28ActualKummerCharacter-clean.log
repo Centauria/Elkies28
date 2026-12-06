@@ -1,0 +1,29 @@
+def Elkies28.K28ActualKummerCharacter.kummerFunctional : (a : K28Cubic.Kˣ) →
+  New.IsTotallyPositive ↑a →
+    (∀ v ∉ smallKPlaces, 2 ∉ v.asIdeal) →
+      (∀ v ∉ smallKPlaces, Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑a).log) →
+        (∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑a)) →
+          Additive (ClassGroup ↥(smallPlaces.integer FactorField)) ⧸
+              (TwoRankQuotient.twoMap (Additive (ClassGroup ↥(smallPlaces.integer FactorField)))).range →ₗ[ZMod 2]
+            ZMod 2
+theorem Elkies28.K28ActualKummerCharacter.kummerFunctional_largeRamifiedClass : ∀ (a : K28Cubic.Kˣ)
+  (ha : New.IsTotallyPositive ↑a) (hodd : ∀ v ∉ smallKPlaces, 2 ∉ v.asIdeal)
+  (heven : ∀ v ∉ smallKPlaces, Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑a).log)
+  (hsq : ∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑a)) (i : Fin 3),
+  (kummerFunctional a ha hodd heven hsq) (largeRamifiedClass i) =
+    Multiplicative.toAdd ((factorCharacter a ha hodd heven hsq) (vr i).classGroupMk)
+theorem Elkies28.K28ActualKummerCharacter.kummerFunctional_largeRamifiedClass_raw : ∀ (a : K28Cubic.Kˣ)
+  (ha : New.IsTotallyPositive ↑a) (hodd : ∀ v ∉ smallKPlaces, 2 ∉ v.asIdeal)
+  (heven : ∀ v ∉ smallKPlaces, Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑a).log)
+  (hsq : ∀ v ∈ smallKPlaces, IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ↑a)) (i : Fin 3),
+  (kummerFunctional a ha hodd heven hsq) (largeRamifiedClass i) =
+    Multiplicative.toAdd
+      ((localizedCharacter a ha hodd heven hsq)
+        ((ClassGroup.extendedHom FactorIntegers ↥(smallPlaces.integer FactorField)) (vr i).classGroupMk))
+'Elkies28.K28ActualKummerCharacter.kummerFunctional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ActualKummerCharacter.kummerFunctional_largeRamifiedClass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ActualKummerCharacter.kummerFunctional_largeRamifiedClass_raw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

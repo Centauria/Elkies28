@@ -12,10 +12,15 @@ chi110 :
     (Additive (ClassGroup (smallPlaces.integer FactorField))) →ₗ[ZMod 2] ZMod 2
 ```
 
-以及它在 `largeRamifiedClass 0`、`largeRamifiedClass 2`、`largeRamifiedClass 1`
-上的实际求值 `1,1,0`。`chi101` 及相应 `1,0,1` 求值也尚未构造。
-因此不存在可以诚实交付的严格独立性证明；也没有把外部报告中的数值当成 Lean
-已完成的求值。
+以及它在真实三个大分歧类上的求值。`chi101` 也尚未构造，因此不存在可以诚实交付的
+严格独立性证明。三个大分歧素理想上的 ordinary-character Frobenius 数值现已在 Lean
+中逐项证明；它们还不是 localized class-group quotient 上的加性泛函。
+
+后续已新增 `src/K28ActualKummerCharacter.lean`、`src/K28KummerArtinBridge.lean`、
+`src/K28ActualFunctionals.lean` 和 `src/K28ActualCharacterData.lean`：它们把真实的
+Kummer descent、Artin transport 和三类求值接起来，但两个 χ 仍各自携带尚未数值证明的
+`heven` 和 `hsq` 输入。这些输入没有被当作最终结论的前提接受；`src/K28LargeRamifiedDimTwo.lean`
+因此只是条件式装配，不能称为已经证得的 `dim W = 2`。
 
 ## 已完成的真实对象形式化
 
@@ -36,9 +41,10 @@ chi110 :
    求值都是参数，没有实例化到 K28。
 2. `ClassCharacterDimTwo/Claim.md:151-155` 和 `README.md:56-62` 明确说明外部
    principal-ideal/Kummer/Artin 计算尚未导入 Lean。
-3. 原始外部支持表已恢复到本地重放目录；`src/K28KummerWitness.lean` 的真实 K28
-   Kummer witness 基础设施已直接编译。自动生成的大支持表文件仍有确定性 heartbeat
-   超时，未作为成功 Lean 交付；这些数值尚不是 ideal-square、类特征或独立性证明。
+3. 原始外部支持表已恢复。`src/K28KummerWitnessData.lean` 中的 80,494 个实际 K28 整数
+   因子、两个非零乘积和 `src/K28KummerTotalPositivity.lean` 中的全正性已直接编译，
+   公理均仅为标准三公理。三个大分歧位的实际 Frobenius 数值也已编译；这仍不等于所有
+   小位的局部平方或非小位偶赋值，因此不能据此宣称已构造出 localized quotient 上的 χ。
 4. `BigPrimeKummer.lean` 的 `deriv_mem_w`、`deriv_not_mem_w_sq`、
    `deriv_not_mem_u` 只是局部赋值；`largeRamified_hrel` 只给出 `2r+u=0`。二者都未
    被错误地用作独立性的替代证明。
@@ -57,14 +63,15 @@ chi110 :
 
 ## 求值顺序
 
-外部 `ClassCharacterDimTwo` 报告的顺序是 `(20650099, P2, P1)`，而真实 `vr` 的顺序
-是 `(20650099, P1, P2)`。因此若未来导入外部构造，报告中的 `110/101` 在
-`(largeRamifiedClass 0, largeRamifiedClass 1, largeRamifiedClass 2)` 顺序下应写成：
+`ClassCharacterDimTwo/local-replay/big-frobenius/FinalBits.lean` 已证明真实 ordinary
+character 的数值，并以 `src/K28ActualCharacterData.lean` 接入条件式泛函装配。按真实
+`(largeRamifiedClass 0, largeRamifiedClass 1, largeRamifiedClass 2)` 顺序：
 
 - `chi110`: `101`；
 - `chi101`: `110`。
 
-这是顺序换算，不是已完成的 Lean 求值，也不是对报告数值的纠错。
+这些是已编译的 ordinary-character/Frobenius 求值。只有在两个 χ 的真实 `heven` 和
+`hsq` 全部补齐后，它们才构成 localized quotient 上加性泛函的独立性求值；目前尚未完成。
 
 ## 编译与公理
 
