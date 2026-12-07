@@ -20,6 +20,8 @@ in `src/K28ActualEvenValuations.lean` and the tracked norm-certificate sources.
 
 For an independent check of the final theorem and its audit, run from the
 repository root: `./research/elkies28-rank/checks/LargeRamified/replay-final-audit.ps1`.
+Use `-DependencyPackage <path>` and optionally `-Jobs <n>` to select the pinned
+dependency installation and parallelism.
 This targets `K28FinalAudit`; the underlying graph script also accepts
 `-Target K28FinalDimTwo`.  After a completed run,
 `extend-final-audit.ps1 -RunDirectory <local-replay-run>` verifies the saved
