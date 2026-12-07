@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$Module,
     [string]$SourceDirectory = (Join-Path $PSScriptRoot 'src'),
-    [string]$CachedDependencyDirectory = "",
+    [string[]]$CachedDependencyDirectory = @(),
     [int]$MemoryMiB = 6144
 )
 
@@ -30,8 +30,8 @@ $roots = @(
 )
 $missing = $roots | Where-Object { -not (Test-Path $_ -PathType Container) }
 if ($missing) { throw "Missing known cached dependency directories: $missing" }
-if ($CachedDependencyDirectory) {
-    $cachedPath = (Resolve-Path $CachedDependencyDirectory).Path
+foreach ($cacheDir in $CachedDependencyDirectory) {
+    $cachedPath = (Resolve-Path $cacheDir).Path
     if (-not (Test-Path $cachedPath -PathType Container)) {
         throw "Missing explicit verified cache: $cachedPath"
     }

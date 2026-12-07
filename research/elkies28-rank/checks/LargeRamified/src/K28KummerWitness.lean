@@ -39,7 +39,8 @@ theorem rawAlpha_not_rational : rawAlpha ∉ (algebraMap ℚ K28Cubic.K).range :
   field_simp [hc] at hq ⊢
   linear_combination -hq
 
-/-- A relation factor `a + (n+1) * alpha`; storing `n` makes positivity immediate. -/
+/-- A relation factor `a + (n+1) * alpha`; storing `n` makes the scalar
+coefficient of `rawAlpha` visibly nonzero. -/
 def relationFactor (a : ℚ) (n : ℕ) : K28Cubic.K :=
   algebraMap ℚ K28Cubic.K a + ((n : ℚ) + 1) • rawAlpha
 

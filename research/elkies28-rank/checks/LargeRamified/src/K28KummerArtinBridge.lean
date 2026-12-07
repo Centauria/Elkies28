@@ -64,6 +64,27 @@ lemma classGroupChar_fractionalIdealCharacter
   obtain ⟨I, rfl⟩ := QuotientGroup.mk'_surjective (toPrincipalIdeal R K).range q
   simp [Elkies28.classGroupChar, fractionalIdealCharacter]
 
+lemma classGroupChar_fractionalIdealCharacter_apply
+    (κ : ClassGroup R →* Multiplicative (ZMod 2)) (c : ClassGroup R) :
+    Elkies28.classGroupChar (fractionalIdealCharacter (K := K) κ)
+      (fractionalIdealCharacter_principal (K := K) κ) c = κ c := by
+  rw [classGroupChar_fractionalIdealCharacter]
+
+/-- A class character as a linear functional on the class group modulo squares. -/
+def localizedClassGroupFunctional (κ : ClassGroup R →* Multiplicative (ZMod 2)) :
+    (Additive (ClassGroup R) ⧸
+      (TwoRankQuotient.twoMap (Additive (ClassGroup R))).range) →ₗ[ZMod 2] ZMod 2 :=
+  Elkies28.classGroupFunctional (K := K) (fractionalIdealCharacter (K := K) κ)
+    (fractionalIdealCharacter_principal (K := K) κ)
+
+lemma localizedClassGroupFunctional_modTwoQuot
+    (κ : ClassGroup R →* Multiplicative (ZMod 2)) (c : ClassGroup R) :
+    localizedClassGroupFunctional (K := K) κ
+      (ClassRankMatrix.modTwoQuot (Additive (ClassGroup R)) (Additive.ofMul c)) =
+        Multiplicative.toAdd (κ c) := by
+  rw [localizedClassGroupFunctional, Elkies28.classGroupFunctional_modTwoQuot,
+    classGroupChar_fractionalIdealCharacter_apply]
+
 section QuadraticArtin
 
 variable {G : Type} [Group G] [TopologicalSpace G] [IsTopologicalGroup G]

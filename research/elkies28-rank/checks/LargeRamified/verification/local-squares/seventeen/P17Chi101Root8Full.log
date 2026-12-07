@@ -1,0 +1,1 @@
+'SeventeenCertificate.SimpleRoot8.root8_chi101_isSquare_at_v' depends on axioms: [propext, Classical.choice, Quot.sound]

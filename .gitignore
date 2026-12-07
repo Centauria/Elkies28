@@ -1,6 +1,8 @@
 .scratch/
 .skill/
 .ultramath/
+**/local-replay/
+**/__pycache__/
 *.olean
 *.olean.*
 *.ilean
@@ -8,3 +10,26 @@
 *.trace
 *.ir
 *.ir.*
+
+# Python and local replay state
+*.py[cod]
+*.partial.*
+*.verified.json
+**/run.jsonl
+!**/verification/**/run.jsonl
+
+# Lean build products
+**/build/
+**/build-resumable/
+*.server
+
+# Keep only curated verification logs in version control.
+*.log
+!**/verification/**/*.log
+
+# Large generated scout outputs already promoted into LargeRamified/src.
+research/elkies28-rank/checks/LargeRamified/evenness-scout/generated/
+research/elkies28-rank/checks/LargeRamified/p3-chi101-scout/P3R0Full/
+research/elkies28-rank/checks/LargeRamified/p3-chi101-scout/P3R1Full/
+research/elkies28-rank/checks/LargeRamified/p3-chi101-scout/P3R2Full/
+research/elkies28-rank/checks/LargeRamified/small-eleven-thirteen-scout/P11R1Full/

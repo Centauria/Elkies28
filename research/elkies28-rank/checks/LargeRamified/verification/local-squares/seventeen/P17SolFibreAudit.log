@@ -1,0 +1,16 @@
+theorem Elkies28.K28KummerCertificates.chi110_squareOfSeventeen : squareOnFibre chi110_integral 17
+theorem Elkies28.K28KummerCertificates.chi101_squareOfSeventeen : squareOnFibre chi101_integral 17
+theorem Elkies28.K28KummerCertificates.chi110_squareOfSeventeen_expanded : ∀ v ∈ smallKPlaces,
+  Ideal.absNorm (Ideal.under ℤ v.asIdeal) = 17 →
+    IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi110_integral))
+theorem Elkies28.K28KummerCertificates.chi101_squareOfSeventeen_expanded : ∀ v ∈ smallKPlaces,
+  Ideal.absNorm (Ideal.under ℤ v.asIdeal) = 17 →
+    IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi101_integral))
+'Elkies28.K28KummerCertificates.chi110_squareOfSeventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerCertificates.chi101_squareOfSeventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerCertificates.chi110_squareOfSeventeen_expanded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28KummerCertificates.chi101_squareOfSeventeen_expanded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
