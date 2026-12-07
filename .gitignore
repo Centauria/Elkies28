@@ -1,8 +1,9 @@
-.scratch/
-.skill/
-.ultramath/
-**/local-replay/
-**/__pycache__/
+# Lake workspace and local dependency/build products
+.lake/
+**/build/
+**/build-resumable/
+
+# Lean compiler products
 *.olean
 *.olean.*
 *.ilean
@@ -11,24 +12,17 @@
 *.ir
 *.ir.*
 
-# Python and local replay state
-*.py[cod]
+# Local logs, replay streams and verification receipts
+*.log
 *.partial.*
 *.verified.json
 **/run.jsonl
 **/verification/**/plan.json
 
-# Lean build products
-**/build/
-**/build-resumable/
+# Local Python/tooling caches
+**/__pycache__/
+*.py[cod]
+.scratch/
+.skill/
+.ultramath/
 *.server
-
-# Raw compiler logs and replay streams stay local; source and audit summaries are tracked.
-*.log
-
-# Large generated scout outputs already promoted into LargeRamified/src.
-research/elkies28-rank/checks/LargeRamified/evenness-scout/generated/
-research/elkies28-rank/checks/LargeRamified/p3-chi101-scout/P3R0Full/
-research/elkies28-rank/checks/LargeRamified/p3-chi101-scout/P3R1Full/
-research/elkies28-rank/checks/LargeRamified/p3-chi101-scout/P3R2Full/
-research/elkies28-rank/checks/LargeRamified/small-eleven-thirteen-scout/P11R1Full/
