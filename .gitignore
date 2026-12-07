@@ -16,6 +16,7 @@
 *.partial.*
 *.verified.json
 **/run.jsonl
+**/verification/**/plan.json
 
 # Lean build products
 **/build/
