@@ -1,6 +1,0 @@
-PASS: delta numerator = deltaLeanQuotient*h; both integer lists exact
-PASS: minimal rational sign-only delta repair has zero remainder and Lean quotient/c1^3
-PASS: eta numerator = etaLeanQuotient*h; both integer lists exact
-PASS: P5 Dtheta=C+B*eta+eta^2, eta=(theta^2+theta-2)/125, quotient=(-2-theta)*h
-PASS: transportD*theta=transportC0+transportC1*delta+delta^2, quotient=(-theta-2deltaU)*h
-PASS: exact rational and integer normalizations agree

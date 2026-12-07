@@ -1,6 +1,0 @@
-<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\ClassField\LocalDuality\KummerFiniteness.lean:325:4: warning: `simp` already closes the goal
-
-Hint: Use `simp` instead of `simpa`:
-  [apply] simp only [← map_nsmul, hy, hx]
-
-Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

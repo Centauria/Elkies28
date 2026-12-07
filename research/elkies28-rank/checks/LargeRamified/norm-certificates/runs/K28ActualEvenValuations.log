@@ -1,6 +1,0 @@
-theorem Elkies28.K28NormCert.chi110_even_off_small : ∀ v ∉ smallKPlaces,
-  Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑chi110Unit).log
-'Elkies28.K28NormCert.chi110_even_off_small' depends on axioms: [propext, Classical.choice, Quot.sound]
-theorem Elkies28.K28NormCert.chi101_even_off_small : ∀ v ∉ smallKPlaces,
-  Even ((HeightOneSpectrum.valuation K28Cubic.K v) ↑chi101Unit).log
-'Elkies28.K28NormCert.chi101_even_off_small' depends on axioms: [propext, Classical.choice, Quot.sound]

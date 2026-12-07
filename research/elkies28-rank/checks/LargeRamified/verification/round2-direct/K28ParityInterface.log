@@ -1,3 +1,0 @@
-'Elkies28.K28KummerWitness.k28_product_localized_square_of_even_counts' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

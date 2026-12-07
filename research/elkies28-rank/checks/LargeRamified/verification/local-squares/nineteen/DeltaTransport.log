@@ -1,1 +1,0 @@
-'Elkies28.ValuationCompleteness.Delta17.delta_transport' depends on axioms: [propext, Classical.choice, Quot.sound]

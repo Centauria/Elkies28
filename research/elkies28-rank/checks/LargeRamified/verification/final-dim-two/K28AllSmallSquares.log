@@ -1,4 +1,0 @@
-theorem Elkies28.K28KummerCertificates.chi110_allSmallSquares : allSmallSquares chi110_integral
-theorem Elkies28.K28KummerCertificates.chi101_allSmallSquares : allSmallSquares chi101_integral
-'Elkies28.K28KummerCertificates.chi110_allSmallSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28KummerCertificates.chi101_allSmallSquares' depends on axioms: [propext, Classical.choice, Quot.sound]

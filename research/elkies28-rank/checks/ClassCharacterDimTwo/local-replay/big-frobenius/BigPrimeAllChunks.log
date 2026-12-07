@@ -1,4 +1,0 @@
-'Elkies28.BigFrobenius.chi110_chunk_000_allBigResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.BigFrobenius.chi110_chunk_157_allBigResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.BigFrobenius.chi101_chunk_000_allBigResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.BigFrobenius.chi101_chunk_157_allBigResidue' depends on axioms: [propext, Classical.choice, Quot.sound]

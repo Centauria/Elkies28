@@ -1,8 +1,0 @@
-<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root0Full.lean:41053:46: warning: This simp argument is unused:
-  List.mem_singleton
-
-Hint: Omit it from the simp argument list.
-  [apply] simp only [chi110P3R0Groups, List.mem_cons] at hgroup
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-'Elkies28.P3LocalSquares.chi110_p3r0_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

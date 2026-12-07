@@ -1,4 +1,0 @@
-'New.IsLocalGalois.card_kummer_cocycles' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.IsLocalGalois.finite_ker_natCast_Z1_unitsModule' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.IsLocalGalois.card_ker_natCast_Z1_unitsModule' depends on axioms: [propext, Classical.choice, Quot.sound]
-'New.IsLocalGalois.finite_Z1' depends on axioms: [propext, Classical.choice, Quot.sound]

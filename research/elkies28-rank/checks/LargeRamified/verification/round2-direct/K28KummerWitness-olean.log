@@ -1,9 +1,0 @@
-def Elkies28.K28KummerWitness.rawAlpha : K28Cubic.K
-theorem Elkies28.K28KummerWitness.rawAlpha_not_rational : Elkies28.K28KummerWitness.rawAlpha ∉
-  (algebraMap ℚ K28Cubic.K).range
-theorem Elkies28.K28KummerWitness.relationFactor_ne_zero : ∀ (a : ℚ) (n : ℕ),
-  Elkies28.K28KummerWitness.relationFactor a n ≠ 0
-theorem Elkies28.K28KummerWitness.product_ne_zero : ∀ (data : List (ℚ × ℕ)), Elkies28.K28KummerWitness.product data ≠ 0
-'Elkies28.K28KummerWitness.rawAlpha_not_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28KummerWitness.relationFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28KummerWitness.product_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

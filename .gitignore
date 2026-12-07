@@ -16,16 +16,14 @@
 *.partial.*
 *.verified.json
 **/run.jsonl
-!**/verification/**/run.jsonl
 
 # Lean build products
 **/build/
 **/build-resumable/
 *.server
 
-# Keep only curated verification logs in version control.
+# Raw compiler logs and replay streams stay local; source and audit summaries are tracked.
 *.log
-!**/verification/**/*.log
 
 # Large generated scout outputs already promoted into LargeRamified/src.
 research/elkies28-rank/checks/LargeRamified/evenness-scout/generated/

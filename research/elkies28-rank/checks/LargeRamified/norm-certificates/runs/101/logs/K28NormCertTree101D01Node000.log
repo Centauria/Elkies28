@@ -1,5 +1,0 @@
-lake --dir <DEPENDENCY_ROOT>\OUTPUT\DEPS env lean --memory=6144 --threads=1 --root=<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-101-full -o <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-101-full\build-resumable\K28NormCertTree101D01Node000.partial.olean <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-101-full\K28NormCertTree101D01Node000.lean
-'Elkies28.K28NormCert.Tree101.D01Node000.stream_checked' depends on axioms: [propext]
-'Elkies28.K28NormCert.Tree101.D01Node001.stream_checked' depends on axioms: [propext]
-'Elkies28.K28NormCert.Tree101.D01Node002.stream_checked' depends on axioms: [propext]
-'Elkies28.K28NormCert.Tree101.D01Node003.stream_checked' depends on axioms: [propext]

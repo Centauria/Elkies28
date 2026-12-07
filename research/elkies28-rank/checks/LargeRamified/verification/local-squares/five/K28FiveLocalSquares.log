@@ -1,4 +1,0 @@
-theorem Elkies28.K28KummerFive.chi110_squareOnFibre_five : squareOnFibre chi110_integral 5
-theorem Elkies28.K28KummerFive.chi101_squareOnFibre_five : squareOnFibre chi101_integral 5
-'Elkies28.K28KummerFive.chi110_squareOnFibre_five' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28KummerFive.chi101_squareOnFibre_five' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,7 +1,0 @@
-'Elkies28.ParityCertificate.intValuation_eq_exp_neg_of_mem_pow_not_mem_pow_succ' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'Elkies28.ParityCertificate.count_spanSingleton_algebraMap_eq_natCast_of_mem_pow_not_mem_pow_succ' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'Elkies28.ParityCertificate.primeOverTheta_asIdeal_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]

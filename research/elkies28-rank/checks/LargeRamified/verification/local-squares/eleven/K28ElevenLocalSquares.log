@@ -1,4 +1,0 @@
-theorem Elkies28.K28KummerCertificates.chi110_squareOfEleven : squareOnFibre chi110_integral 11
-theorem Elkies28.K28KummerCertificates.chi101_squareOfEleven : squareOnFibre chi101_integral 11
-'Elkies28.K28KummerCertificates.chi110_squareOfEleven' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28KummerCertificates.chi101_squareOfEleven' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,2 +1,0 @@
-theorem ramifiedTwo_eq_secondTwo : Elkies28.RamifiedTwoRepair.ramifiedTwo = Elkies28.K28KummerTwo.secondTwo
-'ramifiedTwo_eq_secondTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

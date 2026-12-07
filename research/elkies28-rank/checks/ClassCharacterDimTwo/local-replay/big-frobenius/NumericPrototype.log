@@ -1,1 +1,0 @@
-'Elkies28.BigFrobenius.big_nonsquare_15669830' depends on axioms: [propext, Classical.choice, Quot.sound]

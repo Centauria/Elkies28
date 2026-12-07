@@ -1,4 +1,0 @@
-lake --dir <DEPENDENCY_ROOT>\OUTPUT\DEPS env lean --memory=6144 --threads=1 --root=<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full -o <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full\build-resumable\K28NormCertTree110D04Node008.partial.olean <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\norm-certificate-generator\generated-tree-110-full\K28NormCertTree110D04Node008.lean
-warning: failed to query latest release, using existing version 'leanprover/lean4:v4.36.0'
-'Elkies28.K28NormCert.Tree110.D04Node008.stream_checked' depends on axioms: [propext]
-'Elkies28.K28NormCert.Tree110.D04Node009.stream_checked' depends on axioms: [propext]

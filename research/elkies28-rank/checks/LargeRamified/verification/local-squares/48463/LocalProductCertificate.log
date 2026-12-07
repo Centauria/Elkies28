@@ -1,4 +1,0 @@
-'Elkies28.PositivityScout.prod_sub_pow_sum_mul_prod_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.PositivityScout.isSquare_algebraMap_prod_of_row_certificates' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
