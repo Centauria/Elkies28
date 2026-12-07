@@ -1,17 +1,13 @@
-# Verification-record sanitization
+# Verification records
 
-The tracked verification records are compiler/audit outputs, not proof inputs.
-Machine-specific path prefixes have been replaced by `<WORKSPACE>`,
-`<DEPENDENCY_ROOT>`, and `<USER_HOME>`.  The theorem statements, Lean
-signatures, diagnostics, exit statuses, and `#print axioms` output are left
-unchanged.
+Raw branch-generated compiler logs and replay streams were removed in the
+standalone commit `911870d`; they are not proof inputs and are not required for
+compilation.  The tracked evidence is the Lean source, the final audit source,
+and the independent replay scripts.
 
-`sanitize_verification_logs.py` performs this deterministic redaction only on
-already tracked `.log`, `.jsonl`, and `.verified.json` records.  Before changing
-a record it saves the original bytes under the ignored
-`local-replay/raw-log-archive/` directory.  The script's default mode is a dry
-run; use `--apply` to reproduce the redaction locally.
+`sanitize_verification_logs.py` is retained only as an optional local utility
+for older records.  It is not run by the proof or replay scripts.  Any raw logs
+or archives under `local-replay/` remain ignored local artifacts.
 
 For a mathematical recheck, use the Lean sources and the independent replay
-scripts rather than treating these records as evidence by assertion.  The raw
-logs are not needed to compile the sources.
+scripts rather than treating historical records as evidence by assertion.

@@ -1,9 +1,9 @@
 # K28 final dimension certificate
 
-The promoted source `src/K28FinalDimTwo.lean` was compiled with Lean 4.36 by
-`replay-local.ps1` (exit status 0).  Its successful log is
-`K28FinalDimTwo.log` in this directory.  It contains the complete signatures and
-axiom reports for:
+The promoted source `src/K28FinalDimTwo.lean` and its audit source
+`src/K28FinalAudit.lean` were compiled with Lean 4.36.  The audit source prints
+the complete signatures and axiom reports for the declarations below; raw
+machine-specific logs are intentionally not tracked.
 
 - `chi110_actualFunctional` and `chi101_actualFunctional`, the two genuine
   localized additive class-character functionals;
@@ -13,12 +13,14 @@ axiom reports for:
 - `dimW_eq_two : Module.finrank (ZMod 2) largeRamifiedW = 2`.
 
 Every listed declaration has exactly the axioms `propext`, `Classical.choice`,
-and `Quot.sound`.  `K28AllSmallSquares.log` records the nine actual small-fibre
-inputs (2, 3, 5, 7, 11, 13, 17, 19, 48463), and the full-source even-valuation
-certificates are retained in the earlier `independence` verification records.
+and `Quot.sound`, as printed by `K28FinalAudit.lean`.  The nine actual
+small-fibre inputs (2, 3, 5, 7, 11, 13, 17, 19, 48463) are assembled in
+`src/K28AllSmallSquares.lean`; the full-source even-valuation certificates are
+in `src/K28ActualEvenValuations.lean` and the tracked norm-certificate sources.
 
-The separate clean source-graph replay is `local-replay/independence-20261207-133832`.
-It is a source/build receipt trail, not a new mathematical premise; its final
-status must be checked before treating the independent replay as complete.
+For an independent check, run from the repository root:
+`./research/elkies28-rank/checks/LargeRamified/replay-independence.ps1 -Target K28FinalDimTwo -VerificationDirectory final-dim-two-cft25 -Jobs 2`.
+The replay writes machine-specific logs only under ignored local replay/output
+paths; they are not mathematical premises or required source inputs.
 No `sorry`, `native_decide`, abstract substitute class group, or additional
 axiom is used by the final theorem.
