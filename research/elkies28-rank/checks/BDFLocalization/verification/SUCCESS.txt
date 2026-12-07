@@ -1,1 +1,0 @@
-SUCCESS: BDF/localization and actual cubic coverage fully replayed; not analytic BDF generation or hg.

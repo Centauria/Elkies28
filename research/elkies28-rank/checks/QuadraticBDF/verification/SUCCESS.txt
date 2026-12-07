@@ -1,1 +1,0 @@
-SUCCESS: actual quadratic CFT/Landau generators with Re>31/32 only; BDF/half-plane and hg remain open.

@@ -1,9 +1,0 @@
-{
-  "modules": 1351,
-  "targets": [
-    "DirectExportAudit",
-    "FullData.Exact"
-  ],
-  "fresh": true,
-  "results": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/review-elkies28-final/own-replay/logs/results.jsonl"
-}

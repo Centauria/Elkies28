@@ -1,5 +1,0 @@
-UpstreamWithoutShim	1	expected_1	0
-MetadataShim	0	expected_0	1
-UpstreamWithMetadataShim	0	expected_0	3
-LowerBoundLocal_upstreamTarget	0	expected_0	74
-UpstreamTargetAdapter	0	expected_0	3

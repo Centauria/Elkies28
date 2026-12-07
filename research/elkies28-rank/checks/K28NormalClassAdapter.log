@@ -1,1 +1,0 @@
-'Elkies28.NormalClassAdapter.classRank_le_twenty_normalCubic' depends on axioms: [propext, Classical.choice, Quot.sound]

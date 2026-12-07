@@ -1,2 +1,0 @@
-DIRECT CSR AUDIT PASS: all 128 source masks equal bitsets of literal CSR rows 0..127; srcV is identity
-Read the generated Lean source only through the deterministic generator and these explicitly compared vectors; no final Rank 92618 inference.

@@ -1,3 +1,0 @@
-import LocalizedThirteenInterface
-#check @Elkies28.ERHAudit.classTorsionRank2_le_thirteen_of_localization_certificate
-#print axioms Elkies28.ERHAudit.classTorsionRank2_le_thirteen_of_localization_certificate

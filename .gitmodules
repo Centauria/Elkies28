@@ -1,9 +1,0 @@
-[submodule "research/elkies28-rank/papers/01-yuan-zhang-averaged-colmez"]
-	path = research/elkies28-rank/papers/01-yuan-zhang-averaged-colmez
-	url = /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.submodules/01-yuan-zhang-averaged-colmez.git
-[submodule "research/elkies28-rank/papers/02-dasgupta-kakde-brumer-stark"]
-	path = research/elkies28-rank/papers/02-dasgupta-kakde-brumer-stark
-	url = /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.submodules/02-dasgupta-kakde-brumer-stark.git
-[submodule "research/elkies28-rank/papers/03-dksw-brumer-stark-z"]
-	path = research/elkies28-rank/papers/03-dksw-brumer-stark-z
-	url = /workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.submodules/03-dksw-brumer-stark-z.git

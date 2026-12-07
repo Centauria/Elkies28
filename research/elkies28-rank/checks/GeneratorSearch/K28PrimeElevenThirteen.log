@@ -1,8 +1,0 @@
-'Elkies28.K28PrimeElevenThirteen.card_primesOver_eta_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28PrimeElevenThirteen.Eleven.normalizedFactors_q' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28PrimeElevenThirteen.Eleven.card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28PrimeElevenThirteen.Thirteen.normalizedFactors_q' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'Elkies28.K28PrimeElevenThirteen.Thirteen.card_primesOver' depends on axioms: [propext, Classical.choice, Quot.sound]
-primes11/13 3.84 sec 6828444 KiB

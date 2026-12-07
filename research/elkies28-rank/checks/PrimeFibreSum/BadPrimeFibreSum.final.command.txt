@@ -1,1 +1,0 @@
-/usr/bin/time -f elapsed=%E\ maxrss=%MKB lean -o BadPrimeFibreSum.olean -i BadPrimeFibreSum.ilean BadPrimeFibreSum.lean

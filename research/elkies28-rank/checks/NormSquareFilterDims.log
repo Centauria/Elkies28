@@ -1,5 +1,0 @@
-dim K_S^x/K_S^x^2 = 26 + 2 + 1 = 29
-dim Q_S^x/Q_S^x^2 = 12 + 1 = 13
-dim ker(N mod squares) = 29 - 13 = 16
-BK constant u + n = 2 + 6 = 8
-checks OK: norm condition reduces 29 by exactly the rational part 13, leaving 16 (not 8)

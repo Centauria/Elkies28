@@ -1,7 +1,0 @@
-lean=Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
-utc_start=2026-12-01T03:50:45Z
-descent_olean_path=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/descent-export
-clean_olean_path=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/unit-space-review/m5/.clean-build
-utc_end=2026-12-01T03:51:01Z
-forbidden_token_scan=clean
-log_sorryAx_error_scan=clean

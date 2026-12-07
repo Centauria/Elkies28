@@ -1,1 +1,0 @@
-SUCCESS: independently copied upstream target/metadata/lower-bound/literal adapter compiled; all gates passed.

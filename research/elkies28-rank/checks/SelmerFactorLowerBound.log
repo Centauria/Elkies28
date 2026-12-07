@@ -1,5 +1,0 @@
-'Elkies28.Bound.selmerGroupFactor_eq_selmer' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.Bound.natCard_selmerGroupFactor_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.Bound.natCard_selmerGroupFactor_ge_pow29' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.Bound.bk_false_of_dim_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.Bound.payload_bk_inconsistent' depends on axioms: [propext, Classical.choice, Quot.sound]
