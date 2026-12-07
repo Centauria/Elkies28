@@ -1,4 +1,4 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root0Full.lean:41053:46: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root0Full.lean:41053:46: warning: This simp argument is unused:
   List.mem_singleton
 
 Hint: Omit it from the simp argument list.

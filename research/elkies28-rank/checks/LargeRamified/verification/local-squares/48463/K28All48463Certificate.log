@@ -1,4 +1,4 @@
-SOURCE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28All48463Certificate.lean
+SOURCE <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28All48463Certificate.lean
 SHA256 F87F9CBF5F07D90F03ACF155EB2919EA32FEFB3D8DBADFCA1B582E8954F18877
 Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 theorem Elkies28.K28Small48463.All48463.chi110Unit_small48463_ramified_isSquare : IsSquare

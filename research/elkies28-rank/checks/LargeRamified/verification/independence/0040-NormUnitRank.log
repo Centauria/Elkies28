@@ -1,10 +1,10 @@
-[meter] request {"utc": "2026-12-05T19:53:43.360861+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormUnitRank.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormUnitRank.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0040-NormUnitRank.log"}
-[meter] spawn {"utc": "2026-12-05T19:53:43.361863+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormUnitRank.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormUnitRank.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormUnitRank.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormUnitRank.lean"}
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:19:0: warning: Definition `Elkies28.NormUnitClass.modPowZMod2Module` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+[meter] request {"utc": "2026-12-05T19:53:43.360861+00:00", "cwd": "<DEPENDENCY_ROOT>", "requested_argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormUnitRank.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormUnitRank.lean"], "timeout_seconds": 7200.0, "log": "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0040-NormUnitRank.log"}
+[meter] spawn {"utc": "2026-12-05T19:53:43.361863+00:00", "cwd": "<DEPENDENCY_ROOT>", "argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormUnitRank.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormUnitRank.lean"], "command_line": "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\NormUnitRank.olean <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\NormUnitRank.lean"}
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:19:0: warning: Definition `Elkies28.NormUnitClass.modPowZMod2Module` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
 definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:28:0: warning: Definition `Elkies28.NormUnitClass.unitNormRangeZMod2Module` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:28:0: warning: Definition `Elkies28.NormUnitClass.unitNormRangeZMod2Module` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
 definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:59:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:59:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -12,7 +12,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:61:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:61:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -20,7 +20,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:62:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:62:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -28,7 +28,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:63:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:63:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -36,7 +36,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:64:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:64:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -44,7 +44,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:145:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:145:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -52,7 +52,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:149:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:149:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -60,7 +60,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:157:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:157:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -68,7 +68,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:166:4: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\NormUnitRank.lean:166:4: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.

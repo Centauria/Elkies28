@@ -1,4 +1,4 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\small-five-square-scout\P5Chi110VTwoFull.lean:40923:48: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\small-five-square-scout\P5Chi110VTwoFull.lean:40923:48: warning: This simp argument is unused:
   List.mem_singleton
 
 Hint: Omit it from the simp argument list.

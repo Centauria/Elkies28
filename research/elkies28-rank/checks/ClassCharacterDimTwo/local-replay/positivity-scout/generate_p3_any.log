@@ -1,12 +1,12 @@
 chi110 rows 40292 sum e 21212 half 10606 digit product mod3 1 max e 11 max N 17 neg digits 20212
 chi101 rows 40202 sum e 21080 half 10540 digit product mod3 1 max e 11 max N 17 neg digits 20154
-WROTE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\p3-r2-rows.json bytes 6856744 elapsed 0.21542143821716309 ALL_EXACT
+WROTE <WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\p3-r2-rows.json bytes 6856744 elapsed 0.21542143821716309 ALL_EXACT
 chi110 root 0 groups 43 sum e 21688 negative digits 20072 max depth 15
-WROTE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root0Full.lean 4333568 bytes
+WROTE <WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root0Full.lean 4333568 bytes
 chi101 root 0 groups 46 sum e 21494 negative digits 19944 max depth 15
-WROTE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi101Root0Full.lean 4327524 bytes
+WROTE <WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi101Root0Full.lean 4327524 bytes
 chi110 root 1 groups 39 sum e 21388 negative digits 20148 max depth 13
-WROTE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root1Full.lean 4332076 bytes
+WROTE <WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi110Root1Full.lean 4332076 bytes
 chi101 root 1 groups 34 sum e 21284 negative digits 20268 max depth 12
-WROTE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi101Root1Full.lean 4316860 bytes
+WROTE <WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\P3Chi101Root1Full.lean 4316860 bytes
 ALL_EXACT_PYTHON_DATA elapsed 0.5275392532348633

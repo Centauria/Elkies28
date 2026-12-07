@@ -1,7 +1,7 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28OddUnitSquare.lean:45:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28OddUnitSquare.lean:45:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28OddUnitSquare.lean:45:74: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28OddUnitSquare.lean:45:74: warning: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 theorem Elkies28.K28ActualKummerCharacter.isSquare_of_odd_residue_square : ∀ {K : Type} [inst : Field K]

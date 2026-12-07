@@ -1,4 +1,4 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\P17SolFibre.lean:16:14: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\P17SolFibre.lean:16:14: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
 

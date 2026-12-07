@@ -1,76 +1,76 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:139:18: warning: Overlapping instance parameters in `ideleClassHom`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:139:18: warning: Overlapping instance parameters in `ideleClassHom`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F✝ New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:151:4: warning: `simp` already closes the goal
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:151:4: warning: `simp` already closes the goal
 
 Hint: Use `simp` instead of `simpa`:
   [apply] simp [FractionalIdeal.canonicalEquiv_self]
 
 Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:195:18: warning: Overlapping instance parameters in `quadraticIdeleCharacter`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:195:18: warning: Overlapping instance parameters in `quadraticIdeleCharacter`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:199:6: warning: Overlapping instance parameters in `ofZMod_quadraticIdeleCharacter`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:199:6: warning: Overlapping instance parameters in `ofZMod_quadraticIdeleCharacter`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:207:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_eq_iff`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:207:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_eq_iff`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:224:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_eq_one_iff`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:224:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_eq_one_iff`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:230:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_principal`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:230:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_principal`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:237:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_units`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:237:6: warning: Overlapping instance parameters in `quadraticIdeleCharacter_units`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:251:18: warning: Overlapping instance parameters in `ordinaryClassCharacter`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:251:18: warning: Overlapping instance parameters in `ordinaryClassCharacter`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:255:8: warning: automatically included section variable(s) unused in theorem `Elkies28.KummerArtinBridge.ordinaryClassCharacter_ideleClassHom`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:255:8: warning: automatically included section variable(s) unused in theorem `Elkies28.KummerArtinBridge.ordinaryClassCharacter_ideleClassHom`:
   [Algebra F New.Ω]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [Algebra F New.Ω] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:263:18: warning: Overlapping instance parameters in `quadraticClassCharacter`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:263:18: warning: Overlapping instance parameters in `quadraticClassCharacter`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:277:6: warning: Overlapping instance parameters in `quadraticClassCharacter_classGroupMk`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:277:6: warning: Overlapping instance parameters in `quadraticClassCharacter_classGroupMk`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.
 
 Note: This linter can be disabled with `set_option linter.overlappingInstances false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:289:6: warning: Overlapping instance parameters in `quadraticClassCharacter_classGroupMk_eq_ofAdd`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28KummerArtinBridge.lean:289:6: warning: Overlapping instance parameters in `quadraticClassCharacter_classGroupMk_eq_ofAdd`:
 
 ⚠️ `[IsTopologicalGroup G]` and `[New.IsProGalois G F New.Ω]` each imply `[ContinuousInv G]` and `[ContinuousMul G]`.
 💡️ Of these, `[IsTopologicalGroup G]` may be removed.

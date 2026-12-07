@@ -1,25 +1,25 @@
-[meter] request {"utc": "2026-12-05T19:55:06.151108+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BigPrimeKummer.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BigPrimeKummer.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0048-BigPrimeKummer.log"}
-[meter] spawn {"utc": "2026-12-05T19:55:06.151108+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BigPrimeKummer.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BigPrimeKummer.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BigPrimeKummer.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BigPrimeKummer.lean"}
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:49:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+[meter] request {"utc": "2026-12-05T19:55:06.151108+00:00", "cwd": "<DEPENDENCY_ROOT>", "requested_argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BigPrimeKummer.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BigPrimeKummer.lean"], "timeout_seconds": 7200.0, "log": "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0048-BigPrimeKummer.log"}
+[meter] spawn {"utc": "2026-12-05T19:55:06.151108+00:00", "cwd": "<DEPENDENCY_ROOT>", "argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BigPrimeKummer.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BigPrimeKummer.lean"], "command_line": "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\BigPrimeKummer.olean <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\BigPrimeKummer.lean"}
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:49:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
 
 Hint: Replace the deprecated name:
   N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:59:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:59:4: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
 
 Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
 
 Hint: Replace the deprecated name:
   N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:137:25: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:137:25: warning: This simp argument is unused:
   (monic_X_sub_C _).normalize_eq_self
 
 Hint: Omit it from the simp argument list.
   [apply] simp [repeatedFactors, factors_distinct_mul, factors_distinct_mul.symm]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:196:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:196:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -27,11 +27,11 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:197:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:197:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
 
 Hint: Replace the deprecated name:
   Ideal.le_pow_ramificationIdx'̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:262:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:262:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -39,7 +39,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:272:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:272:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -47,22 +47,22 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:290:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:290:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:292:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:292:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:290:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:290:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:292:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:292:27: warning: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:304:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:304:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:304:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\BigPrimeKummer.lean:304:21: warning: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 

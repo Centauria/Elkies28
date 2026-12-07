@@ -1,12 +1,12 @@
-[meter] request {"utc": "2026-12-05T19:54:11.278977+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\UnitSquareRank.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\UnitSquareRank.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0043-UnitSquareRank.log"}
-[meter] spawn {"utc": "2026-12-05T19:54:11.279977+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\UnitSquareRank.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\UnitSquareRank.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\UnitSquareRank.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\UnitSquareRank.lean"}
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:46:0: warning: automatically included section variable(s) unused in theorem `Elkies28.UnitSquares.eq_zero_or_negOneSTorsion`:
+[meter] request {"utc": "2026-12-05T19:54:11.278977+00:00", "cwd": "<DEPENDENCY_ROOT>", "requested_argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\UnitSquareRank.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\UnitSquareRank.lean"], "timeout_seconds": 7200.0, "log": "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0043-UnitSquareRank.log"}
+[meter] spawn {"utc": "2026-12-05T19:54:11.279977+00:00", "cwd": "<DEPENDENCY_ROOT>", "argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\UnitSquareRank.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\UnitSquareRank.lean"], "command_line": "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\UnitSquareRank.olean <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\UnitSquareRank.lean"}
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:46:0: warning: automatically included section variable(s) unused in theorem `Elkies28.UnitSquares.eq_zero_or_negOneSTorsion`:
   [CharZero F]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [CharZero F] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:88:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:88:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -14,7 +14,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:90:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:90:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -22,7 +22,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:92:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:92:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -30,7 +30,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:120:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:120:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -38,7 +38,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:131:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:131:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -52,7 +52,7 @@ Note: This linter can be disabled with `set_option linter.style.haveILetI false`
  Classical.choice,
  Quot.sound]
 'Elkies28.UnitSquares.finrank_unitSquareClasses_numberField' depends on axioms: [propext, Classical.choice, Quot.sound]
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:175:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:175:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -60,7 +60,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:177:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:177:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -68,7 +68,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:179:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:179:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -80,7 +80,7 @@ Note: This linter can be disabled with `set_option linter.style.haveILetI false`
 'Elkies28.E28Norm.dimE28UnitSquare_eq_29_of_unit_rank_and_ncard' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:237:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:237:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -88,7 +88,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:238:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:238:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -96,7 +96,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:239:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:239:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -104,7 +104,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:240:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:240:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -114,7 +114,7 @@ But this is not relevant for proofs because of proof irrelevance.
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
 'Elkies28.UnitSquares.primesAboveEquivSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Elkies28.UnitSquares.ncard_primesAbove_eq_sum_fibres' depends on axioms: [propext, Classical.choice, Quot.sound]
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:295:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\UnitSquareRank.lean:295:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.

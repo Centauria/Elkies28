@@ -1,33 +1,33 @@
-[meter] request {"utc": "2026-12-05T19:50:25.591013+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "requested_argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\LowerBoundLocal.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\LowerBoundLocal.lean"], "timeout_seconds": 7200.0, "log": "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0004-LowerBoundLocal.log"}
-[meter] spawn {"utc": "2026-12-05T19:50:25.591528+00:00", "cwd": "D:\\Spaces\\Lean\\F2_rank_LB\\materials\\Elkies28LinearCertMaterials", "argv": ["C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\LowerBoundLocal.olean", "D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\LowerBoundLocal.lean"], "command_line": "C:\\Users\\centa\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\LowerBoundLocal.olean D:\\Spaces\\Lean\\Elkies28\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\LowerBoundLocal.lean"}
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:582:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.primesAbove_mono`:
+[meter] request {"utc": "2026-12-05T19:50:25.591013+00:00", "cwd": "<DEPENDENCY_ROOT>", "requested_argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\LowerBoundLocal.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\LowerBoundLocal.lean"], "timeout_seconds": 7200.0, "log": "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\logs\\0004-LowerBoundLocal.log"}
+[meter] spawn {"utc": "2026-12-05T19:50:25.591528+00:00", "cwd": "<DEPENDENCY_ROOT>", "argv": ["<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe", "-j1", "--tstack=400000", "-R", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source", "-M", "12000", "-o", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\LowerBoundLocal.olean", "<WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\LowerBoundLocal.lean"], "command_line": "<USER_HOME>\\.elan\\toolchains\\leanprover--lean4---v4.36.0\\bin\\lean.exe -j1 --tstack=400000 -R <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source -M 12000 -o <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\build\\LowerBoundLocal.olean <WORKSPACE>\\research\\elkies28-rank\\checks\\LargeRamified\\local-replay\\independence-20261206-035024\\source\\LowerBoundLocal.lean"}
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:582:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.primesAbove_mono`:
   [IsDedekindDomain R]
   [IsDedekindDomain B]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsDedekindDomain R] [IsDedekindDomain B] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:588:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.primesAbove_empty`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:588:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.primesAbove_empty`:
   [IsDedekindDomain R]
   [IsDedekindDomain B]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsDedekindDomain R] [IsDedekindDomain B] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:621:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.mem_selmerGroupAbove_iff`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:621:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.mem_selmerGroupAbove_iff`:
   [IsDedekindDomain R]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsDedekindDomain R] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:663:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.comapOfNeBot_asIdeal`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:663:0: warning: automatically included section variable(s) unused in theorem `IsDedekindDomain.HeightOneSpectrum.comapOfNeBot_asIdeal`:
   [IsDedekindDomain B]
   [IsDedekindDomain C]
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsDedekindDomain B] [IsDedekindDomain C] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:689:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:689:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -35,36 +35,36 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1592:33: warning: `FractionalIdeal.coe_spanSingleton` has been deprecated: Use `FractionalIdeal.coeToSubmodule_spanSingleton` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1592:33: warning: `FractionalIdeal.coe_spanSingleton` has been deprecated: Use `FractionalIdeal.coeToSubmodule_spanSingleton` instead
 
 Hint: Replace the deprecated name:
   coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_spanSingleton
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1593:64: warning: `FractionalIdeal.spanSingleton_zero` has been deprecated: use `map_zero`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1596:50: warning: `FractionalIdeal.coe_spanSingleton` has been deprecated: Use `FractionalIdeal.coeToSubmodule_spanSingleton` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1593:64: warning: `FractionalIdeal.spanSingleton_zero` has been deprecated: use `map_zero`
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1596:50: warning: `FractionalIdeal.coe_spanSingleton` has been deprecated: Use `FractionalIdeal.coeToSubmodule_spanSingleton` instead
 
 Hint: Replace the deprecated name:
   coeT̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_spanSingleton
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1759:33: warning: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1759:33: warning: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
 
 Hint: Replace the deprecated name:
   count_coeI̲d̲e̲a̲l̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1952:10: warning: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1952:10: warning: `FractionalIdeal.coe_one` has been deprecated: Use `FractionalIdeal.coeToSubmodule_one` instead
 
 Hint: Replace the deprecated name:
   F̵r̵a̵c̵t̵i̵o̵n̵a̵l̵I̵d̵e̵a̵l̵.̵c̵o̵e̵_̵o̵n̵e̵c̲o̲e̲T̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_̲o̲n̲e̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1953:6: warning: `FractionalIdeal.coe_mul` has been deprecated: Use `FractionalIdeal.coeToSubmodule_mul` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:1953:6: warning: `FractionalIdeal.coe_mul` has been deprecated: Use `FractionalIdeal.coeToSubmodule_mul` instead
 
 Hint: Replace the deprecated name:
   F̵r̵a̵c̵t̵i̵o̵n̵a̵l̵I̵d̵e̵a̵l̵.̵c̵o̵e̵_̵m̵u̵l̵c̲o̲e̲T̲o̲S̲u̲b̲m̲o̲d̲u̲l̲e̲_̲m̲u̲l̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2273:6: warning: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2273:6: warning: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
 
 Hint: Replace the deprecated name:
   count_coeI̲d̲e̲a̲l̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2273:25: warning: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2273:25: warning: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
 
 Hint: Replace the deprecated name:
   count_coeI̲d̲e̲a̲l̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2628:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2628:2: warning: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -72,7 +72,7 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2644:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2644:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -80,43 +80,43 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2791:70: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2791:70: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2793:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2793:29: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2806:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2806:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2807:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2807:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2810:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2810:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2812:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:2812:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:3664:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:3664:17: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
 
 Hint: Replace the deprecated name:
   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:3668:17: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:3668:17: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
 
 Hint: Replace the deprecated name:
   d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:5385:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:5385:59: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7062:4: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7062:4: warning: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -124,70 +124,70 @@ The difference between `have` and `haveI` is that `haveI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7064:10: warning: `one_le_padicValNat_of_dvd` has been deprecated: Use `one_le_multiplicity_of_dvd` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7064:10: warning: `one_le_padicValNat_of_dvd` has been deprecated: Use `one_le_multiplicity_of_dvd` instead
 
 Hint: Replace the deprecated name:
   o̵n̵e̵_̵l̵e̵_̵p̵a̵d̵i̵c̵V̵a̵l̵N̵a̵t̵_̵o̵f̵_̵d̵v̵d̵o̲n̲e̲_̲l̲e̲_̲m̲u̲l̲t̲i̲p̲l̲i̲c̲i̲t̲y̲_̲o̲f̲_̲d̲v̲d̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7529:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7529:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7529:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7529:27: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7529:39: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7529:39: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7533:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7533:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7533:27: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7533:27: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7533:38: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7533:38: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7537:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7537:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7537:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7537:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7537:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7537:31: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7539:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7539:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7539:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7539:19: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7539:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7539:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7565:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7565:6: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7648:56: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7648:56: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7701:5: warning: Ambiguous namespace `Affine`: it is interpreted as `_root_.WeierstrassCurve.Affine` because this `open` occurs inside `namespace WeierstrassCurve`, while `_root_.Affine` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.WeierstrassCurve.Affine`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7701:5: warning: Ambiguous namespace `Affine`: it is interpreted as `_root_.WeierstrassCurve.Affine` because this `open` occurs inside `namespace WeierstrassCurve`, while `_root_.Affine` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.WeierstrassCurve.Affine`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
 
 Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7997:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\independence-20261206-035024\source\LowerBoundLocal.lean:7997:2: warning: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.

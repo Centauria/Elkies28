@@ -1,24 +1,24 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:475:8: warning: automatically included section variable(s) unused in theorem `_private.Lib.Shimura.ComplexTheta.DimensionFormula.0.New.IsAppellHumbert.thetaShiftEnd_ne_zero`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:475:8: warning: automatically included section variable(s) unused in theorem `_private.Lib.Shimura.ComplexTheta.DimensionFormula.0.New.IsAppellHumbert.thetaShiftEnd_ne_zero`:
   [IsFullRankLattice L]
   hp
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsFullRankLattice L] hp in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:485:8: warning: automatically included section variable(s) unused in theorem `_private.Lib.Shimura.ComplexTheta.DimensionFormula.0.New.IsAppellHumbert.thetaShift_character_injective`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:485:8: warning: automatically included section variable(s) unused in theorem `_private.Lib.Shimura.ComplexTheta.DimensionFormula.0.New.IsAppellHumbert.thetaShift_character_injective`:
   hB
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit hB in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:497:8: warning: automatically included section variable(s) unused in theorem `_private.Lib.Shimura.ComplexTheta.DimensionFormula.0.New.IsAppellHumbert.thetaShiftEnd_mem_eigenspaces`:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:497:8: warning: automatically included section variable(s) unused in theorem `_private.Lib.Shimura.ComplexTheta.DimensionFormula.0.New.IsAppellHumbert.thetaShiftEnd_mem_eigenspaces`:
   [IsFullRankLattice L]
   hp
 consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
   omit [IsFullRankLattice L] hp in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:592:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\cft-final-repair\source\Lib\Shimura\ComplexTheta\DimensionFormula.lean:592:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.

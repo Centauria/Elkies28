@@ -1,16 +1,16 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:20:0: warning: Definition `delta_mem` is a proposition; use `theorem` instead of `def`
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:20:0: warning: Definition `delta_mem` is a proposition; use `theorem` instead of `def`
 
 Note: This linter can be disabled with `set_option linter.defProp false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:52:55: warning: this tactic is never executed
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:52:55: warning: this tactic is never executed
 
 Note: This linter can be disabled with `set_option linter.unreachableTactic false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:52:51: warning: Unused tactic linter: `<;>` can be removed.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:52:51: warning: Unused tactic linter: `<;>` can be removed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:52:55: warning: Unused tactic linter: `norm_num` is never executed.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:52:55: warning: Unused tactic linter: `norm_num` is never executed.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:62:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:62:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -18,7 +18,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:63:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:63:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -26,13 +26,13 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:110:2: warning: `simp` already closes the goal
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:110:2: warning: `simp` already closes the goal
 
 Hint: Use `simp` instead of `simpa`:
   [apply] simp [hc, ramifiedTwoOver_ne_simple]
 
 Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:137:2: warning: Try this: 
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\ramified-two-repair\K28RamifiedTwoCore.lean:137:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.

@@ -1,5 +1,5 @@
-COMMAND: lake --dir D:\Spaces\Lean\F2_rank_LB\materials\Elkies28LinearCertMaterials\OUTPUT\DEPS env lean -j1 --tstack=400000 -o D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\five-repair\P5Chi101VFourFull.olean D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\five-repair\P5Chi101VFourFull.lean
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\five-repair\P5Chi101VFourFull.lean:40833:49: warning: This simp argument is unused:
+COMMAND: lake --dir <DEPENDENCY_ROOT>\OUTPUT\DEPS env lean -j1 --tstack=400000 -o <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\five-repair\P5Chi101VFourFull.olean <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\five-repair\P5Chi101VFourFull.lean
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\five-repair\P5Chi101VFourFull.lean:40833:49: warning: This simp argument is unused:
   List.mem_singleton
 
 Hint: Omit it from the simp argument list.

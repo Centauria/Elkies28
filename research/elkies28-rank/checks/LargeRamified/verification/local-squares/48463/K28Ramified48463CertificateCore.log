@@ -1,10 +1,10 @@
-SOURCE D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean
+SOURCE <WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean
 SHA256 E113F6516499550A3C30745503E62216424F16330B3435841F592E85DAA339F5
 Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 'Elkies28.K28Small48463.UniformizerSquare.isSquare_algebraMap_of_uniformizer_pow_normalized_residue' depends on axioms: [propext,
@@ -13,11 +13,11 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 'Elkies28.K28Small48463.UniformizerSquare.isSquare_algebraMap_prod_of_row_certificates_uniformizer_residue' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:156:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:156:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
 
 Hint: Replace the deprecated name:
   Ideal.le_pow_ramificationIdx'̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:256:44: warning: `if_true` has been deprecated: Use `ite_true` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:256:44: warning: `if_true` has been deprecated: Use `ite_true` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲

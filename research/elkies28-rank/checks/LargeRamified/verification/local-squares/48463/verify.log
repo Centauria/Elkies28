@@ -1,13 +1,13 @@
 chi110: 40292 rows; e=18; d=8175; root=23326; inverse=30373; supports=18
 chi101: 40202 rows; e=18; d=7491; root=16402; inverse=12980; supports=18
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:111:33: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:111:33: warning: This simp argument is unused:
   Polynomial.C_0
 
 Hint: Omit it from the simp argument list.
   [apply] simp only [Polynomial.C_ofNat]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:169:31: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:169:31: warning: This simp argument is unused:
   ← IsScalarTower.algebraMap_apply ℤ (𝓞 K28Cubic.K) K28Cubic.K
 
 Hint: Omit it from the simp argument list.
@@ -16,18 +16,18 @@ Hint: Omit it from the simp argument list.
 Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:298:39: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:298:39: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:296:38: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:296:38: warning: This simp argument is unused:
   List.map_cons
 
 Hint: Omit it from the simp argument list.
   [apply] simp only [count_integralProduct, List.sum_cons] at ih
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:296:53: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\ClassCharacterDimTwo\local-replay\positivity-scout\K28Small48463Simple.lean:296:53: warning: This simp argument is unused:
   List.sum_cons
 
 Hint: Omit it from the simp argument list.
@@ -73,10 +73,10 @@ theorem Elkies28.K28Small48463.Simple.Prime48463Root36551.chi101Unit_small48463_
  Classical.choice,
  Quot.sound]
 COMPILE K28Small48463Certificate EXIT 0
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:101:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 'Elkies28.K28Small48463.UniformizerSquare.isSquare_algebraMap_of_uniformizer_pow_normalized_residue' depends on axioms: [propext,
@@ -85,11 +85,11 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 'Elkies28.K28Small48463.UniformizerSquare.isSquare_algebraMap_prod_of_row_certificates_uniformizer_residue' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:156:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:156:14: warning: `Ideal.le_pow_ramificationIdx` has been deprecated: Use `Ideal.le_pow_ramificationIdx'` instead
 
 Hint: Replace the deprecated name:
   Ideal.le_pow_ramificationIdx'̲
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:256:44: warning: `if_true` has been deprecated: Use `ite_true` instead
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\local-replay\48463-all-certificate\K28Ramified48463CertificateCore.lean:256:44: warning: `if_true` has been deprecated: Use `ite_true` instead
 
 Hint: Replace the deprecated name:
   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲

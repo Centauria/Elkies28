@@ -1,4 +1,4 @@
-D:\Spaces\Lean\Elkies28\research\elkies28-rank\checks\LargeRamified\src\K28SmallPlaceLocalSquares.lean:61:13: warning: This simp argument is unused:
+<WORKSPACE>\research\elkies28-rank\checks\LargeRamified\src\K28SmallPlaceLocalSquares.lean:61:13: warning: This simp argument is unused:
   integralProduct
 
 Hint: Omit it from the simp argument list.
