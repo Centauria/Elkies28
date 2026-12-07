@@ -18,9 +18,11 @@ small-fibre inputs (2, 3, 5, 7, 11, 13, 17, 19, 48463) are assembled in
 `src/K28AllSmallSquares.lean`; the full-source even-valuation certificates are
 in `src/K28ActualEvenValuations.lean` and the tracked norm-certificate sources.
 
-For an independent check, run from the repository root:
-`./research/elkies28-rank/checks/LargeRamified/replay-independence.ps1 -Target K28FinalDimTwo -VerificationDirectory final-dim-two-cft25 -Jobs 2`.
-The replay writes machine-specific logs only under ignored local replay/output
-paths; they are not mathematical premises or required source inputs.
+For an independent check of the final theorem and its audit, run from the
+repository root: `./research/elkies28-rank/checks/LargeRamified/replay-final-audit.ps1`.
+This targets `K28FinalAudit`; the underlying graph script also accepts
+`-Target K28FinalDimTwo`.  The replay writes machine-specific logs only under
+ignored local replay/output paths; they are not mathematical premises or
+required source inputs.
 No `sorry`, `native_decide`, abstract substitute class group, or additional
 axiom is used by the final theorem.
