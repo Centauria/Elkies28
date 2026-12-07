@@ -1,0 +1,136 @@
+# Arithmetic migration onto the main Lake project
+
+**Status: source restructuring completed and checked byte-for-byte; final Lean
+validation and merge are NOT YET complete.** The default target remains
+`K28Audit.All`. `K28Arithmetic.Audit` is an additional audit, not a substitute for
+it. Neither document nor the new interface proves the original rank 28 target.
+
+## Baseline and structure
+
+The adopted main baseline is commit
+`845543ff357e95dccc2fda57fb2d633d144a9f5e`. Its `lakefile.toml`,
+`lake-manifest.json`, `lean-toolchain`, `proof/`, `docs/` and main README were
+copied from that revision without changing its proof declarations. Tooling remains
+Lean 4.36.0 (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`) and mathlib
+`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+
+`proof/K28Arithmetic.lean` is the aggregate of 26 arithmetic component endpoints.
+`proof/K28Arithmetic/Audit.lean` also imports main's independent audit and pins
+representative scalar, right-F2-kernel, valuation and finite-index declarations.
+The default target is still only `K28Audit.All`, so branch arithmetic is not
+inserted as a hidden main hypothesis. The parallel API audit covering all 18
+records (17 unique same-module/different-byte modules) retains every main
+provider. No downstream source edit is prescribed by the reviewed public types:
+see `ARITHMETIC_API-OVERLAP.tsv` and `ARITHMETIC_API-VERIFICATION.json`.
+
+## Provider and provenance counts
+
+The final exact-import closure includes `public import` commands and strips
+nested comments, line comments and strings before scanning imports. The
+`UpperGapUnified` documentation examples are therefore not spurious imports, and
+`DedekindZetaZeroFree` module names are formed from the actual package root.
+
+| Item | Count |
+|---|---:|
+| Endpoint modules under `K28Arithmetic` | 26 |
+| Selected providers (including main reuses) | 9,287 |
+| Reused main providers | 138 |
+| Non-main providers written/read for the migration | 9,149 |
+| Those still byte-identical to their source | 9,146 |
+| New files written in the final synchronization | 5,512 |
+| Pre-existing identical files retained | 3,637 |
+| Owned spurious files removed (`UpperGapInterface`) | 1 |
+| Lean files now under `proof/` | 9,632 |
+
+`ARITHMETIC_PROVIDER-MAP.tsv` records each provider's original path, output path,
+module and input hash. `ARITHMETIC_PROVIDERS.sha256` is the output receipt for
+9,149 migrated non-main files, including repaired hashes for the two repaired
+files. Run `sha256sum -c docs/ARITHMETIC_PROVIDERS.sha256` from the repository root.
+Canonical `.scratch/dk-sw-layer-36/source` and the historical `research/` trees
+are read only in this restructuring; they are not used as mutable build roots.
+
+## Seven transparency edits (not hidden proof modifications)
+
+The real expanded import graph reaches seven declarations using the prohibited
+`opaque` keyword. Only these declarations' `opaque` keyword is changed to
+`theorem`, on copied files. Declaration names, binder syntax, types, surrounding
+whitespace and proof bodies are unchanged. There are no new axioms, `sorry`,
+`admit`, `native_decide`, `unsafe` or `External.*` declarations in the selected
+source after the scan which strips comments and strings. The original canonical
+source is unchanged.
+
+* The provider record contains the original SHA-256 and each modified declaration.
+* `ARITHMETIC_TRANSPARENCY.json` names the seven declarations, their files and
+  repaired output hashes.
+* The repaired files are
+  b2376ada8838f4e03ad43e10c1c0999788a2a7b70ce0d68e5f0a4e0f94bda4ea and
+  06eaaf75c5a95b3cf14b77ae3ae97fd69048eb1046bae2d160fbee836011e0ae.
+
+This transparency normalization is not itself a compilation certificate. Those
+two modules and their consumers remain required Lean validation targets. Earlier
+`admit` hits found by plain text searches in `Lib/Cohomology` were separately
+shown to be natural-language documentation, not placeholder proofs; they are not
+silently ignored as Lean code.
+
+## Exactly what is retained and what is not
+
+Retained matrix results include the full 15,515 literal scalar row relations and
+the exact right F2-kernel basis of the actual retained matrix, together with
+`A * retainedN = 2 • ANHalf` and the explicit F2 minor inverse. **The old manual
+inference to the complete integral/local Smith data is refuted and is not
+retained as a theorem.** For example, `A = [[-3,-3],[-3,1]]`, `N=(1,1)^T`, and
+`H=(-3,-1)^T` have the same stated inputs, yet `det A = -12` and its Smith form is
+`diag(1,12)`. An odd minor can lie inside the unit Smith block.
+
+Non-scalar valuation formulas describe only the supplied root certificate/datum,
+$p \nmid b$, and matching modular-root congruence. The actual example remains a
+single entry at zero-based row 16, retained column 19, not an entire row relation.
+The quotient cardinality facts retain all row, surjectivity, lower-rank and
+analytic premises. In particular, `¬3 ∣ Nat.card presentedQuotient` does not
+exclude an extra factor 5, so it does not prove odd-primary saturation or
+integral-kernel equality.
+
+Still open mathematically, and not hidden by source restructuring:
+
+* all 133,640 remaining non-scalar row relations `ordinaryPi (FullData.A i) = 0`;
+* integral ordinary generation and then tail mod-square generation;
+* genuine class-number data and a complete odd-primary presentation;
+* non-scalar zero-cell coverage, CSR-to-class lifting, and exact integral kernel;
+* final assembly of the target `g_S = 13` and `finrank ℤ Elkies28.Point = 28`.
+
+The unconditional BDF Corollary 5.2 cutoff audit remains a negative bounded result
+for that specific small cutoff, not a proof that small primes do not generate.
+
+## Validation still to finish before merging
+
+The independent `K28Audit.All` build is running in a serialized shared-lock
+background job. Its artifacts on disk are partial, not an accepted complete run.
+The selected valuation and finite-index candidate replay is separately queued
+behind that lock; previous foreground timeouts were queue waits, not compiler
+success. Full right-kernel source replay is also still partial and is not being
+reported as if all 539 modules had been rebuilt. The related background jobs must
+not be killed merely to make room for the migration unless a new instruction
+explicitly asks for them to stop.
+
+For this VM, use the current Lake-5 thread setting rather than the unsupported
+Lake `-j1` flag:
+
+```bash
+LEAN_NUM_THREADS=1 lake build K28Audit.All
+LEAN_NUM_THREADS=1 lake build K28ValuationAtoms K28Row16ValuationAtom K28OddPrimaryFiniteIndex
+```
+
+Further required evidence to add before saying the restructuring is ready to
+merge:
+
+1. Raw exit zero and relevant axiom reports for main's `K28Audit.All` and the
+   migrated arithmetic endpoints, with a distinction between partial caches and
+   fresh compilation.
+2. Direct compilation of the two repaired class-field modules, recording that no
+   `opaque` declaration remains and that consumers still have their intended types.
+3. Source-level audit of still-missing non-scalar producer/CSR bridges. Never use
+   a conditional bridge, matrix kernel alone, or the refuted Smith interpretation
+   as an ordinary-generation or exact-kernel substitute.
+4. Only after the new interface is reproducible, formulate a scoped main-merge
+   operation preserving the new paths and removing no other contributor's
+   uncommitted files. No push is implied by this migration checkpoint.

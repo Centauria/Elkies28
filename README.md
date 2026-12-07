@@ -1,60 +1,86 @@
 # Elkies28
 
-Research on the exact Lean 4 target from `FormalConjectures.Wikipedia.EllipticCurveRank`:
+本仓库现在只保留 **K28 三个大分歧素理想在真实类群模二商中的独立性**这一目标的证明闭包，以及逐命题审计模块。旧的探索、重放缓存和辅助脚本不进入本分支。
+
+## 最终结论
+
+在 `proof/K28FinalDimTwo.lean` 中：
 
 ```lean
-theorem rank_elkies28 : finrank ℤ elkies28.Point = 28
+theorem Elkies28.K28Final.dimW_eq_two :
+  Module.finrank (ZMod 2)
+    ↥Elkies28.LargeRamifiedFactorCover.largeRamifiedW = 2
 ```
 
-**Status: unresolved.** No proof of the exact `rank = 28` target or its negation
-has been produced. The lower bound has been independently checked both by Lean
-and by an exact finite-field certificate. The known upper-bound proof
-(Klagsbrun–Sherman–Weigandt, arXiv:1606.07178) depends on GRH, so it does not
-settle this unconditional statement.
+这里 `W` 是三个真实大分歧素理想对应类在真实局部化类群模二商中的 `F₂`-张成。两个真实的 Kummer/类特征加性泛函由 `chi110_actualFunctional` 和 `chi101_actualFunctional` 给出，实际求值为：
 
-## Contents
-
-- `research/elkies28-rank/problem.md`: exact target and success conditions.
-- `research/elkies28-rank/proof.md`: initial `NOT YET` outcome, exact remaining gap,
-  completed checks and skipped checks.
-- `research/elkies28-rank/exploration-addendum.md`: new verified reductions, K3/geometric
-  certificates, parity and odd-prime results, and the status of the finite $p$-adic test.
-- `research/elkies28-rank/notes.md`: literature search, mathematical obstruction,
-  existing-work screen and verification log.
-- `research/elkies28-rank/checks/StatementAudit.lean`: focused curve and statement audit.
-- `research/elkies28-rank/checks/GroupRankBridge.lean`: independently compiled generic
-  `finrank` bridge supplied by an Ultramath member.
-- `research/elkies28-rank/checks/finite_field_counts.py`: exact small-prime point counts
-  by two implementations.
-- `research/elkies28-rank/checks/LowerBoundLocal.lean`: full rigorous lower-bound
-  certificate, with axiom checks appended.
-- `research/elkies28-rank/checks/F2Independence.sage`: independent exact $\mathbb F_2$
-  certificate for the 28 published points.
-- `research/elkies28-rank/checks/F2Independence.txt`: output of that exact certificate.
-- `research/elkies28-rank/ledger.md`: Siege claims ledger, still open.
-- `research/elkies28-rank/formal/README.md`: index of seven checked standalone draft
-  reductions, their remaining hypotheses and the still-open upper bound.
-- `research/elkies28-rank/checks/verify_draft_collection.py`: reproducible Lean,
-  cross-file integration and matrix audit; the result is recorded in
-  `checks/FormalDraftCollection.log` and `checks/FormalDraftReview.md`.
-
-## Local audit
-
-The audit uses the installed Lean 4.33.1 and Mathlib environment:
-
-```sh
-lean research/elkies28-rank/checks/StatementAudit.lean
-lean research/elkies28-rank/checks/LowerBoundLocal.lean
-(cd research/elkies28-rank/checks && sage -q F2Independence.sage)
-python3 research/elkies28-rank/checks/verify_draft_collection.py
+```lean
+chi110_actual_eval : ∀ i, chi110_actualFunctional (largeRamifiedClass i) = ![1, 0, 1] i
+chi101_actual_eval : ∀ i, chi101_actualFunctional (largeRamifiedClass i) = ![1, 1, 0] i
 ```
 
-The draft-collection audit exits after about 30 seconds unless all seven standalone
-modules (245 named theorems/lemmas), their foundational axioms, cross-file interfaces
-and finite matrix certificate pass. The failed height-pairing experiment is excluded.
-This remains auxiliary verification, not a proof of the exact target.
+`proof/K28Audit/Independence.lean` 从这两个泛函的求值矩阵重新证明 `2 ≤ finrank W`，再与已有的 `finrank_largeRamifiedW_le_two` 合并，得到严格等式。没有引入 `dim W = 2`、精确呈现、类群生成假设或额外公理作为前提。
 
-The full lower-bound Lean check took about 41 seconds and 7.8 GB RAM here. The Sage
-check writes `certificate.txt` in its working directory and takes about 2 seconds.
-These are independent lower-bound checks, not the official Left-to-Solve checker and
-not proofs of the exact target.
+## 构建与独立核验
+
+需要 Lean 4.36 和 Lake；mathlib 版本由 `lake-manifest.json` 固定。
+
+```bash
+lake exe cache get
+lake build K28Audit.All
+```
+
+也可以分别构建：
+
+```bash
+lake build K28Audit.Core
+lake build K28Audit.CharacterInputs
+lake build K28Audit.Frobenius
+lake build K28Audit.Independence
+lake build K28Audit.DimTwo
+lake build K28FinalDimTwo
+```
+
+`K28Audit.All` 使用 `assert_axioms_only` 检查所有公开结论，允许的公理只有：
+
+```text
+propext, Classical.choice, Quot.sound
+```
+
+构建日志中的 `#print sig` 和 `#print axioms` 提供展开签名及公理报告；原始 `.olean`、`.lake` 和编译日志均为本地产物，不提交到 Git。
+
+## 目录
+
+- `proof/`：最终目标的项目内编译闭包，474 个 Lean 模块。
+- `proof/K28Audit/`：7 个独立审计模块及总审计模块。
+- `lakefile.toml`：唯一的 Lake 构建配置，库 `K28Proof` 的 `srcDir` 为 `proof`。
+- `lake-manifest.json`、`lean-toolchain`：依赖和工具链锁定文件。
+- `docs/`：构建、闭包、依赖及公理说明。
+
+## 本分支的算术迁移（进行中）
+
+在保留上述主目标与 `K28Audit.All` 默认目标的同时，本分支把已验收的 ordinary
+K28、scalar CSR、BDF 和有限矩阵组件接入同一 Lake 工程，而没有重新发明大分歧素
+理想维数的工作。公共入口是 `proof/K28Arithmetic.lean`，补充审计是
+`proof/K28Arithmetic/Audit.lean`。
+
+当前只完成了**源码结构调整、来源去重、7 处 `opaque → theorem` 透明化及哈希
+收据**，尚不表示全部迁移后的端点已经构建通过，也不表示已经合入 main。最终
+`finrank ℤ elkies28.Point = 28` 仍未证明。尤其是右 $\mathbb F_2$ 核等式不提供 integral
+Smith 分解，也不提供 ordinary generation 或完整类群精确呈现；原有手写 Smith
+解释已经被具体反模型推翻，没有纳入迁移。
+
+源清单、API 差异、七处透明化、实际数学边界及剩余编译步骤见
+[ARITHMETIC_MIGRATION.md](docs/ARITHMETIC_MIGRATION.md)。输出源文件可用
+`sha256sum -c docs/ARITHMETIC_PROVIDERS.sha256` 校验。
+
+本 VM 使用当前的 Lake 任务池线程变量，而不使用当前版本不支持的 Lake `-j1` 参数：
+
+```bash
+LEAN_NUM_THREADS=1 lake build K28Audit.All
+LEAN_NUM_THREADS=1 lake build K28ValuationAtoms K28Row16ValuationAtom K28OddPrimaryFiniteIndex
+```
+
+后台构建及中间 `.lake` 文件不提交；正在运行的重放不会因这项结构调整被停止。
+旧 `research/` 记录、未提交的既有日志及其他人的工作目录保留不动，未来的 merge
+仍需通过实际编译与公理审计后再进行范围明确的集成。

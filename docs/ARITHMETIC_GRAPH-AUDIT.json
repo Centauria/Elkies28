@@ -1,0 +1,42 @@
+{
+  "initial_endpoint_count": 23,
+  "initial_provider_count": 3769,
+  "initial_action_counts": {
+    "copy-byte-identical": 3632,
+    "reuse-main": 137
+  },
+  "expanded_provider_count": 9281,
+  "raw_expanded_provider_count_before_comment_edge_removal": 9282,
+  "expanded_action_counts": {
+    "copy-byte-identical": 9143,
+    "reuse-main": 138
+  },
+  "expansion_from_initial": 5513,
+  "missing_from_expanded": [
+    "UpperGapInterface"
+  ],
+  "net_provider_increase_over_supplied": 5512,
+  "comment_only_spurious_modules_removed": [
+    "UpperGapInterface"
+  ],
+  "comment_only_edges_removed": [
+    {
+      "dependency": "DescentToSelmer",
+      "raw_parent": "UpperGapUnified"
+    },
+    {
+      "dependency": "UpperGapInterface",
+      "raw_parent": "UpperGapUnified"
+    }
+  ],
+  "new_reused_main_modules": [
+    "TauCeti.RingTheory.DedekindDomain.Factorization"
+  ],
+  "no_longer_reused_main_modules": [],
+  "dedekind_own_provider_count": 3850,
+  "dedekind_vendor_provider_count": 1658,
+  "corrected_dedekind_root": "PIN/.lake/packages/dedekind_zeta",
+  "initial_defective_dedekind_root": "PIN/.lake/packages/dedekind_zeta/DedekindZetaZeroFree",
+  "corrected_graph_blocked_modules": {},
+  "corrected_graph_import_parser_unparsed": []
+}

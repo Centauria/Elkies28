@@ -1,0 +1,58 @@
+import FinalInput
+
+set_option maxRecDepth 16000
+set_option maxHeartbeats 6000000
+
+namespace Elkies28.FinalProof
+
+private theorem partitionGroup023_leaf00 : FlatLead.scan partitionIndexCheck 22080 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf01 : FlatLead.scan partitionIndexCheck 22160 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf02 : FlatLead.scan partitionIndexCheck 22240 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf03 : FlatLead.scan partitionIndexCheck 22320 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf04 : FlatLead.scan partitionIndexCheck 22400 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf05 : FlatLead.scan partitionIndexCheck 22480 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf06 : FlatLead.scan partitionIndexCheck 22560 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf07 : FlatLead.scan partitionIndexCheck 22640 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf08 : FlatLead.scan partitionIndexCheck 22720 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf09 : FlatLead.scan partitionIndexCheck 22800 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf10 : FlatLead.scan partitionIndexCheck 22880 80 = true := by
+  decide +kernel
+
+private theorem partitionGroup023_leaf11 : FlatLead.scan partitionIndexCheck 22960 80 = true := by
+  decide +kernel
+
+theorem partitionGroup023 : FlatLead.scan partitionIndexCheck 22080 960 = true :=
+  (FlatLead.scan_join (check := partitionIndexCheck) (start := 22080) (left := 480) (right := 480)
+    (FlatLead.scan_join (check := partitionIndexCheck) (start := 22080) (left := 240) (right := 240)
+    (FlatLead.scan_join (check := partitionIndexCheck) (start := 22080) (left := 80) (right := 160)
+    partitionGroup023_leaf00 (FlatLead.scan_join (check := partitionIndexCheck) (start := 22160) (left := 80) (right := 80)
+    partitionGroup023_leaf01 partitionGroup023_leaf02)) (FlatLead.scan_join (check := partitionIndexCheck) (start := 22320) (left := 80) (right := 160)
+    partitionGroup023_leaf03 (FlatLead.scan_join (check := partitionIndexCheck) (start := 22400) (left := 80) (right := 80)
+    partitionGroup023_leaf04 partitionGroup023_leaf05))) (FlatLead.scan_join (check := partitionIndexCheck) (start := 22560) (left := 240) (right := 240)
+    (FlatLead.scan_join (check := partitionIndexCheck) (start := 22560) (left := 80) (right := 160)
+    partitionGroup023_leaf06 (FlatLead.scan_join (check := partitionIndexCheck) (start := 22640) (left := 80) (right := 80)
+    partitionGroup023_leaf07 partitionGroup023_leaf08)) (FlatLead.scan_join (check := partitionIndexCheck) (start := 22800) (left := 80) (right := 160)
+    partitionGroup023_leaf09 (FlatLead.scan_join (check := partitionIndexCheck) (start := 22880) (left := 80) (right := 80)
+    partitionGroup023_leaf10 partitionGroup023_leaf11))))
+
+end Elkies28.FinalProof

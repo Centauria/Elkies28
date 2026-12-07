@@ -1,0 +1,25 @@
+{
+  "collision_records": 18,
+  "unique_collision_modules": 17,
+  "main_commit": "845543ff357e95dccc2fda57fb2d633d144a9f5e",
+  "main_commit_exists": "845543ff357e95dccc2fda57fb2d633d144a9f5e",
+  "all_main_files_equal_git_and_recorded_hash": true,
+  "all_candidate_hashes_match": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "input_sha256": {
+    "main-collisions.json": "063e4027631383c9ede8ab919b11195e9191585116faea9fd3a09a5b8419d602",
+    "closure.json": "b5ce6e76af7acd74bd8ebc77aa23fab85a844763f7cfc31f50abad75853cf5e7",
+    "plan_migration.py": "437e5a02b62fb86d5ff40f291283f595df5108c8d96167ce32cfe40228036caa"
+  },
+  "additional_source_checks": {
+    "main_LowerBoundLocal_equals_research_checks": true,
+    "main_BigPrimeKummer_equals_checks_LargeRamified": true,
+    "formal_main_equals_VerificationBaseline_repairs": {
+      "PrimeAboveFibres": true,
+      "ExponentDiscriminant": true,
+      "ConductorDiscr": true,
+      "NormalFieldModels": true
+    }
+  }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "source": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/vendor/class-field-theory/Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/Factorization.lean",
+    "target": "proof/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/Factorization.lean",
+    "output_sha256": "b2376ada8838f4e03ad43e10c1c0999788a2a7b70ce0d68e5f0a4e0f94bda4ea",
+    "repairs": [
+      {
+        "declaration": "exists_finitePlaceNormDescent_localGlobalRepresentative",
+        "line": 353,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      },
+      {
+        "declaration": "exists_finitePlacePrimaryNormDescent_localGlobalRepresentative",
+        "line": 480,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      },
+      {
+        "declaration": "exists_finitePlacePrimary_cyclicFixedFieldRepresentative",
+        "line": 517,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      }
+    ]
+  },
+  {
+    "source": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/vendor/class-field-theory/Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryField.lean",
+    "target": "proof/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryField.lean",
+    "output_sha256": "06eaaf75c5a95b3cf14b77ae3ae97fd69048eb1046bae2d160fbee836011e0ae",
+    "repairs": [
+      {
+        "declaration": "numberFieldTowerFinitePadicAuxiliaryTopPlace_automorphism_apply",
+        "line": 763,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      },
+      {
+        "declaration": "numberFieldTowerFinitePadicAuxiliaryAutomorphism_mem_topPlaceDecomposition",
+        "line": 800,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      },
+      {
+        "declaration": "numberFieldTowerFinitePadicAuxiliaryTopDecompositionGroup_eq_chosen",
+        "line": 852,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      },
+      {
+        "declaration": "numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative",
+        "line": 1024,
+        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+      }
+    ]
+  }
+]
