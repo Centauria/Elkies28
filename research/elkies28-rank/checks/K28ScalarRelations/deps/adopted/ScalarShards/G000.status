@@ -1,0 +1,8 @@
+BEGIN_UTC=2026-12-07T08:43:05Z
+END_UTC=2026-12-07T08:43:57Z
+MODULE=ScalarShards/G000
+EXIT=0
+SOURCE=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxcoxm23-m4-review/member/src/ScalarShards/G000.lean
+FRESH_OUTPUT=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxcoxm23-m4-review/member/out/ScalarShards/G000.olean
+LEAN_PATH_ENTRIES=14
+ADOPTED_CACHE_ROOTS=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m4-review/fresh-v3/oleans,/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/k28-principal-relations-canonical-v1/out,/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/review-elkies28-final/own-replay/olean,/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/k28-retained-columns-replay-v2/out,/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxb9nm13-m8-review/independent-verification/out,/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/k28-relation-producers-replay-v1/out,/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/review-real-sign-fixed-v2/olean

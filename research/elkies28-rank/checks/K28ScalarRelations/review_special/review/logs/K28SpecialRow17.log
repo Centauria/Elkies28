@@ -1,0 +1,2 @@
+theorem Elkies28.K28SpecialRow17.ordinaryPi_A_row_133643 : ordinaryPi (FullData.A.row 133643) = 0
+'Elkies28.K28SpecialRow17.ordinaryPi_A_row_133643' depends on axioms: [propext, Classical.choice, Quot.sound]

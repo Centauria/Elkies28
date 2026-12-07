@@ -1,0 +1,99 @@
+{
+  "count": 9,
+  "compiled_module_count": 15,
+  "required_declarations": [
+    "Elkies28.K28RawKummer.rawPrincipalExponents_primeOfCert",
+    "Elkies28.K28RawScaledBridge.rawPrincipalExponents_eq_scaled_sub_c1",
+    "Elkies28.K28ScalarFactorization.Dyadic.ordinaryPi_A_row_133640",
+    "Elkies28.K28ScalarFactorization.SpecialThreeFive.ordinaryPi_A_row_133641",
+    "Elkies28.K28ScalarFactorization.SpecialThreeFive.ordinaryPi_A_row_133642",
+    "Elkies28.K28SparseRowAssembly.ordinaryPi_A_of_decoded_entry_sum",
+    "Elkies28.K28SpecialRow17.ordinaryPi_A_row_133643",
+    "Elkies28.K28SpecialRow19.ordinaryPi_A_row_133644",
+    "Elkies28.K28SpecialRow48463.ordinaryPi_A_row_134447"
+  ],
+  "reports": [
+    {
+      "module": "K28RawScaledBridge.log",
+      "name": "Elkies28.K28RawScaledBridge.rawPrincipalExponents_eq_scaled_sub_c1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K28SparseMain.log",
+      "name": "Elkies28.K28SparseRowAssembly.ordinaryPi_A_of_decoded_entry_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K28SpecialRow17.log",
+      "name": "Elkies28.K28SpecialRow17.ordinaryPi_A_row_133643",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "K28SpecialRow19.log",
+      "name": "Elkies28.K28SpecialRow19.ordinaryPi_A_row_133644",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "RawKummer.log",
+      "name": "Elkies28.K28RawKummer.rawPrincipalExponents_primeOfCert",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Scalar48463.log",
+      "name": "Elkies28.K28SpecialRow48463.ordinaryPi_A_row_134447",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ScalarDyadic.log",
+      "name": "Elkies28.K28ScalarFactorization.Dyadic.ordinaryPi_A_row_133640",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ScalarThreeFive.log",
+      "name": "Elkies28.K28ScalarFactorization.SpecialThreeFive.ordinaryPi_A_row_133641",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "ScalarThreeFive.log",
+      "name": "Elkies28.K28ScalarFactorization.SpecialThreeFive.ordinaryPi_A_row_133642",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "unexpected": []
+}

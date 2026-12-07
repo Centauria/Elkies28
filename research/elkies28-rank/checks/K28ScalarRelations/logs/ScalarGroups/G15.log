@@ -1,0 +1,12 @@
+'Elkies28.K28ScalarFactorization.Intervals.I150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarFactorization.Intervals.I151' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarFactorization.Intervals.I152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarFactorization.Intervals.I153' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarFactorization.Intervals.I154' depends on axioms: [propext, Classical.choice, Quot.sound]
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxcoxm23-m4-total-review/member/src/ScalarGroups/G15.lean:4038:54: warning: Variable name `hhi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hhi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Elkies28.K28ScalarFactorization.Intervals.I155' depends on axioms: [propext, Classical.choice, Quot.sound]

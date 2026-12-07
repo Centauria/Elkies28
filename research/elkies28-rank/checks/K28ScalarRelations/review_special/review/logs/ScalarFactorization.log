@@ -1,0 +1,21 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-special-rows-review/member/ScalarFactorization.lean:45:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+theorem Elkies28.K28ScalarFactorization.eq_of_absNorm_eq_of_dvd.{u_1} : ∀ {R : Type u_1} [inst : CommRing R]
+  [inst_1 : IsDedekindDomain R] {I J : Ideal R}, Ideal.absNorm I = Ideal.absNorm J → Ideal.absNorm I ≠ 0 → I ∣ J → I = J
+theorem Elkies28.K28ScalarFactorization.span_natCast_eq_mul_three : ∀ (p : ℕ) [Fact (Nat.Prime p)]
+  (v₀ v₁ v₂ : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  v₀.asIdeal ∈ (Ideal.span {↑p}).primesOver (𝓞 K28Cubic.K) →
+    v₁.asIdeal ∈ (Ideal.span {↑p}).primesOver (𝓞 K28Cubic.K) →
+      v₂.asIdeal ∈ (Ideal.span {↑p}).primesOver (𝓞 K28Cubic.K) →
+        Ideal.absNorm v₀.asIdeal = p →
+          Ideal.absNorm v₁.asIdeal = p →
+            Ideal.absNorm v₂.asIdeal = p →
+              v₀ ≠ v₁ → v₀ ≠ v₂ → v₁ ≠ v₂ → Ideal.span {↑p} = v₀.asIdeal * v₁.asIdeal * v₂.asIdeal
+'Elkies28.K28ScalarFactorization.eq_of_absNorm_eq_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ScalarFactorization.span_natCast_eq_mul_three' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+theorem Elkies28.K28RawAssembly.raw_sum_zeroExtend : ∀ (x : Fin 92638 → ℤ),
+  ∑ c, zeroExtend x c • rawClass c = ∑ j, x j • ordinaryClass j
+theorem Elkies28.K28RawAssembly.finitePi_rawPrime_zeroExtend : ∀ (x : Fin 92638 → ℤ),
+  (finitePi rawPrime) (zeroExtend x) = (finitePi ordinaryPrime) x
+theorem Elkies28.K28RawAssembly.ordinaryPi_of_rawPrincipalExponents_eq_zeroExtend : ∀ (i : Fin 149155) (a b : ℤ)
+  (hab : a ≠ 0 ∨ b ≠ 0),
+  rawPrincipalExponents a b hab = finiteExponents rawPrime (zeroExtend (FullData.A.row i)) →
+    ordinaryPi (FullData.A i) = 0
+theorem Elkies28.K28RawAssembly.ordinaryPi_of_raw_factorization_zeroExtend : ∀ (i : Fin 149155) (a b : ℤ),
+  a ≠ 0 ∨ b ≠ 0 →
+    ((FractionalIdeal.spanSingleton (𝓞 K28Cubic.K)⁰) (rawElement a b) =
+        (finiteExponents rawPrime (zeroExtend (FullData.A.row i))).prod fun v n => ↑v.asIdeal ^ n) →
+      ordinaryPi (FullData.A i) = 0
+'Elkies28.K28RawAssembly.raw_sum_zeroExtend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawAssembly.finitePi_rawPrime_zeroExtend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawAssembly.ordinaryPi_of_rawPrincipalExponents_eq_zeroExtend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawAssembly.ordinaryPi_of_raw_factorization_zeroExtend' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

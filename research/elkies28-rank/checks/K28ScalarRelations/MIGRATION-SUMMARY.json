@@ -1,0 +1,12 @@
+{
+  "scope": "complete scalar CSR family only",
+  "main": "Elkies28.K28ScalarFactorization.ordinaryPi_A_allScalarRows",
+  "count": 15515,
+  "pype_count": 15515,
+  "sources": 199,
+  "old_adopted_group_objects": 15,
+  "fresh_latest_interval_and_total": true,
+  "remaining_non_scalar": 133640,
+  "not_generation": true,
+  "not_exact_kernel": true
+}

@@ -1,0 +1,3 @@
+SPECIAL_SIX_INDEPENDENT_COMPILE_AUDIT_OK
+fresh modules: 15, raw exits all 0
+required names reported: 9, all axioms within propext, Classical.choice, Quot.sound

@@ -1,0 +1,61 @@
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-special-rows-review/member/RawKummer.lean:39:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-special-rows-review/member/RawKummer.lean:91:6: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-special-rows-review/member/RawKummer.lean:98:8: warning: `RingOfIntegers.monicFactorsMod` has been deprecated: Use `NumberField.RingOfIntegers.monicFactorsMod` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.monicFactorsMod` to `NumberField.RingOfIntegers.monicFactorsMod x`).
+
+Hint: Replace the deprecated name:
+  N̲u̲m̲b̲e̲r̲F̲i̲e̲l̲d̲.̲RingOfIntegers.monicFactorsMod
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-special-rows-review/member/RawKummer.lean:42:13: warning: This simp argument is unused:
+  ZMod.intCast_zmod_cast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+theorem Elkies28.K28RawKummer.not_dvd_scaledRaw_of_ne_primeOfCert : ∀ (a b : ℤ) (cert : RootCert),
+  ¬↑cert.p ∣ b →
+    ↑a + ↑b * cert.r = 0 →
+      ∀ (Q : Ideal (𝓞 K28Cubic.K)),
+        Q.IsMaximal →
+          Ideal.under ℤ Q = Ideal.span {↑cert.p} →
+            Q ≠ (primeOfCert cert).asIdeal → Q ∣ Ideal.span {K28RowSixteen.scaledRaw a b} → False
+theorem Elkies28.K28RawKummer.count_coeIdeal_eq_multiplicity.{u_1, u_2} : ∀ {R : Type u_1} {K : Type u_2}
+  [inst : CommRing R] [inst_1 : IsDedekindDomain R] [inst_2 : Field K] [inst_3 : Algebra R K]
+  [inst_4 : IsFractionRing R K] (v : HeightOneSpectrum R) (J : Ideal R),
+  J ≠ 0 → FractionalIdeal.count K v ↑J = ↑(multiplicity v.asIdeal J)
+theorem Elkies28.K28RawKummer.multiplicity_scaledRaw_primeOfCert : ∀ (a b : ℤ),
+  a ≠ 0 ∨ b ≠ 0 →
+    ∀ (cert : RootCert),
+      ¬↑cert.p ∣ b →
+        ↑a + ↑b * cert.r = 0 →
+          ∀ (e : ℕ),
+            cert.p ^ e ∣ ((Algebra.norm ℤ) (K28RowSixteen.scaledRaw a b)).natAbs →
+              ¬cert.p ^ (e + 1) ∣ ((Algebra.norm ℤ) (K28RowSixteen.scaledRaw a b)).natAbs →
+                multiplicity (primeOfCert cert).asIdeal (Ideal.span {K28RowSixteen.scaledRaw a b}) = e
+theorem Elkies28.K28RawKummer.rawPrincipalExponents_primeOfCert : ∀ (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (cert : RootCert)
+  (e : ℕ),
+  multiplicity (primeOfCert cert).asIdeal (Ideal.span {K28RowSixteen.scaledRaw a b}) = e →
+    (rawPrincipalExponents a b hab) (primeOfCert cert) = ↑e
+'Elkies28.K28RawKummer.isCoprime_linear_of_mem_normalizedFactors_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28RawKummer.not_dvd_scaledRaw_of_ne_primeOfCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawKummer.count_coeIdeal_eq_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawKummer.scaledRaw_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawKummer.multiplicity_scaledRaw_primeOfCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawKummer.scaledRawExponents_primeOfCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawKummer.count_c1Unit_primeOfCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RawKummer.rawPrincipalExponents_primeOfCert' depends on axioms: [propext, Classical.choice, Quot.sound]

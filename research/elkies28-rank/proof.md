@@ -1658,3 +1658,28 @@ integer `ordinaryPi` kernel. No class number is needed here, but the crucial
 one-sided kernel containment and the doubled-basis containment remain unproved.
 Six standard-only reports confirm the criterion; no failed sparse/HNF/GP search
 is imported as a proof.
+
+## Exact scalar CSR closure and a bounded BDF cutoff exclusion
+
+The accepted `checks/K28ScalarRelations` package proves the complete
+family of 15515 scalar `b=0` CSR rows on the actual `ordinaryPi` from
+`K28OrdinaryPresentation`. Its final formula states that every index
+`i : Fin 149155` satisfying `133640 ≤ i.val` has
+`ordinaryPi (FullData.A.row i) = 0`. The aggregate has 156 interval
+producers, all 155 dispatch tests, the previously omitted six rows
+148640–148645, and the six exceptional rows 2,3,5,17,19,48463. The
+complete aggregate and repaired last group have been independently rebuilt
+under the pinned Lean 4.36 setup; raw axiom reports are exactly
+`propext`, `Classical.choice`, `Quot.sound`. Earlier group artifacts remain
+explicitly adopted and separately hashed. The 157 source shard modules and
+six exceptional-row source families are retained with source receipts.
+
+Separately, `checks/K28BDFUnconditionalObstruction` proves the negative
+statement for BDF's literal corollary 5.2. After moving its explicit archimedean
+corrections to the left side, every cutoff `1<T≤2^34` has `S(T)<D(K28)`;
+in particular `T=200440` is outside the applicability of this criterion.
+This follows from the exact inertia multiplicity and Mertens bounds, not
+an inferred positivity shortcut or a numerical axiom. It does not refute
+BDF, its other test functions, or ordinary generation. The other 133640
+non-scalar rows, actual generation, odd-primary/integral saturation, small
+localized class dimension, and the final exact rank remain to be proved.

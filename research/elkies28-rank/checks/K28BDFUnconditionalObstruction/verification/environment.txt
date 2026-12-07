@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+BEGIN_UTC=2026-12-07T04:26:20Z
+COMPONENT=K28BDFUnconditionalObstruction+Audit
+FRESH_MODULES=K28BDFUnconditionalObstruction Audit
+ADOPTED_MAXIMAL_ORDER_CACHE=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/k28-maximal-order-replay-v1/out
+ADOPTED_TOTAL_REAL_CACHE=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m5-review/fresh/out
+These adopted caches were not rebuilt in this replay.
+BRANCH=local/elkies28-arithmetic
+LEAN_PATH entries=14
+/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/Cli/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/batteries/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/Qq/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/aesop/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/plausible/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/TauCeti/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/vendor/class-field-theory/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/build/lib/lean:/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/.elan/toolchains/leanprover--lean4---v4.36.0/lib/lean
+SOURCE_SHA256
+664ca7f9c293fac100396a9ecf980af4cd02df2105203cd77d5c6e2b160ff965  src/K28BDFUnconditionalObstruction.lean
+846b57030fb7aeefe3fbd21226791d769f35a4f9f247a48cb7986fb7025b8b99  src/Audit.lean
+342f45c691182802124104f9267a9b35f3ebfb3ff3af2ac742ee2b6338429529  work/bdf_unconditional_audit.py
+DEPENDENCY_SHA256_FILE=/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smxcoxm23/m2/DEPENDENCY_OLEANS.sha256
+END_UTC=2026-12-07T04:34:38Z
