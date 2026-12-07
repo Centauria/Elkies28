@@ -103,10 +103,28 @@ generation or integral-kernel result has been accepted from this interface.
 Non-scalar valuation formulas describe only the supplied root certificate/datum,
 $p \nmid b$, and matching modular-root congruence. The actual example remains a
 single entry at zero-based row 16, retained column 19, not an entire row relation.
+The `smxdac9lu/m2` valuation component has now received bounded acceptance in the
+new main Lake project. Its two targets were built in 121 and 118 seconds; a later
+single-target RC0 invocation replayed those hash-matched artifacts rather than
+freshly recompiling them. Its ten target declarations have expanded signatures
+and only standard axioms. This accepts reusable raw/scaled norm-factorization
+formulas and datum-to-certificate prime identification, plus one actual matrix
+entry; it is not an entire row relation.
+
 The quotient cardinality facts retain all row, surjectivity, lower-rank and
 analytic premises. In particular, `¬3 ∣ Nat.card presentedQuotient` does not
 exclude an extra factor 5, so it does not prove odd-primary saturation or
 integral-kernel equality.
+
+The `smxdac9lu/m3` finite-index component has also received bounded acceptance.
+Its `K28OddPrimaryFiniteIndex` build returned RC0 after 21,951 jobs; all eight
+target declarations have expanded signatures and standard-only axiom reports.
+The accepted results are the finite-group order trichotomy/dichotomy and the
+conditional two-rank, surjectivity, class-card-divides-presented-card and
+class-number consequences. Their row, generation, lower-rank, analytic and
+mod-three premises remain explicit and are not supplied by this component.
+The reported extra-factor-five countermodel correctly delimits the result: this
+is not odd-primary saturation or integral-kernel exactness.
 
 Still open mathematically, and not hidden by source restructuring:
 
@@ -131,17 +149,25 @@ final module-registration configuration.
 
 The first candidate replay reached Lean but failed on omitted imported Lake
 modules, before elaborating the candidate declarations; its module-registration
-repair is discussed above. The three candidate modules are being rebuilt after
-the repair. The seven declarations in the two transparent files were checked
-byte-for-byte against keyword-only replacements, but their direct compilation
-and the downstream `K28Arithmetic.Audit` validation remain pending.
+repair is discussed above. After that repair, both valuation modules compiled
+successfully and their ten target declarations passed the axiom audit. The larger
+joint replay later reached its time limit on other dependencies, but it did not
+invalidate those completed target artifacts. A separate
+`K28OddPrimaryFiniteIndex` build subsequently completed RC0 with its eight target
+axiom reports. All three submitted candidate directions have now received
+bounded acceptance; that does not prove the original rank target.
+
+The seven declarations in the two transparent files were checked byte-for-byte
+against keyword-only replacements, but their direct compilation and the
+downstream `K28Arithmetic.Audit` validation remain pending.
 
 The first full right-kernel replay timed out at its job limit after 44 distinct
-RC0 modules. A separate continuation preserves that prefix and compiles the
-remaining 495 modules, with segment-specific records. It is not being reported
-as a completed 539-module fresh run. The related background jobs must not be
-killed merely to make room for the migration unless a new instruction
-explicitly asks for them to stop.
+RC0 modules. A separate continuation reached fourteen additional RC0 modules
+before its own job time limit, for 58 distinct successful builds across the two
+segments. It was not restarted after that timeout and is not being reported as a
+completed 539-module fresh run. The related background jobs must not be killed
+merely to make room for the migration unless a new instruction explicitly asks
+for them to stop.
 
 For this VM, use the current Lake-5 thread setting rather than the unsupported
 Lake `-j1` flag:
