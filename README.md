@@ -64,11 +64,16 @@ K28、scalar CSR、BDF 和有限矩阵组件接入同一 Lake 工程，而没有
 理想维数的工作。公共入口是 `proof/K28Arithmetic.lean`，补充审计是
 `proof/K28Arithmetic/Audit.lean`。
 
-当前只完成了**源码结构调整、来源去重、7 处 `opaque → theorem` 透明化及哈希
-收据**，尚不表示全部迁移后的端点已经构建通过，也不表示已经合入 main。最终
-`finrank ℤ elkies28.Point = 28` 仍未证明。尤其是右 $\mathbb F_2$ 核等式不提供 integral
-Smith 分解，也不提供 ordinary generation 或完整类群精确呈现；原有手写 Smith
-解释已经被具体反模型推翻，没有纳入迁移。
+已经完成源码结构调整、来源去重、7 处 `opaque → theorem` 透明化及 9,149 条
+哈希收据。原 main 的 `K28Audit.All` 已实际完成 RC0（19,211 个构建任务），末尾
+公理审计只含标准三公理；这不是 arithmetic 端点或 rank 28 的证明。第一次候选
+构建还暴露了 Lake 漏登记 import provider 的问题，现已把当前 `proof/` 中全部
+9,632 个模块纳入 `globs`，默认目标保持不变。
+
+全部迁移后端点的构建、透明化模块及其下游验证**仍在进行中**，也不表示已经
+合入 main。最终 `finrank ℤ elkies28.Point = 28` 仍未证明。尤其是右 $\mathbb F_2$
+核等式不提供 integral Smith 分解，也不提供 ordinary generation 或完整类群精确
+呈现；原有手写 Smith 解释已经被具体反模型推翻，没有纳入迁移。
 
 源清单、API 差异、七处透明化、实际数学边界及剩余编译步骤见
 [ARITHMETIC_MIGRATION.md](docs/ARITHMETIC_MIGRATION.md)。输出源文件可用

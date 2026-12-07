@@ -46,8 +46,18 @@ nested comments, line comments and strings before scanning imports. The
 module and input hash. `ARITHMETIC_PROVIDERS.sha256` is the output receipt for
 9,149 migrated non-main files, including repaired hashes for the two repaired
 files. Run `sha256sum -c docs/ARITHMETIC_PROVIDERS.sha256` from the repository root.
+All 9,149 entries passed again after migration commit `f42c7c1`.
 Canonical `.scratch/dk-sw-layer-36/source` and the historical `research/` trees
 are read only in this restructuring; they are not used as mutable build roots.
+
+After that commit, actual Lake builds exposed a module-registration defect: the
+explicit root list contained the selected entrypoints but omitted imported
+provider files such as `RawKummer`, `K28UniversalPrincipalRelations`,
+`K28IntegralKernelObstruction` and `K28MaximalClosure`. This was not a Lean proof
+failure. `lakefile.toml` now uses `globs` for all 9,632 actual modules under
+`proof/`, rather than only the previous 509 roots. Every previous root remains
+included, `defaultTargets = ["K28Audit.All"]` is unchanged, and this configuration
+change has not changed any `proof/` source bytes.
 
 ## Seven transparency edits (not hidden proof modifications)
 
@@ -82,6 +92,14 @@ retained as a theorem.** For example, `A = [[-3,-3],[-3,1]]`, `N=(1,1)^T`, and
 `H=(-3,-1)^T` have the same stated inputs, yet `det A = -12` and its Smith form is
 `diag(1,12)`. An odd minor can lie inside the unit Smith block.
 
+The `smxdac9lu/m1` submission has independently replayed all three small modules
+from copied sources with RC0 and exactly eleven standard-only axiom reports. Its
+bounded acceptance covers the generic augmented-row-space rank formula and the
+four-order countermodel. The literal `FullData.A` specialization retains both
+its residual-rank premise `hres` and original-rank premise `hrank`. The external
+M4RI/PLUQ residual computation is not Lean evidence here, and no K28 Smith,
+generation or integral-kernel result has been accepted from this interface.
+
 Non-scalar valuation formulas describe only the supplied root certificate/datum,
 $p \nmid b$, and matching modular-root congruence. The actual example remains a
 single entry at zero-based row 16, retained column 19, not an entire row relation.
@@ -103,13 +121,26 @@ for that specific small cutoff, not a proof that small primes do not generate.
 
 ## Validation still to finish before merging
 
-The independent `K28Audit.All` build is running in a serialized shared-lock
-background job. Its artifacts on disk are partial, not an accepted complete run.
-The selected valuation and finite-index candidate replay is separately queued
-behind that lock; previous foreground timeouts were queue waits, not compiler
-success. Full right-kernel source replay is also still partial and is not being
-reported as if all 539 modules had been rebuilt. The related background jobs must
-not be killed merely to make room for the migration unless a new instruction
+The original main `K28Audit.All` build completed with raw
+`MAIN_BASELINE_RC=0` and `Build completed successfully (19211 jobs)`. Parsing the
+whole log produced 2,297 axiom reports, including 34 final `K28Audit.All` audit
+reports, with no axioms beyond `propext`, `Classical.choice`, `Quot.sound`.
+That does not establish the original rank-28 target and is not the migrated
+arithmetic aggregate. The default-target build must also be checked under the
+final module-registration configuration.
+
+The first candidate replay reached Lean but failed on omitted imported Lake
+modules, before elaborating the candidate declarations; its module-registration
+repair is discussed above. The three candidate modules are being rebuilt after
+the repair. The seven declarations in the two transparent files were checked
+byte-for-byte against keyword-only replacements, but their direct compilation
+and the downstream `K28Arithmetic.Audit` validation remain pending.
+
+The first full right-kernel replay timed out at its job limit after 44 distinct
+RC0 modules. A separate continuation preserves that prefix and compiles the
+remaining 495 modules, with segment-specific records. It is not being reported
+as a completed 539-module fresh run. The related background jobs must not be
+killed merely to make room for the migration unless a new instruction
 explicitly asks for them to stop.
 
 For this VM, use the current Lake-5 thread setting rather than the unsupported
