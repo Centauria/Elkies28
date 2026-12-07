@@ -1,0 +1,6 @@
+theorem Elkies28.RamifiedTwoRepair.ramifiedTwo_eq_secondTwo : ramifiedTwo = K28KummerTwo.secondTwo
+'Elkies28.RamifiedTwoRepair.ramifiedTwo_eq_secondTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28KummerCertificates.chi110_squareOfTwo : squareOnFibre chi110_integral 2
+theorem Elkies28.K28KummerCertificates.chi101_squareOfTwo : squareOnFibre chi101_integral 2
+'Elkies28.K28KummerCertificates.chi110_squareOfTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28KummerCertificates.chi101_squareOfTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

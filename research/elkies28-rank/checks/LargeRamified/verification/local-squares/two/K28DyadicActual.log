@@ -1,0 +1,6 @@
+theorem Elkies28.RamifiedTwoRepair.chi110_ramifiedTwo_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField ramifiedTwo)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi110_integral))
+'Elkies28.RamifiedTwoRepair.chi110_ramifiedTwo_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.RamifiedTwoRepair.chi101_ramifiedTwo_isSquare : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField ramifiedTwo)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi101_integral))
+'Elkies28.RamifiedTwoRepair.chi101_ramifiedTwo_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]

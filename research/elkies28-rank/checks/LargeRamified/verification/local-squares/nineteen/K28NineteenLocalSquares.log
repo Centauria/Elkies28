@@ -1,0 +1,15 @@
+theorem Elkies28.K28Nineteen.eq_ramified_or_simple : ∀ (v : HeightOneSpectrum R),
+  v.asIdeal.LiesOver (Ideal.span {19}) → v = ramified ∨ v = simple
+theorem Elkies28.K28Nineteen.chi110_nineteen_isSquare : ∀ (v : HeightOneSpectrum R),
+  v.asIdeal.LiesOver (Ideal.span {19}) →
+    IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap R K28Cubic.K) chi110_integral))
+theorem Elkies28.K28Nineteen.chi101_nineteen_isSquare : ∀ (v : HeightOneSpectrum R),
+  v.asIdeal.LiesOver (Ideal.span {19}) →
+    IsSquare ((algebraMap K28Cubic.K (New.LocField v)) ((algebraMap R K28Cubic.K) chi101_integral))
+theorem Elkies28.K28Nineteen.chi110_nineteen_squareOnFibre : squareOnFibre chi110_integral 19
+theorem Elkies28.K28Nineteen.chi101_nineteen_squareOnFibre : squareOnFibre chi101_integral 19
+'Elkies28.K28Nineteen.eq_ramified_or_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28Nineteen.chi110_nineteen_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28Nineteen.chi101_nineteen_isSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28Nineteen.chi110_nineteen_squareOnFibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28Nineteen.chi101_nineteen_squareOnFibre' depends on axioms: [propext, Classical.choice, Quot.sound]

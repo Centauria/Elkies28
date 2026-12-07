@@ -15,12 +15,11 @@ Its final theorems retain the second-prime `IsSquare` as a displayed implication
 `K28RamifiedTwoBridge.log` identifies `RamifiedTwoRepair.ramifiedTwo` with
 `K28KummerTwo.secondTwo`. The source of these checks is now in `src`.
 
-The remaining numerical second-prime square is not proved here. In particular,
-these files are not an unrestricted `squareOnFibre χ 2`, nor a proof of
-`finrank W = 2`. The retained successful logs contain no `error:`, `sorryAx`, or
-`native_decide`; the printed axioms of all checked declarations are exactly
-`propext`, `Classical.choice`, and `Quot.sound`.
+`K28DyadicActual.log` now verifies both original numerical witnesses at the
+real second dyadic prime by chunkwise kernel checks. `K28TwoActualSquares.log`
+identifies that prime with `secondTwo` and proves the unrestricted
+`chi110_squareOfTwo` and `chi101_squareOfTwo`. The printed axioms are exactly
+`propext`, `Classical.choice`, and `Quot.sound`; no `native_decide` is used.
 
-These are local checks that accompany the retained source. A later source-graph
-replay will certify the final character construction using the actual remaining
-small-prime witnesses.
+These are the complete two-fibre inputs to the later all-small-square and final
+character assemblies, not by themselves a proof of `finrank W = 2`.

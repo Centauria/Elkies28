@@ -1,0 +1,6 @@
+theorem Elkies28.ElevenFibreFinal.ActualCertificate.chi110_at_vOne : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField vOne)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi110_integral))
+'Elkies28.ElevenFibreFinal.ActualCertificate.chi110_at_vOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.ElevenFibreFinal.ActualCertificate.chi110_at_vTwo : IsSquare
+  ((algebraMap K28Cubic.K (New.LocField vTwo)) ((algebraMap (𝓞 K28Cubic.K) K28Cubic.K) chi110_integral))
+'Elkies28.ElevenFibreFinal.ActualCertificate.chi110_at_vTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

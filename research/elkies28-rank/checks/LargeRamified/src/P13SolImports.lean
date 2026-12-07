@@ -1,0 +1,9 @@
+import K28SmallSquareCertificates
+import K28SmallResidueThirteen
+import PowerIdentity
+
+#print axioms Elkies28.K28SmallResidueTwo.Thirteen.primesOverThirteen_eq_pair
+#print axioms Elkies28.K28SmallResidueTwo.Thirteen.vOne_ramification
+#print axioms Elkies28.K28SmallResidueTwo.Thirteen.vTwo_ramification
+#print axioms Elkies28.ElevenFibreFinal.eta_theta_identity
+#print axioms Elkies28.K28SquareAtPrecision.isSquare_of_sub_mul_mem_pow
