@@ -201,7 +201,9 @@ theorem _root_.New.Fock.glOp_neg (η : ι → ℤˣ) (i j : ι) :
   -- In each of the four cases of signs both sides are the same product of `X` and `∂`.
   rcases Int.units_eq_one_or (η i) with hi | hi <;>
     rcases Int.units_eq_one_or (η j) with hj | hj <;>
-    simp [raiseOp, lowerOp, hi, hj, glOp]
+    simp [raiseOp, lowerOp, hi, hj, glOp] <;>
+    ext P <;>
+    simp
 
 /-- The operator by which the matrix unit `E a b` of `gl R` acts on the rows of the variables
 `varEquiv (r, c)`: it is `s • ∑ c, glOp η (varEquiv (a, c)) (varEquiv (b, c)) + γ δ_ab`, where
@@ -254,7 +256,7 @@ theorem oscRowsUnit_commutator (a b c d : R) :
     ∑ x : C, glOp T.indexSign (T.varEquiv (p, x)) (T.varEquiv (q, x))
   have h_unit (p q : R) :
       T.oscRowsUnit p q = sign p q • rowSum p q + (if p = q then (T.rowShift : ℂ) else 0) • 1 := by
-    simp [oscRowsUnit, sign, rowSum, Int.cast_smul_eq_zsmul]
+    by_cases h : p = q <;> simp [oscRowsUnit, sign, rowSum, h, Algebra.smul_def]
   have h_sign_self (p : R) : sign p p = 1 := ite_eq_left rfl
   have h_sign (p q r : R) : sign p q * sign q r = sign p r :=
     ite_units_eq_mul_ite_units_eq T.globalSign (ε p) (ε q) (ε r)
@@ -295,8 +297,9 @@ def oscRows : GlModule R (MvPolynomial ι ℂ) where
                 (y • T.oscRowsUnit c d) * (x • T.oscRowsUnit a b) =
               (if b = c then (x * y) • T.oscRowsUnit a d else 0) -
                 if a = d then (x * y) • T.oscRowsUnit c b else 0 := by
-          rw [smul_mul_smul_comm, smul_mul_smul_comm, mul_comm y x, ← smul_sub,
-            oscRowsUnit_commutator, smul_sub, smul_ite_zero, smul_ite_zero]
+          rw [smul_mul_smul_comm, smul_mul_smul_comm, mul_comm y x]
+          simpa only [smul_sub, smul_ite, smul_zero] using
+            congrArg (fun z ↦ (x * y) • z) (T.oscRowsUnit_commutator a b c d)
         rw [single_mul_single_sub_single_mul_single, map_sub, apply_ite (liftLinear ℂ _),
           apply_ite (liftLinear ℂ _)]
         simpa using h_commutator.symm
@@ -400,7 +403,8 @@ theorem swap_oscRows_E (a b : C) :
     simp only [swap_indexSign, glOp_neg, Equiv.trans_apply, Equiv.prodComm_apply, Prod.swap_prod_mk,
       h_sign, smul_sum]
   rw [oscRows_E, oscRowsUnit, h_sum]
-  by_cases hab : ε' a = ε' b <;> simp [hab]
+  by_cases hab : ε' a = ε' b <;> simp [hab] <;>
+    module
 
 end
 
@@ -688,7 +692,17 @@ theorem isLaplaceHarmonic_of_isKHighest {ν : R → ℤ} {l : HCParam ε} {P : M
     simp only [map_smul, Pi.add_apply, Pi.sub_apply, single_apply, eq_comm (a := b)]
     split_ifs <;> simp_all [add_smul, sub_smul]
   · rw [h_comm x z a b hxz, h_raise x z hxz h_lt]
-    grind
+    have h_first : (if z = a then T.fockLaplacian x b P else 0) = 0 := by
+      split_ifs with hza
+      · subst z
+        exact ih x b (by omega) (by simpa only [hxz] using hab)
+      · rfl
+    have h_second : (if b = x then T.fockLaplacian a z P else 0) = 0 := by
+      split_ifs with hbx
+      · subst x
+        exact ih a z (by omega) (by simpa only [← hxz] using hab)
+      · rfl
+    simp [h_first, h_second]
 
 /-- Let `ε a = ε b`. If the compact matrix unit `E b a` of the row action maps `N` into `G`, then
 `E a b` maps `perpInDegree j G` (the orthogonal complement of `G` in degree at most `j`) into

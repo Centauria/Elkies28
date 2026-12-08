@@ -211,8 +211,14 @@ private lemma rightDerivMatrix_map_smul (c : ℂ) (X : Matrix n n ℂ) :
   rcases c with ⟨a, b⟩
   -- Write the scalar as `a + b * I` and expand.
   ext f
-  simp [mulRightDeriv, unitaryLiePart, mk_eq_add_mul_I, add_smul, smul_sub, mul_smul,
+  simp [mulRightDeriv, unitaryLiePart, mk_eq_add_mul_I, add_smul, smul_sub,
     smul_smul I, @smul_comm ℂ, mul_add, add_mul, mul_assoc]
+  -- Expand products of scalars, then use real (not complex) linearity of the real derivative.
+  simp only [mul_smul, Complex.coe_smul]
+  simp only [smul_comm I (a : ℝ), smul_comm I (b : ℝ)]
+  simp only [map_smul]
+  simp only [smul_smul, I_mul_I, star_trivial]
+  simp only [one_smul, map_neg, smul_neg, neg_smul, neg_neg]
   module
 
 private lemma mulRightDeriv_add (A B : Matrix n n ℂ) :
@@ -229,7 +235,6 @@ private lemma mulRightDeriv_comm (A B : Matrix n n ℂ) :
     mulRightDeriv (n := n) E A * mulRightDeriv E B -
       mulRightDeriv E B * mulRightDeriv E A =
     mulRightDeriv E (A * B - B * A) := by
-  refine (lie_def ..).symm.trans ?_
   ext f
   simp +decide [mulRightDeriv, lieBracket, -flip_apply,
     ← fderiv_apply_lieBracket (contDiffAt (n := ∞) f.property)]
@@ -308,9 +313,8 @@ private lemma rightDerivMatrix_map_bracket (X Y : Matrix n n ℂ) :
     rw [smul_smul, inv_mul_cancel₀ two_ne_zero, one_smul]
   rw [h1, h2, mulRightDeriv_sub, mulRightDeriv_add, ← mulRightDeriv_comm, ← mulRightDeriv_comm,
     ← mulRightDeriv_comm, ← mulRightDeriv_comm]
-  simp only [mul_add, add_mul, smul_mul_assoc, mul_smul_comm, smul_smul, I_mul_I, neg_one_smul,
-    smul_sub, smul_add]
-  abel
+  simp only [mul_add, add_mul, smul_mul_assoc, mul_smul_comm, smul_smul, I_mul_I, smul_add]
+  module
 
 /-- Right derivatives on smooth functions of a matrix. For `X = Y₁ + i Y₂` with
 `Y₁ = unitaryLiePart ε X` and `Y₂ = unitaryLiePart ε (-i X)` in the real Lie algebra of
