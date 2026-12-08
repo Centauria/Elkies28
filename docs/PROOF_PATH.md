@@ -203,7 +203,7 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 ## 5. 工程状态不等于证明状态
 
 - `proof/` 当前登记 9,632 个 Lean 源模块，9,149 个非 main provider 的来源和输出 SHA 已核验；这不是全部源码已通过 Lean 编译。
-- `FullIdeleCohomology` 已在局部兼容设置下真实构建通过（8.4 秒）。
+- `FullIdeleCohomology` 已在局部兼容设置下真实构建通过（8.4 秒），并已提交第一批。`Lib.PadicComparison.Descent.TestCategory` 也通过显式给出两处 tensor elaboration 的模块与映射完成修复；其公开声明未改、没有新增 freeness/flatness 等假设，并纳入第二批（详见[第二批兼容性验收](ARITHMETIC_BATCH02.md)）。
 - `K28Arithmetic.Audit` 尚未获得全目标 RC0。较早总装中出现 11 个失败 target 和 35 条 `error:` 行（包含级联）。
 - `FinitePadicAuxiliaryField`（9.1 秒）及其下游 `Factorization`（5.4 秒）现已真实构建通过。原始数据子类型对象保留原返回类型，由已证明的存在性定理和 `Classical.choose` 提取，而不是错误地改成 `theorem`；没有把不同计算代表当作原 opaque 见证的同一份证明。九个相关签名与公理报告均为标准三公理。
 - 最新输出 hash 收据已在[第一批兼容性验收](ARITHMETIC_BATCH01.md)更新，不代表尚未通过的所有依赖均已构建。

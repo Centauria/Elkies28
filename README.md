@@ -67,7 +67,9 @@ K28、scalar CSR、BDF 和有限矩阵组件接入同一 Lake 工程，而没有
 已经完成源码结构调整、来源去重、六处 `opaque → theorem` 透明化、一处数据见证
 的透明化提取及 9,149 条 hash 收据。其中前两类命题和 `FullIdeleCohomology` 的
 局部兼容修复已实际编译通过，第一类数据见证及其下游也已通过；详见
-[第一批兼容性验收](docs/ARITHMETIC_BATCH01.md)。
+[第一批兼容性验收](docs/ARITHMETIC_BATCH01.md)；第二批
+`TestCategory` 也已独立重放并在目标位置构建通过，见
+[第二批兼容性验收](docs/ARITHMETIC_BATCH02.md)。
 
 原 main 的 `K28Audit.All` 已实际完成 RC0（19,211 个构建任务），末尾公理审计只含标准
 三公理；这不是 arithmetic 端点或 rank 28 的证明。第一次候选构建还暴露了 Lake 漏

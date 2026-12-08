@@ -632,9 +632,16 @@ lemma isSMulRegular_tensor_of_flat_mod {O : Type} [CommRing O] [Algebra S O] [Mo
   have hπ : Surjective π := Finsupp.linearCombination_id_surjective S L
   have h_exact : Exact ι π := exact_subtype_ker_map π
   -- `O = S / m` and `L` has no `m`-torsion.
-  have hO_inj : Function.Injective (ι.lTensor O) :=
-    lTensor_injective_of_exact_of_exact_of_rTensor_injective (f₁ := .mul S S m) hO_exact hO_surj
-      h_exact hπ (IsSMulRegular.lTensor _ hL_reg) (by simp [ι])
+  have hO_inj : Function.Injective (ι.lTensor O) := by
+    apply lTensor_injective_of_exact_of_exact_of_rTensor_injective
+      (M₁ := S) (M₂ := S) (M₃ := O) (N₁ := LinearMap.ker π) (N₂ := L →₀ S) (N₃ := L)
+      (f₁ := .mul S S m) (f₂ := Algebra.linearMap S O) (g₁ := ι) (g₂ := π)
+    · exact hO_exact
+    · exact hO_surj
+    · exact h_exact
+    · exact hπ
+    · exact IsSMulRegular.lTensor _ hL_reg
+    · exact Module.Flat.lTensor_preserves_injective_linearMap ι Subtype.val_injective
   -- `M' ⊗ – = M' ⊗[O] (O ⊗ –)` by `cancelBaseChange`, and `M'` is flat over `O`.
   have hM'_inj : Function.Injective (ι.lTensor M') := by
     have h_comp : Function.Injective
@@ -644,10 +651,16 @@ lemma isSMulRegular_tensor_of_flat_mod {O : Type} [CommRing O] [Algebra S O] [Mo
     rwa [← lTensor_comp_cancelBaseChange, coe_comp, LinearEquiv.coe_coe,
       EquivLike.injective_comp] at h_comp
   -- `M' = M / m`, `M` has no `m`-torsion, and free modules are flat.
-  have h_smul_inj : Function.Injective ((DistribSMul.toLinearMap S M (m : S)).lTensor L) :=
-    lTensor_injective_of_exact_of_exact_of_rTensor_injective h_exact hπ hf_exact hf_surj
-      ((lTensor_inj_iff_rTensor_inj M' ι).mp hM'_inj)
-      (lTensor_preserves_injective_linearMap _ hM_reg)
+  have h_smul_inj : Function.Injective ((DistribSMul.toLinearMap S M (m : S)).lTensor L) := by
+    apply lTensor_injective_of_exact_of_exact_of_rTensor_injective
+      (M₁ := LinearMap.ker π) (M₂ := L →₀ S) (M₃ := L) (N₁ := M) (N₂ := M) (N₃ := M')
+      (f₁ := ι) (f₂ := π) (g₁ := DistribSMul.toLinearMap S M (m : S)) (g₂ := f)
+    · exact h_exact
+    · exact hπ
+    · exact hf_exact
+    · exact hf_surj
+    · exact (lTensor_inj_iff_rTensor_inj M' ι).mp hM'_inj
+    · exact lTensor_preserves_injective_linearMap _ hM_reg
   rwa [lTensor_smul_action] at h_smul_inj
 
 end ReductionModP
