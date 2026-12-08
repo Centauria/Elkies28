@@ -290,7 +290,42 @@ lemma eventually_tendsto_cayleyMap (g : G E s) (e : 𝔸 E) {K : Type*} [NormedF
     continuousAt_cayleyTransform hA
   -- The rational skew matrices tend to `C`; `f` kills `e` and `star e`, so it does not see `B`.
   have u_cont : ContinuousAt (fun x : Matrix n n (𝔸 E) ↦ u (x.map f) (xᴴ.map f)) γ := by
-    fun_prop (disch := assumption)
+    have h_map : Continuous (fun x : Matrix n n (𝔸 E) ↦ x.map f) :=
+      continuous_id.matrix_map hf
+    have h_map_conj : Continuous (fun x : Matrix n n (𝔸 E) ↦ xᴴ.map f) :=
+      continuous_id.matrix_conjTranspose.matrix_map hf
+    have h_scaled_cont : Continuous (fun x : Matrix n n (𝔸 E) ↦ φ c • x.map f) := by
+      apply continuous_matrix
+      intro i j
+      change Continuous (fun x : Matrix n n (𝔸 E) ↦ φ c • (x.map f i j))
+      exact (h_map.matrix_elem i j).const_smul (φ c)
+    have h_scaled_conj_cont : Continuous
+        (fun x : Matrix n n (𝔸 E) ↦ φ (star c.1) • xᴴ.map f) := by
+      apply continuous_matrix
+      intro i j
+      change Continuous (fun x : Matrix n n (𝔸 E) ↦ φ (star c.1) • (xᴴ.map f i j))
+      exact (h_map_conj.matrix_elem i j).const_smul (φ (star c.1))
+    have h_scaled : ContinuousAt (fun x : Matrix n n (𝔸 E) ↦ φ c • x.map f) γ :=
+      h_scaled_cont.continuousAt
+    have h_scaled_conj : ContinuousAt
+        (fun x : Matrix n n (𝔸 E) ↦ φ (star c.1) • xᴴ.map f) γ :=
+      h_scaled_conj_cont.continuousAt
+    have h_cayley_base : ContinuousAt cayleyTransform (φ c • γ.map f) :=
+      h_cont _ h_det
+    have h_cayley_conj_base : ContinuousAt cayleyTransform (φ (star c.1) • γᴴ.map f) :=
+      h_cont _ h_det_star
+    have h_cayley : ContinuousAt (fun x : Matrix n n (𝔸 E) ↦
+        cayleyTransform (φ c • x.map f)) γ :=
+      ContinuousAt.comp' (f := fun x : Matrix n n (𝔸 E) ↦ φ c • x.map f)
+        h_cayley_base h_scaled
+    have h_cayley_conj : ContinuousAt (fun x : Matrix n n (𝔸 E) ↦
+        cayleyTransform (φ (star c.1) • xᴴ.map f)) γ :=
+      ContinuousAt.comp' (f := fun x : Matrix n n (𝔸 E) ↦ φ (star c.1) • xᴴ.map f)
+        h_cayley_conj_base h_scaled_conj
+    change ContinuousAt (fun x : Matrix n n (𝔸 E) ↦ (2 : K)⁻¹ •
+      (cayleyTransform (φ c • x.map f) -
+        J⁻¹ * cayleyTransform (φ (star c.1) • xᴴ.map f) * J)) γ
+    exact (h_cayley.sub ((h_cayley_conj.const_mul J⁻¹).mul_const J)).const_smul (2 : K)⁻¹
   have u_tendsto : Tendsto (fun p : Matrix n n E × Matrix n n (𝔸 E) ↦ (v p.1).map φ)
       (comap (fun p ↦ p.1.map toAdele + e • p.2) (𝓝 γ)) (𝓝 C) := by
     rw [← u_value]

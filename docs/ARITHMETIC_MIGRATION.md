@@ -36,7 +36,7 @@ nested comments, line comments and strings before scanning imports. The
 | Selected providers (including main reuses) | 9,287 |
 | Reused main providers | 138 |
 | Non-main providers written/read for the migration | 9,149 |
-| Those still byte-identical to their source | 9,142 |
+| Those still byte-identical to their source | 9,141 |
 | New files written in the final synchronization | 5,512 |
 | Pre-existing identical files retained | 3,637 |
 | Owned spurious files removed (`UpperGapInterface`) | 1 |

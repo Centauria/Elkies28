@@ -71,7 +71,9 @@ K28、scalar CSR、BDF 和有限矩阵组件接入同一 Lake 工程，而没有
 `TestCategory` 也已独立重放并在目标位置构建通过，见
 [第二批兼容性验收](docs/ARITHMETIC_BATCH02.md)；第三批 CFT 的
 `ExistenceTheorem` 和 `RayClassGroup` 也已分别独立重放并在目标位置构建通过，见
-[第三批兼容性验收](docs/ARITHMETIC_BATCH03.md)。
+[第三批兼容性验收](docs/ARITHMETIC_BATCH03.md)；第四批
+`WeakApproximation` 的连续性证明也已独立验证，见
+[第四批兼容性验收](docs/ARITHMETIC_BATCH04.md)。
 
 原 main 的 `K28Audit.All` 已实际完成 RC0（19,211 个构建任务），末尾公理审计只含标准
 三公理；这不是 arithmetic 端点或 rank 28 的证明。第一次候选构建还暴露了 Lake 漏
