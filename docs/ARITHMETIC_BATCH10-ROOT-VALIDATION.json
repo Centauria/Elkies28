@@ -1,0 +1,45 @@
+{
+  "head_at_verification": "fd18d2359b4841973c768eb09059f961300248c3",
+  "observed_utc": "2026-12-08T15:44:01.823593+00:00",
+  "scope": "Characters plus sole direct consumer AttachedRepresentations; no rank-28 result or full migration claim",
+  "source": {
+    "original_sha256": "55c8823f5e5dc80587ae1f407be4fa31082be0916e3d4323abb913d54dd6df71",
+    "candidate_sha256": "dd296254cccbefff332d3d72c8b7022880c9c71adcaf04660f0a7a5b4af5dd2b",
+    "patch_sha256": "115b698c0cab1e0b672027d5bf9d4e16b28a8cdb414c541446e4f5b4b9d88f7d"
+  },
+  "independent_replay": {
+    "rc": 0,
+    "elapsed_seconds": 55,
+    "characters_seconds": 12.38,
+    "attached_representations_seconds": 3.8,
+    "integration_kernel_fixes_seconds": 9.072,
+    "grading_seconds": 10.397,
+    "weil_action_seconds": 7.833,
+    "finite_action_seconds": 6.555,
+    "audit_seconds": 2.307,
+    "expanded_signatures": 6,
+    "standard_axiom_reports": 6
+  },
+  "root_validation": {
+    "lock_acquired_utc": "2026-12-08T15:20:11Z",
+    "root_targets_rc": 0,
+    "audit_lean_rc": 0,
+    "axiom_parser_rc": 0,
+    "characters_root_validation_rc": 0,
+    "characters_seconds": 12.0,
+    "attached_representations_seconds": 3.8,
+    "lake_jobs": 18629,
+    "signatures": 6,
+    "axiom_reports": 6,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "remaining_aggregate_failure": {
+    "module": "New.Reduction.Zeros.PrimeError",
+    "errors": 5,
+    "scope": "newly exposed follow-on module, not a regression in the accepted KernelFixes or Characters repairs"
+  }
+}

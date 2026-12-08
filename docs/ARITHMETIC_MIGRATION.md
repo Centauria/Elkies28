@@ -255,9 +255,32 @@ Grading 10 s, 18,401 Lake jobs including caches. The machine receipt is
 `ARITHMETIC_BATCH09.md`. Five axiom reports contain only `propext`,
 `Classical.choice` and `Quot.sound`.
 
-The other direction, `Characters`, remains unaccepted. This does not close the
-complete aggregate, and no post-Batch09 aggregate return code is claimed. The
-source patch changes one migrated file and its single provider output hash.
+The other direction, `Characters`, was accepted separately in Batch 10. No
+post-Batch09 aggregate return code is claimed. The source patch changes one
+migrated file and its single provider output hash.
+
+## Batch 10 accepted Characters component
+
+Only `smxes0ewr/m2/d1` is included. Explicit ring/additive-homomorphism
+polynomial evaluation and positive-finrank nonzero-map extraction repair
+`Characters` without changing public statements or increasing resource limits.
+Coordinator replay compiled Characters, its sole direct importer
+`AttachedRepresentations`, and the stated integration dependencies. Six
+expanded signatures and six axiom reports use only the three permitted
+foundational axioms.
+
+The actual root Lake targets also return RC0: Characters 12.0 s, its direct
+consumer 3.8 s, 18,629 Lake jobs including cached dependencies. The receipt
+is `ARITHMETIC_BATCH10-ROOT-VALIDATION.json`, with scope and failed attempts in
+`ARITHMETIC_BATCH10.md`. The adopted-provider hash check includes the new
+Characters source.
+
+The subsequent complete aggregate has five elaboration errors in the newly
+reached `New.Reduction.Zeros.PrimeError`, plus Lake's final build-failure line.
+Its two complementary repair directions are active in `smxev7otx`; no candidate
+from that run has yet been accepted. The preliminary private candidate failed
+and is not adopted. This does not indicate a regression in the accepted
+KernelFixes or Characters modules.
 
 The 133,640 non-scalar rows, ordinary generation and saturation,
 integral-kernel exactness, real class-number comparison, final descent wiring,

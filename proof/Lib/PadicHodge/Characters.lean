@@ -264,9 +264,17 @@ lemma PolyKillsAt.isKilledBy_of_roots [Algebra E Ω] {r : GalRep ℓ E m} [L : P
   -- Evaluation at `linearFrob` is a ring homomorphism, as it commutes with the coefficients.
   let φ : (PadicAlgCl ℓ)[X] →+* Module.End Bmax (TensorProduct ℤ_[ℓ] Bmax (m → PadicAlgCl ℓ)) :=
     eval₂RingHom' _ _ (commute_coeffEnd_linearFrob h_pcr hs)
-  exact ⟨h_pcr, map_eq_zero_of_roots φ ⟨X ^ N - 1,
-    X_pow_sub_one_separable_iff.mpr (mod_cast (by omega : N ≠ 0)), IsAlgClosed.splits _,
-    by simpa [φ, sub_eq_zero] using h_order⟩ h_kill h_roots⟩
+  have hφ : φ (X ^ N - 1) = 0 := by
+    rw [map_sub, map_pow]
+    simp [φ, h_order]
+  have h_kill' : φ P = 0 := by simpa only [φ, eval₂RingHom'_apply] using h_kill
+  have hQ : φ Q = 0 := map_eq_zero_of_roots (K := PadicAlgCl ℓ)
+    (A := Module.End Bmax (TensorProduct ℤ_[ℓ] Bmax (m → PadicAlgCl ℓ)))
+    (P := Q) (Q := P) (φ := φ) ⟨X ^ N - 1,
+      X_pow_sub_one_separable_iff.mpr (mod_cast (by omega : N ≠ 0)), IsAlgClosed.splits _, hφ⟩
+    h_kill' h_roots
+  refine ⟨h_pcr, ?_⟩
+  simpa only [φ, eval₂RingHom'_apply] using hQ
 
 omit [EmbeddedNumberField E] in
 /-- If `P` kills `s` for `r` at `A`, so does every multiple of `P`. -/
@@ -304,7 +312,10 @@ lemma isGoodAt_iff : IsGoodAt r A ↔
     · -- Descent: a potentially crystalline `r` with `linearFrob = 1` on inertia is crystalline.
       obtain ⟨-, h_eval⟩ : IsKilledBy (decompRep r A) s 0 (X - 1) :=
         (h_kill _ (isWeilPair_zero_iff.1 hs)).2 hs
-      simpa [sub_eq_zero] using h_eval
+      have h_eval' : (eval₂AddMonoidHom (coeffEnd (PadicAlgCl ℓ) (m → PadicAlgCl ℓ))
+          (linearFrob (decompRep r A) s 0)) (X - 1) = 0 := h_eval
+      rw [map_sub] at h_eval'
+      simpa [sub_eq_zero] using h_eval'
 
 end New.GaloisRep
 
@@ -402,7 +413,10 @@ lemma PolyKillsAt.twist {s : Gal(Ω/E)} {Q : (PadicAlgCl ℓ)[X]} {c : PadicAlgC
     have pcr : IsPotentiallyCrystalline (decompRep r' A) := isAdmissible_twist pcr_r h_twist pcr_μ
     let t : decompGroup Gal(Ω/E) A := ⟨s, hs⟩
     have frob_μ : linearFrob (decompRep r₁ A) t k = coeffEnd (PadicAlgCl ℓ) _ c := by
-      simpa [sub_eq_zero] using kill_μ
+      have kill_μ' : (eval₂AddMonoidHom (coeffEnd (PadicAlgCl ℓ) (Fin 1 → PadicAlgCl ℓ))
+          (linearFrob (decompRep r₁ A) ⟨s, hs⟩ k)) (X - C c) = 0 := kill_μ
+      rw [map_sub] at kill_μ'
+      simpa [sub_eq_zero] using kill_μ'
     let B := Lift.baseChangePairing (A := Bmax) (twistPairing ℓ m)
     have B_coef (a : PadicAlgCl ℓ) (x : TensorProduct ℤ_[ℓ] Bmax (m → PadicAlgCl ℓ)) :
         B (coeffEnd (PadicAlgCl ℓ) _ a (1 ⊗ₜ 1)) x = coeffEnd (PadicAlgCl ℓ) _ a x := by
@@ -435,8 +449,12 @@ lemma jump_twist [OverGp (decompGroup Gal(Ω/E) A) ℓ] {γ : PadicAlgCl ℓ →
   set r₁ : GalRep ℓ E (Fin 1) := (GeneralLinearGroup.scalar (Fin 1)).comp μ
   obtain ⟨f, hf, x, hx⟩ : ∃ f ∈ hodgeTateMaps (decompRep r₁ A) γ u,
       ∃ x : Fin 1 → PadicAlgCl ℓ, f x ≠ 0 := by
-    -- `jump` is the rank of the space `hodgeTateMaps`, so that space has a nonzero element.
-    obtain ⟨f, hf_ne, -⟩ := finrank_eq_one_iff'.1 hμ
+    -- `jump` is positive, so the space `hodgeTateMaps` has a nonzero element.
+    have hμ' : Module.finrank (PadicAlgCl ℓ) (hodgeTateMaps (decompRep r₁ A) γ u) = 1 := by
+      simpa only [r₁, jump] using hμ
+    have h_pos : 0 < Module.finrank (PadicAlgCl ℓ) (hodgeTateMaps (decompRep r₁ A) γ u) := by omega
+    obtain ⟨f, hf_ne⟩ := (Module.finrank_pos_iff_exists_ne_zero
+      (R := PadicAlgCl ℓ) (M := hodgeTateMaps (decompRep r₁ A) γ u)).1 h_pos
     exact ⟨f, f.property, by simpa [Subtype.ext_iff, DFunLike.ext_iff] using hf_ne⟩
   have h_period : ∀ᶠ t : decompGroup Gal(Ω/E) A in nearOne _,
       γ (μ t.val).val * f x = (χ t ^ (-u)).val • toGp t • f x := by
