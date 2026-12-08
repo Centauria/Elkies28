@@ -222,3 +222,12 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 随后选定根构建与 `K28Audit.All` 已达到 RC0（19,221 jobs），主审计 34 条标准公理报告通过，详见[第十三批验收](ARITHMETIC_BATCH13.md)。先前运行器超时不计为 Lean 失败；保留部分 cache 后成功续跑 189.08 秒，也没有宣称这是一次完整 fresh 全库构建。
 
 下一处实际冲突是 `ClassGroup.mk_eq_one_iff_exists` 和 `ClassGroup.mk_toPrincipalIdeal`，由 `smxf8ne75` 作为一组修复。完整 `K28Arithmetic.Audit` 仍未通过，所有关键行关系、生成、整数核、类数及最终 rank 缺口仍然开放。
+
+
+### 第十四批增量：ClassGroup 及必要的 classGroupMk 同步去重
+
+两个 ClassGroup 定理的去重补丁已先通过预期负测试，证明还会触及第三个实际重复定义 `HeightOneSpectrum.classGroupMk`。最终三组处理在同一方向一起完成；第三个定义与迁入版具有一致 type、body 及穿过原/新/候选环境的 `rfl` 透明性，不能省略也不能改成不同语义对象。
+
+coordinator 的 50 项重放得到 44 个预期成功与 6 个预期边界失败，68 条报告全部只含标准三公理。选定真实根消费者构建也 RC0（20,533 jobs，44.20 秒，含已有 cache）。两个 ClassGroup 定理的 IsDomain 参数位置不同，仍不能称完整保持旧 API，更不能把此说成整段迁移完成。
+
+其余当前阻塞是 `HeightOneSpectrum.comapOfNeBot`。`smxfcuvit` 正分别进行该具体冲突修复及实际剩余 import 闭包的重复声明普查；其余 133,640 non-scalar 行、generation、整数核、真实类数、最终 Selmer/descent 和 rank 缺口没有因此关闭。详见[第十四批验收](ARITHMETIC_BATCH14.md)。

@@ -102,3 +102,14 @@ from LowerBoundLocal
 实际 root 结果为 `K28Audit.All` 及所选迁移目标 **RC0、19,221 jobs**，主审计 34 条报告仍仅含标准三公理。早期 launcher timeout 的记录已另行披露，成功续跑为 189.08 秒，投入 fresh 与 cached artifacts 已经分开。
 
 下一步处理 `ClassGroup.mk_eq_one_iff_exists` 和 `ClassGroup.mk_toPrincipalIdeal` 这一对重复声明，而不是只修复其中一个。`K28Arithmetic.Audit` 尚未闭合，即使得到了这两个有界兼容性修复，原 rank 目标和 non-scalar 行、ordinary generation、整数核与最终类数/下降数据仍未完成。
+
+
+## 7. 后续核验更新：Batch 14
+
+`ClassGroup.mk_eq_one_iff_exists`、`ClassGroup.mk_toPrincipalIdeal` 以及编译器随后实际要求的 `HeightOneSpectrum.classGroupMk` 已通过同步去重进入独立重放。只处理前两个的候选被明确判为 NOT_PASSED，未纳入根源码。
+
+coordinator 复核了全部 50 个重放目标的 44 个预期成功及 6 个预期失败，以及 68 条标准公理报告。额外定义的类型、定义体和 `rfl` 透明性均经过独立验证。三个直接 LowerBoundLocal 消费者、更长的下游链、UniversalPrincipalRelations 和 RankBridge 均通过，private `K28Audit.All` 也通过。
+
+实际根选定目标构建返回 RC0（20,533 jobs，44.20 秒，含已有 cache）。这不是重复宣称一个全 Main fresh 重编译。ClassGroup 对外 argument order 与先前 root 不一样，故仍披露 API 差异；classGroupMk 本身则通过同体、同类型和透明性审计。
+
+下一项是 `HeightOneSpectrum.comapOfNeBot`；K28Arithmetic.Audit 和原 rank 目标仍未完成。维护中的 `smxfcuvit` 还增加了真实依赖闭包层面的重复声明普查，避免把一大类交叉声明逐个拆成孤立进度点。

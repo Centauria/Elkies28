@@ -1,0 +1,51 @@
+{
+  "base_head": "bd2caec259ac8e31af9a8def2fae74d8d84867a1",
+  "source": {
+    "input_sha256": "f7f7e0320f9097bdce2e09ce1bbf60415d09c3b8ad7fb06a4fd3904da75d361f",
+    "candidate_sha256": "ab0e34bdb22707625852df6de352a8f2c06e28e11d6a9071dbea10b187b54ee7",
+    "patch_sha256": "9971904f0fa48e5681e03c917bb4b84b528c6df84ba6ad0b577cc6d6a6abf004",
+    "unchanged_basic_sha256": "9924d008bad3bf53518c07dcd858232df2ee4794e405f15263f9f8ef791be1dd"
+  },
+  "independent_replay": {
+    "rc": 0,
+    "targets": 50,
+    "successful_targets": 44,
+    "expected_failure_targets": 6,
+    "fresh_artifacts": 68,
+    "sum_lean_seconds": 348.07,
+    "cached_artifact_symlinks": 92165,
+    "root_artifact_fallback_removed": true,
+    "axiom_reports": 68,
+    "component_axiom_reports": 34,
+    "main_private_audit_axiom_reports": 34,
+    "all_standard_only": true
+  },
+  "api": {
+    "pair_not_binder_identical": true,
+    "domain_moves_after_commRing_before_fraction_ring_data": true,
+    "same_mathematical_assumptions": true,
+    "simp_pair_preserved": true,
+    "classGroupMk_type_equal": true,
+    "classGroupMk_transparency_probes": 4,
+    "all_transparency_probes_rc0": true,
+    "no_conditional_wrapper": true
+  },
+  "focused_root_build": {
+    "requested_scope": "LBL, migrated Basic/Operations/determinant and actual three direct importers plus selected downstream chain; no claim K28Arithmetic.Audit completes",
+    "head_at_start": "bd2caec259ac8e31af9a8def2fae74d8d84867a1",
+    "lock_acquired_utc": "2026-12-08T23:54:32Z",
+    "rc": 0,
+    "outer_rc": 0,
+    "lake_jobs": 20533,
+    "elapsed_seconds": 44.2,
+    "error_line_count": 0,
+    "cache_note": "includes prior cached artifacts and earlier partial compilations; not every job is new elaboration"
+  },
+  "remaining": {
+    "next_blocker": "IsDedekindDomain.HeightOneSpectrum.comapOfNeBot",
+    "arithmetic_audit": "not elaborated because no K28Arithmetic producer",
+    "next_run": "smxfcuvit with one repair and one census direction, no accepted outcome yet",
+    "rank_and_generation": false
+  },
+  "log_policy": "No .log files or .olean artifacts are part of this validation record or the forthcoming commit."
+}

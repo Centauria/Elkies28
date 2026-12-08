@@ -1,6 +1,7 @@
 import Mathlib
 import DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant
 import TauCeti.RingTheory.FractionalIdeal.Operations
+import TauCeti.RingTheory.ClassGroup.Basic
 
 namespace EllipticCurveRank
 namespace WeierstrassCurve
@@ -1556,25 +1557,6 @@ lemma spanSingleton_eq_one_iff {x : K} (hx : x ≠ 0) :
     rw [← coeIdeal_span_singleton, Ideal.span_singleton_eq_top.mpr a.isUnit, coeIdeal_top]
 
 
-lemma _root_.ClassGroup.mk_eq_one_iff_exists {I : (FractionalIdeal R⁰ K)ˣ} :
-    ClassGroup.mk K I = 1 ↔ ∃ x : Kˣ, toPrincipalIdeal R K x = I := by
-  rw [ClassGroup.mk_eq_one_iff]
-  constructor
-  · intro hI
-    obtain ⟨x, hx⟩ := hI.principal
-    have hx' : (I : FractionalIdeal R⁰ K) = spanSingleton R⁰ x := by
-      apply Subtype.coe_injective
-      simp only [val_eq_coe, hx, coe_spanSingleton]
-    have hx0 : x ≠ 0 := fun h ↦ Units.ne_zero I (by rw [hx', h, spanSingleton_zero])
-    exact ⟨Units.mk0 x hx0, by rw [← Units.val_inj, coe_toPrincipalIdeal, hx']; rfl⟩
-  · rintro ⟨x, rfl⟩
-    exact ⟨⟨(x : K), by rw [coe_toPrincipalIdeal, coe_spanSingleton]⟩⟩
-
-@[simp]
-lemma _root_.ClassGroup.mk_toPrincipalIdeal (x : Kˣ) :
-    ClassGroup.mk K (toPrincipalIdeal R K x) = 1 :=
-  ClassGroup.mk_eq_one_iff_exists.mpr ⟨x, rfl⟩
-
 end PrincipalIdeal
 
 variable [IsDedekindDomain R]
@@ -1663,10 +1645,6 @@ lemma pow_left_injective {n : ℕ} (hn : n ≠ 0) :
   simp only [Finsupp.smul_apply, nsmul_eq_mul] at this
   exact mul_left_cancel₀ (Int.natCast_ne_zero.mpr hn) this
 
-
-noncomputable def _root_.IsDedekindDomain.HeightOneSpectrum.classGroupMk
-    (v : HeightOneSpectrum R) : ClassGroup R :=
-  ClassGroup.mk0 ⟨v.asIdeal, mem_nonZeroDivisors_of_ne_zero v.ne_bot⟩
 
 lemma _root_.IsDedekindDomain.HeightOneSpectrum.classGroupMk_eq_one_iff
     (v : HeightOneSpectrum R) : v.classGroupMk = 1 ↔ v.asIdeal.IsPrincipal :=

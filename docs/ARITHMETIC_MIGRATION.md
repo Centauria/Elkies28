@@ -358,3 +358,33 @@ companion duplicate `ClassGroup.mk_toPrincipalIdeal` is being handled with it in
 `smxf8ne75`, rather than left for another one-symbol patch. K28Arithmetic.Audit
 has not been completed. All ordinary-generation, non-scalar-row, exact-kernel,
 class-number, Selmer and rank gaps remain open. No `.log` files are staged.
+
+
+## Batch 14 bounded ClassGroup and classGroupMk repair
+
+The literal two-removal ClassGroup patch was tested and correctly failed on one
+additional real duplicate, `HeightOneSpectrum.classGroupMk`. The accepted
+`smxf8ne75` candidate therefore handles exactly that additional definition as
+well as the original pair, using the existing migrated ClassGroup.Basic
+declarations instead of wrapper declarations.
+
+Coordinator replay checked both source/proof unions, removed root-artifact
+fallback, and matched 44 positive and six intended boundary results, with 68
+fresh artifacts and 68 standard-only axiom reports (34 component/consumer plus
+34 private main-audit reports). The ClassGroup public pair retains its math but
+changes IsDomain/instance order. The additional classGroupMk has the same body
+and type; original, migrated and candidate transparency probes all succeeded
+independently. No identity claim is made for the pair's fully explicit API.
+
+A focused current-root Lake build then passed with 20,533 jobs and raw RC0 on
+LowerBoundLocal, the relevant migrated inputs and the actual three direct
+consumers plus descendant chain. That 44.20-second invocation includes cached
+earlier artifacts and does not assert an all-fresh main repository rebuild, nor
+a green K28Arithmetic.Audit. The next actual blocker is
+`HeightOneSpectrum.comapOfNeBot`. `smxfcuvit` has separate repair and census
+directions, with no new candidate accepted here. See `ARITHMETIC_BATCH14.md`
+and `ARITHMETIC_BATCH14-ROOT-VALIDATION.json`.
+
+Original rank, remaining non-scalar relations, ordinary generation, exact
+integral kernel, class-number data and final Selmer/descent stay open. No new
+`.log` files are tracked.

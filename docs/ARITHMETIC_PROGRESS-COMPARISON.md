@@ -61,3 +61,14 @@ from LowerBoundLocal
 
 最新色标图：[ARITHMETIC_PROGRESS-CURRENT.mmd](ARITHMETIC_PROGRESS-CURRENT.mmd)。
 形式化覆盖清单：[ARITHMETIC_PROOF_PATH-STATUS.md](ARITHMETIC_PROOF_PATH-STATUS.md)。
+
+
+## 5. 当前进度更新：ClassGroup 与 classGroupMk 已完成有界修复
+
+此前列为阻塞的 `ClassGroup.mk_eq_one_iff_exists`、`ClassGroup.mk_toPrincipalIdeal` 已经验收。只删除前两项的错误候选真实触发了第三处重复 `HeightOneSpectrum.classGroupMk`，没有将它漏算为已修复。完整候选保有这一个同体透明定义所需的公开 class map。
+
+它们的类型/参数化范围分别是：ClassGroup pair 的数学前提相同，但 `[IsDomain R]` 的 instance 顺序改变，故属明确 API 差异；`classGroupMk` 的 type、定义体与透明度均已在三个环境中检验通过。
+
+独立重放为 44 成功 + 6 预期失败、68 个 fresh artifacts 与 68 条标准公理报告。聚焦根构建为 RC 0（20,533 jobs，44.20 秒）。技术力投入已改为具体边界修复配合剩余重复声明普查，不再为每个发现都重新书写一笔孤立“完成迁移”的报告。
+
+下一个实际阻塞为 `HeightOneSpectrum.comapOfNeBot`，仍未解决；更重要地，所有生成、133,640 个非 scalar 行、整数核、真实 ordinary class number 以及 rank 的原有数学缺口均未改变。

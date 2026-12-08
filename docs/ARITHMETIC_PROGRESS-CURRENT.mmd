@@ -72,9 +72,11 @@ flowchart TB
     DET["已独立验证 LowerBoundLocal 行列式去重候选；<br/>已通过选定根构建验证；隐参/宇宙顺序与 simp 属性有明确 API 差异"]:::engineering
     BUILD["已完成：K28Audit.All 与选定迁移消费者根构建 RC0，19,219 jobs；<br/>这是对行列式候选的验证，不是 full K28Arithmetic.Audit 或 rank 证明"]:::engineering
     FRAC["已验证：FractionalIdeal.toPrincipalIdeal_eq_one_iff 去重；<br/>少一个显式 IsDomain R 绑定，API 并非完全同一；根选定构建 RC0"]:::done
-    NEXT_CLASS["下一阻塞：ClassGroup.mk_eq_one_iff_exists / mk_toPrincipalIdeal；<br/>必须作为一个整体修复，K28Arithmetic.Audit 仍未通过"]:::todo
+    NEXT_CLASS["已验证：ClassGroup 配对和同体 classGroupMk 去重；<br/>隐参中 IsDomain 的位置有 API 差异；选定根构建 RC0"]:::done
+    NEXT_IDEAL["下一阻塞：HeightOneSpectrum.comapOfNeBot；<br/>含实际理想/纤维语义，K28Arithmetic.Audit 仍未通过"]:::todo
     FRAC --> NEXT_CLASS
-    NEXT_CLASS -.当前迁移审计阻塞，不是 rank 的新反证.-> UPPER
+    NEXT_CLASS --> NEXT_IDEAL
+    NEXT_IDEAL -.当前迁移审计阻塞，不是 rank 的新反证.-> UPPER
   end
 
   CHAR --> DET
