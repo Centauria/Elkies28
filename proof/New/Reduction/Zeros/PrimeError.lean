@@ -727,7 +727,13 @@ lemma card_isPrincipalNormChar_eq (k : Type) [Field k] [NumberField k] (q : ℕ)
       #(Finset.univ.filter fun χ : DirichletCharacter ℂ q ↦ (normRayClassChar k χ).IsPrincipal) =
       Nat.card {χ : DirichletCharacter ℂ q // (normRayClassChar k χ).IsPrincipal} := by
     rw [Nat.card_eq_fintype_card, Fintype.card_subtype]
-  rw [h_card_sub, Nat.card_congr e, CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity]
+  letI : NeZero (Monoid.exponent Q) :=
+    @Monoid.neZero_exponent_of_finite Q
+      (inferInstanceAs (LeftCancelMonoid Q)) inferInstance
+  letI : HasEnoughRootsOfUnity ℂ (Monoid.exponent Q) :=
+    IsSepClosed.hasEnoughRootsOfUnity ℂ (Monoid.exponent Q)
+  rw [h_card_sub, Nat.card_congr e,
+    CommGroup.card_monoidHom_of_hasEnoughRootsOfUnity Q ℂ]
   exact index_cycloSubgroup k q
 
 end CyclotomicNormSubgroup
@@ -1845,7 +1851,9 @@ private lemma inertiaDeg_eq_orderOf_of_abelian {k : Type} [Field k] [NumberField
     rw [map_sub, map_pow] at h0
     exact (sub_eq_zero.1 h0).symm
   let P : Polynomial F := Polynomial.X ^ (p ^ f_p) - Polynomial.X
-  have hf_p_pos : 0 < f_p := orderOf_pos _
+  have hf_p_pos : 0 < f_p := by
+    change 0 < orderOf (QuotientGroup.mk u_p : (ZMod q)ˣ ⧸ H)
+    exact orderOf_pos (QuotientGroup.mk u_p : (ZMod q)ˣ ⧸ H)
   have h_pf_gt : 1 < p ^ f_p := one_lt_pow₀ hp.one_lt hf_p_pos.ne'
   have hP_deg : P.natDegree = p ^ f_p := by
     rw [Polynomial.natDegree_sub_eq_left_of_natDegree_lt]
@@ -1892,6 +1900,7 @@ private lemma sum_isPrincipalNormChar_mul_vonMangoldt {k : Type} [Field k] [Numb
         exact hp.not_dvd_one (hp_cop.gcd_eq_one ▸ Nat.dvd_gcd (hp_dr.trans hq_dr) dvd_rfl)
       let H : Subgroup (ZMod q)ˣ := cycloSubgroup k q
       let Q := (ZMod q)ˣ ⧸ H
+      letI : CommGroup Q := QuotientGroup.Quotient.commGroup H
       let u_p : (ZMod q)ˣ := ZMod.unitOfCoprime p hp_cop.symm
       set f_p : ℕ := orderOf (QuotientGroup.mk u_p : Q)
       let S : Finset (DirichletCharacter ℂ q) :=

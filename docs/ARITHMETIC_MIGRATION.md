@@ -277,10 +277,34 @@ Characters source.
 
 The subsequent complete aggregate has five elaboration errors in the newly
 reached `New.Reduction.Zeros.PrimeError`, plus Lake's final build-failure line.
-Its two complementary repair directions are active in `smxev7otx`; no candidate
-from that run has yet been accepted. The preliminary private candidate failed
-and is not adopted. This does not indicate a regression in the accepted
-KernelFixes or Characters modules.
+These errors were repaired in Batch 11. They did not indicate a regression in
+the accepted KernelFixes or Characters modules.
+
+## Batch 11 accepted PrimeError component
+
+`smxev7otx` finished with two matching accepted solutions. Combined disjoint
+proofs restore finite-exponent/roots instances and explicit character-cardinal
+duality, explicitly typed quotient positivity, and the coherent quotient
+CommGroup instance. Public statements and imports are unchanged and no larger
+resource bound or added premise is used. Both complete integrated patches
+produce exactly `0bc7ca55…` from the original `7fbdf18e…` source.
+
+The coordinator's fresh complete-mirror replay passed all eight targets,
+including both actual direct importers and two audits. It parsed 26 axiom
+reports on 16 distinct declarations (including repeated consumer reports), all
+standard only. The source was then byte-identically adopted and the actual root
+Lake build returned RC0 with 29,761 jobs: PrimeError 16 s and direct
+importers 3.5/3.0 s. All 12 root expanded signatures and axiom reports passed.
+The machine receipt and detailed scope are `ARITHMETIC_BATCH11-ROOT-VALIDATION.json`
+and `ARITHMETIC_BATCH11.md`.
+
+A new root `K28Arithmetic.Audit` attempt then got past PrimeError but failed on
+an import-layer duplicate `Matrix.det_blockDiagonal'`: `LowerBoundLocal` and
+`DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant` both provide
+the same mathematical determinant identity, with different defining proofs
+and implicit binder order. No delete-or-rename candidate has yet been accepted.
+The import collision is under disjoint investigation in `smxewx8z8`; it is not
+a completed arithmetic aggregate.
 
 The 133,640 non-scalar rows, ordinary generation and saturation,
 integral-kernel exactness, real class-number comparison, final descent wiring,

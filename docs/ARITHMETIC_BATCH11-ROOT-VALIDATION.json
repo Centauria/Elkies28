@@ -1,0 +1,50 @@
+{
+  "head_at_verification": "dec1f5c428965cb3dae5d72d7f62a5f4d24eaf55",
+  "observed_utc": "2026-12-08T16:29:19.935993+00:00",
+  "scope": "PrimeError plus two direct importers; full aggregate attempted separately with the next import-layer failure documented",
+  "source": {
+    "original_sha256": "7fbdf18ec3a43db7e997216fea5033e8906e00a75ea41d12dce9a0cc09c61c08",
+    "candidate_sha256": "0bc7ca55b9f1f9abc97475cf32ad46e40b616193b5ed272012065af258fc6fad",
+    "direction_a_patch_sha256": "8bcb07357c416512abf6a519a2247f049626e5e8e73f63dff59bd50a7f405a45",
+    "integrated_patch_sha256": "c15f9e0dfb458704e7e74e2732c4ccc6ae08cd95faf257a06f15fcaf54910d3e"
+  },
+  "independent_replay": {
+    "job": "jmxewilrx",
+    "rc": 0,
+    "root_mirror_files": 92288,
+    "root_mirror_missing": 0,
+    "fresh_targets": 8,
+    "axiom_reports_total_including_repeated_consumer_reports": 26,
+    "unique_declarations": 16,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "root_validation": {
+    "HEAD": "dec1f5c428965cb3dae5d72d7f62a5f4d24eaf55",
+    "LOCK_ACQUIRED_UTC": "2026-12-08T16:23:44Z",
+    "ROOT_TARGETS_RC": "0",
+    "ROOT_AUDIT_LEAN_RC": "0",
+    "ROOT_AUDIT_PARSER_RC": "0",
+    "ROOT_VALIDATION_RC": "0",
+    "lake_jobs": 29761,
+    "prime_error_seconds": 16.0,
+    "unconditional_consumer_seconds": 3.5,
+    "prime_power_consumer_seconds": 3.0,
+    "signatures": 12,
+    "axiom_reports": 12
+  },
+  "full_aggregate": {
+    "target": "K28Arithmetic.Audit",
+    "rc": 1,
+    "elapsed_seconds": 53.61,
+    "prime_error_compilation_cleared": true,
+    "errors": [
+      "error: proof/K28Arithmetic.lean:1:0: import DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant failed, environment already contains 'Matrix.det_blockDiagonal'' from LowerBoundLocal",
+      "error: build failed"
+    ],
+    "remaining_scope": "import-layer duplicate Matrix.det_blockDiagonal'; no Audit elaboration, rank, generation or complete migration claim"
+  }
+}
