@@ -1,0 +1,62 @@
+{
+  "base_head": "e2a514ab036616891e0783a25f6aa5abfd219aed",
+  "source": {
+    "input_sha256": "0116db8f8385b2b371916dd9d160b5a45ee3179f13c5767071a7981aa52e74bd",
+    "candidate_sha256": "f7f7e0320f9097bdce2e09ce1bbf60415d09c3b8ad7fb06a4fd3904da75d361f",
+    "patch_sha256": "99d86b02c00723658689bdf3a01937b5d526c77d1e3276c79130389e81c2bc19",
+    "unchanged_operations_sha256": "0f671ae6f9159918a7800740a219954eb572012b0fe05c9a66b77eb11ef0c15d"
+  },
+  "independent_replay": {
+    "rc": 0,
+    "total_targets": 31,
+    "expected_failure_targets": 5,
+    "fresh_artifacts": 36,
+    "cached_artifact_symlinks": 92226,
+    "root_artifact_fallback_removed": true,
+    "axiom_reports": 12,
+    "standard_axioms_only": true,
+    "sum_of_lean_target_seconds": 245.25,
+    "successful_targets": 26
+  },
+  "signature_api": {
+    "candidate_equals_migrated": true,
+    "extra_old_domain_binder": true,
+    "candidate_has_extra_domain_binder": false,
+    "consumer_types_compared_and_equal": [
+      "FractionalIdeal.nthRootClass_eq_one_iff",
+      "ClassGroup.mk_eq_one_iff_exists",
+      "ClassGroup.mk_toPrincipalIdeal",
+      "Matrix.det_blockDiagonal'"
+    ],
+    "target_is_simp_before_and_after": false,
+    "to_principal_ideal_neg_is_simp": true,
+    "not_binder_identical": true,
+    "mathematical_scope": "same old-context conclusion, generalized by removing an explicit [IsDomain R] premise"
+  },
+  "root_build": {
+    "head_at_start": "e2a514ab036616891e0783a25f6aa5abfd219aed",
+    "rc": 0,
+    "outer_rc": 0,
+    "lake_jobs": 19221,
+    "successful_resumed_lock_utc": "2026-12-08T21:51:19Z",
+    "successful_resumed_seconds": 189.08,
+    "previous_launcher_timeouts": [
+      "about 3600 seconds",
+      "about 25 seconds",
+      "about 3600 seconds; caches preserved"
+    ],
+    "previous_timeouts_are_not_lean_failures": true,
+    "elapsed_is_last_successful_invocation_not_total_loop_time": true,
+    "error_line_count": 0,
+    "lower_bound_local_replayed_from_preceding_partial_build": true,
+    "main_standard_axiom_reports": 34
+  },
+  "remaining": {
+    "arithmetic_module": "ClassGroup.mk_eq_one_iff_exists collision",
+    "audit": "not elaborated because K28Arithmetic.olean is absent",
+    "next_direction": "ClassGroup.mk_eq_one_iff_exists and mk_toPrincipalIdeal must be repaired together in smxf8ne75",
+    "complete_migration": false,
+    "rank": false
+  },
+  "log_policy": "no logs, build products, or .olean files are committed"
+}

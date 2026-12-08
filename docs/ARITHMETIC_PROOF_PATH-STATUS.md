@@ -93,3 +93,12 @@ from LowerBoundLocal
 - 行列式碰撞已有一项有界修复，但**完整迁移没有通过**；
 - `K28Arithmetic.Audit` 尚未完成其目标检查和公理审计；
 - 构建工程上的待办和非 scalar、生成、核精确性、实际类数这些数学缺口是**两批不同的问题**。
+
+
+## 6. 后续核验更新：Batch 13
+
+`FractionalIdeal.toPrincipalIdeal_eq_one_iff` 已由独立 coordinator 重放和选定根构建验证。新 target 删去旧声明末尾的显式 `[IsDomain R]` 前提；这是旧上下文数学结论的泛化，但完全显式 API 调用并不保持相同参数个数。不能写成“公开 API 完全不变”。
+
+实际 root 结果为 `K28Audit.All` 及所选迁移目标 **RC0、19,221 jobs**，主审计 34 条报告仍仅含标准三公理。早期 launcher timeout 的记录已另行披露，成功续跑为 189.08 秒，投入 fresh 与 cached artifacts 已经分开。
+
+下一步处理 `ClassGroup.mk_eq_one_iff_exists` 和 `ClassGroup.mk_toPrincipalIdeal` 这一对重复声明，而不是只修复其中一个。`K28Arithmetic.Audit` 尚未闭合，即使得到了这两个有界兼容性修复，原 rank 目标和 non-scalar 行、ordinary generation、整数核与最终类数/下降数据仍未完成。

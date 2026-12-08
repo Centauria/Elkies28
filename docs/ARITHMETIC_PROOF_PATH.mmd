@@ -62,13 +62,15 @@ flowchart TB
     MIGRATE["9,632 个 Lean 源文件，9,149 个 provider 哈希通过<br/>这不代表全部已编译"]:::conditional
     CHAR["已验收并提交 Characters / PrimeError<br/>及其直接消费者"]:::proved
     DET["已验收 LowerBoundLocal 的行列式候选<br/>隐参/宇宙顺序和 simp 属性有 API 差异<br/>根目录修改尚未提交"]:::conditional
-    FRAC["尚未修复：FractionalIdeal.toPrincipalIdeal_eq_one_iff<br/>LowerBoundLocal 与迁入模块重复声明<br/>K28Arithmetic.Audit 尚未通过"]:::todo
+    FRAC["已验证：FractionalIdeal.toPrincipalIdeal_eq_one_iff 去重；<br/>少一个显式 IsDomain R 绑定，非 binder-identical；根选定构建 RC0"]:::done
+    NEXT_CLASS["尚未修复：两个 ClassGroup.mk 相关重复声明；<br/>必须整体处理，K28Arithmetic.Audit 尚未通过"]:::todo
   end
 
   MIGRATE --> CHAR
   CHAR --> DET
   DET --> FRAC
-  FRAC -.会阻止把迁入组件当作统一 audit 的可用证明.-> GOAL
+  FRAC --> NEXT_CLASS
+  NEXT_CLASS -.会阻止把迁入组件当作统一 audit 的可用证明.-> GOAL
 
   classDef proved fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;

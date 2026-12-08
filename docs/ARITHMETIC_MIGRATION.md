@@ -333,3 +333,28 @@ The 133,640 non-scalar rows, ordinary generation and saturation,
 integral-kernel exactness, real class-number comparison, final descent wiring,
 and rank 28 itself remain open. No push, PR or merge is authorized by this
 checkpoint, and the pre-existing scalar log modification is not staged.
+
+
+## Batch 13 bounded FractionalIdeal de-duplication
+
+`smxf2qvy5/m1/d1` was independently replayed from copied source with root artifact
+fallback removed. Its 26 expected-positive tests and five expected boundary
+failures all matched, with 36 fresh artifacts and 12 standard-only axiom reports.
+The candidate imports `TauCeti.RingTheory.FractionalIdeal.Operations` and removes
+only the old local theorem. The old explicit `[IsDomain R]` binder is absent from
+the surviving migrated type; the old-context mathematical conclusion remains
+available and generalized, but fully-explicit API callers are not identical.
+The actual local consumers retain their public types.
+
+After adoption, the selected root targets including `K28Audit.All` completed RC0
+with 19,221 Lake jobs. Earlier launcher timeouts are not treated as Lean
+failures; preserved caches led to the final successful 189.08-second resumed
+invocation, not a whole fresh-repository build. All 34 final main audit reports
+remain standard-only. Validation detail: `ARITHMETIC_BATCH13.md` and
+`ARITHMETIC_BATCH13-ROOT-VALIDATION.json`.
+
+The next genuine blocker is `ClassGroup.mk_eq_one_iff_exists`; the source-level
+companion duplicate `ClassGroup.mk_toPrincipalIdeal` is being handled with it in
+`smxf8ne75`, rather than left for another one-symbol patch. K28Arithmetic.Audit
+has not been completed. All ordinary-generation, non-scalar-row, exact-kernel,
+class-number, Selmer and rank gaps remain open. No `.log` files are staged.

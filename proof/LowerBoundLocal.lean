@@ -1,5 +1,6 @@
 import Mathlib
 import DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant
+import TauCeti.RingTheory.FractionalIdeal.Operations
 
 namespace EllipticCurveRank
 namespace WeierstrassCurve
@@ -1553,12 +1554,6 @@ lemma spanSingleton_eq_one_iff {x : K} (hx : x ≠ 0) :
     exact ⟨⟨a, b, hab, by rw [mul_comm]; exact hab⟩, ha⟩
   · rintro ⟨a, rfl⟩
     rw [← coeIdeal_span_singleton, Ideal.span_singleton_eq_top.mpr a.isUnit, coeIdeal_top]
-
-
-lemma toPrincipalIdeal_eq_one_iff (u : Kˣ) :
-    toPrincipalIdeal R K u = 1 ↔ ∃ a : Rˣ, Units.map (algebraMap R K : R →* K) a = u := by
-  rw [← Units.val_inj, coe_toPrincipalIdeal, Units.val_one, spanSingleton_eq_one_iff u.ne_zero]
-  exact ⟨fun ⟨a, ha⟩ ↦ ⟨a, Units.ext ha⟩, fun ⟨a, ha⟩ ↦ ⟨a, by rw [← ha]; rfl⟩⟩
 
 
 lemma _root_.ClassGroup.mk_eq_one_iff_exists {I : (FractionalIdeal R⁰ K)ˣ} :

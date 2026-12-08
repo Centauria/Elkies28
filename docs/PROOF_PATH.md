@@ -213,3 +213,12 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 - 另有既有的 `K28ScalarAllIntervals.log` 修改，未纳入本次文档或后续 scoped 提交。
 
 第八批源码字节与成功 private 候选已逐字节匹配；**真正的 root Lake 选中目标验证现已 RC0**（29,605 jobs，23 个要求的展开签名与标准三公理报告，详见[第八批收据](ARITHMETIC_BATCH08-ROOT-VALIDATION.json)）。较早完整 post-Batch08 `K28Arithmetic.Audit` 的 RC1 暴露出 `KernelFixes` 和 `Characters`；二者随后分别在第九、十批独立重放、验收并通过实际 root Lake 选中目标构建。第十一批已通过 `smxev7otx` 两个匹配的独立修复进入 `New.Reduction.Zeros.PrimeError`：coordinator fresh replay 的八个 target 与26条公理报告通过，实际 root Lake 的29,761 jobs 及12条展开签名与标准三公理报告也通过，详见[第十一批验收](ARITHMETIC_BATCH11.md)。这次中间 aggregate 失败之后，`smxewx8z8` 的行列式去重已通过定向重放与实际 root Lake 构建，详见[第十二批验收](ARITHMETIC_BATCH12.md)。其后新问题转为 `FractionalIdeal.toPrincipalIdeal_eq_one_iff` 的重复声明；完整 `K28Arithmetic.Audit` 仍未通过。原始 rank 目标保持不变，仍缺133,640条 non-scalar 行、ordinary generation/saturation、整数核精确性、实际类数和最后下降接线。
+
+
+### 第十三批增量：FractionalIdeal 的参数化兼容修复经过验证
+
+`smxf2qvy5` 的 `toPrincipalIdeal_eq_one_iff` 去重，已经通过 26 个成功目标、五个预期边界失败、36 个 fresh artifacts 及 12 条标准公理报告。迁移后的 target 不包含旧声明末尾的显式 `[IsDomain R]`：这泛化了旧上下文的同一数学结论，但不是 binder-identical 的旧 API。其他已比较的消费者公开 type 保持一致。
+
+随后选定根构建与 `K28Audit.All` 已达到 RC0（19,221 jobs），主审计 34 条标准公理报告通过，详见[第十三批验收](ARITHMETIC_BATCH13.md)。先前运行器超时不计为 Lean 失败；保留部分 cache 后成功续跑 189.08 秒，也没有宣称这是一次完整 fresh 全库构建。
+
+下一处实际冲突是 `ClassGroup.mk_eq_one_iff_exists` 和 `ClassGroup.mk_toPrincipalIdeal`，由 `smxf8ne75` 作为一组修复。完整 `K28Arithmetic.Audit` 仍未通过，所有关键行关系、生成、整数核、类数及最终 rank 缺口仍然开放。
