@@ -1,0 +1,39 @@
+{
+  "consensus_head_at_verification": "ca1e8a3733b05be973513889e9d6b7d761d1ec92",
+  "observed_utc": "2026-12-08T15:07:52.270005+00:00",
+  "scope": "KernelFixes: source and actual direct consumer Grading, not full aggregate or rank 28",
+  "source": {
+    "original_sha256": "6ab99304631cea842a551c5c5f0772b72de78a0d4f18049529d3f07952556e67",
+    "candidate_sha256": "4379f57b07b1eeb71c52d43220ac2c4cf289ad25c584278ee1f2d6ca93f57a95",
+    "patch_sha256": "1c021ea20d8971800a48eefbd3a24619ed8fb1c19883bab335f1f21ab51789ff"
+  },
+  "independent_replay": {
+    "job": "jmxetr4yp",
+    "elapsed_seconds_approx": 58,
+    "rc": 0,
+    "fresh_targets": [
+      "SquareIntegrability",
+      "KernelFixes",
+      "Grading"
+    ],
+    "fresh_private_signatures": 4,
+    "standard_axiom_reports": 5
+  },
+  "root_validation": {
+    "lock_acquired_utc": "2026-12-08T15:03:47Z",
+    "root_targets_rc": 0,
+    "root_audit_lean_rc": 0,
+    "axiom_parser_rc": 0,
+    "kernel_root_validation_rc": 0,
+    "root_kernel_fixes_seconds": 9.3,
+    "root_grading_seconds": 10.0,
+    "lake_jobs": 18401,
+    "root_signature_count": 4,
+    "root_axiom_reports": 5,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

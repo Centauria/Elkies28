@@ -239,8 +239,25 @@ remaining elaboration failures in `Lib.DiscreteSeries.Rigidity.KernelFixes`
 (three reported error lines) and `Lib.PadicHodge.Characters` (six error lines,
 including a heartbeat limit and a dependent unknown declaration). The selected
 batch's root RC0 is therefore not a full-migration green light. A new
-`smxes0ewr` run has begun separate repairs of those two modules; its candidates
-have not yet been accepted or replayed by the coordinator.
+`smxes0ewr` run has begun separate repairs of those two modules.
+
+## Batch 09 accepted KernelFixes component
+
+Only `smxes0ewr/m1/d2` is accepted: its `KernelFixes` repair aligns generated
+submodule instance priorities and adjusts the existing proof steps without
+changing the two public theorem statements. Coordinator replay passed RC0 for
+patched source, `SquareIntegrability`, the sole direct importer `Grading`, and
+the expanded signature/axiom audit.
+
+The actual current-root Lake build also returns RC0: KernelFixes 9.3 s and
+Grading 10 s, 18,401 Lake jobs including caches. The machine receipt is
+`ARITHMETIC_BATCH09-ROOT-VALIDATION.json`, and the scope is documented in
+`ARITHMETIC_BATCH09.md`. Five axiom reports contain only `propext`,
+`Classical.choice` and `Quot.sound`.
+
+The other direction, `Characters`, remains unaccepted. This does not close the
+complete aggregate, and no post-Batch09 aggregate return code is claimed. The
+source patch changes one migrated file and its single provider output hash.
 
 The 133,640 non-scalar rows, ordinary generation and saturation,
 integral-kernel exactness, real class-number comparison, final descent wiring,

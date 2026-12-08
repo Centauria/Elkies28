@@ -456,6 +456,8 @@ theorem IsUnitaryCasimirGe.exists_prodL2 {H₁ H₂ : Type*} [NormedAddCommGroup
     rw [h_casimir, prod_norm_sq_eq_of_L2, mul_add, WithLp.prod_inner_apply, add_re]
     exact add_le_add (h₁.casimirValue_mul_le y.fst) (h₂.casimirValue_mul_le y.snd)
 
+attribute [local instance 1001] NormedAddCommGroup.toAddCommGroup AddCommGroup.toAddCommMonoid
+  InnerProductSpace.toNormedSpace NormedSpace.toModule in
 attribute [-simp] Complex.coe_smul coe_inner Subtype.forall in
 omit [CompleteSpace X] [Nonempty n] in
 /-- Let `π` be a representation of `U(diag ε)` on the normed space `X` with `IsUnitaryRep A π B`: it
@@ -484,10 +486,9 @@ theorem exists_isUnitaryCasimirGe_generatedModule (hu : IsUnitaryRep A π B)
   have h_ker (Y : Matrix n n ℂ) (w : M) (hw : jι w = 0) : jι (ρ Y w) = 0 := by
     rw [← inner_self_eq_zero (𝕜 := ℂ)]
     nth_rw 1 [apply_eq_sum]
-    simp_all [jι]
+    simp_all [jι, sum_inner]
   obtain ⟨σ, σ_apply⟩ := ρ.exists_action_on_range jι h_ker
   refine ⟨σ, σ_apply, ?_⟩
-  change IsUnitaryCasimirGe l (σ.generatedModule x)
   refine ⟨?_, fun y ↦ ?_⟩
   · rintro a b ⟨y, hy⟩ ⟨z, hz⟩
     obtain ⟨u, rfl⟩ := jι.surjective_rangeRestrict y
@@ -495,7 +496,7 @@ theorem exists_isUnitaryCasimirGe_generatedModule (hu : IsUnitaryRep A π B)
     have gen_apply (Y : Matrix n n ℂ) (u : M) (hu_mem : jι.rangeRestrict u ∈ σ.filtration 1 x 0) :
         (σ.generatedModule x Y ⟨jι.rangeRestrict u, hu_mem⟩ : H) = j (ι (ρ Y u)) :=
       congrArg Subtype.val (σ_apply Y u)
-    simp [coe_inner, gen_apply, jι, inner_j, skew]
+    simp [x, coe_inner, gen_apply, jι, inner_j, skew]
   · -- `Ω` acts on all of the generated module by `c`
     have Ω_x : σ.casimirK 1 x = ofReal c • x := by
       ext
@@ -503,6 +504,8 @@ theorem exists_isUnitaryCasimirGe_generatedModule (hu : IsUnitaryRep A π B)
     grw [hc_ge, casimirK_generatedModule Ω_x]
     simp [sq]
 
+attribute [local instance 1001] NormedAddCommGroup.toAddCommGroup AddCommGroup.toAddCommMonoid
+  InnerProductSpace.toNormedSpace NormedSpace.toModule in
 attribute [-simp] Complex.coe_smul coe_inner Subtype.forall in
 omit [CompleteSpace X] in
 /-- Rigidity. Let `λ` have gap `500 n³ + A`, let `π` be a representation of `U(diag ε)` with
