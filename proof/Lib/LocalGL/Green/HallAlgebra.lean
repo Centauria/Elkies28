@@ -399,6 +399,10 @@ lemma simClassOf_eq_dualMap : simClassOf g = simClassOf g.dualMap := by
   -- Multiplication by `X` is self-adjoint for these pairings, so `D` carries `g` to its transpose.
   refine simClassOf_eq_of_equiv D ?_
   simp [D, toDual, LinearMap.ext_iff, E, ← AEval'.X_smul_of]
+  intro x x₁
+  apply Finset.sum_congr rfl
+  intro c _
+  exact congrArg (L c) (by simp only [Algebra.smul_def, Ideal.Quotient.algebraMap_eq]; ring)
 
 open scoped Classical in
 /-- For finite `k`, the induction product makes the class functions a commutative ring. -/
@@ -1032,6 +1036,7 @@ lemma exists_eq_evalGL {Y : GL n k → ℂ} (h_conj : IsClassFunction Y) :
     simp_all [← toLin.injective.eq_iff, eq_mul_inv_iff_mul_eq, Units.ext_iff, DFunLike.ext_iff]
   rw [h_g, h_conj l]
 
+set_option maxHeartbeats 400000 in
 /-- **Frobenius reciprocity.** Let `k` be a finite field. Each `F a` is a complex function on
 similarity classes of square matrices over `k` of all sizes, in `Hall k`, whose product is parabolic
 induction. Let `s` contain all levels `b i` and let `Y` be a class function on `GL n k`. Restrict

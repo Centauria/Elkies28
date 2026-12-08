@@ -74,7 +74,8 @@ K28、scalar CSR、BDF 和有限矩阵组件接入同一 Lake 工程，而没有
 [第三批兼容性验收](docs/ARITHMETIC_BATCH03.md)；第四批
 `WeakApproximation` 的连续性证明也已独立验证，见
 [第四批兼容性验收](docs/ARITHMETIC_BATCH04.md)；第五批为
-[MinorBasis / ProjectiveSpace](docs/ARITHMETIC_BATCH05.md)。
+[MinorBasis / ProjectiveSpace](docs/ARITHMETIC_BATCH05.md)，以及第六批
+[Fitting / Hall](docs/ARITHMETIC_BATCH06.md)。
 
 原 main 的 `K28Audit.All` 已实际完成 RC0（19,211 个构建任务），末尾公理审计只含标准
 三公理；这不是 arithmetic 端点或 rank 28 的证明。第一次候选构建还暴露了 Lake 漏

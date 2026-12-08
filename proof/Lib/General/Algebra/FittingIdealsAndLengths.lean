@@ -230,6 +230,12 @@ lemma length_obeying_relationsOn_le [Module.Finite O Z] :
         simpa [φ] using LinearMap.congr_fun hf ⟨z, hz⟩
       simpa [ψ] using mem_obeying.1 hc _ h_rel
     exact ⟨φ.ker.liftQ ψ h_ker, mem_top, by simp [ev, ψ, Matrix.single, funext_iff]⟩
+  -- The range lies in the dual of the finite torsion-free module `Z`; over the DVR `O`,
+  -- that dual is finite free, hence so is every finite torsion-free submodule of it.
+  haveI : Free O Z := Module.free_of_finite_type_torsion_free'
+  haveI : Module.Finite O (Z →ₗ[O] O) := inferInstance
+  haveI : Module.Finite O φ.range := IsNoetherian.finite _ _
+  haveI : Free O φ.range := Module.free_of_finite_type_torsion_free' (R := O) (M := φ.range)
   let b : Basis (Fin (finrank O φ.range)) O ((Γ →₀ Matrix n n O) ⧸ φ.ker) :=
     (finBasis O φ.range).map φ.quotKerEquivRange.symm
   calc length O (obeying (relationsOn Z) B)
