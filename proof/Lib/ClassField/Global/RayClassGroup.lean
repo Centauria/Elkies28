@@ -40,6 +40,12 @@ open scoped Topology
 
 namespace New
 
+/-- Finite-idele quotients are commutative. Keep the canonical quotient instance visible across the
+sections using additive lifts and pointwise hom-modules. -/
+local instance ideleQuotientCommGroup {K : Type*} [Field K] [NumberField K]
+    (H : Subgroup (𝔸f K)ˣ) : CommGroup ((𝔸f K)ˣ ⧸ H) :=
+  QuotientGroup.Quotient.commGroup H
+
 /-! ## Section 1: Idelic `S`-localized `T`-ray class groups -/
 
 section IdelicRayClassGroup

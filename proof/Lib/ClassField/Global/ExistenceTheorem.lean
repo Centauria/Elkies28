@@ -411,7 +411,9 @@ lemma exists_kummer_hom (h_fix : ∀ g : Γ, cyclotomicCharMod Ω n g = 1) :
   -- `κ₀ x` may be computed from any root of `x`, and `root x + root y` is a root of `x + y`; so
   -- `κ₀` is additive.
   refine ⟨AddMonoidHom.mk' κ₀ fun x y ↦ ?_, h_kummer⟩
-  have h_sum : n • (root x + root y) = ↑(x + y) := by simp [h_root_pow]
+  have h_sum : n • (root x + root y) = ↑(x + y) := by
+    rw [nsmul_add, h_root_pow, h_root_pow]
+    rfl
   ext g
   apply rootPowHom_injective
   calc (rootPowHom Ω n).val ((κ₀ (x + y)).val g)
@@ -603,6 +605,8 @@ lemma mem_sup_of_kummerChar_artinMap_eq_one (h_fix : ∀ g : Γ, cyclotomicCharM
     index_sup_idelesPowAt_le hS_fin h_gen h_loc
       (dvd_natCard_ker_powMonoidHom_of_cyclotomicCharMod_eq_one h_fix S)
   have hG₀_fin : G₀.FiniteIndex := ⟨hG₀⟩
+  let : Finite (Additive ((𝔸f K)ˣ ⧸ G₀)) :=
+    @Finite.of_equiv _ _ (Subgroup.finite_quotient_of_finiteIndex (H := G₀)) Additive.ofMul
   -- `κ u ∘ artinMap` kills `G₀`: there are no complex conjugations, `n` kills `κ u`, and `κ u` is
   -- unramified off `S`, where `n` and `u` are units.
   have h_kills (u : S.unit K) :
@@ -628,12 +632,25 @@ lemma mem_sup_of_kummerChar_artinMap_eq_one (h_fix : ∀ g : Γ, cyclotomicCharM
     calc (κ (p.out⁻¹ * q.out)).val g = -(κ p.out).val g + (κ q.out).val g := by simp [κ]
       _ = 0 := by rw [h_val_eq, neg_add_cancel]
   -- The quotient by `G₀` has `G₀.index ≤ En.index` characters, so `f` is onto.
-  have hf_surj : Surjective f :=
-    (hf_inj.bijective_of_nat_card_le ((card_hom_QZ _).le.trans h_le)).surjective
+  have h_card_le : Nat.card (Additive ((𝔸f K)ˣ ⧸ G₀) →+ QZ) ≤
+      Nat.card (S.unit K ⧸ En) := by
+    calc
+      _ = Nat.card (Additive ((𝔸f K)ˣ ⧸ G₀)) :=
+        card_hom_QZ (Additive ((𝔸f K)ˣ ⧸ G₀))
+      _ = G₀.index := rfl
+      _ ≤ En.index := h_le
+      _ = Nat.card (S.unit K ⧸ En) := rfl
+  let : Finite (Additive ((𝔸f K)ˣ ⧸ G₀) →+ QZ) :=
+    finite_of_card_ne_zero (by
+      rw [card_hom_QZ (Additive ((𝔸f K)ˣ ⧸ G₀))]
+      exact hG₀)
+  have hf_surj : Surjective f := (hf_inj.bijective_of_nat_card_le h_card_le).surjective
   -- So every character of the quotient by `G₀` is some `f q`, and kills the class of `a` by `ha`.
   have h_all : ∀ χ : Additive ((𝔸f K)ˣ ⧸ G₀) →+ QZ, χ (.ofMul (a : (𝔸f K)ˣ ⧸ G₀)) = 0 :=
     hf_surj.forall.mpr fun q ↦ ha q.out
-  exact (eq_one_iff a).mp (eq_zero_of_forall_hom_eq_zero h_all)
+  have h_zero : Additive.ofMul (a : (𝔸f K)ˣ ⧸ G₀) = 0 :=
+    QZ.eq_zero_of_forall_hom_eq_zero (A := Additive ((𝔸f K)ˣ ⧸ G₀)) h_all
+  exact (QuotientGroup.eq_one_iff a).mp h_zero
 
 /-! ### Kummer theory and the existence theorem -/
 
@@ -997,8 +1014,14 @@ lemma exists_comp_artinMap [T1Space C] (θ : (𝔸f K)ˣ →* C) (hθ : Continuo
     by_contra h_not
     obtain ⟨ψ, hψ, hψa⟩ : ∃ ψ : QZChar (𝔸f K)ˣ, (∀ b ∈ θ.ker, ψ.val b = 0) ∧ ψ.val a ≠ 0 := by
       have h_closed : IsClosed (θ.ker : Set (𝔸f K)ˣ) := isClosed_singleton.preimage hθ
-      rw [← ker_mk' θ.ker] at h_closed h_not ⊢
-      exact exists_apply_ne_zero_of_notMem_ker (mk' θ.ker) a h_closed h_not
+      let π : (𝔸f K)ˣ →* (𝔸f K)ˣ ⧸ θ.ker := mk' θ.ker
+      have hπ : π.ker = θ.ker := ker_mk' θ.ker
+      have hπ_closed : IsClosed (π.ker : Set (𝔸f K)ˣ) := by simpa only [hπ] using h_closed
+      have hπ_not : a ∉ π.ker := by simpa only [hπ] using h_not
+      have h_sep : ∃ ψ : QZChar (𝔸f K)ˣ, (∀ b ∈ π.ker, ψ.val b = 0) ∧ ψ.val a ≠ 0 :=
+        QZChar.exists_apply_ne_zero_of_notMem_ker (C := (𝔸f K)ˣ ⧸ θ.ker)
+          π a hπ_closed hπ_not
+      simpa only [hπ] using h_sep
     exact hψa (key ψ fun x hx ↦ hψ _ (hθ_rat x hx))
   intro ψ hψ_rat
   -- `ker ψ` is open and contains `Kˣ₊`, so it has a finite index `m`, and `4 * m` kills `ψ`.
