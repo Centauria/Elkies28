@@ -1,4 +1,5 @@
 import Mathlib
+import DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant
 
 namespace EllipticCurveRank
 namespace WeierstrassCurve
@@ -367,29 +368,8 @@ lemma linearIndependent_of_diagonal {ι A : Type*} [CommRing A] [NoZeroDivisors 
   exact (mul_eq_zero.mp h).resolve_right (hd i)
 
 
-theorem Matrix.det_blockDiagonal' {ι : Type*} [Fintype ι] [DecidableEq ι] {η : ι → Type*}
-    [(i : ι) → Fintype (η i)] [(i : ι) → DecidableEq (η i)] {R : Type*} [CommRing R]
-    (M : (i : ι) → Matrix (η i) (η i) R) :
-    (Matrix.blockDiagonal' M).det = ∏ i, (M i).det := by
-  let : LinearOrder ι := LinearOrder.lift' _ (Fintype.equivFin ι).injective
-  have hbt : (blockDiagonal' M).BlockTriangular Sigma.fst := by
-    intro x y h
-    obtain ⟨k, i⟩ := x
-    obtain ⟨k', j⟩ := y
-    exact blockDiagonal'_apply_ne _ _ _ h.ne'
-  rw [hbt.det_fintype]
-  refine Finset.prod_congr rfl fun k _ ↦ ?_
-  let e : {x : Σ i, η i // x.fst = k} ≃ η k :=
-    { toFun := fun x ↦ x.2 ▸ x.1.2
-      invFun := fun j ↦ ⟨⟨k, j⟩, rfl⟩
-      left_inv := fun ⟨⟨k', j⟩, h⟩ ↦ by subst h; rfl
-      right_inv := fun j ↦ rfl }
-  rw [← Matrix.det_reindex_self e]
-  congr 1
-  ext j j'
-  simp [e, Matrix.toSquareBlock_def]
-
-
+/- The public Matrix.det_blockDiagonal' theorem is re-exported from the migrated
+   DependentBlockDeterminant module imported above. -/
 theorem LinearMap.det_pi' {R : Type*} [CommRing R] {ι : Type*} [Fintype ι] {S : ι → Type*}
     [(i : ι) → AddCommGroup (S i)] [(i : ι) → Module R (S i)]
     [(i : ι) → Module.Free R (S i)] [(i : ι) → Module.Finite R (S i)]

@@ -1,0 +1,50 @@
+{
+  "branch": "local/elkies28-arithmetic",
+  "head_at_build_start": "ffa468ca04c09be7d1beb929afa9b0e9d1e20208",
+  "log_cleanup_commit_while_build_was_running": "8fec8a90892ac6ec7a8abb2d68a14a6a4723f3a1",
+  "lower_bound_local_sha256": "0116db8f8385b2b371916dd9d160b5a45ee3179f13c5767071a7981aa52e74bd",
+  "root_build": {
+    "requested_targets": [
+      "K28Audit.All",
+      "LowerBoundLocal",
+      "DedekindZetaZeroFree.Algebra.LinearAlgebra.CoordinateVectorSeparation",
+      "DescentToSelmer",
+      "K28KummerArtinBridge",
+      "UpperGapUnified",
+      "SelmerUnitClass",
+      "FactorRingTransport",
+      "K28SmallResidueFactor",
+      "K28OrdinaryClassTransport"
+    ],
+    "rc": 0,
+    "outer_rc": 0,
+    "lock_acquired_utc": "2026-12-08T17:04:08Z",
+    "elapsed_seconds": 7424.8,
+    "user_seconds": 8348.72,
+    "system_seconds": 640.93,
+    "max_rss_kb": 12491568,
+    "lake_jobs": 19219,
+    "log_mtime_utc": "2026-12-08T19:07:53.797350+00:00",
+    "error_line_count": 0,
+    "lower_bound_local_seconds": 27.0,
+    "descent_to_selmer_seconds": 2.9,
+    "k28_audit_all_seconds": 3.0,
+    "other_targets_note": "may include unchanged/replayed cached artifacts; total job count is not fresh compilation count"
+  },
+  "main_audit": {
+    "declaration_count": 34,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scoped_replay": {
+    "direction_a_targets": 21,
+    "direction_a_fresh_artifacts": 18,
+    "axiom_reports": 8,
+    "same_standard_axioms": true
+  },
+  "scope": "Verified determinant candidate and selected consumers only. K28Arithmetic.Audit remains blocked by a separate FractionalIdeal duplicate; rank and ordinary generation are not solved.",
+  "log_policy": "No .log files or build artifacts are included in the commit. The independent 8fec8a9 cleanup changed only previously tracked logs, not any Lean source."
+}

@@ -302,9 +302,32 @@ A new root `K28Arithmetic.Audit` attempt then got past PrimeError but failed on
 an import-layer duplicate `Matrix.det_blockDiagonal'`: `LowerBoundLocal` and
 `DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant` both provide
 the same mathematical determinant identity, with different defining proofs
-and implicit binder order. No delete-or-rename candidate has yet been accepted.
-The import collision is under disjoint investigation in `smxewx8z8`; it is not
-a completed arithmetic aggregate.
+and implicit binder order. These were investigated in `smxewx8z8`. It did not
+close the complete arithmetic aggregate.
+
+## Batch 12 bounded determinant de-duplication
+
+The accepted `smxewx8z8/m1/d1` candidate imports the vendored determinant into
+`LowerBoundLocal` and removes the local duplicate theorem. Coordinator replay
+compiled 21 test items with their expected outcomes, including direct and
+chained consumers and eight standard-axiom reports; 18 artifacts were fresh.
+Patch round-trip independently reproduced the exact candidate bytes.
+
+The public determinant has the same mathematical statement and the actual
+repository consumers compile, but this is not binder-identical API preservation:
+implicit/universe ordering and named arguments differ, and the vendored
+`@[simp]` is now visible. Cross-proofs verified both formulations. The opposite
+single-file re-export produced a separately validated negative boundary under
+Lean 4.36's module restrictions; it supplies no adopted patch.
+
+After adoption, `K28Audit.All` plus Select migration consumers returned RC0 on
+the root project: 19,219 Lake jobs in 7,424.80 seconds, with 34 final main-audit
+reports using only standard axioms. This does not pretend all jobs were fresh
+recompilations. The separate `8fec8a9` commit removed only previously tracked
+logs, with no Lean changes. Complete `K28Arithmetic` still fails on a duplicate
+`FractionalIdeal.toPrincipalIdeal_eq_one_iff`, now studied in `smxf2qvy5`.
+Details are in `ARITHMETIC_BATCH12.md` and
+`ARITHMETIC_BATCH12-ROOT-VALIDATION.json`.
 
 The 133,640 non-scalar rows, ordinary generation and saturation,
 integral-kernel exactness, real class-number comparison, final descent wiring,

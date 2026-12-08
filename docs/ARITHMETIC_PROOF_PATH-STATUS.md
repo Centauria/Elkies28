@@ -1,0 +1,95 @@
+# Elkies28：当前证明路径与形式化覆盖快照
+
+## 1. 分支与当前状态
+
+- 分支：`local/elkies28-arithmetic`；没有切换到其他分支或工作区。
+- 核对时 HEAD：`ffa468ca04c09be7d1beb929afa9b0e9d1e20208`，包含已验收的
+  `Characters`（前一提交）与 `PrimeError` 修复。
+- 工作树中有经过独立验收、尚未提交的 `proof/LowerBoundLocal.lean` 行列式候选。
+  其 SHA-256 为 `0116db8f8385b2b371916dd9d160b5a45ee3179f13c5767071a7981aa52e74bd`。
+- 无关既存日志 `research/elkies28-rank/checks/K28ScalarRelations/logs/K28ScalarAllIntervals.log`
+  仍保留未提交，未混入证明修复。
+- 原始目标 `rank_elkies28` **尚未证明**；`K28Arithmetic.Audit` **尚未通过**。
+
+配套 Mermaid 源文件：[ARITHMETIC_PROOF_PATH.mmd](ARITHMETIC_PROOF_PATH.mmd)。
+既有总体说明：[PROOF_PATH.md](PROOF_PATH.md)，逐批工程验证记录为 `ARITHMETIC_BATCH01.md` 起。
+
+## 2. 本表四种状态的含义
+
+1. **已证明/已核验**：已有 Lean 形式化证明和实际编译证据；某些结果还逐条检查了公理。
+2. **条件归约**：证明体通过，但数学家真正需要的输入仍是显式前提或显式缺口。
+3. **未供给**：没有所需的无条件证明、实际证书或实际算术实例，不是“这个名字没有定义”。
+4. **工程未闭合**：源文件已迁入，但当前 import/elaboration 链未能通达所要求的统一审计。
+
+“有定义”“有完整数据对象”“有统一审计通过”是不同事实，不能互相替代。
+
+## 3. 已形式化的内容及其真实范围
+
+| 内容 | 已有形式化/验证结果 | 没有因此得到什么 |
+|---|---|---|
+| 历史独立下界 | `28 ≤ Module.finrank ℤ E.Point`；保留 main 中没有采用上游带 `sorry` 的下界代替 | 不给上界，也不推出精确秩 |
+| 三个大分歧类 | 两个真实局部 Kummer / 类特征泛函求值给出独立下界，与已证上界合成 `Elkies28.K28Final.dimW_eq_two` | 只是相关局部空间的维数为 $2$；不是普通生成或 rank 28 |
+| 实际素族与数据对象 | 已构造普通最大阶保留素族 `ordinaryPrime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)`、真实 `classGroupMk` 与 `ordinaryPi`；有原始列、保留列、删除的零列及原始根的语义和证书 | 定义了完整映射并证明坐标语义，不等于证明它是类群满射，也不自动给出全部行关系 |
+| Scalar 行 | `Elkies28.K28ScalarFactorization.ordinaryPi_A_allScalarRows`：全部 $i \ge 133640$ 的 **15,515** 条实际 scalar 行关系 | 其余 **133,640** 条 non-scalar 行不在该结论中 |
+| 右 $\mathbb F_2$ 矩阵核 | `Elkies28.K28TwoLocal.ker_eq_Nrange`，实际 `A * retainedN = 2 • ANHalf`，CSR parity、保留列和 $20\times20$ minor 数据 | 不是整数核精确性、完整 integral Smith 分解或二局部饱和 |
+| 局部赋值证书 | 已验证 norm-factorization、`RootCert`/`Datum` 到最大阶素理想的识别；零基第 16 行、保留第 19 列的一个实际证书和单项值 | 不是整个第 16 行，更不是全部 non-scalar 行 |
+| 一般生成工具 | 一般 Minkowski 生成结论，以及 K28 中相应 prime-norm/degree-one 闭包工具；不使用 GRH | *不*证明当前所需 `Fin 92638` 保留素族或较小保留素族的真实 generation 条件 |
+| 有限指数/饱和数学工具 | 增广秩公式、二秩与类数的条件结论、有限饱和接口及相应反模型 | 所要求的实际 residual rank、完整行/生成/整数核/index 前提没有凭空提供 |
+| 解析类数工具 | K28 的判别式、扭转阶、Dedekind residue 与 `classNumber * 4 * regulator` / ordinary-class-cardinal 的桥 | 所需残数区间尚未给出，故真实 ordinary class number 尚未确定 |
+| 上界归约 | `Elkies28.E28Norm.rank_elkies28_le_normRestricted`；以及 `rank_elkies28_eq_28_of_dim_le_28` 的条件归约 | `dimNormSel ≤ 28` 本身仍是缺的条件 |
+| KSW/Brumer–Kramer 簿记 | `OMA.Gap.KSWUpperData.rank_le` / `rank_eq` 在三个实际算术字段下形式化 | `descent_le`、`selmer_le_class_add_eight`、`class_le_twenty` 的实际无条件实例尚未实例化 |
+| BDF 的有界负结果 | 实际 K28 上，特定范围内 $1<T\le2^{34}$ 有 $S(T)<D(K28)$ | 不是 BDF 的反例，不是普通素理想不能生成的证明，不覆盖其它截断或方法 |
+
+除上述局部算术内容外，`Characters`、`PrimeError` 及前几批迁移兼容修复也已完成声明、消费者和部分审计的实际编译；这些属于让既有 Lean 源码在同一 pinned 环境中工作的工程结果，不能算作原目标新增的无条件算术证明。
+
+## 4. 仍未形式化的关键输入
+
+| 缺口 | 实际需要供给的内容 |
+|---|---|
+| **剩余 non-scalar 行** | **133,640** 条实际 `ordinaryPi (FullData.A i) = 0` 关系，或其等价且合法的完整证明 |
+| **普通生成** | `ordinaryPi` 的真实整数满射，及路线所要求的保留素族生成；不能由 scalar 行或 Minkowski 的一般定理替代 |
+| **二局部饱和** | `twoSpan (range ordinaryClass) = ⊤`、实际 mod-2 核包含，及每个 `2e_j` 在整数关系 row span 内的提升 |
+| **整数核精确性** | 实际 `R = ker ordinaryPi`；包括把右 $\mathbb F_2$ 核信息提升为真实整数信息所需的额外证书，而非猜测 Smith 结构 |
+| **奇部和类数** | 实际 ordinary class number、完整 odd-primary presentation 和全局 index certificate；排除因子 3 并未排除因子 5 |
+| **最终下降接线** | 把 $g_{S0}=15$、`dim W=2`、相关素/Selmer 数据接成最终所需的 $g_S=13$ 及真实上界输入 |
+| **数值方向闭合** | `dimNormSel ≤ 28` 这条当前归约真正缺少的数值条件，以及对应对象之间的真实兼容关系 |
+| **KSW 数据实例** | 真实 Selmer、真实 cubic field 上的 `descent_le`、`selmer_le_class_add_eight`、`class_le_twenty`；条件 `KSWUpperData.rank_eq` 不是无条件 rank 定理 |
+| **最终目标** | `rank_elkies28` 及最终提交接口所要求的原始目标适配；目前只有下界、局部结果和条件上界 |
+
+因此，不能用“已有 Lean 接口”这一说法把上述输入标为已形式化。
+
+## 5. 当前迁移工程状态
+
+### 已修并提交
+
+- `dec1f5c`：`PadicHodge/Characters`；根目标和六个标准公理报告通过。
+- `ffa468c`：`New/Reduction/Zeros/PrimeError`；独立八个目标重放、26 条公理报告、根 Lake 29,761 jobs 与 12 条审计均通过。
+- 两次修订后的 9,149 个非 main provider 来源/目标哈希检查全部通过。哈希一致不代表这些文件均已编译。
+
+### 已验收并完成选定根构建验证
+
+`LowerBoundLocal` 的行列式去重方案已经独立重放；三个直接消费者、六层消费者链与八条公理报告通过。随后根 `K28Audit.All` 与选定迁移消费者也已实际返回 RC0。它把公开 `Matrix.det_blockDiagonal'` 统一为迁入模块中的定理，但：
+
+- `o/R/m` 隐参及宇宙顺序替代了旧的 `ι/η/R` 顺序；
+- 旧具名参数调用不再兼容；
+- 迁入定理的 `@[simp]` 变得可见；
+- 两个方向的数学陈述交叉可证，实际仓库 rewrite 消费者通过，但**不是旧公开 API 的完全保持**。
+
+另一方向的模块重导出方案未能同时满足 `LowerBoundLocal` 为非 `module` 和真实 `CoordinateVectorSeparation` 为 `module` 的约束。两种错误已独立重放，两个失败补丁均未采用。
+
+### 仍未闭合
+
+根目录构建 `K28Audit.All` 与选定迁移消费者已实际返回 **RC 0**，共 19,219 jobs，耗时 7,424.80 秒。末尾 34 个主审计声明仍仅使用 `propext`、`Classical.choice`、`Quot.sound`。这是对该行列式候选的验证，不是完整 `K28Arithmetic.Audit` 或 rank 证明。
+
+私有 `K28Arithmetic` 重放已越过行列式碰撞，随后遇到：
+
+```text
+environment already contains 'FractionalIdeal.toPrincipalIdeal_eq_one_iff'
+from LowerBoundLocal
+```
+
+它还来自迁入的 `TauCeti.RingTheory.FractionalIdeal.Operations`。因此：
+
+- 行列式碰撞已有一项有界修复，但**完整迁移没有通过**；
+- `K28Arithmetic.Audit` 尚未完成其目标检查和公理审计；
+- 构建工程上的待办和非 scalar、生成、核精确性、实际类数这些数学缺口是**两批不同的问题**。
