@@ -582,6 +582,7 @@ lemma IsAdapted.exists_omega_vacElem_of_isMixedLaw {E : Type u_1} {n : Type u_3}
       mul_assoc, integralBox, Set.conjClosure, h_line, smul_smul, norm_exp, ← exp_add]
   · simp [hz, stdLattice.finVac, integralBox, Set.conjClosure]
 
+set_option maxHeartbeats 4000000 in
 /-- Let `S` be disjoint from its conjugate `S̄`, `Ψ` Schwartz–Bruhat above `S` and `g` adapted to
 `t`. The value of `ω(g) (Ψ ⊗ f)` at the finite point `x` is `Ψ_x ⊗` applied to the value of
 `ω(g) P f` at the part of `x` off `S ∪ S̄`. Here `⊗` is `New.Space.schrodingerOp`, and

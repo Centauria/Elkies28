@@ -2,6 +2,8 @@ import Lib.General.Geometry.GeometricPoints
 import Lib.LocalGL.Green.TauFunctions
 import Lib.Shimura.Uniformisation.HolomorphicFamilies
 
+set_option maxSynthPendingDepth 3
+
 /-!
 # Complex points over countable rings, Zariski generic members and Galois coverings
 

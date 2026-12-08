@@ -1092,6 +1092,7 @@ lemma ideleClassIncl_ideleClassAut (M E L : Type) [Field M] [NumberField M]
       exact RingHom.congr_fun hEq _
     exact haux _ hbelow rfl
 
+set_option maxHeartbeats 4000000 in
 /-- **Global `H¹(Gal(L / K), C_L) = 0` for every finite Galois extension `L / K` of number fields.** -/
 theorem isTrivialH1_ideleClassModule :
     IsTrivialH1 (ideleClassModule K L).ρ := by
@@ -1266,7 +1267,14 @@ theorem isTrivialH1_ideleClassModule :
           rw [h1, f'.2.2 σ₁ σ₂]
           have hmul : ideleClassIncl E L (Additive.toMul (fEM τ₁ + (ideleClassModule M E).ρ τ₁ (fEM τ₂))) =
               ideleClassIncl E L (Additive.toMul (fEM τ₁)) *
-                ideleClassIncl E L (ideleClassAut M τ₁ (Additive.toMul (fEM τ₂))) := map_mul ..
+                ideleClassIncl E L (ideleClassAut M τ₁ (Additive.toMul (fEM τ₂))) := by
+            have hsum : Additive.toMul (α := IdeleClassGroup (𝓞 E) E)
+                  (fEM τ₁ + (ideleClassModule M E).ρ τ₁ (fEM τ₂)) =
+                Additive.toMul (α := IdeleClassGroup (𝓞 E) E) (fEM τ₁) *
+                  Additive.toMul (α := IdeleClassGroup (𝓞 E) E)
+                    ((ideleClassModule M E).ρ τ₁ (fEM τ₂)) := toMul_add _ _
+            rw [hsum, map_mul]
+            rfl
           rw [hmul, hfEM τ₁]
           rw [ideleClassIncl_ideleClassAut M E L τ₁ σ₁ (fun x ↦ by
             rw [← hσ₁]; exact AlgEquiv.restrictNormal_commutes σ₁ E x), hfEM τ₂]

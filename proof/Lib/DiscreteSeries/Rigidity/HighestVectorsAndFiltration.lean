@@ -335,14 +335,24 @@ theorem HCParam.IsKHighest.casimirK_bound_of_highest (hx : l.IsKHighest ρ ν x)
   let T : End ℂ H := α • D * ρ.casimirK ε - β • D
   let B : End ℂ U := U.orthogonalProjectionOnto.1 ∘ₗ T.domRestrict U
   have hB_symm : B.IsSymmetric :=
-    fun _ ↦ by simp [B, T, ← inner_conj_symm (D _), ← hD_form, hJ.sum_inner_casimirK hρ]
+    fun z a ↦ by
+      change ⟪U.orthogonalProjectionOnto (T z), a⟫_ℂ =
+        ⟪z, U.orthogonalProjectionOnto (T a)⟫_ℂ
+      rw [U.inner_orthogonalProjectionOnto_eq_of_mem_right,
+        U.inner_orthogonalProjectionOnto_eq_of_mem_left]
+      simp [T, inner_sub_left, inner_sub_right, inner_smul_left, inner_smul_right,
+        ← inner_conj_symm (D _), ← hD_form, hJ.sum_inner_casimirK hρ]
   suffices h_nonneg : ∀ e : ℝ, HasEigenvalue B e → 0 ≤ e by
     -- In an eigenvector basis `B` is a diagonal matrix with nonnegative entries.
     have hB_pos : B.IsPositive := by
       simpa [← B.posSemidef_toMatrix_iff (hB_symm.eigenvectorBasis rfl),
         hB_symm.toMatrix_eigenvectorBasis] using
         fun t ↦ h_nonneg _ (hB_symm.hasEigenvalue_eigenvalues rfl t)
-    simpa [B, T, ← hD_form, sq] using hB_pos.re_inner_nonneg_right ⟨y, hy⟩
+    have h_proj_inner (w : H) : ⟪y, U.starProjection w⟫_ℂ = ⟪y, w⟫_ℂ := by
+      rw [← inner_conj_symm, U.inner_starProjection_left_eq_right,
+        U.starProjection_eq_self_iff.mpr hy, inner_conj_symm]
+    simpa [B, T, inner_sub_right, inner_smul_right, h_proj_inner, ← hD_form, sq] using
+      hB_pos.re_inner_nonneg_right ⟨y, hy⟩
   intro e h_eigenvalue
   -- The eigenspace `W` of `B` for `e`: the `z ∈ U` with `T z - e z` orthogonal to `U`.
   let W : Submodule ℂ H := U ⊓ Uᗮ.comap (T - (e : ℂ) • 1)

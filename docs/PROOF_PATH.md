@@ -208,6 +208,7 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 - `FinitePadicAuxiliaryField`（9.1 秒）及其下游 `Factorization`（5.4 秒）现已真实构建通过。原始数据子类型对象保留原返回类型，由已证明的存在性定理和 `Classical.choose` 提取，而不是错误地改成 `theorem`；没有把不同计算代表当作原 opaque 见证的同一份证明。九个相关签名与公理报告均为标准三公理。
 - 最新输出 hash 收据已在[第一批兼容性验收](ARITHMETIC_BATCH01.md)更新，不代表尚未通过的所有依赖均已构建。
 - `lakefile.toml` 没有遗留全局旧选项实验；局部选项只放在实际需要的迁移模块中。
-- 当前未提交工作树还包含一个既有的 `K28ScalarAllIntervals.log` 修改，未将其纳入本次文档。
+- 第八批现已纳入六个迁移源码修复及其实际 consumer：`HolomorphicFamilies`/`GaloisCovers`、`GlobalFundamentalClass`/`GlobalClassFormation`/`K28QuadraticBackward`、`HighestVectorsAndFiltration`/`SquareIntegrability`、`ZeroTerm`/`ThetaInvariance`。这些是当前 Main 依赖下的 fresh private 编译，23 个要求声明的展开签名与标准三公理报告均已通过，详见[第八批兼容性验收](ARITHMETIC_BATCH08.md)。另外，`smxeb0f9h/d3/m3` 的六个未改源码 adelic 模块已由 root aggregate 真正构建，另由 coordinator 核对其源码/对象收据并完成 23 条标准公理报告；该验收不包括 `Characters`、完整总装或 rank。没有将任何未编译候选或条件接口当成算术主结论。
+- 另有既有的 `K28ScalarAllIntervals.log` 修改，未纳入本次文档或后续 scoped 提交。
 
-在这些问题修复并完成实际构建及 axiom 检查之前，不能声称可合入或已有完整证明链。
+第八批源码字节与成功 private 候选已逐字节匹配；**真正的 root Lake 构建以及完整 post-patch `K28Arithmetic.Audit` 返回码尚未取得**。不能把 private 构建写成完整总装成功。在这些问题修复并完成实际构建及 axiom 检查之前，不能声称可合入或已有完整证明链。

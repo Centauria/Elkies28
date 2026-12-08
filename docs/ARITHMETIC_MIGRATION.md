@@ -201,3 +201,33 @@ merge:
 4. Only after the new interface is reproducible, formulate a scoped main-merge
    operation preserving the new paths and removing no other contributor's
    uncommitted files. No push is implied by this migration checkpoint.
+
+## Batch 08 compatibility checkpoint
+
+`ARITHMETIC_BATCH08.md` records six repaired modules and their actual direct
+consumers: HolomorphicFamilies/GaloisCovers, the class-field chain through
+K28QuadraticBackward, HighestVectorsAndFiltration/SquareIntegrability, and
+ZeroTerm/ThetaInvariance. These are fresh private compilations against cached
+current Main dependencies, with 23 named expanded signatures and standard-only
+axiom reports. They are not root-Lake evidence for the aggregate.
+
+The repairs preserve the original statements and assumptions: typed matrix and
+Riemann-form normalization, explicit idele-class additive conversion,
+file-local synthesis depth for the two consumer files, direct projection
+identities for the positive compression, and declaration-local heartbeat bounds
+where real default-limit failures occurred. The proposal using
+`starProjection_apply` merely as an extra simp lemma was rejected because it
+loops. The preliminary untyped Riemann-form proof was likewise rejected.
+
+In `smxeb0f9h`, m3/d3 verified six fresh root builds of unchanged adelic
+modules. The coordinator independently verified the source/object receipts and
+ran its 23-declaration expanded signature/axiom audit with standard axioms only.
+No character, aggregate or rank result was accepted from that direction.
+
+The six adopted output hashes were updated in `ARITHMETIC_PROVIDERS.sha256`,
+whose 9,149-file check passes. A current-root Lake validation of these exact
+affected sources and a complete post-patch aggregate return code remain
+required. The 133,640 non-scalar rows, ordinary generation and saturation,
+integral-kernel exactness, real class-number comparison, final descent wiring,
+and rank 28 itself remain open. No push, PR or merge is authorized by this
+checkpoint, and the pre-existing scalar log modification is not staged.

@@ -2,6 +2,8 @@ import Lib.ClassField.Global.GlobalFundamentalClass
 import Lib.ClassField.Global.Chebotarev
 import Mathlib.RingTheory.ZMod.UnitsCyclic
 
+set_option maxSynthPendingDepth 3
+
 /-!
 # Global class formation, Hasse reciprocity, and local-global compatibility
 

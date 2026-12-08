@@ -664,7 +664,7 @@ lemma Uniformisation.hasSignature_iff {O : Type} {d : ℕ} [Ring O] [ModuleObj O
     obtain ⟨h_act, -⟩ := (h_chart rfl).right (h_infinitesimal v)
     have hD_apply (w : V) : D w = D₀ w := rfl
     simpa [dv_eq, mulVec_eq_sum, snd_sum, ← map_smul, ← τ_F, funext_iff, hD_apply,
-      algebraMap_eq_inl] using congrArg (fun c ↦ snd ∘ c) (h_act a)
+      algebraMap_eq_inl, mul_comm] using congrArg (fun c ↦ snd ∘ c) (h_act a)
   -- Transport vectors along `D` and linear forms along its dual.
   simp [HasSignature, ↓reindex_equiv D.symm, ← D.apply_eq_iff_eq, D_F, ext_iff_mulVec,
     reindex_equiv (D.symm.dualMap ≪≫ₗ (dotProductEquiv ..).symm).symm, vecMulVec_mulVec, funext_iff,
@@ -967,7 +967,15 @@ lemma riemannForm_eq_of_isFrame (h : HasThetaCoords L e N B χ θ)
   obtain ⟨h_riem, h_χ, h_exp⟩ :=
     (h.isAppellHumbert.add h'.isAppellHumbert.neg).eq_exp_of_ne_zero hG hG_ne
   refine ⟨?_, fun l hl ↦ eq_of_div_eq_one ?_, G 0, fun i a z hi ha ↦ ?_⟩
-  · simpa [add_neg_eq_zero] using h_riem
+  · let F : RealComplexForm V →+ LinearMap.BilinForm ℝ V := riemannForm (V := V)
+    have hriem : F (B + -B') = 0 := h_riem
+    have hneg : F (-B') = -(F B') := map_neg F B'
+    have hadd : F (B + -B') = F B + F (-B') := F.map_add B (-B')
+    change F B = F B'
+    apply sub_eq_zero.mp
+    calc
+      F B - F B' = F B + F (-B') := by rw [hneg, sub_eq_add_neg (F B) (F B')]
+      _ = 0 := hadd.symm.trans hriem
   · simpa [div_eq_mul_inv] using h_χ l hl
   · simp [hwG i a z hi ha, h_exp z, sub_eq_add_neg, mul_comm (G 0)]
 
