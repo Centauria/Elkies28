@@ -225,9 +225,24 @@ ran its 23-declaration expanded signature/axiom audit with standard axioms only.
 No character, aggregate or rank result was accepted from that direction.
 
 The six adopted output hashes were updated in `ARITHMETIC_PROVIDERS.sha256`,
-whose 9,149-file check passes. A current-root Lake validation of these exact
-affected sources and a complete post-patch aggregate return code remain
-required. The 133,640 non-scalar rows, ordinary generation and saturation,
+whose 9,149-file check passes. The actual current-root Lake validation then
+completed with `ROOT_TARGETS_RC=0`, 29,605 jobs and all 23 required expanded
+signatures and standard-only axiom reports. It finished at
+2026-12-08T14:01:32Z; the machine-written receipt is
+`ARITHMETIC_BATCH08-ROOT-VALIDATION.json`.
+
+An earlier root-verifier had timed out waiting one hour for the shared lock
+without starting Lean, so that is not treated as a proof failure. The old full
+aggregate returned 1 and listed exactly the four subsequently repaired modules.
+The new complete post-patch `K28Arithmetic.Audit` then returned **1**, with
+remaining elaboration failures in `Lib.DiscreteSeries.Rigidity.KernelFixes`
+(three reported error lines) and `Lib.PadicHodge.Characters` (six error lines,
+including a heartbeat limit and a dependent unknown declaration). The selected
+batch's root RC0 is therefore not a full-migration green light. A new
+`smxes0ewr` run has begun separate repairs of those two modules; its candidates
+have not yet been accepted or replayed by the coordinator.
+
+The 133,640 non-scalar rows, ordinary generation and saturation,
 integral-kernel exactness, real class-number comparison, final descent wiring,
 and rank 28 itself remain open. No push, PR or merge is authorized by this
 checkpoint, and the pre-existing scalar log modification is not staged.

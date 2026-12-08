@@ -160,14 +160,64 @@ candidates and logs are preserved separately in
 `.scratch/elkies28-batch08-review/failed-proof-v1` and
 `logs-failed-v1`; these experiments are not reported as successful replays.
 
-## Remaining root validation
+## Completed root validation
 
-The adopted source bytes match the successful private sources. A final
-current-root Lake validation of the affected targets, followed by an aggregate
-`K28Arithmetic.Audit` run to a numeric return code, is still required before
-calling the full compatibility migration green. The long pre-existing root
-aggregate was allowed to continue; it was not killed or replaced. Its original
-four errors are baseline evidence, not evidence that the patched files still
-fail.
+The adopted source bytes also passed the **actual current-root Lake build**.
+The receipt is `ARITHMETIC_BATCH08-ROOT-VALIDATION.json`, copied from the
+completed verifier's machine-written result.
 
-The main target `finrank ℤ Elkies28.Point = 28` remains **NOT YET**.
+The first queued verifier, `jmxeouwq1`, waited for descriptor-9 lock for one
+hour and timed out **without starting Lean**. This is a scheduling timeout, not
+a proof failure; its empty return-code file is preserved separately in
+`root-validation/queue-timeout-01.json`.
+
+The rescheduled verifier `jmxer50yr` acquired the lock at
+**2026-12-08T13:58:47Z**. It returned:
+
+```text
+ROOT_TARGETS_RC=0
+Build completed successfully (29605 jobs)
+HolomorphicFamiliesAudit_LEAN_RC=0 / AXIOMS_RC=0
+SignaturesAxioms_LEAN_RC=0 / AXIOMS_RC=0
+HighestAxioms_LEAN_RC=0 / AXIOMS_RC=0
+ZeroAxioms_LEAN_RC=0 / AXIOMS_RC=0
+ROOT_VALIDATION_RC=0
+```
+
+The lock-held validation completed at **2026-12-08T14:01:32Z**, in **165
+seconds**. These Lake job counts include cached dependencies; they are not
+counts of new mathematical statements.
+
+Actual root-target timings were:
+
+| Root module | Time |
+|---|---:|
+| HolomorphicFamilies | 7.7 s |
+| GaloisCovers | 5.5 s |
+| GlobalFundamentalClass | 12 s |
+| GlobalClassFormation | 33 s |
+| K28QuadraticBackward | 11 s |
+| HighestVectorsAndFiltration | 18 s |
+| SquareIntegrability | 13 s |
+| ZeroTerm | 17 s |
+| ThetaInvariance | 6.9 s |
+
+All 23 required expanded signatures and axiom reports were checked using only
+the root artifacts. Every expected declaration was present, with no unexpected
+name and no axiom beyond the standard three (modulo universe suffixes).
+Source identity and the frozen source receipt were checked before compilation.
+
+The older full aggregate, run from the original pre-patch sources, eventually
+returned **1** and listed exactly the four subsequently repaired source
+modules. It is baseline evidence only. A **new post-patch**
+`K28Arithmetic.Audit` was then started to validate the full aggregate rather
+than this selected batch. That separate follow-on aggregate returned **1**,
+leaving `KernelFixes` (three reported errors) and `Characters` (six reported
+errors, including a heartbeat limit and dependent unknown declaration). Those
+two modules remain **NOT YET**; the RC0 receipt does not include them. The new
+`smxes0ewr` repairs have not yet received coordinator acceptance.
+
+The scoped migration validation is therefore complete for this batch, but the
+main target `finrank ℤ Elkies28.Point = 28` remains **NOT YET**. The other
+133,640 non-scalar rows, generation/saturation, exact integral kernel,
+class-number comparison and final descent wiring remain open.

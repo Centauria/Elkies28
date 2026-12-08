@@ -1,0 +1,8 @@
+{
+  "head": "93794d13d346c0b18b022c28d4d3a93b5c6c50ae",
+  "verified_at_utc": "2026-12-08T14:01:32.479641+00:00",
+  "scope": "current-root Lake build of six repaired modules and three unmodified direct consumers, plus four root-only signature/axiom groups",
+  "source_elaborations": "Lake BUILD/REPLAYED lines distinguish rebuilt targets from cached dependencies",
+  "parser_axioms": "propext, Classical.choice, Quot.sound, modulo universe suffixes",
+  "validations": "LOCK_ACQUIRED_UTC=2026-12-08T13:58:47Z\nROOT_TARGETS_RC=0\nHolomorphicFamiliesAudit_LEAN_RC=0\nHolomorphicFamiliesAudit_AXIOMS_RC=0\nSignaturesAxioms_LEAN_RC=0\nSignaturesAxioms_AXIOMS_RC=0\nHighestAxioms_LEAN_RC=0\nHighestAxioms_AXIOMS_RC=0\nZeroAxioms_LEAN_RC=0\nZeroAxioms_AXIOMS_RC=0\nROOT_VALIDATION_COMPLETE audit_groups=4 elapsed_seconds=165 UTC=2026-12-08T14:01:32Z\n"
+}
