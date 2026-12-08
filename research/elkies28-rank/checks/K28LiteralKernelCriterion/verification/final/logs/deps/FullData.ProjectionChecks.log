@@ -1,3 +1,0 @@
-'FullData.ProjectionChecksPPV1.scannedDirect' depends on axioms: [propext, Quot.sound]
-'FullData.ProjectionChecksPPV1.checkedKeepDirect' depends on axioms: [propext, Quot.sound]
-'FullData.ProjectionChecksPPV1.keep_injective_direct' depends on axioms: [propext, Quot.sound]

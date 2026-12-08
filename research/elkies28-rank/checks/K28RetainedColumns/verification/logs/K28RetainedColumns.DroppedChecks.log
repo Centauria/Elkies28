@@ -1,2 +1,0 @@
-'Elkies28.K28RetainedColumns.Checks.dropped_data_all' does not depend on any axioms
-'Elkies28.K28RetainedColumns.Checks.dropped_roundtrip_all' depends on axioms: [propext, Quot.sound]

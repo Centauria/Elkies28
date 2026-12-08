@@ -1,5 +1,0 @@
-'ElkiesBK.elk28_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ElkiesBK.Δ_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ElkiesBK.normalSelmer_finrank_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ElkiesBK.rank_elkies28_le_28' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ElkiesBK.rank_elkies28_eq_28' depends on axioms: [propext, Classical.choice, Quot.sound]

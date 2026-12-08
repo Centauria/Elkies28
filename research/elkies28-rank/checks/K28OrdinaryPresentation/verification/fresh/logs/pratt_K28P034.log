@@ -1,1 +1,0 @@
-'Elkies28.PrattData.prime_566707' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,4 +1,0 @@
-'Elkies28.M1.natCard_torsionBy_sUnit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.M1.finrank_NormalSel_ge_uncond' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.M1.finrank_NormalSel_ge_29'' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.M1.bk_false_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

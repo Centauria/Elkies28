@@ -1,8 +1,0 @@
-@Affine.Point.equivVariableChange : {F : Type u_1} →
-  [inst : Field F] →
-    (W : WeierstrassCurve F) →
-      (C : VariableChange F) → [W.IsElliptic] → [inst_2 : DecidableEq F] → (C • W).toAffine.Point ≃+ W.toAffine.Point
-@AddEquiv.toIntLinearEquiv : {M : Type u_1} →
-  {M₂ : Type u_2} →
-    [inst : AddCommGroup M] →
-      [inst_1 : AddCommGroup M₂] → {modM : Module ℤ M} → {modM₂ : Module ℤ M₂} → M ≃+ M₂ → M ≃ₗ[ℤ] M₂

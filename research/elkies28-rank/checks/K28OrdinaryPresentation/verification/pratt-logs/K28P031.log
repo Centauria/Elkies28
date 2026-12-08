@@ -1,2 +1,0 @@
-'Elkies28.PrattData.prime_509723' depends on axioms: [propext, Classical.choice, Quot.sound]
-RSS_KB=2685380 ELAPSED=21.10

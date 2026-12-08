@@ -1,1 +1,0 @@
-/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/elkies28-smxbzai3k-m8-review/member/ImportCollisionProbe.lean:1:0: error: import TauCeti.RingTheory.FractionalIdeal.Operations failed, environment already contains 'FractionalIdeal.toPrincipalIdeal_eq_one_iff' from LowerBoundLocal

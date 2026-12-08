@@ -1,5 +1,0 @@
-theorem Elkies28.K28BDFUnconditionalObstruction.k28_bdfUncond_criterion_fails_200440 : bdfUncondS K28Cubic.K 200440 <
-  bdfUncondD K28Cubic.K
-'Elkies28.K28BDFUnconditionalObstruction.k28_bdfUncond_criterion_fails_200440' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

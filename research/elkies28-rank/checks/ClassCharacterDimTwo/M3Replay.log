@@ -1,3 +1,0 @@
-chi110 {"all_small_local_bits_zero": true, "all_valuations_even": true, "independent_model_transport_big_bits": "110", "support_sha256": "cf0e528ee944454a7b5196d6710fa8e3062bc6a5db94f60ebe5c77860495d014", "support_size": 40292, "table_big_bits": "110", "valuation_columns": 68091}
-chi101 {"all_small_local_bits_zero": true, "all_valuations_even": true, "independent_model_transport_big_bits": "101", "support_sha256": "c814681522523e0169597ed2f34b134cbdbedacb242d3bcf84918d9d5b17ecf7", "support_size": 40202, "table_big_bits": "101", "valuation_columns": 68135}
-TWO_INDEPENDENT_LOCAL_CHARACTERS_VERIFIED

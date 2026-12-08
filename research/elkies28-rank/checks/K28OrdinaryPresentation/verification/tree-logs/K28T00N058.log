@@ -1,4 +1,0 @@
-src/combinetree/K28T00N058.lean:22:2: warning: Unused tactic linter: `repeat rw [List.range'_append]` does not change the goal.
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-RSS_KB=6973060 ELAPSED=1.84

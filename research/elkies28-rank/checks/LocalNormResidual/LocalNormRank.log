@@ -1,4 +1,0 @@
-'Elkies28.LocalNorm.eq_commonKernel_of_dim_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.LocalNorm.eq_commonKernel_of_dim_le_31_of_dim_eq_28' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

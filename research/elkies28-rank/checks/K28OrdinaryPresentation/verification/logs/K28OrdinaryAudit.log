@@ -1,9 +1,0 @@
-theorem Elkies28.K28OrdinaryPresentation.rawData_rawColumns : List.map K28Column.Column.rawColumn rawData =
-  List.range 92945
-'Elkies28.K28OrdinaryPresentation.rawData_rawColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28OrdinaryAudit.ordinaryClass_17' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28OrdinaryAudit.ordinaryClass_18' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28OrdinaryAudit.ordinaryClass_19' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28OrdinaryAudit.ordinaryClass_22' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28OrdinaryAudit.ordinaryClass_23' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28OrdinaryAudit.ordinaryClass_24' depends on axioms: [propext, Classical.choice, Quot.sound]

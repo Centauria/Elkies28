@@ -1,4 +1,0 @@
-def Elkies28.K28SparseRowAssembly.rawEntryTerm : Entry → Additive (ClassGroup (𝓞 K28Cubic.K))
-theorem Elkies28.K28SparseRowAssembly.raw_sum_lookup : ∀ (es : List Entry),
-  UniqueCols es → (∀ e ∈ es, e.1 < 92945) → ∑ c, lookup es ↑c • rawClass c = (List.map rawEntryTerm es).sum
-'Elkies28.K28SparseRowAssembly.raw_sum_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]

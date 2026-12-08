@@ -1,8 +1,0 @@
-theorem Elkies28.K28BDFFactorCoefficient.coefficient_eq_polynomialCoefficient : ∀ {K : Type} [inst : Field K]
-  [inst_1 : NumberField K] {p : ℕ} [inst_2 : Fact (Nat.Prime p)] (θ : 𝓞 K),
-  ¬p ∣ θ.exponent → ∀ (e : ℕ), K28BDFPrimeCoefficient.coefficient K p e = polynomialCoefficient θ e
-'Elkies28.K28BDFFactorCoefficient.factorOfMem_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28BDFFactorCoefficient.factorOfMem_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28BDFFactorCoefficient.coefficient_eq_polynomialCoefficient' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,2 +1,0 @@
-'Elkies28.K28RootTimingDecide.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
-RSS_KB=12562568 ELAPSED=117.48

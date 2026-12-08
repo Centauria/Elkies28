@@ -1,4 +1,0 @@
-def Elkies28.SparseCSR.entryTerm.{u_1} : {n : ℕ} → {M : Type u_1} → [AddCommGroup M] → (Fin n → M) → Entry → M
-theorem Elkies28.SparseCSR.sum_lookup.{u_1} : ∀ {n : ℕ} {M : Type u_1} [inst : AddCommGroup M] (f : Fin n → M)
-  (es : List Entry), UniqueCols es → (∀ e ∈ es, e.1 < n) → ∑ c, lookup es ↑c • f c = (List.map (entryTerm f) es).sum
-'Elkies28.SparseCSR.sum_lookup' depends on axioms: [propext, Classical.choice, Quot.sound]

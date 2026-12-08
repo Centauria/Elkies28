@@ -1,6 +1,0 @@
-theorem Elkies28.K28SparseRowAssembly.ordinaryPi_A_of_decoded_entry_sum : ∀ (i : Fin 149155) (es : List Entry),
-  decode 131072 32 (FullData.rowCode ↑i) = es →
-    UniqueCols es → (∀ e ∈ es, e.1 < 92945) → (List.map rawEntryTerm es).sum = 0 → ordinaryPi (FullData.A.row i) = 0
-'Elkies28.K28SparseRowAssembly.ordinaryPi_A_of_decoded_entry_sum' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,8 +1,0 @@
-'Elkies28.K28RetainedColumns.droppedOK_parts' depends on axioms: [propext, Quot.sound]
-'Elkies28.K28RetainedColumns.dropped_injective' depends on axioms: [propext, Quot.sound]
-'Elkies28.K28RetainedColumns.allowed_true_of_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28RetainedColumns.omitted_iff_dropped' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28RetainedColumns.range_dropped_eq_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28RetainedColumns.droppedEquivOmitted' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28RetainedColumns.zero_columns_eq_range_dropped' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.K28RetainedColumns.zero_column_card' depends on axioms: [propext, Classical.choice, Quot.sound]

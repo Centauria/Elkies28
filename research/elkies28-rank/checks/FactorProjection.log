@@ -1,5 +1,0 @@
-'Elkies28.NormalFactor.factorProjection_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.NormalFactor.factorProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.NormalFactor.selmerFactorProjection_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.NormalFactor.selmerFactorProjection_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Elkies28.NormalFactor.selmerFactorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

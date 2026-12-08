@@ -1,9 +1,0 @@
-EllipticCurveRank.WeierstrassCurve.targetType : Prop
-inferInstance : AddCommGroup elkies28.Point
-inferInstance : Module ℤ elkies28.Point
-def Module.finrank.{u_1, u_2} : (R : Type u_1) →
-  (M : Type u_2) → [inst : Semiring R] → [inst_1 : AddCommMonoid M] → [Module R M] → ℕ :=
-fun R M [Semiring R] [AddCommMonoid M] [Module R M] => Cardinal.toNat (Module.rank R M)
-'EllipticCurveRank.WeierstrassCurve.elkies28' depends on axioms: [propext, Quot.sound]
-'EllipticCurveRank.WeierstrassCurve.Δ_elkies28' depends on axioms: [propext, Classical.choice, Quot.sound]
-'EllipticCurveRank.WeierstrassCurve.targetType' depends on axioms: [propext, Classical.choice, Quot.sound]
