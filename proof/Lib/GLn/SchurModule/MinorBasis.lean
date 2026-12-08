@@ -412,6 +412,7 @@ private lemma columnOrder_lt_of_forall_add_ite_eq {γ n : ℕ →₀ ℕ} {i : �
 variable {Φ m : Type} [DecidableEq m] {R : Type} [CommRing R]
   {c : m → Φ} {x : m} {l : Φ × ℕ →₀ ℕ} {f : MatrixPoly m R}
 
+set_option maxHeartbeats 800000 in
 /-- Let `f` be a Borel semi-invariant of weight `l` for the row colouring `c` (`f ∈ nabla R c l`),
 and let `γ` be the leading exponent of `f` in the variables `X (x, i)` of the row `x`, for the order
 `columnOrder` (which compares the highest column first). Then `γ i ≤ l (c x, i) - l (c x, i + 1)`
@@ -436,8 +437,13 @@ lemma degree_rowExpansion_mem_interlacing (hf : f ∈ nabla R c l) :
   -- Coefficients lie in `P`, polynomials in `s` and `T`: `T` is `Polynomial.X` and `s` is `.C .X`.
   -- `θ` replaces `v` by `v + T v'` in the rows other than `x`.
   let P : Type _ := Polynomial (Polynomial (MatrixPoly {a // a ≠ x} R))
+  letI : CommRing (MvPolynomial ℕ P) := by
+    unfold MvPolynomial
+    exact AddMonoidAlgebra.commRing (R := P) (M := ℕ →₀ ℕ)
   let θ : MatrixPoly {a // a ≠ x} R →ₐ[R] P :=
-    aeval fun y ↦ .CC (X y) + .X * .CC (single (c x, i) (X (y.1, i + 1)) (c y.1, y.2))
+    MvPolynomial.aeval (R := R) (S₁ := P) fun y : {a : m // a ≠ x} × ℕ ↦
+      Polynomial.CC (MvPolynomial.X y) + Polynomial.X *
+        Polynomial.CC (Finsupp.single (c x, i) (MvPolynomial.X (y.1, i + 1)) (c y.1, y.2))
   have hθ (p : MatrixPoly {a // a ≠ x} R) : (θ p).coeff 0 = .C p := by
     induction p using MvPolynomial.induction_on with
     | C r => simp [P, θ, Polynomial.algebraMap_apply]
@@ -453,8 +459,13 @@ lemma degree_rowExpansion_mem_interlacing (hf : f ∈ nabla R c l) :
       (rowExpansion x).toAlgHom
   -- `b` is the identity matrix but for the block `!![s, -1; 0, T]`.
   let b : Φ × ℕ × ℕ → MvPolynomial ℕ P := fun (τ, j, k) ↦
-    single j (C (.C .X ^ single (c x, i) 1 (τ, j) * .X ^ single (c x, i + 1) 1 (τ, j))) k -
-      single (c x, i) (single (j + 1) 1 k) (τ, j)
+    Finsupp.single j
+      (MvPolynomial.C
+        ((Polynomial.C Polynomial.X : P) ^ Finsupp.single (c x, i) 1 (τ, j) *
+          (Polynomial.X : P) ^ Finsupp.single (c x, i + 1) 1 (τ, j)) :
+        MvPolynomial ℕ P) k -
+      ((Finsupp.single (c x, i) (Finsupp.single (j + 1) 1 k) (τ, j) : ℕ) :
+        MvPolynomial ℕ P)
   -- `Ψ` sends `X_x ^ γ` to `T ^ γ i` times the monomial of exponent `δ`.
   let δ : ℕ →₀ ℕ := single (i + 1) (γ i) + (single i (γ (i + 1)) + γ)
   -- Left side: the substitution factors through `scale : T ↦ s T`. An entry of `y b` (`y = Ψ ∘ X`)

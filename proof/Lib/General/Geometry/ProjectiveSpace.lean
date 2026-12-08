@@ -133,6 +133,9 @@ def ProjSpace.hyperplaneBundle (ι : Type) : LineBundle (ProjSpace ι) ι where
   transition := coordRatio
   cover := by
     -- The `X i` are homogeneous and generate the ring over its degree zero part, already over `ℤ`.
+    letI : IsScalarTower ℤ (homogeneousSubmodule ι ℤ 0) (MvPolynomial ι ℤ) :=
+      IsScalarTower.of_algebraMap_eq (R := ℤ) (S := homogeneousSubmodule ι ℤ 0)
+        (A := MvPolynomial ι ℤ) fun _ ↦ rfl
     refine iSup_basicOpen_eq_top' _ _ (⟨1, X_mem_homogeneousSubmodule ·⟩) ?_
     rw [← adjoin_adjoin_of_tower ℤ]
     simp
@@ -433,6 +436,9 @@ lemma _root_.New.ProjSpace.isProper_specZIsTerminal_from [Finite κ] :
   let c : of ℤ ⟶ of (homogeneousSubmodule κ ℤ 0) := ofHom (algebraMap ℤ _)
   have h_finite : IsFinite (Spec.map c) := (IsFinite.SpecMap_iff c).2
     (RingHom.finite_algebraMap.2 (.of_fg (homogeneousSubmodule_fg κ ℤ 0)))
+  letI : IsScalarTower ℤ (homogeneousSubmodule κ ℤ 0) (MvPolynomial κ ℤ) :=
+    IsScalarTower.of_algebraMap_eq (R := ℤ) (S := homogeneousSubmodule κ ℤ 0)
+      (A := MvPolynomial κ ℤ) fun _ ↦ rfl
   have : FiniteType (homogeneousSubmodule κ ℤ 0) (MvPolynomial κ ℤ) :=
     .of_restrictScalars_finiteType ℤ _ _
   rw [specZIsTerminal.hom_ext (specZIsTerminal.from _) (toSpecZero _ ≫ Spec.map c)]
