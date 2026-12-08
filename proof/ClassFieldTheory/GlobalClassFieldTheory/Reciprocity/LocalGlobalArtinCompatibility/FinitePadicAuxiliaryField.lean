@@ -1021,7 +1021,7 @@ the full pair of composite homomorphisms. -/
 /-- The auxiliary-field construction produces a lower local unit
 whose chosen local Artin value and global norm-residue value are both
 the finite quotient coordinate of the distinguished lift. -/
-theorem numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
+theorem exists_numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
     (v : HeightOneSpectrum (𝓞 K))
     (p : Nat.Primes)
     (τ : (numberFieldTowerBaseSubgroup K L).toSubgroup)
@@ -1050,7 +1050,7 @@ theorem numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
               (numberFieldTowerTopSubgroup L)
               (numberFieldTowerTopSubgroup_le_baseSubgroup K L))
           p.1) :
-    {z : (v.adicCompletion K)ˣ //
+    ∃ z : (v.adicCompletion K)ˣ,
       chosenFinitePlaceArtinMonoidHom (K := K) (L := L) v z =
           numberFieldTowerExtensionQuotientEquivGaloisGroup K L
             (numberFieldTowerFiniteQuotientCoordinate
@@ -1059,7 +1059,7 @@ theorem numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
           (IdeleGroup.finitePlaceIdeleClass v z) =
           numberFieldTowerExtensionQuotientEquivGaloisGroup K L
             (numberFieldTowerFiniteQuotientCoordinate
-              (K := K) (L := L) τ)} := by
+              (K := K) (L := L) τ) := by
   let H :=
     numberFieldTowerFinitePadicAuxiliaryAbstractField
       (K := K) (L := L) p τ hτ
@@ -1270,6 +1270,55 @@ theorem numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
       _ = restriction σE := rfl
       _ = σK := hrestrict
   exact ⟨z, hlocal, hglobal⟩
+
+/-- A transparent data representative extracted from the auxiliary-field
+existence proof above. The public signature is unchanged from the original
+declaration. Consumers need only its underlying unit and the two
+proved compatibility properties; no uniqueness of this representative is
+required or asserted. -/
+def numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
+    (v : HeightOneSpectrum (𝓞 K))
+    (p : Nat.Primes)
+    (τ : (numberFieldTowerBaseSubgroup K L).toSubgroup)
+    (hτ :
+      numberFieldTowerBaseSubgroupPadicCyclotomicDegree
+          (K := K) (L := L) p τ ≠ 1)
+    (hdecomposition :
+      letI : Algebra K (SeparableClosure ℚ) :=
+        numberFieldTowerSeparableClosureBaseAlgebra K L
+      (numberFieldTowerSeparableClosureEquivBaseSubgroup K L).symm τ ∈
+        absoluteValueDecompositionGroup K
+          (numberFieldTowerFinitePlaceExtensionToSeparableClosure
+            K L v (chosenFinitePlaceExtension (L := L) v)).1)
+    (n : ℕ) (hn : 0 < n)
+    (hdegree :
+      numberFieldTowerBaseSubgroupPadicCyclotomicDegree
+          (K := K) (L := L) p τ =
+        (Multiplicative.ofAdd (1 : ℤ_[p.1])) ^ n)
+    (hprimaryQuotient :
+      numberFieldTowerFiniteQuotientCoordinate
+          (K := K) (L := L) τ ∈
+        CommGroup.primaryComponent
+          ((numberFieldTowerBaseSubgroup K L).toSubgroup ⧸
+            extensionSubgroup
+              (numberFieldTowerBaseSubgroup K L)
+              (numberFieldTowerTopSubgroup L)
+              (numberFieldTowerTopSubgroup_le_baseSubgroup K L))
+          p.1) :
+    {z : (v.adicCompletion K)ˣ //
+      chosenFinitePlaceArtinMonoidHom (K := K) (L := L) v z =
+          numberFieldTowerExtensionQuotientEquivGaloisGroup K L
+            (numberFieldTowerFiniteQuotientCoordinate
+              (K := K) (L := L) τ) ∧
+      globalNormResidueMonoidHom K L
+          (IdeleGroup.finitePlaceIdeleClass v z) =
+          numberFieldTowerExtensionQuotientEquivGaloisGroup K L
+            (numberFieldTowerFiniteQuotientCoordinate
+              (K := K) (L := L) τ)} := by
+  let h :=
+    exists_numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative
+      (K := K) (L := L) v p τ hτ hdecomposition n hn hdegree hprimaryQuotient
+  exact ⟨Classical.choose h, Classical.choose_spec h⟩
 
 
 /-- Every genuine finite-place decomposition automorphism has a

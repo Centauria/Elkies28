@@ -36,7 +36,7 @@ nested comments, line comments and strings before scanning imports. The
 | Selected providers (including main reuses) | 9,287 |
 | Reused main providers | 138 |
 | Non-main providers written/read for the migration | 9,149 |
-| Those still byte-identical to their source | 9,146 |
+| Those still byte-identical to their source | 9,145 |
 | New files written in the final synchronization | 5,512 |
 | Pre-existing identical files retained | 3,637 |
 | Owned spurious files removed (`UpperGapInterface`) | 1 |
@@ -59,28 +59,38 @@ failure. `lakefile.toml` now uses `globs` for all 9,632 actual modules under
 included, `defaultTargets = ["K28Audit.All"]` is unchanged, and this configuration
 change has not changed any `proof/` source bytes.
 
-## Seven transparency edits (not hidden proof modifications)
+## Seven transparent declarations (including one data witness)
 
 The real expanded import graph reaches seven declarations using the prohibited
-`opaque` keyword. Only these declarations' `opaque` keyword is changed to
-`theorem`, on copied files. Declaration names, binder syntax, types, surrounding
-whitespace and proof bodies are unchanged. There are no new axioms, `sorry`,
-`admit`, `native_decide`, `unsafe` or `External.*` declarations in the selected
-source after the scan which strips comments and strings. The original canonical
-source is unchanged.
+`opaque` keyword. Six are propositions and have only that keyword changed to
+`theorem`: names, binder syntax and proof bodies are unchanged. The seventh returns
+a value of the form `{z // P z}` and therefore cannot be a `theorem`.
 
-* The provider record contains the original SHA-256 and each modified declaration.
-* `ARITHMETIC_TRANSPARENCY.json` names the seven declarations, their files and
-  repaired output hashes.
-* The repaired files are
-  b2376ada8838f4e03ad43e10c1c0999788a2a7b70ce0d68e5f0a4e0f94bda4ea and
-  06eaaf75c5a95b3cf14b77ae3ae97fd69048eb1046bae2d160fbee836011e0ae.
+For that data witness, the original auxiliary-field and norm-descent construction
+is retained as a proved existential theorem. The public declaration again returns
+`{z // P z}` using `Classical.choose` and `Classical.choose_spec`, rather than an
+opaque witness. Its public name, binders and return type are preserved. The exact
+computational representative is **not** claimed to be identical to the original
+opaque witness. The one downstream consumer uses only its underlying unit and the
+two proved compatibility properties. `Classical.choice` is one of the allowed three
+foundational axioms; no additional premise or custom axiom is introduced.
 
-This transparency normalization is not itself a compilation certificate. Those
-two modules and their consumers remain required Lean validation targets. Earlier
-`admit` hits found by plain text searches in `Lib/Cohomology` were separately
-shown to be natural-language documentation, not placeholder proofs; they are not
-silently ignored as Lean code.
+There are no new `sorry`, `admit`, `native_decide`, `opaque`, `unsafe` or
+`External.*` declarations in the selected source after scanning with comments and
+strings removed. Canonical sources remain unchanged. The original provider paths
+and original input SHA-256 hashes are retained; output hashes are now
+b2376ada8838f4e03ad43e10c1c0999788a2a7b70ce0d68e5f0a4e0f94bda4ea and
+210cb003cdf50c89a7bab73a9777662af746f05835bcc33d76f16b29ff45d676. The exact
+existence-extraction metadata is in `ARITHMETIC_TRANSPARENCY.json`.
+
+Both modules and the downstream consumer now compile: see
+[ARITHMETIC_BATCH01.md](ARITHMETIC_BATCH01.md). Their seven public declarations,
+the new existence theorem and `fullIdeleToClass_equivariant` have nine signature
+and axiom reports using only the three standard axioms. This is a bounded
+verification result, not completion of the migrated aggregate. A separate fourth
+non-byte-identical file, `Lib/ClassField/Global/FullIdeleCohomology`, contains only
+a local synthesis-depth elaboration option needed for the original idele proofs.
+
 
 ## Exactly what is retained and what is not
 
@@ -157,9 +167,9 @@ invalidate those completed target artifacts. A separate
 axiom reports. All three submitted candidate directions have now received
 bounded acceptance; that does not prove the original rank target.
 
-The seven declarations in the two transparent files were checked byte-for-byte
-against keyword-only replacements, but their direct compilation and the
-downstream `K28Arithmetic.Audit` validation remain pending.
+The two transparent source modules and their downstream `Factorization` consumer
+have completed focused Lean builds. The separate full `K28Arithmetic.Audit` build
+has other failing targets and has not yet obtained a complete RC0 result.
 
 The first full right-kernel replay timed out at its job limit after 44 distinct
 RC0 modules. A separate continuation reached fourteen additional RC0 modules

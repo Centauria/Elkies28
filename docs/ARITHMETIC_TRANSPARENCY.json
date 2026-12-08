@@ -24,7 +24,7 @@
   {
     "source": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.scratch/dk-sw-layer-36/source/.lake/packages/dedekind_zeta/vendor/class-field-theory/Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryField.lean",
     "target": "proof/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryField.lean",
-    "output_sha256": "06eaaf75c5a95b3cf14b77ae3ae97fd69048eb1046bae2d160fbee836011e0ae",
+    "output_sha256": "210cb003cdf50c89a7bab73a9777662af746f05835bcc33d76f16b29ff45d676",
     "repairs": [
       {
         "declaration": "numberFieldTowerFinitePadicAuxiliaryTopPlace_automorphism_apply",
@@ -44,8 +44,13 @@
       {
         "declaration": "numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative",
         "line": 1024,
-        "change": "opaque -> theorem (whitespace and proof body unchanged)"
+        "change": "data-valued witness: original construction is proved as a public existential theorem, then the original public data signature is recovered by Classical.choose. Six other declarations are opaque -> theorem. Name, binders and public return type are unchanged; exact computational representative is not claimed identical.",
+        "existence_theorem": "GlobalClassFieldTheory.Reciprocity.exists_numberFieldTowerFinitePadicAuxiliaryLocalGlobalRepresentative",
+        "public_kind": "def",
+        "signature_preserved": true,
+        "not_original_computation_identical": true
       }
-    ]
+    ],
+    "scope_note": "Six proposition-valued transparent theorems plus one data representative extracted from the proved existential construction; the original opaque witness is not presented as computation-identical."
   }
 ]

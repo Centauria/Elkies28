@@ -2,6 +2,8 @@ import Lib.ClassField.Local.ArchimedeanFundamentalClass
 import Lib.ClassField.Local.LocalFundamentalClass
 import Lib.ClassField.Global.NormTheorems
 
+set_option maxSynthPendingDepth 3
+
 /-!
 # Galois cohomology of full ideles and the global sum-of-invariants map
 
