@@ -1,0 +1,75 @@
+flowchart TB
+  subgraph LEGEND["图例：箭头表示路线依赖或条件连接，不表示另一端已经证明"]
+    LBLUE["蓝：main 原有或历史独立的证明；不是本批新证的 rank 结论"]:::base
+    LGREEN["绿：已有明确范围的形式化证明或真实数据构造"]:::done
+    LYELLOW["黄：条件归约或共享接口；其实际数学前提仍未供给"]:::conditional
+    LRED["红：原题路线尚未供给的算术输入或最终结论"]:::todo
+    LGRAY["灰：迁移工程与验证状态；不能充当数学前提"]:::engineering
+  end
+
+  subgraph TARGET["最终目标：下界已有，无条件上界未闭合"]
+    LOWER["历史独立下界：28 ≤ finrank_Z E(Q)"]:::base
+    UPPER["未证：无条件 finrank_Z E(Q) ≤ 28"]:::todo
+    GOAL["未证：rank_elkies28，即 finrank_Z E(Q) = 28"]:::todo
+    NORM["已证：rank E(Q) ≤ dimNormSel"]:::done
+    NORMCOND["条件归约：若 dimNormSel ≤ 28，则 rank = 28；<br/>实际 dimNormSel ≤ 28 仍未供给"]:::conditional
+    KSW["条件接口 KSWUpperData：<br/>所需的实际 descent、Selmer/类群与 class₂ ≤ 20 输入未全部供给"]:::conditional
+    LOWER --> GOAL
+    UPPER --> GOAL
+    NORM --> NORMCOND
+    NORMCOND --> UPPER
+    KSW --> UPPER
+  end
+
+  subgraph CLASSPATH["普通类群到 Selmer / descent：主要数学工作"]
+    W["main 原有：三个真实大分歧类张成的 dim W = 2；<br/>不是秩或精确类群结论"]:::base
+    PRIMES["已构造：真实保留素族 Fin 92638、ordinaryClass、ordinaryPi<br/>及原始/保留列语义"]:::done
+    SCALAR["已证全部 15,515 条 scalar 行：<br/>133640 ≤ i < 149155，ordinaryPi(FullData.A.row i) = 0"]:::done
+    NONSCALAR["未证全部 133,640 条 non-scalar 行：<br/>0 ≤ i < 133640；单个 valuation atom 不等于整行"]:::todo
+    ROWS["未证：全部 149,155 行属于 ordinaryPi 的核；<br/>scalar 与 non-scalar 两段互补，不可互相替代"]:::todo
+    GEN["未证：ordinaryPi 的真实整数满射<br/>及所需保留小素族生成"]:::todo
+    F2["已证：实际右 F₂ 核、A·N = 2H、CSR/minor 数据；<br/>不是整数核或 Smith 结论"]:::done
+    TWO["未证：twoSpan = ⊤、mod-2 核包含及每个 2e_j 的整数提升"]:::todo
+    INT["未证：整数关系与核的精确等式 R = ker ordinaryPi"]:::todo
+    ODD["未证：实际 ordinary class number、完整 odd-primary<br/>presentation 与全局 index certificate"]:::todo
+    PRESENTATION["未证：普通类群的精确呈现及所需 class/index 数据"]:::todo
+    GS["未证：真正 g_S = 13 及最终 Selmer/descent 接线"]:::todo
+    SCALAR --> ROWS
+    NONSCALAR --> ROWS
+    PRIMES --> GEN
+    PRIMES --> ROWS
+    GEN --> TWO
+    F2 --> TWO
+    ROWS --> INT
+    GEN --> INT
+    TWO --> INT
+    INT --> PRESENTATION
+    ODD --> PRESENTATION
+    PRESENTATION --> GS
+    W -->|仅作为一项输入| GS
+    GS --> UPPER
+  end
+
+  subgraph TOOLS["可用工具：均不代替上述红色实际输入"]
+    PRINCIPAL["主理想分解接口 raw_row_mem_ker_finitePi_of_factorization；<br/>仍需实际 prime、row、spanSingleton factorization 等前提"]:::conditional
+    MIN["一般 Minkowski 生成工具；<br/>不自动覆盖所需 Fin 92638 保留素族"]:::conditional
+    FIN["有限指数、classCard ∣ presentedCard、饱和等接口；<br/>hrows、hpi、下界、解析上界等前提仍缺"]:::conditional
+    ANALYTIC["Dedekind residue ↔ class number 桥；<br/>所需残数/类数范围仍未供给"]:::conditional
+    PRINCIPAL --> NONSCALAR
+    MIN --> GEN
+    FIN --> PRESENTATION
+    ANALYTIC --> ODD
+  end
+
+  subgraph ENGINEERING["已完成的 arithmetic 迁移阶段：不是 rank 结论"]
+    MERGED["已验证并合入：Characters、PrimeError、determinant、<br/>FractionalIdeal、ClassGroup、Ideal.Basic 兼容修复"]:::engineering
+    AUDIT["实际 root K28Arithmetic.Audit：RC0，37513 Lake jobs；<br/>8 个 arithmetic 断言及 34 个嵌套 K28Audit.All 报告通过"]:::engineering
+    SCOPE["收据仅为标准三公理下的有界组件与工程审计；<br/>全部行关系和 ordinaryPi 满射仍是有前提/未供给的数学任务"]:::engineering
+    MERGED --> AUDIT --> SCOPE
+  end
+
+  classDef base fill:#dbeafe,stroke:#1d4ed8,color:#172554;
+  classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
+  classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
+  classDef todo fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d;
+  classDef engineering fill:#e5e7eb,stroke:#4b5563,color:#111827;

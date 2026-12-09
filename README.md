@@ -158,10 +158,13 @@ The migrated projection keeps `simp` while not preserving the old-local inferred
 `defeq` and `backward_defeq` attributes. These changes must not be interpreted as
 a guarantee of source-level API identity.
 
-Current evidence includes private full `K28Arithmetic` and
-`K28Arithmetic/Audit` compiles, the eight bounded arithmetic audit assertions,
-and 221 standard-only axiom reports. Independent root integration remains a
-separate verification report. The still-missing arithmetic inputs are not hidden
+The actual root `K28Arithmetic.Audit` subsequently completed with RC0 on
+37,513 Lake jobs. The independent private replay also passed full `K28Arithmetic`
+and `K28Arithmetic/Audit`, the eight bounded arithmetic audit assertions, and
+221 standard-only axiom reports. See
+[the current proof flow and its scope](docs/PROOF_FLOW-CURRENT.md); that root
+integration is a migration-engineering result, not a rank proof. The still-missing
+arithmetic inputs are not hidden
 behind migrated definitions: remaining non-scalar row certificates, genuine
 ordinary generation and saturation, exact integral kernel, actual class number,
 and final Selmer/descent assembly remain work in progress.
