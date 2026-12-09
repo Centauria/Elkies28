@@ -1,4 +1,3 @@
-import K28OrdinaryPresentation
 import K28RawPrincipalRelations
 import K28RowSixteenNorm
 
