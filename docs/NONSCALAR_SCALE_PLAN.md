@@ -157,3 +157,30 @@ Keep individual fresh Lean jobs bounded to a small CPU allocation, and do not
 increase global heartbeat or recursion limits to make certificates elaborate.
 A timeout is not a successful check. Generated code and its independent
 replayer remain separate so that a generator bug cannot validate itself.
+
+## Source-plan implementation checkpoint
+
+`scripts/non-scalar/shard_plan.py` now accepts an arbitrary nonempty subinterval
+of `[0,133640)`. It streams the full pinned signed CSR to reconstruct the global
+92945-to-92638 retained-column mapping, rather than deriving a mapping from the
+selected rows. It checks every selected `RelationInput` tuple, signed raw norm
+product, raw-to-scaled exponent correction, denominator-induced support, and
+scaled ideal-norm product. `--check` byte-compares a fresh generation.
+
+The first corrected source plans have these exact results:
+
+| interval | rows | signed raw entries | scaled entries | ordinary scaled entries | SHA-256 |
+|---|---:|---:|---:|---:|---|
+| `[0,20)` | 20 | 434 | 442 | 252 | `6f87b9eb8abe7e18c81bf45aa962d4368b5b7e2ac38a15a0ec59566739e59476` |
+| `[20,70)` | 50 | 1060 | 1079 | 607 | `da2aa48adcf9f7bc40afcb638c432be952f8f96751897ebdf252072912705084` |
+| `[70,170)` | 100 | 2118 | 2169 | 1229 | `e411d483e51b09907277b5762c27bdb150d32790a69b13972f9d13328710c10f` |
+| `[133627,133640)` | 13 | 266 | 276 | 146 | `d4feebdf1f7a02563bc87642f545bb5c0fbf0519719875cff5445e6a7724d496` |
+
+`scripts/non-scalar/check_shard_plan.py` independently reparsed all four plans,
+streamed the sources again without importing the planner, and passed every
+entry, norm, dimension and summary comparison. It rejected a changed raw
+exponent, a changed scaled exponent and a deleted row. The `[0,20)` plan also
+matches all 442 coordinates previously audited in the committed Lean pilot.
+These are external source/arithmetic checks only; the plans and their mutation
+fixtures remain private and no ideal-factorization or ordinaryPi claim follows
+until the corresponding Lean certificates pass.
