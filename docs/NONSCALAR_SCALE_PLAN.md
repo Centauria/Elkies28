@@ -184,3 +184,35 @@ matches all 442 coordinates previously audited in the committed Lean pilot.
 These are external source/arithmetic checks only; the plans and their mutation
 fixtures remain private and no ideal-factorization or ordinaryPi claim follows
 until the corresponding Lean certificates pass.
+
+## Generic-row and global-column implementation checkpoint
+
+`RowScaledCertificate` now packages arbitrary row indices, arbitrary sparse and
+extended dimensions, signed raw entries, denominator merging, actual prime
+identities, local divisibility and norm equality. Its generic endpoint proves
+the actual `FullData.A.row` relation. `GeneratedPilotOn` rechecks all twenty
+pilot rows through that generic API, and `OrdinaryPiOn` provides the half-open
+interval predicate and gap-free concatenation. These modules were independently
+compiled by the integrating agent. All thirteen `p ∣ b` exceptional tail rows
+also have generated exact `(1,2)` local certificates with standard-only axiom
+reports.
+
+The global retained-column generator has also been replayed and independently
+audited after removing all heartbeat overrides. Its final receipt is:
+
+- 92,621 ordinary `RootCert`/prime/norm wrappers and seventeen special tags;
+- 93 stable 1,000-column blocks, 96 Lean files and one complete `Columns.tsv`;
+- 97 files, 88,356,389 bytes, with 516 shared raw-leaf membership lemmas;
+- canonical retained mapping SHA-256
+  `12815db6c707d9a955eb94eed37464b150bca6037c08f302fa1d639b516d0701`;
+- private plan SHA-256
+  `4d88498bdf510e03bcd68dad679165b315ef3f8b949fe8abe098193efcb0401e`.
+
+The integrating agent compiled `Common`, `Special` and the representative
+`R04000R05000` block at default heartbeat settings in 5.67, 5.67 and 44.35
+seconds respectively; the block's maximum RSS was 8,207,852 KiB. The generator's
+byte check and the separate full-output/coverage audit both passed. This is not
+a full 93-block Lean build: `GeneratedColumns.All` remains deliberately
+uncompiled, and resource use for the complete column closure is still measured
+work. No `[20,70)` ordinaryPi theorem is claimed until its generated row modules
+and interval aggregate have passed Lean verification.
