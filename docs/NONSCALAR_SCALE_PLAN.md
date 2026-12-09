@@ -284,3 +284,32 @@ The thirteen tail rows and the two large-place rows also have complete compiled
 row certificates. **The full `[0,133640)` interval and all remaining row
 intervals are still open; this is not an ordinary-generation or rank theorem.**
 The bounded Lake/project-artifact driver is the next production-control task.
+
+### Genuine Lake preparation and production bound
+
+The production design does not manufacture per-row Lake `--setup` JSON. It uses
+the actual toolchain and captured `lake env` roots, a shared external-artifact
+ledger, and recursively resolved project source/olean bindings. Edition
+`89111667` makes the existing Lake file discover `NonScalar.*` recursively
+without importing the monolithic column `All` module.
+
+The planned baseline is a single final `ordinaryPiOn_0_133640`, with a separate
+`FullData.A.row` equality lemma, rather than 133640 top-level statements. Leaves
+are aligned 100-row partial-or-full blocks, aggregated through balanced
+1000/10000-row nodes. One Lean process uses one physical core; at most three
+processes and 24 GiB reservations retain seven GiB headroom. Production that
+requires more constraints has to return a receipt, not raise heartbeat limits.
+
+Actual preparation has started. The four genuine `@/+Module:olean` query targets
+`OrdinaryPiOn`, `ShardRowSupport`, `DivisibleShardSupport` and
+`Large48463RootCert` completed serially with RC0 in 10:55.50 and maximum RSS
+8,782,308 KiB. Root then walked their actual project import closure and checked
+all 938 root-source/private-workspace-source pairs byte-for-byte, including the
+respective compiled artifact paths and hashes. That private binding record has
+SHA-256 `06812088575728428c249603766b1f6b8ae7a5b30daf8114594f9a96f7ae4d99`.
+The genuine 93-block Lake query is being completed separately from the earlier
+independent private-column receipts. Before production, the driver must freeze
+all participating source/artifact content and metadata, revalidate its complete
+transitive closure after each Lean process, check actual axiom logs, and bind
+subprocess resources and timeout kills. Static driver text or a byte-only dry
+run is not a proof receipt.
