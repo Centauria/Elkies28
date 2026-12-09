@@ -1,0 +1,36 @@
+# Result: NOT YET — ordinary class number not determined
+
+The bounded certificate applies to the actual maximal order of the totally real cubic K28, without GRH, a class group presentation, or any relation files. It proves no nontorsion unit has `max_i abs(log_2(abs(sigma_i(u)))) <= 2304`, and gives:
+
+| Quantity | Certified comparison |
+| --- | --- |
+| Ordinary regulator `R` | `R > 1184689152/625 > 1895502` |
+| Residue of `zeta_K` at `1` | `< 5239885026954618/4398046511104 < 1192` |
+| Ordinary class number `h_K` | `<= 87045475890263265264460557361452463324716148783601812213883729373` |
+
+The class-number comparison uses the displayed integer regulator lower bound. The ratio of its exact strict numerator to denominator is about `8.70455e64`, not a near-integer isolation, and does not give `h_K < 2^22`.
+
+## Audit and replay metadata
+
+- Field inputs from base `de48962e4b8bc27e00208b98b5d31e635f6d30c3`, with Lean `4.36.0` (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`) and mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Independently compared all six arithmetic inputs with the pinned Lean declarations and checked irreducibility modulo `23`. The accepted maximality and residue/class-number identities are described and linked in [README.md](<README.md>); the new proof pieces are a written mathematical argument plus exact arithmetic, not new Lean theorems.
+- The discriminant has 138 decimal digits, 457 bits, `D ≈ 3.0685768527983548e137`, `ln(D) ≈ 316.575371628439764140`. The exact upper square-root bracket is `m-1 < sqrt(D) < m` at `m = 553947366885912261002345277472518710886888834902740408569728066117621`. In particular `sqrt(D) ≈ 5.5394736688591226e68` and `sqrt(D)/pi ≈ 1.7632692330526527e68`. Decimal approximations here are for scale, not certificate tests.
+- Independently trial-divided the prime list and recomputed Frobenius gcd degrees at all 6535 nonexception primes using generic polynomial reduction; checked all 5464 nontrivial ratio formulas against `(1-x)^3 / prod(1-x^f)`. The seven index primes use the maximal-order multiplication table, not the reduction of the monic polynomial alone. The replay censuses `1078` split, `3258` degree-`(2,1)`, `2202` inert and `4` ramified with two degree-one primes; the finite ratio product is at most `27539352322/1099511627776` at `s=81/80`.
+- The unit replay checks all 3165 boxes with root precision of 4728 binary fractional bits. Only 6 boxes fail to exclude the rational line by length alone; in each, the reduced short line is verified to come from the integer `1`. Every transformed integer basis and all Gram bounds are checked separately from the LLL reduction. The area in the *two regulator coordinates* is `3(t ln 2)^2`, so the Minkowski covolume comparison is with the ordinary regulator, not the Euclidean area in three-dimensional log space.
+- End-to-end arithmetic exited `0` in native Windows CPython `3.12.14` (`20.63 s`) and via executable [replay.sh](<replay.sh>) in Ubuntu WSL CPython `3.14.4` (`14.63 s`, maximum RSS `13312 KiB`). Invoke the launcher as described in [README.md](<README.md>); it writes no files. No BNF/GP, relation, group-saturation, or Lean rebuild/check was run by this replay.
+- Integrating agent independently ran `C:\Users\centa\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe -B research/elkies28-rank/checks/K28ActualClassNumber/replay.py`, not a copy of the candidate output. It exited `0`, UTC `2026-12-09T16:13:45.7505653Z`–`2026-12-09T16:14:10.2592293Z` (`24.5116071 s`), and reproduced every displayed bound and the splitting census. The script contains no I/O certificate cache and measures no peak RSS itself; this native run is therefore not assigned a peak-memory claim.
+- Review checked the 4728-bit root brackets, the integer `det(U)` and Gram–Schmidt tests, exact integer floor/ceiling directions, and the maximal-order multiplication relations. The analytic bridge was checked mathematically, not Lean-checked. In particular this is **not** `k28_actual_classNumber`, makes no `#print axioms` claim, and does not turn a class-number upper bound into the requested lower bound.
+
+Arithmetic input SHA-256 at review:
+
+```
+b244dcb94ecbb836b040959b6d246eac7389119e7dc6f21ed673d1c4271794a9  unit_box_certificate.py
+b20048291a62a65ac683929814da5e5820de3b5ec564fde00fb5eefea4b6b07b  residue_upper_certificate.py
+348f4d9ba02360d459f11568d0ba965841225d08cdc17bb21bf51423075c922f  replay.py
+7372796efcf4dde97257f98a50f6587db212555c82bb202f7ef9e9ee5e554572  replay.sh
+```
+
+## What would determine the actual class number
+
+The present box method cannot reasonably be scaled to an exact answer. With the present residue upper bound, an `R` lower bound of order `3.93e64` would be needed to reach `h_K < 2^22` by the same comparison alone; the box method's quadratic regulator bound would then require binary logarithm radius on the order of `3.32e32`.
+
+A separate discovery job should aim to export two independent compact units (e.g. exact principal-ideal cancellations from an explicitly bounded modern large-prime unit search, not a rerun of the historical default PARI call). Certify each compact product by cancellation of every finite-place valuation and verify log independence by rigorous embedding intervals. The pair determines only a subgroup: certify its unit index, e.g. by saturating at all primes below an independently proved index bound or by certifying a log fundamental domain. Then use a rigorous two-sided residue enclosure tight enough that `residue * sqrt(D)/(4 R)` contains a single integer. Alternatively an unconditional full ordinary ideal class group certificate must prove both generation and relation completeness. Neither a successful heuristic discovery step, a local Euler product at `s=1`, nor a relation matrix index alone can replace these missing steps.
