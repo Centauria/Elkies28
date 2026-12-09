@@ -313,3 +313,37 @@ all participating source/artifact content and metadata, revalidate its complete
 transitive closure after each Lean process, check actual axiom logs, and bind
 subprocess resources and timeout kills. Static driver text or a byte-only dry
 run is not a proof receipt.
+
+### Full source-family applicability preflight (not a proof)
+
+An independent read-only scan has checked all 133640 non-scalar source rows
+against the existing generic certificate families and the public complete
+column table. The raw input hashes remain the pinned `e3579c…`, `a7b522…` and
+`c01b1a…`; the audit itself is private at
+`.scratch/non-scalar-source-audit/REPORT.md` and is not a Lean certificate.
+Its empty applicability-exception list does not establish any ungenerated
+ordinaryPi or aggregate theorem.
+
+The numerical findings are:
+
+- 1610744 positive ordinary prime occurrences, with maximum exponent four, and
+  all ordinary raw-root congruences and non-divisibility checks on `b` pass;
+- 94 positive large-48463 occurrences (57 ramified and 37 simple), all with
+  exponent one and covered by the two existing actual root certificates;
+- no positive-scaled linear-11, simple-17 or simple-19 entry remains after the
+  corresponding `c1` denominator correction;
+- exactly 13 rows have `13 | b` and four rows have `7 | b`, all satisfying the
+  narrow exact divisibility certificate hypotheses; no row has `11 | b`;
+- all 92621 ordinary entries in `GeneratedColumns/Columns.tsv` refer to the
+  expected fixed-column RootCert, prime and absNorm declarations.
+
+The full applicability scan completed in 119.52 seconds and has result hash
+`3c90e0efcb65e65a3add2b7f9f405598927e5bacb6ee50491b4b69ac0fa46529`.
+Independent plan audits and source-generator validation also passed for
+[270,370), [133500,133600), and the thirteen-row tail. A separate numerical
+preflight covered those 213 rows in 4.00 seconds, including RootCert norm
+positions, small-root conditions, two-adic shifts, ramified simple-fibre
+exclusion and the divisibility-tail residue/norm checks. Its hash is
+`4ecc4926f8890051773247b04ad35ddf4bb0b51c946f4ddad2dc78b52a80d733`.
+These checks justify trying the existing generic generator on the remaining
+real rows; they do not replace bounded per-row Lean kernel checking.
