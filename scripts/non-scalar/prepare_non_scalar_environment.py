@@ -2,9 +2,10 @@
 """Prepare the authenticated shared-artifact/column environment manifest.
 
 This is the only component that hashes every generic build artifact.  It never
-runs Lake/Lean, never creates setup JSON, and writes exactly ``--output``.  The
-column side accepts only the verified 93-block final report and its byte-exact
-producer receipts.  Rerun after any intentional environment change.
+runs Lake/Lean and never creates setup JSON.  It writes the private unified
+artifact-bundle overlay plus atomically publishes exactly ``--output`` as its
+manifest.  The column side accepts only the verified 93-block final report and
+its byte-exact producer receipts.  Rerun after any intentional environment change.
 """
 from __future__ import annotations
 
@@ -14,14 +15,17 @@ import json
 import os
 from pathlib import Path
 import sys
+import tempfile
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from drive_non_scalar import (  # noqa: E402
     COLUMN_COUNT, DRIVER_SHA256, ENVIRONMENT_SCHEMA, FORBIDDEN_IMPORT, MODULE_RE,
-    PART_RE, SOURCES, audit_axiom_log, DriverError, atomic_json, canonical_hash,
-    require, sha256, stat_signature,
+    PART_RE, PRODUCTION_LEAN_EXECUTABLE, PRODUCTION_LEAN_SHA256,
+    PRODUCTION_LEAN_VERSION, SOURCES,
+    audit_axiom_log, artifact_bundle_binding, DriverError, atomic_json, canonical_hash,
+    require, sha256, stat_signature, within,
 )
 
 
@@ -102,7 +106,7 @@ def read_json(path: Path) -> dict[str, Any]:
 
 
 def verify_receipt(receipt: dict[str, Any], module: str, source: Path,
-                   output: Path, source_sha: str, output_sha: str) -> None:
+                   output: Path, source_sha: str, output_sha: str) -> dict[str, Any]:
     require(receipt.get("module") == module and receipt.get("rc") == 0,
             f"producer receipt does not pass for {module}")
     require(Path(receipt.get("source", "")) == source and
@@ -111,13 +115,159 @@ def verify_receipt(receipt: dict[str, Any], module: str, source: Path,
     require(receipt.get("source_sha256") == source_sha and
             receipt.get("olean_sha256") == output_sha,
             f"producer hash mismatch for {module}")
-    require(receipt.get("default_heartbeat") is True and
-            receipt.get("timed_out") is False,
-            f"producer heartbeat/timeout precondition failed for {module}")
+    require(receipt.get("timed_out") is False,
+            f"producer timeout precondition failed for {module}")
     commands = receipt.get("command", [])
     require(type(commands) is list and "lean" in commands and
             str(source) in commands and str(output) in commands,
             f"producer command lacks exact source/artifact for {module}")
+    lean_index = commands.index("lean")
+    require(lean_index + 1 < len(commands) and commands[-1] == str(source) and
+            "-o" in commands[lean_index + 1:] and
+            commands[commands.index("-o", lean_index + 1) + 1] == str(output),
+            f"producer Lean source/output argument roles are wrong for {module}")
+    require(not any(str(token).startswith("-DmaxHeartbeats") or
+                    str(token).startswith("-DmaxRecDepth") for token in commands),
+            f"producer command overrides heartbeat/recursion limits for {module}")
+    # Strict scanning proves that the inherited source itself adds no options.
+    SOURCES.read(source)
+    single_core = "-T1" in commands[lean_index + 1:]
+    taskset_verified = False
+    if "taskset" in commands or "/usr/bin/taskset" in commands:
+        taskset_index = commands.index("taskset") if "taskset" in commands else commands.index("/usr/bin/taskset")
+        if taskset_index + 2 < len(commands) and commands[taskset_index + 1] == "-c":
+            cpus = str(commands[taskset_index + 2])
+            taskset_verified = cpus.isdigit() and "," not in cpus and "-" not in cpus
+    return {
+        "mode": "inherited-frozen-producer",
+        "sourceAndCommandHaveNoHeartbeatOverride": True,
+        "producerDefaultHeartbeatSelfReport": receipt.get("default_heartbeat"),
+        "singleCoreVerified": bool(single_core and taskset_verified),
+        "dashT1Present": "-T1" in commands[lean_index + 1:],
+        "tasksetSingleCpuVerified": taskset_verified,
+        "note": "Legacy artifact inheritance is byte/source/receipt-bound; missing resource controls are not retroactively claimed.",
+    }
+
+
+def snapshot_unified_artifacts(private_build: Path, root: Path, workspace: Path,
+                               column_artifact_root: Path,
+                               generic_mirrors: list[dict[str, Any]],
+                               columns: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    """Copy complete exact-base module bundles into one independent import root."""
+    artifact_root = (private_build / "lib" / "lean").resolve()
+    column_artifact_root = column_artifact_root.resolve(strict=True)
+    result: dict[str, dict[str, Any]] = {}
+    origins = [("genuine-query", record) for record in generic_mirrors]
+    origins += [("prepared-column", record) for record in columns]
+    require(len(origins) == 1032, "unified overlay requires exactly 938+94 frozen artifacts")
+
+    def copy_bytes(source: Path, target: Path, expected_sha: str) -> None:
+        temporary: Path | None = None
+        digest = hashlib.sha256()
+        try:
+            with source.open("rb") as src, tempfile.NamedTemporaryFile(
+                    dir=target.parent, prefix=target.name + ".", suffix=".tmp",
+                    delete=False) as dst:
+                temporary = Path(dst.name)
+                while True:
+                    chunk = src.read(1024 * 1024)
+                    if not chunk:
+                        break
+                    dst.write(chunk)
+                    digest.update(chunk)
+                dst.flush()
+                os.fsync(dst.fileno())
+            require(digest.hexdigest() == expected_sha and sha256(temporary) == expected_sha,
+                    f"unified bundle copy hash mismatch: {source}")
+            os.replace(temporary, target)
+            temporary = None
+        finally:
+            if temporary is not None:
+                temporary.unlink(missing_ok=True)
+        target_stat, source_stat = target.stat(), source.stat()
+        require(target_stat.st_nlink == 1 and
+                (target_stat.st_dev, target_stat.st_ino) !=
+                (source_stat.st_dev, source_stat.st_ino),
+                f"unified snapshot is not an independent byte copy: {target}")
+
+    for kind, origin in origins:
+        module = origin["module"]
+        require(module not in result and MODULE_RE.fullmatch(module) is not None,
+                f"duplicate/invalid unified origin: {module}")
+        relative = Path(module.replace(".", "/"))
+        source = root / "proof" / relative.with_suffix(".lean")
+        origin_root = (workspace / ".lake/build/lib/lean").resolve() \
+            if kind == "genuine-query" else column_artifact_root
+        origin_primary = origin_root / relative.with_suffix(".olean")
+        recorded_origin = Path(origin["artifact"])
+        require(recorded_origin == origin_primary and origin_primary.is_file() and
+                not origin_primary.is_symlink() and
+                origin_primary.parent.resolve() == origin_primary.parent,
+                f"origin primary is a symlink or outside exact bound module path: {module}")
+        origin_artifact = origin_primary.resolve()
+        require(within(origin_artifact, origin_root),
+                f"origin primary escapes its bound artifact root: {module}")
+        target = artifact_root / relative.with_suffix(".olean")
+        origin_sha = sha256(origin_artifact)
+        source_sha = sha256(source)
+        expected_source_sha = origin["rootSourceSha256"] if kind == "genuine-query" \
+            else origin["sourceSha256"]
+        require(origin_sha == origin["artifactSha256"] and source_sha == expected_source_sha,
+                f"unified origin/source bytes changed: {module}")
+        base = origin_artifact.with_suffix("")
+        candidates: list[Path] = []
+        for candidate in sorted(origin_artifact.parent.iterdir(), key=lambda path: path.name):
+            if not candidate.name.startswith(base.name + "."):
+                continue
+            require(not candidate.is_symlink() and candidate.is_file(),
+                    f"origin bundle companion is not a regular file: {candidate}")
+            require(PART_RE.search(candidate.name) is None,
+                    f"partial origin bundle companion: {candidate}")
+            resolved = candidate.resolve()
+            require(within(resolved, origin_root),
+                    f"origin bundle companion escapes bound root: {candidate}")
+            candidates.append(resolved)
+        require(origin_artifact in candidates, f"missing origin primary bundle artifact: {module}")
+        target.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+        require(target.parent.resolve() == target.parent and within(target.parent, artifact_root),
+                f"target bundle directory contains a symlink or escapes unified root: {target.parent}")
+        expected_names = {path.name for path in candidates}
+        for existing in target.parent.iterdir():
+            if existing.name.startswith(target.with_suffix("").name + "."):
+                require(existing.name in expected_names,
+                        f"stale unledgered target bundle companion: {existing}")
+        # Companions become visible first; the primary .olean is published last.
+        for origin_file in [path for path in candidates if path != origin_artifact] + [origin_artifact]:
+            copy_bytes(origin_file, target.parent / origin_file.name, sha256(origin_file))
+        after_names: set[str] = set()
+        for candidate in origin_artifact.parent.iterdir():
+            if candidate.name.startswith(base.name + "."):
+                require(not candidate.is_symlink() and candidate.is_file() and
+                        PART_RE.search(candidate.name) is None,
+                        f"origin bundle changed to a partial/nonregular member: {candidate}")
+                after_names.add(candidate.name)
+        require(after_names == expected_names,
+                f"origin bundle membership changed during snapshot: {module}")
+        bundle = artifact_bundle_binding(module, target)
+        for item in bundle["files"]:
+            origin_file = origin_artifact.parent / item["relativePath"]
+            require(origin_file in candidates, f"copy gained an unledgered companion: {origin_file}")
+            item["originArtifact"] = str(origin_file)
+            item["originArtifactSha256"] = sha256(origin_file)
+            require(item["originArtifactSha256"] == item["sha256"],
+                    f"origin/snapshot companion digest differs: {origin_file}")
+        primary = next(item for item in bundle["files"] if item["relativePath"] == target.name)
+        record = {
+            "module": module, "kind": kind, "artifact": str(target),
+            "artifactSha256": origin_sha, "originArtifact": str(origin_artifact),
+            "originArtifactSha256": origin_sha, "source": str(source),
+            "sourceSha256": source_sha, "copyStat": primary["statSignature"],
+            "artifactBytes": primary["sizeBytes"], "artifactBundle": bundle,
+        }
+        if kind == "genuine-query":
+            record["workspaceSource"] = origin["source"]
+        result[module] = record
+    return result
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -245,7 +395,7 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
                 "prepared column module escapes its declared source/output root")
         require(sha256(source) == source_sha and sha256(artifact) == artifact_sha,
                 f"prepared column bytes differ: {module}")
-        verify_receipt(receipt, module, source, artifact, source_sha, artifact_sha)
+        resource_policy = verify_receipt(receipt, module, source, artifact, source_sha, artifact_sha)
         bindings.append({"module": module,
                          "id": "p" + canonical_hash({"module": module, "path": str(artifact)}),
                          "source": str(source), "sourceSha256": source_sha,
@@ -253,7 +403,8 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
                          "artifactBytes": artifact.stat().st_size,
                          "producerReceipt": str(source_file),
                          "producerReceiptSha256": sha256(source_file),
-                         "producerReceiptIndex": index})
+                         "producerReceiptIndex": index,
+                         "producerResourcePolicy": resource_policy})
 
     shared = json.loads(shared_receipts_path.read_text())
     require(type(shared) is list, "shared producer receipts must be an array")
@@ -284,14 +435,34 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
             "unexpected producer axiom receipt")
     axiom = read_json(axiom_path)
     require(axiom.get("rc") == 0 and axiom.get("standard_axioms_only") is True and
-            axiom.get("default_heartbeat") is True and axiom.get("plan_sha256") == plan_sha and
+            axiom.get("timed_out") is False and axiom.get("plan_sha256") == plan_sha and
             sha256(Path(axiom["source"])) == axiom["source_sha256"],
             "invalid producer axiom receipt")
+    SOURCES.read(Path(axiom["source"]))
+    axiom_commands = axiom.get("command", [])
+    require(type(axiom_commands) is list and
+            not any(str(token).startswith(("-DmaxHeartbeats", "-DmaxRecDepth"))
+                    for token in axiom_commands),
+            "producer axiom command overrides heartbeat/recDepth")
     axiom_reports = audit_axiom_log(Path(axiom["source"]), Path(axiom["log"]))
-    require(len(axiom_reports) == 13, "invalid representative producer axiom report count")
+    require(len(axiom_reports) == 13 and
+            len({report["leanName"] for report in axiom_reports}) == 13,
+            "invalid representative producer axiom report count or uniqueness")
     binding_path = args.generic_source_bindings.resolve(strict=True)
     source_bindings = validate_generic_source_bindings(binding_path, root, workspace)
     private_build = args.private_build_root.resolve()
+    unified = snapshot_unified_artifacts(private_build, root, workspace,
+                                         args.column_artifact_root,
+                                         source_bindings["sourceMirrors"], bindings)
+    direct_lean = (toolchain_root / "bin" / "lean").resolve(strict=True)
+    direct_lean_sha = sha256(direct_lean)
+    if root == ROOT:
+        require(direct_lean == PRODUCTION_LEAN_EXECUTABLE and
+                direct_lean_sha == PRODUCTION_LEAN_SHA256 and
+                version == PRODUCTION_LEAN_VERSION,
+                "production direct Lean executable digest/version mismatch")
+    unified_records = [unified[module] for module in sorted(unified)]
+    unified_digest = canonical_hash(unified_records)
     manifest = {
         "schema": ENVIRONMENT_SCHEMA, "repositoryRoot": str(root), "workspace": str(workspace),
         "permittedPrivateBuildRoots": [str(private_build)],
@@ -299,21 +470,22 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
             "leanPathFile": str(lp), "leanPathFileSha256": sha256(lp),
             "leanVersionFile": str(lv), "leanVersionFileSha256": sha256(lv),
             "leanVersion": version, "elanToolchain": "leanprover/lean4:v4.36.0",
-            "leanNumThreads": "1"},
+            "leanNumThreads": "1", "leanExecutable": str(direct_lean),
+            "leanExecutableSha256": direct_lean_sha},
         "toolchain": {"version": version, "root": str(toolchain_root),
-                      "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"},
+                      "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+                      "executable": str(direct_lean), "executableSha256": direct_lean_sha},
         "workspacePins": {"lakefile": {"path": str(lakefile), "sha256": sha256(lakefile)},
             "manifest": {"path": str(lake_manifest), "sha256": sha256(lake_manifest)}},
         "externalRoots": external_roots, "genericArtifacts": generic,
         "sharedArtifactDigest": shared_digest,
         "projectArtifactRoots": [
-            {"id": "driver-output", "kind": "editable-generated-output",
-             "path": str(private_build / "lib/lean"), "priority": 0},
-            {"id": "prepared-columns", "kind": "prepared-columns",
-             "path": str(artifact_root), "priority": 20},
-            {"id": "workspace", "kind": "workspace",
-             "path": str(workspace_build), "priority": 100}],
+            {"id": "unified-overlay", "kind": "frozen-overlay-and-generated-output",
+             "path": str(private_build / "lib/lean"), "priority": 0}],
+        "unifiedBindings": unified_records, "unifiedBindingDigest": unified_digest,
+        "unifiedArtifactRoot": str(private_build / "lib/lean"),
         "preparedColumns": {"policy": "prepared-common-plus-93-blocks", "moduleCount": 94,
+            "legacyArtifactRoot": str(artifact_root),
             "modules": bindings, "bindingDigest": canonical_hash(bindings),
             "plan": str(plan_path), "planSha256": plan_sha,
             "finalReport": str(final_path), "finalReportSha256": final_sha,
@@ -324,16 +496,22 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
             "axiomEvidence": {"receipt": str(axiom_path), "receiptSha256": sha256(axiom_path),
                 "source": axiom["source"], "sourceSha256": sha256(Path(axiom["source"])),
                 "log": axiom["log"], "logSha256": sha256(Path(axiom["log"])),
-                "representativeReportCount": len(axiom_reports), "reports": axiom_reports}},
+                "representativeReportCount": len(axiom_reports), "reports": axiom_reports,
+                "legacyResourcePolicy": {"mode": "inherited-frozen-producer",
+                    "producerDefaultHeartbeatSelfReport": axiom.get("default_heartbeat"),
+                    "sourceAndCommandHaveNoHeartbeatOverride": True,
+                    "singleCoreVerified": False}}},
         "projectSourceMirrors": source_bindings["sourceMirrors"],
-        "prepare_environment": {"schema": "elkies28-exclusive-project-preparation-v1",
+        "prepare_environment": {"schema": "elkies28-exclusive-project-preparation-v2-unified-overlay",
             "mode": "authenticated-root-generic-query-source-bindings",
-            "artifactPolicy": "declared-workspace-and-prepared-private-bindings-only",
+            "artifactPolicy": "unified-frozen-overlay-only",
             "genericSourceBindings": str(binding_path),
             "genericSourceBindingsSha256": sha256(binding_path),
             "genuineQueryReceipts": [{"log": source_bindings["queryLog"],
                 "logSha256": source_bindings["queryLogSha256"], "returnCode": 0}],
             "sourceBindingsBeforeAndAfterEqual": True, "externalRootChanges": [],
+            "unifiedArtifactRoot": str(private_build / "lib/lean"),
+            "unifiedBindingDigest": unified_digest,
             "productionReady": True},
         "driverSha256": DRIVER_SHA256, "preparerSha256": sha256(Path(__file__).resolve()),
     }
@@ -347,7 +525,9 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
         "genericArtifactBytes": total_bytes, "genericOleanModules": len(external_modules),
         "preparedColumnBindings": len(bindings), "sharedArtifactDigest": shared_digest,
         "boundWorkspaceSources": len(source_bindings["sourceMirrors"]),
-        "preparedProducerAxiomReports": len(axiom_reports), "productionReady": True}
+        "preparedProducerAxiomReports": len(axiom_reports),
+        "unifiedArtifacts": len(unified), "unifiedBindingDigest": unified_digest,
+        "productionReady": True}
 
 
 def main(argv: list[str] | None = None) -> int:

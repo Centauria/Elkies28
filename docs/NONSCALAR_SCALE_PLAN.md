@@ -158,6 +158,41 @@ increase global heartbeat or recursion limits to make certificates elaborate.
 A timeout is not a successful check. Generated code and its independent
 replayer remain separate so that a generator bug cannot validate itself.
 
+Heartbeat and recursion depth are separate controls. No new or historical proof
+source is rewritten by this controller change: checked-in fixed local
+`set_option maxRecDepth` declarations remain byte-for-byte frozen and are not
+silently raised, removed, or used as a retry ladder. They support kernel
+reduction in generated `decide`/`norm_num` certificates and their support
+lemmas. The driver records every actual closure file's source SHA, declaration
+line, exact literal and declaration/source-section scope in the receipt's
+`sourceResourceSettings.modules`; a non-literal or unsupported declaration is
+rejected rather than hidden from that audit. The same receipt records measured
+`elapsedSeconds` and `maxRssKiB`. CLI `-DmaxHeartbeats` and `-DmaxRecDepth`
+remain forbidden. A failed job returns a failed receipt; the controller never
+responds by increasing either setting.
+
+The fixed settings are not uniform. For example, `Row16TwoThree` uses 4000;
+`ClassRowBridge` and `GeneratedLookup/SpecialRows` use 100000;
+`OrdinaryPiOn`, `ShardRowSupport`, `DivisibleShardSupport`,
+`ClassRowCertificate`, generated row bodies and generated column blocks use
+1000000. These examples do not replace the exact per-file closure inventory.
+Existing measurements provide context, not permission for automatic increases:
+the four genuine support queries (`OrdinaryPiOn`, `ShardRowSupport`,
+`DivisibleShardSupport`, `Large48463RootCert`) took 655.50 seconds serially in
+total with 8,782,308 KiB maximum RSS; the 250 generated rows 20–269 had maximum
+wall/RSS of 8.72 seconds and 7,920,624 KiB; and the 93 column blocks took
+4,306.083 seconds total with 8,247,808 KiB maximum RSS. A separate direct-Lean
+row-20 diagnostic, with its fixed source setting of 1000000, returned RC0 in
+10.066 seconds with 7,991,852 KiB RSS and the standard three axioms. That
+single-module diagnostic is **not** DAG acceptance or a completed 50-row smoke.
+
+Production replay for rows 20–70 uses `generate_shard_rows.py`, which emits the
+fixed local 1000000 setting above and no `maxHeartbeats`;
+`check_shard_rows.py` and the driver reject generated heartbeat overrides.
+Older unused pilot generators that still textually emit heartbeats are not
+production inputs and are never silently replayed. Their historical artifacts
+can only enter through the exact frozen Root/W/source/SHA binding path.
+
 ## Source-plan implementation checkpoint
 
 `scripts/non-scalar/shard_plan.py` now accepts an arbitrary nonempty subinterval
@@ -347,3 +382,72 @@ exclusion and the divisibility-tail residue/norm checks. Its hash is
 `4ecc4926f8890051773247b04ad35ddf4bb0b51c946f4ddad2dc78b52a80d733`.
 These checks justify trying the existing generic generator on the remaining
 real rows; they do not replace bounded per-row Lean kernel checking.
+
+### Authenticated DAG control implementation
+
+The full driver plan has 139138 jobs: 135126 Lean jobs, 4011 source-generation
+or independent-audit Python jobs, and one in-process publication of the already
+verified column bindings. The Lean count includes all 133640 rows, 1337 leaf
+intervals, 134 thousand-row aggregates, 14 ten-thousand-row aggregates and the
+final aggregate. The final 40-row leaf is handled without padding the row
+range. These counts describe a resumable plan, not completed proofs.
+
+Per-command CPU accounting uses `/usr/bin/time`'s user plus system seconds;
+process-wide `RUSAGE_CHILDREN` is not attributed to an individual concurrent
+worker. A missing axiom report, a nonzero return code, or any nonstandard axiom
+fails closed. The internal column-publication node is tested not to invoke an
+external runner. Private control tests use deliberately fake Lean processes and
+are not mathematical evidence. The tests also cover private-source tampering,
+receipt-command tampering, complete artifact-bundle companion tampering, and
+refusal to overwrite a divergent frozen source mirror.
+
+Source fingerprints still hash the original bytes. Lexical scans remove nested
+comments and literal payloads before looking for imports, forbidden commands or
+`#print axioms`, so documentation saying "no `sorry`" is not mistaken for a
+proof placeholder. Existing main files that contain heartbeat settings are
+admitted only when their exact source path and SHA match the frozen 938-module
+query binding (or its verified workspace mirror). A permissive cache read
+cannot make such a file pass a later strict read. New generated and column
+sources remain subject to the no-heartbeat-override guard; the driver invokes
+the pinned Lean executable directly with `taskset -c CPU`, `-T1`, and no global
+resource-limit increase. All 938 inherited sources, 94 column sources, and six
+representative existing row import closures passed this preflight before the
+fresh bounded 50-row production run.
+
+Project imports use one private unified artifact root, never a search-root
+fallback through mutable W or the legacy column build directory. Preparation
+copies each frozen module's complete exact-base artifact bundle, including every
+present `.olean.server`, `.olean.private`, `.ilean`, `.ir`, `.ir.sig`, hash and
+trace companion, and binds every copy by path, content and stat. New Lean output
+is produced in a unique temporary subtree; companions are published before the
+primary `.olean`, and receipts/hash validation cover the complete final bundle.
+
+The authoritative `ROOT/proof` input is mirrored atomically to the corresponding
+private-workspace source path. Direct pinned Lean compiles only that byte-identical
+copy, with output directed to the private unified build root. The receipt binds
+the original source path and SHA, staged path and SHA, previous staged SHA, and
+both post-execution hashes. Its `sourceResourceSettings` must exactly match the
+recomputed closure inventory of fixed local `maxRecDepth` literals; tampering
+with that policy or inventory invalidates the cached receipt. Cache reuse also
+rechecks the staged bytes and exact command; a divergent frozen generic source
+is never overwritten. This is a private source-copy requirement, not a different
+branch or a change of proof text.
+
+`--jobs` is a budget of newly executed jobs, not a worker count; the 50-row
+smoke test has 55 total jobs. A zero process exit status alone is not the
+acceptance criterion. The run summary must have `complete:true`, zero pending
+or blocked jobs, and `finalReceiptValid:true`. A run accepted at any interval
+must additionally have nonempty `executionDagSha256` and `receiptChainSha256`,
+recomputed only after every planned receipt validates; `sourceBoundJobs` must
+equal `totalJobs`. Formal acceptance also requires every target module/source
+and full output-artifact bundle to remain byte-bound, the target theorem's
+fully-qualified axiom report to exist exactly once with only `propext`,
+`Classical.choice` and `Quot.sound`, and the complete requested dependency
+interval DAG to have validated without pending/blocked nodes or timeouts.
+
+A dry run performs environment and DAG validation only. It returns zero when
+that validation succeeds, writes nothing, and must report
+`proofBoundary:"dry-run only; no generation or Lean verification performed"`;
+its `productionReady` field means only that the frozen environment preparation
+is marked ready. A successful dry run, source scan, fake-process unit test, or
+diagnostic smoke test is not a completed Lean certificate or a full-DAG claim.
