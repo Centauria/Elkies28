@@ -226,9 +226,9 @@ common denominator factorization and the arbitrary-row certificate constructor.
 
 The parameterized row generator now accepts `--start`, `--stop`, `--plan`,
 `--out` and `--check`. Its SHA-256 is
-`68ad99871af337316f941c243fc36c270514b9dc9091db06c28b2d4fdebfc30b`.
+`b21eba4dfe2c73ee5267520f635863e75a4df5c0828729d65ca8788c6798d2d2`.
 The separate checker `scripts/non-scalar/check_shard_rows.py` (SHA-256
-`b36211ab42eea9b5d63eddc2139e58cc788d7a01557e4ce1ce7f866ec98f20e2`)
+`2cb4f4cb3ee331615ba0350a3182727452018a6048c791ec3f9ae86e8d47a896`)
 does not import the generator. Root replayed and independently checked both
 current outputs:
 
@@ -240,6 +240,9 @@ current outputs:
 These checks compare every generated `a,b`, signed/scaled list, local exponent,
 column reference and interval endpoint against the pinned plans. Bounded local
 Lean probes also passed for actual rows 20, 25, 31 and 70, covering every local
-family emitted here. **The complete row modules and balanced intervals are not
+family emitted here. Every row explicitly imports `ClassRowBridge` and uses
+`Elkies28.PackedCSR.decode` with `ClassRowBridge.encodeSignedRow`; actual matrix,
+raw/scaled merge and sortedness probes for rows 20 and 70 have standard-only
+axiom reports. **The complete row modules and balanced intervals are not
 yet verified merely because their sources are generated or committed.** Final
 column artifacts and full per-row/interval Lean receipts remain required.

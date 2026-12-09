@@ -91,6 +91,9 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
         require(f"-- generator-sha256 {generator_hash}" in text,
                 f"row {number}: wrong generator hash")
         require(FORBIDDEN.search(text) is None, f"row {number}: forbidden construct")
+        require("import NonScalar.ShardRowSupport" in text and
+                "import NonScalar.ClassRowBridge" in text,
+                f"row {number}: missing sparse-row decode bridge import")
         require(definition_integer(text, f"{prefix}_a") == row["a"],
                 f"row {number}: a mismatch")
         require(definition_integer(text, f"{prefix}_b") == row["b"],
@@ -110,7 +113,8 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
         require(f"def {prefix}_den : List (Fin 92641 × ℕ) := ShardRowSupport.shardDenominatorList" in text,
                 f"row {number}: nonstandard denominator")
         require(f"FullData.A.row ⟨{number}, by decide⟩" in text and
-                f"K28NonScalar.decode 131072 32 (FullData.rowCode {number})" in text,
+                f"Elkies28.PackedCSR.decode 131072 32 (FullData.rowCode {number})" in text and
+                "Elkies28.NonScalar.ClassRowBridge.encodeSignedRow" in text,
                 f"row {number}: missing actual matrix decode")
         expected_positions = [entry["retained"] for entry in row["scaledEntries"]
                               if entry["family"] == "ordinary"]
