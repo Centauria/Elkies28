@@ -1,0 +1,37 @@
+{
+  "evidence_scope": "Task A raw private-run evidence read by m2; not independently recompiled by m2 and not part of the LowerBoundLocal three-name static census",
+  "observed_utc": "2026-12-09T00:16:27Z",
+  "candidate": "m1 three-declaration LowerBoundLocal migration, candidate source sha256 935139eed194dd799e5f5d52bab4703b7ed9df061ce05837847b87f9672b90bb",
+  "negative_target": "m1 replay-01 candidate K28Arithmetic",
+  "rc": 1,
+  "elapsed_seconds": 13.18,
+  "raw_log": ".ultramath/smxfcuvit/m1/replay-01/logs/12-candidate-arithmetic.log",
+  "raw_log_sha256": "04be3239490276651f6934a4b92505dfea4b6095c551cf434d0d25a7cacd3758",
+  "raw_error": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo/.ultramath/smxfcuvit/m1/replay-01/src/proof/K28Arithmetic.lean:1:0: error: import K28LargeRamifiedFactorCover failed, environment already contains 'Elkies28.FactorRingTransport.factorClassGroupEquiv_K28.eq_1' from K28SmallResidueFactor",
+  "interpretation": "next outside-file/compiler-generated-name import collision after the three LowerBoundLocal/Ideal.Basic declarations; not evidence against fresh individual modules",
+  "fresh_large_control": {
+    "target": "K28LargeRamifiedFactorCover",
+    "rc": 0,
+    "elapsed_seconds": 6.27,
+    "source": "m1 replay-01 status 13-fresh-large-ramified-factor-cover"
+  },
+  "sources": [
+    {
+      "path": "proof/FactorRingTransport.lean",
+      "sha256": "d891c67b1f54d01acedeb01a44f9602cc9b85b8b379aa2d75b20f5cefbee3678"
+    },
+    {
+      "path": "proof/K28SmallResidueFactor.lean",
+      "sha256": "18ae8a402ff94af4fe67b10e793fe6d95da759b2a29c3e52ce9a36a0b54b2182"
+    },
+    {
+      "path": "proof/K28LargeRamifiedFactorCover.lean",
+      "sha256": "20ab2282a2f65c23bc21ceabefd9381f71e643fc0e27b9216e24a544e882cc76"
+    }
+  ],
+  "source_refs": [
+    "FactorRingTransport.lean:75-77 defines factorClassGroupEquiv_K28",
+    "K28SmallResidueFactor.lean:2 imports FactorRingTransport",
+    "K28LargeRamifiedFactorCover.lean:288-300 uses factorClassGroupEquiv_K28"
+  ]
+}

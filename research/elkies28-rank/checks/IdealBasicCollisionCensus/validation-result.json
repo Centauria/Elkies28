@@ -1,0 +1,111 @@
+{
+  "result": "PASS: bounded audit assertions, not full K28Arithmetic/Audit completion",
+  "checked_utc": "2026-12-09T00:54:01Z",
+  "status_count": 10,
+  "status_raw": [
+    {
+      "target": "01-basic.src",
+      "rc": "0",
+      "elapsed_s": "6.98",
+      "start_utc": "2026-12-09T00:37:16Z",
+      "end_utc": "2026-12-09T00:37:23Z"
+    },
+    {
+      "target": "02-lower.src",
+      "rc": "0",
+      "elapsed_s": "79.81",
+      "start_utc": "2026-12-09T00:37:23Z",
+      "end_utc": "2026-12-09T00:38:42Z"
+    },
+    {
+      "target": "03-sinteger-basic.src",
+      "rc": "0",
+      "elapsed_s": "1.59",
+      "start_utc": "2026-12-09T00:38:42Z",
+      "end_utc": "2026-12-09T00:38:44Z"
+    },
+    {
+      "target": "04-sinteger-spectrum.src",
+      "rc": "0",
+      "elapsed_s": "2.32",
+      "start_utc": "2026-12-09T00:38:44Z",
+      "end_utc": "2026-12-09T00:38:46Z"
+    },
+    {
+      "target": "05-basic-signatures.probe",
+      "rc": "0",
+      "elapsed_s": "1.01",
+      "start_utc": "2026-12-09T00:38:46Z",
+      "end_utc": "2026-12-09T00:38:47Z"
+    },
+    {
+      "target": "06-lower-signatures.probe",
+      "rc": "0",
+      "elapsed_s": "2.17",
+      "start_utc": "2026-12-09T00:38:47Z",
+      "end_utc": "2026-12-09T00:38:50Z"
+    },
+    {
+      "target": "07-sinteger-use.probe",
+      "rc": "0",
+      "elapsed_s": "1.04",
+      "start_utc": "2026-12-09T00:38:50Z",
+      "end_utc": "2026-12-09T00:38:51Z"
+    },
+    {
+      "target": "08-combined.NEGATIVE",
+      "rc": "1",
+      "elapsed_s": "1.34",
+      "start_utc": "2026-12-09T00:38:51Z",
+      "end_utc": "2026-12-09T00:38:52Z"
+    },
+    {
+      "target": "09-basic-attrs.probe",
+      "rc": "0",
+      "elapsed_s": "3.82",
+      "start_utc": "2026-12-09T00:51:39Z",
+      "end_utc": "2026-12-09T00:51:43Z"
+    },
+    {
+      "target": "10-lower-attrs.probe",
+      "rc": "0",
+      "elapsed_s": "7.23",
+      "start_utc": "2026-12-09T00:51:43Z",
+      "end_utc": "2026-12-09T00:51:50Z"
+    }
+  ],
+  "closure_static_collision_count": 3,
+  "axiom_report_count": 13,
+  "all_axiom_sets_standard": true,
+  "attribute_line_count": 6,
+  "fresh_artifacts": [
+    {
+      "module": "TauCeti/RingTheory/DedekindDomain/Ideal/Basic",
+      "path": "verify-02/lib/TauCeti/RingTheory/DedekindDomain/Ideal/Basic.olean",
+      "sha256": "e8ffa086137083ef825222dba1efca70fd408e8369ec2a96758d37a9d334aa28",
+      "bytes": 166384
+    },
+    {
+      "module": "LowerBoundLocal",
+      "path": "verify-02/lib/LowerBoundLocal.olean",
+      "sha256": "481fe3d1148309bac74fc850739830090e8101c320a0a1d244ec94ce052a94d7",
+      "bytes": 23228912
+    },
+    {
+      "module": "TauCeti/RingTheory/DedekindDomain/SInteger/Basic",
+      "path": "verify-02/lib/TauCeti/RingTheory/DedekindDomain/SInteger/Basic.olean",
+      "sha256": "440346b1e24b2d60b66dba8f96260c5d4c19ec64696ed9439116c58cfe4f2334",
+      "bytes": 70800
+    },
+    {
+      "module": "TauCeti/RingTheory/DedekindDomain/SInteger/Spectrum",
+      "path": "verify-02/lib/TauCeti/RingTheory/DedekindDomain/SInteger/Spectrum.olean",
+      "sha256": "49a3c7553c1e8c1c48a8ebd3b03107ad8ed15319cfa610eabd757c942b3bef02",
+      "bytes": 99496
+    }
+  ],
+  "source_context": "source-context.json",
+  "negative_control": "expected RC1 at comapOfNeBot; distinct from positive builds",
+  "full_k28_arithmetic_checked": false,
+  "full_k28_audit_checked": false
+}

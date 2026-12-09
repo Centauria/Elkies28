@@ -231,3 +231,14 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 coordinator 的 50 项重放得到 44 个预期成功与 6 个预期边界失败，68 条报告全部只含标准三公理。选定真实根消费者构建也 RC0（20,533 jobs，44.20 秒，含已有 cache）。两个 ClassGroup 定理的 IsDomain 参数位置不同，仍不能称完整保持旧 API，更不能把此说成整段迁移完成。
 
 其余当前阻塞是 `HeightOneSpectrum.comapOfNeBot`。`smxfcuvit` 正分别进行该具体冲突修复及实际剩余 import 闭包的重复声明普查；其余 133,640 non-scalar 行、generation、整数核、真实类数、最终 Selmer/descent 和 rank 缺口没有因此关闭。详见[第十四批验收](ARITHMETIC_BATCH14.md)。
+
+
+### 第十五批增量：DedekindDomain.Ideal.Basic 及完整私有 Arithmetic/Audit
+
+`smxfcuvit/m1/d2` 的完整私有重放已验收：同一 real import 闭包中发现三条真实重复声明，导入现有的 `TauCeti.RingTheory.DedekindDomain.Ideal.Basic` 且只删除它们即可完成协调修复。原来的 pair-only 补丁已因真正的第三个 `eq_maximalIdeal` 失败，没有被误算为进展。
+
+独立的 50 余个 targets 得到 55 个预期成功和两个预期负测试，另有 95 个 fresh artifacts；全部 221 条公理报告仅含标准三公理。K28Arithmetic、K28Audit.All、K28Arithmetic/Audit 全部独立通过，八项 arithmetic assert_axioms_only 实际成立。投影较少实例前提而保持原 specialized 数学结论，`simp` 保持，但旧版自动的 `defeq/backward_defeq` 不再具有相同的 metadata。真正实现少量数据结构与共享主理想/类群语义并不等于最终无条件普通生成、整数核或者 rank。
+
+Audit 始终带着全部行关系/满射的实际前提；`rank_ge_92618` 仅为已核验矩阵的秩界。继续需要 133,640 non-scalar rows、ordinary generation/saturation、
+integral exact kernel、真实 ordinary class number 与最终 Selmer/descent。
+实际 root 集成的最新状态另见[第十五批验证收据](ARITHMETIC_BATCH15-VERIFICATION.json)，不以私有成功冒充 root 全目标通过。

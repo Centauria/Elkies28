@@ -1,0 +1,41 @@
+{
+  "method": "Original m2 normalization followed by actual replay-location-private-prefix normalization (@_private...Ideal.Basic.0.) on both sides; no theorem/source or proof body rewritten",
+  "comparisons": [
+    {
+      "name": "IsDedekindDomain.HeightOneSpectrum.comapOfNeBot",
+      "normalized_type_equal": true,
+      "normalized_whole_print_equal": true,
+      "basic_normalized_type_sha256": "09d6eedf2cab0b676b8f06a911863945c65f86b490c28bb4e6e65f4494f0603d",
+      "lower_normalized_type_sha256": "09d6eedf2cab0b676b8f06a911863945c65f86b490c28bb4e6e65f4494f0603d"
+    },
+    {
+      "name": "IsDedekindDomain.HeightOneSpectrum.comapOfNeBot_asIdeal",
+      "normalized_type_equal": false,
+      "normalized_whole_print_equal": false,
+      "basic_normalized_type_sha256": "87a25f227d2b3a9b6d175d9de0c78867d5b52be61f88a951afb646f2d51f4273",
+      "lower_normalized_type_sha256": "3924fccc20341526f6689d1e3d9c2a95781a51783800b893255e61688377e27f"
+    },
+    {
+      "name": "IsDedekindDomain.HeightOneSpectrum.eq_maximalIdeal",
+      "normalized_type_equal": true,
+      "normalized_whole_print_equal": true,
+      "basic_normalized_type_sha256": "4a0a0d330e5fe135af640d1f5a017e604e5cf35f79b3beb6a187cc89236ea161",
+      "lower_normalized_type_sha256": "4a0a0d330e5fe135af640d1f5a017e604e5cf35f79b3beb6a187cc89236ea161"
+    }
+  ],
+  "original_hardcoded_prefix_test_failed_only_because_module_path": true,
+  "independently_reviewed_types": [
+    [
+      true,
+      true
+    ],
+    [
+      false,
+      false
+    ],
+    [
+      true,
+      true
+    ]
+  ]
+}

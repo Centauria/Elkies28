@@ -64,14 +64,16 @@ flowchart TB
     DET["已验收 LowerBoundLocal 的行列式候选<br/>隐参/宇宙顺序和 simp 属性有 API 差异<br/>根目录修改尚未提交"]:::conditional
     FRAC["已验证：FractionalIdeal.toPrincipalIdeal_eq_one_iff 去重；<br/>少一个显式 IsDomain R 绑定，非 binder-identical；根选定构建 RC0"]:::done
     NEXT_CLASS["已验证：两个 ClassGroup.mk 与同体 classGroupMk 去重；<br/>隐参顺序仍有 API 差异；聚焦根构建 RC0"]:::done
-    NEXT_IDEAL["下一阻塞：HeightOneSpectrum.comapOfNeBot；K28Arithmetic.Audit 尚未通过"]:::todo
+    NEXT_IDEAL["已验证：Ideal.Basic 三个重复声明去重；完整私有 Arithmetic/Audit 通过；<br/>投影参数与 defeq 标签仍有明确差异"]:::done
+    ROOT_INTEGRATION["实际 root K28Arithmetic.Audit 收尾验证，尚不作为新增通过结论"]:::engineering
   end
 
   MIGRATE --> CHAR
   CHAR --> DET
   DET --> FRAC
   FRAC --> NEXT_CLASS
-  NEXT_IDEAL -.会阻止把迁入组件当作统一 audit 的可用证明.-> GOAL
+  NEXT_IDEAL --> ROOT_INTEGRATION
+  ROOT_INTEGRATION -.会阻止把迁入组件当作统一 audit 的可用证明.-> GOAL
 
   classDef proved fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;

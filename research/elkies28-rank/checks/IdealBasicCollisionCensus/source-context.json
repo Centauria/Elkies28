@@ -1,0 +1,62 @@
+{
+  "root": "/workspace/nucleus/work/projects/p-07bf544c1b8d43219f4ab1330ca01c21/repo",
+  "branch": "local/elkies28-arithmetic",
+  "head": "c371d66a633225b302965bf586c5b21228329215",
+  "root_status_porcelain": [],
+  "rebuilt_source_manifest": [
+    {
+      "module": "TauCeti/RingTheory/DedekindDomain/Ideal/Basic",
+      "source": "proof/TauCeti/RingTheory/DedekindDomain/Ideal/Basic.lean",
+      "sha256": "ad0053f6c23ed93bea404ab514b9e04fc26c4db428b58e9b252acbc3a5583fec",
+      "bytes": 30467
+    },
+    {
+      "module": "LowerBoundLocal",
+      "source": "proof/LowerBoundLocal.lean",
+      "sha256": "ab0e34bdb22707625852df6de352a8f2c06e28e11d6a9071dbea10b187b54ee7",
+      "bytes": 336276
+    },
+    {
+      "module": "TauCeti/RingTheory/DedekindDomain/SInteger/Basic",
+      "source": "proof/TauCeti/RingTheory/DedekindDomain/SInteger/Basic.lean",
+      "sha256": "198f550a03284ee7e18e68f93a1df8f4522fc0d800671430f262d11c03572161",
+      "bytes": 15074
+    },
+    {
+      "module": "TauCeti/RingTheory/DedekindDomain/SInteger/Spectrum",
+      "source": "proof/TauCeti/RingTheory/DedekindDomain/SInteger/Spectrum.lean",
+      "sha256": "d869f84264eb7cffc716e347569a4e6bb6c802fce70a337d7054eeb5373a98eb",
+      "bytes": 14964
+    }
+  ],
+  "consumer_sources": [
+    {
+      "source": "proof/K28Arithmetic.lean",
+      "sha256": "992bd2f51d64e7c18fe056ba8f5cc22cd39b8a6a2f737271317fc07c75633804"
+    },
+    {
+      "source": "proof/K28Arithmetic/Audit.lean",
+      "sha256": "6c5b6a1786b184000875a5fbb78b22555f83a0e417b3b060e3d62028f00058e6"
+    },
+    {
+      "source": "proof/TauCeti/RingTheory/DedekindDomain/SInteger/Factorization.lean",
+      "sha256": "80af384b2864048ef5174e9e04413ec453e76c2e3ed3151eda7dbc65b4b83002"
+    },
+    {
+      "source": "proof/TauCeti/RingTheory/DedekindDomain/SInteger/ClassGroup.lean",
+      "sha256": "9c453d2158e249b5d9d9f5c0030e8b83089a5e416cb03daed42468bf2eff63bc"
+    },
+    {
+      "source": "proof/BDFAdapter.lean",
+      "sha256": "4beb2d79eeb03598278e20844dd457a7145d599a4799d707e3d50b78c6fcb9f6"
+    },
+    {
+      "source": "proof/K28CubicCoverage.lean",
+      "sha256": "0020bba7a2a4286957986d79a8ee3f7779501108bbf4eda08f5e319214aece13"
+    },
+    {
+      "source": "proof/OrdinaryMinkowskiGeneration.lean",
+      "sha256": "20db25efa5df0af74772ab12a3da14adb41c5a5a1c35a723799bd20bdbdd3a7b"
+    }
+  ]
+}

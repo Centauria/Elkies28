@@ -1,0 +1,58 @@
+{
+  "base_head_at_review": "c371d66a633225b302965bf586c5b21228329215",
+  "observed_utc": "2026-12-09T05:42:43.727367+00:00",
+  "scope": "Three LowerBoundLocal/Ideal.Basic duplicate migrations with independent full private K28Arithmetic and Audit replay. Root Lake integration still separate. This does not prove ordinary generation or rank 28.",
+  "source": {
+    "input_sha256": "ab0e34bdb22707625852df6de352a8f2c06e28e11d6a9071dbea10b187b54ee7",
+    "candidate_sha256": "935139eed194dd799e5f5d52bab4703b7ed9df061ce05837847b87f9672b90bb",
+    "patch_sha256": "9425a0b80f25121e9a71f967890c393ff076908e243bcdfad82e0e56f7e7be65",
+    "unchanged_ideal_basic_sha256": "ad0053f6c23ed93bea404ab514b9e04fc26c4db428b58e9b252acbc3a5583fec"
+  },
+  "independent_coordinator_replay": {
+    "path": ".scratch/elkies28-smxfcuvit-m1-review/member/replay-clean-1",
+    "expected_successes_checked": 55,
+    "expected_failures_checked": 2,
+    "fresh_regular_artifacts": 95,
+    "cached_symlinks": 92189,
+    "raw_axiom_reports": 221,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "candidate_lower_bound_seconds": 67.5,
+    "k28arithmetic_seconds": 557.87,
+    "k28audit_all_seconds": 4.43,
+    "arithmetic_audit_seconds": 796.12,
+    "arithmetic_audit_axiom_assertions": 8,
+    "main_audit_axiom_assertions": 34,
+    "unexpected_failures": [],
+    "execution_note": "First foreground execution was interrupted after fresh partial results. Continuation used the retained targets; not counted as passing until it actually finished. Final jmxfgjr6v returned RC0."
+  },
+  "semantic_limits": {
+    "projection_has_fewer_instance_premises": true,
+    "specialized_conclusion_retained": true,
+    "simp_retained": true,
+    "old_defeq_and_backward_defeq_not_retained": true,
+    "all_three_required_deletions_checked": true,
+    "pair_only_expected_failure_at_eq_maximalIdeal": true,
+    "distinct_sinteger_exists_mem_notMem_retained": true
+  },
+  "census_dossier": "research/elkies28-rank/checks/IdealBasicCollisionCensus/VERIFICATION.md",
+  "root_lake_integration": {
+    "status": "RUNNING",
+    "job": "jmxfh42c4",
+    "last_observed_target": "Built P3Chi101Root2Full (140s)",
+    "current_lake_progress": "37289/37307 at latest checked log",
+    "not_represented_as_completed": true
+  },
+  "unresolved_math": [
+    "ordinaryPi surjectivity and retained prime-family generation",
+    "133640 non-scalar row relations as a checked conditional proof family",
+    "exact integral kernel",
+    "real ordinary class number and complete odd-primary/index data",
+    "two-local saturation and final Selmer/descent wiring",
+    "rank_elkies28"
+  ],
+  "log_policy": "No log or olean files are included in the checkpoint. Runtime evidence outside Git remains the detailed proof receipt; committed records distinguish fresh compile from cached dependencies."
+}

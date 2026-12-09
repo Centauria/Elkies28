@@ -113,3 +113,13 @@ coordinator 复核了全部 50 个重放目标的 44 个预期成功及 6 个预
 实际根选定目标构建返回 RC0（20,533 jobs，44.20 秒，含已有 cache）。这不是重复宣称一个全 Main fresh 重编译。ClassGroup 对外 argument order 与先前 root 不一样，故仍披露 API 差异；classGroupMk 本身则通过同体、同类型和透明性审计。
 
 下一项是 `HeightOneSpectrum.comapOfNeBot`；K28Arithmetic.Audit 和原 rank 目标仍未完成。维护中的 `smxfcuvit` 还增加了真实依赖闭包层面的重复声明普查，避免把一大类交叉声明逐个拆成孤立进度点。
+
+
+## 8. 全局迁移快照：DedekindDomain.Ideal.Basic 三声明修复
+
+三声明（comapOfNeBot、comapOfNeBot_asIdeal、eq_maximalIdeal）组成了该次迁移必须一起处理的接口边界。这两类 Ideal.Basic 命名空间下的真实素理想和吸收投影可继续提供原 raw/scaled 的基础对象；并非任意名字相似的新定义都能忽略。
+
+privately coordinated replay 中，K28Arithmetic、K28Audit.All、K28Arithmetic/Audit 全部通过，55 个预期成功、两个预期负测试、95 个真实新对象的产出与 221 条标准公理报告都被独立检查。这样已形成足够稳定的源码/文档候选供 main 集成准备使用。
+迁移投影参数更少、`simp` 仍存在，但不会保留原 LBL 推导的 defeq/backward_defeq 属性，合入前应通知下游开发人员。
+
+同样地，主流目标 `Elkies28.K28Final.dimW = 2` 和三处大分歧类支撑不是新的 rank theorem；原 rank goal，以及所有 133,640 non-scalar relations 的取证、generation、integral kernel 与最终类数还没有完成。实际 root Audit 状态必须区分于以上私有构建结果。

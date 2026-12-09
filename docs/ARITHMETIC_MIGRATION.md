@@ -388,3 +388,33 @@ and `ARITHMETIC_BATCH14-ROOT-VALIDATION.json`.
 Original rank, remaining non-scalar relations, ordinary generation, exact
 integral kernel, class-number data and final Selmer/descent stay open. No new
 `.log` files are tracked.
+
+
+## Batch 15 verified Ideal.Basic migration and two-direction census
+
+`smxfcuvit` is finished with two checked outcomes: `m2/d1` gives a real-closure
+inventory of the three LowerBoundLocal / DedekindDomain.Ideal.Basic declaration
+collisions, and `m1/d2` supplies the minimal complete migration for exactly
+those declarations. The pair-only experiment is retained as an expected failure
+at `eq_maximalIdeal`, not as a passing repair.
+
+Independent replay uses the adopted candidate SHA
+`935139eed194dd799e5f5d52bab4703b7ed9df061ce05837847b87f9672b90bb` and patch
+`9425a0b80f25121e9a71f967890c393ff076908e243bcdfad82e0e56f7e7be65`.
+It passed all 55 expected-positive targets and two intended negatives,
+with 95 regular fresh artifacts and 221 standard-only axiom reports.
+Fresh `K28Arithmetic`, `K28Audit.All`, and `K28Arithmetic/Audit` all passed;
+eight arithmetic `assert_axioms_only` checks were actually run.
+
+The migrated projection has fewer instance premises and remains `simp`, but does
+not preserve old inferred `defeq/backward_defeq` tags. This is a disclosed API
+change, not binder-identical API preservation. The complete inventory and scope
+are in `research/elkies28-rank/checks/IdealBasicCollisionCensus/VERIFICATION.md`.
+The replay receipt is `ARITHMETIC_BATCH15-VERIFICATION.json` and the detailed
+handoff scope is `ARITHMETIC_BATCH15.md`.
+
+The actual root integration check is still a separate operation. Private audited
+success is not an unconditional rank or ordinary-generation theorem. Complete
+133,640 non-scalar relations, generation/saturation, exact integral kernel,
+ordinary class number and final Selmer/descent remain outside accepted scope.
+No runtime logs or `.olean` files are included on Git.

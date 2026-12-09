@@ -2,6 +2,7 @@ import Mathlib
 import DedekindZetaZeroFree.Algebra.Matrices.DependentBlockDeterminant
 import TauCeti.RingTheory.FractionalIdeal.Operations
 import TauCeti.RingTheory.ClassGroup.Basic
+import TauCeti.RingTheory.DedekindDomain.Ideal.Basic
 
 namespace EllipticCurveRank
 namespace WeierstrassCurve
@@ -623,9 +624,6 @@ lemma asIdeal_maximalIdeal : (maximalIdeal A).asIdeal = IsLocalRing.maximalIdeal
 variable {A}
 
 
-lemma _root_.IsDedekindDomain.HeightOneSpectrum.eq_maximalIdeal (P : HeightOneSpectrum A) :
-    P = maximalIdeal A :=
-  HeightOneSpectrum.ext (IsLocalRing.eq_maximalIdeal P.isMaximal)
 
 end IsDiscreteValuationRing
 
@@ -634,18 +632,6 @@ namespace IsDedekindDomain.HeightOneSpectrum
 variable {B C : Type*} [CommRing B] [IsDedekindDomain B] [CommRing C] [IsDedekindDomain C]
 
 
-def comapOfNeBot (ψ : B →+* C) (w : HeightOneSpectrum C) (hne : w.asIdeal.comap ψ ≠ ⊥) :
-    HeightOneSpectrum B where
-  asIdeal := w.asIdeal.comap ψ
-  isPrime := w.isPrime.comap ψ
-  ne_bot := hne
-
-
-@[simp]
-lemma comapOfNeBot_asIdeal (ψ : B →+* C) (w : HeightOneSpectrum C)
-    (hne : w.asIdeal.comap ψ ≠ ⊥) :
-    (comapOfNeBot ψ w hne).asIdeal = w.asIdeal.comap ψ :=
-  rfl
 
 variable {L N : Type*} [Field L] [Algebra B L] [IsFractionRing B L]
   [Field N] [Algebra C N] [IsFractionRing C N]
