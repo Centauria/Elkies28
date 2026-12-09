@@ -308,6 +308,9 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
             all(path and Path(path).is_absolute() for path in captured),
             "captured Lake path is empty, relative, or duplicated")
     toolchain_root = Path(captured[-1]).resolve(strict=True)
+    require(toolchain_root.name == "lean" and toolchain_root.parent.name == "lib",
+            "last captured root is not a Lean lib/lean library root")
+    toolchain_install_root = toolchain_root.parent.parent
     workspace_build = (workspace / ".lake/build/lib/lean").resolve(strict=True)
     require(captured[-2] == str(workspace_build), "unexpected workspace artifact rank/path")
     version = lv.read_text().strip()
@@ -454,7 +457,7 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
     unified = snapshot_unified_artifacts(private_build, root, workspace,
                                          args.column_artifact_root,
                                          source_bindings["sourceMirrors"], bindings)
-    direct_lean = (toolchain_root / "bin" / "lean").resolve(strict=True)
+    direct_lean = (toolchain_install_root / "bin" / "lean").resolve(strict=True)
     direct_lean_sha = sha256(direct_lean)
     if root == ROOT:
         require(direct_lean == PRODUCTION_LEAN_EXECUTABLE and
@@ -473,6 +476,8 @@ def prepare_environment(args: argparse.Namespace) -> dict[str, Any]:
             "leanNumThreads": "1", "leanExecutable": str(direct_lean),
             "leanExecutableSha256": direct_lean_sha},
         "toolchain": {"version": version, "root": str(toolchain_root),
+                      "installRoot": str(toolchain_install_root),
+                      "libraryRoot": str(toolchain_root),
                       "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
                       "executable": str(direct_lean), "executableSha256": direct_lean_sha},
         "workspacePins": {"lakefile": {"path": str(lakefile), "sha256": sha256(lakefile)},

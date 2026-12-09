@@ -527,8 +527,22 @@ class Environment:
                 toolchain.get("commit") in version,
                 "wrong Lean toolchain version/commit")
         toolchain_root = Path(toolchain.get("root", "")).resolve()
+        install_value = toolchain.get("installRoot")
+        require(install_value is None or
+                (type(install_value) is str and bool(install_value)),
+                "toolchain installRoot must be a nonempty path when present")
+        # Older private fake manifests used root as the install root.  Real
+        # prepared manifests explicitly separate the captured lib/lean root
+        # from the installation containing bin/lean; neither is guessed from
+        # a mutable executable path.
+        toolchain_install_root = (Path(install_value).resolve() if install_value is not None
+                                  else toolchain_root)
+        if install_value is not None:
+            require(toolchain_root == toolchain_install_root / "lib" / "lean" and
+                    Path(toolchain.get("libraryRoot", "")).resolve() == toolchain_root,
+                    "toolchain library/install roots are inconsistent")
         self.lean_executable = Path(toolchain.get("executable", "")).resolve()
-        require(self.lean_executable == toolchain_root / "bin" / "lean" and
+        require(self.lean_executable == toolchain_install_root / "bin" / "lean" and
                 self.lean_executable.is_file(),
                 "manifest Lean executable is not the pinned toolchain bin/lean")
         require(sha256(self.lean_executable) == toolchain.get("executableSha256"),
@@ -539,7 +553,7 @@ class Environment:
                     version == PRODUCTION_LEAN_VERSION,
                     "production Lean executable/version does not match the independent pin")
         require(Path(capture["leanPath"][-1]).resolve() == toolchain_root,
-                "last captured root is not the pinned Lean toolchain")
+                "last captured root is not the pinned Lean library root")
         lake = self.data.get("workspacePins", {})
         for key, filename in (("lakefile", "lakefile.toml"), ("manifest", "lake-manifest.json")):
             record = lake.get(key, {})
