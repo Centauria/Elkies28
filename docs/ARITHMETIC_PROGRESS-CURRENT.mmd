@@ -74,11 +74,11 @@ flowchart TB
     FRAC["已验证：FractionalIdeal.toPrincipalIdeal_eq_one_iff 去重；<br/>少一个显式 IsDomain R 绑定，API 并非完全同一；根选定构建 RC0"]:::done
     NEXT_CLASS["已验证：ClassGroup 配对和同体 classGroupMk 去重；<br/>隐参中 IsDomain 的位置有 API 差异；选定根构建 RC0"]:::done
     NEXT_IDEAL["已验证：Ideal.Basic 三个重复声明去重；<br/>完整私有 Arithmetic/Audit 通过；投影 API 及 defeq 标签有差异"]:::done
-    ROOT_INTEGRATION["实际 root K28Arithmetic.Audit 的收尾验证；<br/>按既有 root 进度继续，不表示未获结果的数学目标已证"]:::engineering
+    ROOT_INTEGRATION["已验证实际 root K28Arithmetic.Audit；<br/>37513 Lake jobs、8 arithmetic 断言及 imported main 审计通过；<br/>不含 non-scalar/generation/rank 无解结论"]:::done
     FRAC --> NEXT_CLASS
     NEXT_CLASS --> NEXT_IDEAL
   NEXT_IDEAL --> ROOT_INTEGRATION
-    ROOT_INTEGRATION -.完整迁移验证与数学缺口需分开.-> GOAL
+    ROOT_INTEGRATION -.Root 集成的目标审计已验，不代替原题数学缺口.-> GOAL
   end
 
   CHAR --> DET

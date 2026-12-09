@@ -65,7 +65,7 @@ flowchart TB
     FRAC["已验证：FractionalIdeal.toPrincipalIdeal_eq_one_iff 去重；<br/>少一个显式 IsDomain R 绑定，非 binder-identical；根选定构建 RC0"]:::done
     NEXT_CLASS["已验证：两个 ClassGroup.mk 与同体 classGroupMk 去重；<br/>隐参顺序仍有 API 差异；聚焦根构建 RC0"]:::done
     NEXT_IDEAL["已验证：Ideal.Basic 三个重复声明去重；完整私有 Arithmetic/Audit 通过；<br/>投影参数与 defeq 标签仍有明确差异"]:::done
-    ROOT_INTEGRATION["实际 root K28Arithmetic.Audit 收尾验证，尚不作为新增通过结论"]:::engineering
+    ROOT_INTEGRATION["实际 root K28Arithmetic.Audit 已通过：37513 Lake jobs；<br/>8 arithmetic 断言和 imported main 审计合规，仍不含原题缺失数学输入"]:::done
   end
 
   MIGRATE --> CHAR

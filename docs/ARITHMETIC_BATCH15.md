@@ -74,8 +74,10 @@ coordinator 独立的静态普查重现了 9,288 个本地 imports、804 个外�
 
 ## 根目录验证状态
 
-根目录已采用完整候选，逐字节对比相同。后续 legitimate root `K28Arithmetic.Audit` 正常 Lake build 尚在进行；**本文件当前不声称全根 RC0**。
-在 raw build receipt 标明前，私有验收不应冒充整个根工程已经合并完成。日志和编译产品不纳入提交。
+根目录已采用完整候选，逐字节对比相同。实际 root `K28Arithmetic.Audit` 随后已**完成 RC0**：
+**37,513 个 Lake 任务，16,255.71 秒，最大 RSS 12,251,292 KB**。
+真正有8组 arithmetic `assert_axioms_only` 声明通过；完整任务没有错误行。
+这一验证约定的是候选 source SHA `935139ee…` 的 root 集成，不是最终 rank 或普通生成判定。日志和编译产品不纳入提交。
 
 全局数学缺口仍然存在：真实 ordinary generation、133,640 non-scalar 行关系、mod-2/int saturation、
 R = ker ordinaryPi、真实类数、完整 g_S=13/Selmer/descent wiring 和原 rank_elkies28。

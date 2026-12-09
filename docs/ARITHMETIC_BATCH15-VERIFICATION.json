@@ -40,11 +40,20 @@
   },
   "census_dossier": "research/elkies28-rank/checks/IdealBasicCollisionCensus/VERIFICATION.md",
   "root_lake_integration": {
-    "status": "RUNNING",
+    "status": "PASSED",
     "job": "jmxfh42c4",
-    "last_observed_target": "Built P3Chi101Root2Full (140s)",
-    "current_lake_progress": "37289/37307 at latest checked log",
-    "not_represented_as_completed": true
+    "adopted_lower_bound_local_sha256": "935139eed194dd799e5f5d52bab4703b7ed9df061ce05837847b87f9672b90bb",
+    "main_merging_commit": "7e2c5b618bcddc406cb2cd0b0cc1c18d9d635673",
+    "target": "K28Arithmetic.Audit",
+    "rc": 0,
+    "outer_rc": 0,
+    "lake_jobs": 37513,
+    "elapsed_seconds": 16255.71,
+    "max_rss_kb": 12251292,
+    "log_sha256": "b0099ab71cb7691b930935b5c639579deadcd87e8653c6cebbf6887727953b7c",
+    "arithmetic_axiom_assertions": 8,
+    "proof_scope": "Integrated candidate root Arithmetic/Audit, nested K28 audit all and eight primary checks; no added assumption of rank 28, ordinary generation or remaining non-scalar relations.",
+    "no_log_in_git": true
   },
   "unresolved_math": [
     "ordinaryPi surjectivity and retained prime-family generation",
@@ -54,5 +63,6 @@
     "two-local saturation and final Selmer/descent wiring",
     "rank_elkies28"
   ],
-  "log_policy": "No log or olean files are included in the checkpoint. Runtime evidence outside Git remains the detailed proof receipt; committed records distinguish fresh compile from cached dependencies."
+  "log_policy": "No log or olean files are included in the checkpoint. Runtime evidence outside Git remains the detailed proof receipt; committed records distinguish fresh compile from cached dependencies.",
+  "root_confirmation_utc": "2026-12-09T06:28:00.626019+00:00"
 }

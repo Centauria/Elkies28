@@ -242,3 +242,8 @@ coordinator 的 50 项重放得到 44 个预期成功与 6 个预期边界失败
 Audit 始终带着全部行关系/满射的实际前提；`rank_ge_92618` 仅为已核验矩阵的秩界。继续需要 133,640 non-scalar rows、ordinary generation/saturation、
 integral exact kernel、真实 ordinary class number 与最终 Selmer/descent。
 实际 root 集成的最新状态另见[第十五批验证收据](ARITHMETIC_BATCH15-VERIFICATION.json)，不以私有成功冒充 root 全目标通过。
+
+
+### Root K28Arithmetic.Audit 已完成的更新时间
+
+`jmxfh42c4` 的真实 root `K28Arithmetic.Audit` 已返回 **RC 0**，构建任务 37,513 个，Arithmetic 专属断言实际为 8 项；连同 `K28Audit.All` 的 34 项审计与检查辅助命题均按范围通过。无论是右 F2 核、15,515 scalar 行还是 finite-index 接口，都不能替代全体 non-scalar 生成关系/ordinary integer surjection/true class number/integral kernel 的未供给输入。详细收据见[第十五批验证记录](ARITHMETIC_BATCH15-VERIFICATION.json)，其文字不以 K28Arithmetic 完整可编译冒充 rank 28 证明。

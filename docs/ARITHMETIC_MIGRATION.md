@@ -418,3 +418,19 @@ success is not an unconditional rank or ordinary-generation theorem. Complete
 133,640 non-scalar relations, generation/saturation, exact integral kernel,
 ordinary class number and final Selmer/descent remain outside accepted scope.
 No runtime logs or `.olean` files are included on Git.
+
+
+## Root K28Arithmetic.Audit completed
+
+The actual root `K28Arithmetic.Audit` (`jmxfh42c4`) completed after adopting the
+validated LBL candidate, returning raw RC 0 on 37,513 Lake jobs in 16,255.71
+seconds. Arithmetic-specific assertions number eight; the nested original
+`K28Audit.All` adds a separately accounted 34 auxiliaries, plus two fundamental
+checker propositions. All checks were satisfied, with only standard axioms.
+
+This closes the root migration validation boundary of the selected migrated
+component. It does not transform existing `ordinary_class_card_dvd_presented_card`
+or `rank_ge_92618` into full non-scalar relations, ordinary generation, exact
+integral kernel, or the original rank theorem. `docs/ARITHMETIC_BATCH15-VERIFICATION.json`
+now records this concrete root receipt; prior private replay and cache results
+are separately distinguished.
