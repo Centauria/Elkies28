@@ -1,14 +1,13 @@
 flowchart TB
-  subgraph LEGEND["图例：箭头表示路线依赖或条件连接，不表示另一端已经证明"]
-    LBLUE["蓝：main 原有或历史独立的证明；不是本批新证的 rank 结论"]:::base
-    LGREEN["绿：已有明确范围的形式化证明或真实数据构造"]:::done
+  subgraph LEGEND["图例：按数学与工程状态分类，不按 Git 来源分类；箭头表示路线依赖，不表示另一端已经证明"]
+    LGREEN["绿：已形式化完成、范围明确的数学事实或数据构造；不区分来自 main 或后续集成"]:::done
     LYELLOW["黄：条件归约或共享接口；其实际数学前提仍未供给"]:::conditional
     LRED["红：原题路线尚未供给的算术输入或最终结论"]:::todo
     LGRAY["灰：迁移工程与验证状态；不能充当数学前提"]:::engineering
   end
 
   subgraph TARGET["最终目标：下界已有，无条件上界未闭合"]
-    LOWER["历史独立下界：28 ≤ finrank_Z E(Q)"]:::base
+    LOWER["已形式化的历史独立下界：28 ≤ finrank_Z E(Q)"]:::done
     UPPER["未证：无条件 finrank_Z E(Q) ≤ 28"]:::todo
     GOAL["未证：rank_elkies28，即 finrank_Z E(Q) = 28"]:::todo
     NORM["已证：rank E(Q) ≤ dimNormSel"]:::done
@@ -22,7 +21,7 @@ flowchart TB
   end
 
   subgraph CLASSPATH["普通类群到 Selmer / descent：主要数学工作"]
-    W["main 原有：三个真实大分歧类张成的 dim W = 2；<br/>不是秩或精确类群结论"]:::base
+    W["三个真实大分歧类张成的 dim W = 2；<br/>不是秩或精确类群结论"]:::done
     PRIMES["已构造：真实保留素族 Fin 92638、ordinaryClass、ordinaryPi<br/>及原始/保留列语义"]:::done
     SCALAR["已证全部 15,515 条 scalar 行：<br/>133640 ≤ i < 149155，ordinaryPi(FullData.A.row i) = 0"]:::done
     NONSCALAR["未证全部 133,640 条 non-scalar 行：<br/>0 ≤ i < 133640；单个 valuation atom 不等于整行"]:::todo
@@ -68,7 +67,6 @@ flowchart TB
     MERGED --> AUDIT --> SCOPE
   end
 
-  classDef base fill:#dbeafe,stroke:#1d4ed8,color:#172554;
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
   classDef todo fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d;

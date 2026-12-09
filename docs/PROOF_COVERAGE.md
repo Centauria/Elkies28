@@ -1,5 +1,9 @@
 # Elkies28：当前证明路径与形式化覆盖快照
 
+**项目文档索引**：这是完成 root `K28Arithmetic.Audit` 之前的覆盖快照。
+当时的分支名、HEAD 和“尚未通过”描述保留供追溯；当前项目状态只以
+[PROOF_FLOW.md](PROOF_FLOW.md) 为准。
+
 ## 1. 分支与当前状态
 
 - 分支：`local/elkies28-arithmetic`；没有切换到其他分支或工作区。
@@ -11,7 +15,7 @@
   仍保留未提交，未混入证明修复。
 - 原始目标 `rank_elkies28` **尚未证明**；`K28Arithmetic.Audit` **尚未通过**。
 
-配套 Mermaid 源文件：[ARITHMETIC_PROOF_PATH.mmd](ARITHMETIC_PROOF_PATH.mmd)。
+配套 Mermaid 源文件：[PROOF_FLOW-BEFORE-INTEGRATION.mmd](PROOF_FLOW-BEFORE-INTEGRATION.mmd)。
 既有总体说明：[PROOF_PATH.md](PROOF_PATH.md)，逐批工程验证记录为 `ARITHMETIC_BATCH01.md` 起。
 
 ## 2. 本表四种状态的含义

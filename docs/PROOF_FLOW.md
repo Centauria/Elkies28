@@ -1,26 +1,28 @@
-# Elkies28：当前证明流程图与边界
+# Elkies28 项目：证明流程图与边界
 
-**主分支基线**：`b9c858d376377922cb1152bdefef83848a96a6ef`（`main`）。
-**原目标状态**：`rank_elkies28` 仍未证明；ledger 的 `gate` 仍为
+**项目目标状态**：`rank_elkies28` 仍未证明；ledger 的 `gate` 仍为
 `NOT YET: the goal #1 is open`。
 
-本图区分数学结果、条件归约及迁移工程。箭头表示需要闭合的路线依赖，
-不表示已证明的蕴含。旧 `ARITHMETIC_PROOF_PATH*` 和
-`ARITHMETIC_PROGRESS-CURRENT.mmd` 是各自时间点的记录；当前 root audit 结果以
-`ARITHMETIC_BATCH15-VERIFICATION.json` 为准。
+[唯一的当前 Mermaid 源文件](PROOF_FLOW.mmd)；[项目证明路径详记](PROOF_PATH.md)。
+`PROOF_FLOW-BEFORE-INTEGRATION.mmd` 和 `PROOF_COVERAGE.md` 是历史快照，
+不是另一份当前主图或当前报告。
+
+本图面向整个 Elkies28 项目，区分数学结果、条件归约及迁移工程。
+箭头表示需要闭合的路线依赖，不表示已证明的蕴含。
+当前 root audit 结果以固定历史收据 `ARITHMETIC_BATCH15-VERIFICATION.json`
+为准；该文件名是已被引用的验收记录标识，不是当前工作分支名称。
 
 ```mermaid
 flowchart TB
-  subgraph LEGEND["图例：箭头表示路线依赖或条件连接，不表示另一端已经证明"]
-    LBLUE["蓝：main 原有或历史独立的证明；不是本批新证的 rank 结论"]:::base
-    LGREEN["绿：已有明确范围的形式化证明或真实数据构造"]:::done
+  subgraph LEGEND["图例：按数学与工程状态分类，不按 Git 来源分类；箭头表示路线依赖，不表示另一端已经证明"]
+    LGREEN["绿：已形式化完成、范围明确的数学事实或数据构造；不区分来自 main 或后续集成"]:::done
     LYELLOW["黄：条件归约或共享接口；其实际数学前提仍未供给"]:::conditional
     LRED["红：原题路线尚未供给的算术输入或最终结论"]:::todo
     LGRAY["灰：迁移工程与验证状态；不能充当数学前提"]:::engineering
   end
 
   subgraph TARGET["最终目标：下界已有，无条件上界未闭合"]
-    LOWER["历史独立下界：28 ≤ finrank_Z E(Q)"]:::base
+    LOWER["已形式化的历史独立下界：28 ≤ finrank_Z E(Q)"]:::done
     UPPER["未证：无条件 finrank_Z E(Q) ≤ 28"]:::todo
     GOAL["未证：rank_elkies28，即 finrank_Z E(Q) = 28"]:::todo
     NORM["已证：rank E(Q) ≤ dimNormSel"]:::done
@@ -34,7 +36,7 @@ flowchart TB
   end
 
   subgraph CLASSPATH["普通类群到 Selmer / descent：主要数学工作"]
-    W["main 原有：三个真实大分歧类张成的 dim W = 2；<br/>不是秩或精确类群结论"]:::base
+    W["三个真实大分歧类张成的 dim W = 2；<br/>不是秩或精确类群结论"]:::done
     PRIMES["已构造：真实保留素族 Fin 92638、ordinaryClass、ordinaryPi<br/>及原始/保留列语义"]:::done
     SCALAR["已证全部 15,515 条 scalar 行：<br/>133640 ≤ i < 149155，ordinaryPi(FullData.A.row i) = 0"]:::done
     NONSCALAR["未证全部 133,640 条 non-scalar 行：<br/>0 ≤ i < 133640；单个 valuation atom 不等于整行"]:::todo
@@ -80,7 +82,6 @@ flowchart TB
     MERGED --> AUDIT --> SCOPE
   end
 
-  classDef base fill:#dbeafe,stroke:#1d4ed8,color:#172554;
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
   classDef todo fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d;
@@ -89,9 +90,9 @@ flowchart TB
 
 ## 结论
 
-是的，`local/elkies28-arithmetic` 承担的本轮**迁移与集成使命已告一段落**：
-源码和收据已经进入 `main`，实际 root `K28Arithmetic.Audit` 已完成 RC0。
-保留该分支供追溯；主分支继续开发，不需要删除或重写它。
+项目的本轮**迁移与集成工程已告一段落**：相关源码和验收记录已经进入
+主分支，实际 root `K28Arithmetic.Audit` 已完成 RC0。后续算术证明仍从这些
+已合入的项目接口继续，不需要另设一套数学对象或证明入口。
 
 不，Elkies28 的数学目标**没有告一段落**。当前仍需：
 
@@ -101,7 +102,7 @@ flowchart TB
 4. 真实 ordinary class number、完整 odd-primary/index 数据；
 5. 真正 `g_S = 13`、Selmer/descent 接线和无条件上界 `≤ 28`。
 
-原 main 的 `Elkies28.K28Final.dimW_eq_two` 和历史下界
+已形式化的 `Elkies28.K28Final.dimW_eq_two` 和历史下界
 `28 ≤ finrank ℤ elkies28.Point` 均保留；它们不单独推出精确秩。
 `rank_ge_92618` 仍是矩阵秩下界，不是曲线的 `finrank = 28`。
 

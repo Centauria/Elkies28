@@ -1,8 +1,10 @@
-# Elkies28：当前证明路径、已形式化内容与缺口
+# Elkies28 项目：证明路径、形式化内容与缺口
 
-**分支**：`local/elkies28-arithmetic`
-**HEAD**：`e4ab38ddebd9db6d9b23c5230f768492d307f0eb`
-**状态**：原始目标仍未解决，不能把这张图当作一条已经完成的证明。
+**状态**：原始目标仍未解决。本文是项目整体证路与历次局部证据的详记，
+不是一个分支的完成报告。后续小节保留的工作分支名和提交号属于当时验收背景。
+
+当前唯一的 Mermaid 主图源文件为 [PROOF_FLOW.mmd](PROOF_FLOW.mmd)，
+简明项目版说明为 [PROOF_FLOW.md](PROOF_FLOW.md)。
 
 本文区分：
 - `main`：迁入 main 基线时已有的证明，不是本分支新证明的 rank 定理；
@@ -15,63 +17,12 @@
 
 ## 1. 目标与总体还原
 
-```mermaid
-flowchart TB
-  LOWER["历史独立下界：28 ≤ finrank_Z(Point)"]:::base
-  UPPER["证明 finrank_Z(Point) ≤ 28"]:::conditional
-  GOAL["rank_elkies28：finrank_Z(Point) = 28"]:::todo
+最终目标仍是 `rank_elkies28 : finrank ℤ elkies28.Point = 28`。
+现有历史下界与原 main 的 `dim W = 2` 都不是这个定理的证明；普通类群、
+non-scalar 行关系、真实生成、整数核及最终 Selmer/descent 尚需闭合。
 
-  LOWER --> GOAL
-  UPPER --> GOAL
-
-  GS["真正证明 g_S ≤ 13；结合已有下界得到 g_S = 13"]:::todo
-  WIRE["完成普通类群 / S-类群 / Selmer 数据到最后下降条件的接线"]:::todo
-  GS --> UPPER
-  WIRE --> GS
-
-  MAINW["main 已有 dim W = 2：三个实际大分歧素理想类所张成的空间"]:::base
-  MAINW -->|只是一项输入，不能单独推出最终上界| WIRE
-
-  EXACT["普通类群的精确呈现、生成与完整 index / odd-primary 数据"]:::todo
-  EXACT --> WIRE
-
-  ROWS["全部149155行：ordinaryPi(FullData.A i) = 0"]:::todo
-  GEN["ordinaryPi 的整数满射（ordinary generation）"]:::todo
-  TWO["二局部饱和关系，包括 2e_j 在整数关系 row span 内"]:::todo
-  INT["R = ker ordinaryPi：整数核精确性"]:::todo
-  ODD["完整 odd-primary / class-cardinality / index 证明"]:::todo
-
-  ROWS --> INT
-  GEN --> INT
-  TWO --> INT
-  ODD --> INT
-  INT --> EXACT
-
-  SCALAR["已验证15515条 scalar CSR 行"]:::done
-  SCALAR --> ROWS
-  NONSCALAR["仍缺133640条 non-scalar 行"]:::todo
-  NONSCALAR --> ROWS
-  VAL["已编译 valuation atoms：认证素理想上的局部赋值公式及一个实际元素"]:::done
-  VAL --> NONSCALAR
-
-  FK["已验证右F2右核基与 A*N = 2H；但不是整数核或Smith结论"]:::done
-  FK --> TWO
-  AUG["已验证通用增广秩公式；实际 residual rank 与 Smith 推导仍缺"]:::conditional
-  AUG --> TWO
-  FIN["已编译有限指数/基数的条件结论；前提未供给"]:::conditional
-  FIN --> ODD
-
-  MIN["已验证一般 Minkowski 生成结果；不覆盖所需 Fin92638 保留素族的生成"]:::conditional
-  MIN --> GEN
-
-  BDF["已验证特定小截断不可用：1<T≤2^34 时 S(T)<D(K28)"]:::done
-  BDF -.不是普通生成或rank的反证.-> GEN
-
-  classDef base fill:#dbeafe,stroke:#1d4ed8,color:#172554;
-  classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
-  classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
-  classDef todo fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d;
-```
+完整分项图只在 [PROOF_FLOW.mmd](PROOF_FLOW.mmd) 维护，此处不再复制另一张图。
+图中同时列出已经形式化的条件 `dimNormSel ≤ 28` 接口和 KSW 所需实际输入。
 
 这里的 `g_S` 是最后下降/class-group 分析中需要控制的量，而不是已经由 `dim W = 2` 决定的对象。所需的精确关系是普通生成、整数核精确性、奇部/index 数据与最终 Selmer 接线的组合；不能用矩阵核等式或一个条件接口代替。
 
@@ -99,7 +50,8 @@ flowchart TB
 - `LowerBoundLocal` 的 Lean 记录给出 `28 ≤ finrank ℤ elkies28.Point`，原始记录的标准三公理也通过了检查；
 - 没有采用 Formal Conjectures 上游带 `sorry` 的下界声明作为证明前提。
 
-参考：[历史 proof.md](../research/elkies28-rank/proof.md) 和 [LowerBoundLocal.lean](../research/elkies28-rank/checks/LowerBoundLocal.lean)。
+参考：[历史 proof.md](../research/elkies28-rank/proof.md) 和集成后的
+[LowerBoundLocal.lean](../proof/LowerBoundLocal.lean)。
 
 这建立了 rank 的下界，**不把精确等式变成已证结论**。
 
@@ -200,7 +152,11 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 
 因此，当前最强结论是：**存在一组经核验的局部定理和条件归约，而没有闭合最终无条件 upper bound。**
 
-## 5. 工程状态不等于证明状态
+## 5. 迁移工程的历史状态不等于证明状态
+
+本节按时间保留曾经的阻塞和修复；“尚未通过”、“下一处阻塞”等均是当时记录。
+项目级当前状态以 [PROOF_FLOW.md](PROOF_FLOW.md) 和最终 root 收据为准。
+其实际 root 审计最终通过，见本节最末的“Root K28Arithmetic.Audit 已完成”。
 
 - `proof/` 当前登记 9,632 个 Lean 源模块，9,149 个非 main provider 的来源和输出 SHA 已核验；这不是全部源码已通过 Lean 编译。
 - `FullIdeleCohomology` 已在局部兼容设置下真实构建通过（8.4 秒），并已提交第一批。`Lib.PadicComparison.Descent.TestCategory` 也通过显式给出两处 tensor elaboration 的模块与映射完成修复；其公开声明未改、没有新增 freeness/flatness 等假设，并纳入第二批（详见[第二批兼容性验收](ARITHMETIC_BATCH02.md)）。第三批继续独立验证 `ExistenceTheorem` 与 `RayClassGroup`：前者显式处理加法、有限商和角色分离；后者保留 canonical 的有限 adele 商群交换性实例。13 个实际声明的公理报告均为标准三公理，详见[第三批兼容性验收](ARITHMETIC_BATCH03.md)。第四批已从原 `fun_prop` 超时改为显式逐项矩阵/标量/Cayley-transform 连续性证明，四条相关声明通过标准三公理检查，详见[第四批兼容性验收](ARITHMETIC_BATCH04.md)。第五批 `MinorBasis` 和 `ProjectiveSpace` 已用显式多项式类型/局部标量塔完成兼容修复，十条相关声明标准三公理检查通过，详见[第五批兼容性验收](ARITHMETIC_BATCH05.md)。第六批 `FittingIdealsAndLengths` 与 `HallAlgebra` 及三个直接 consumer 也已实际构建；`Free O φ.range` 在已有 DVR 条件内推导，相关三条公理报告与三个 public consumers 均合规，详见[第六批兼容性验收](ARITHMETIC_BATCH06.md)。第七批两个离散级数模块和三个真实根模块 consumer 也已最终 RC0；13 个签名与九条标准公理报告通过，详见[第七批兼容性验收](ARITHMETIC_BATCH07.md)。

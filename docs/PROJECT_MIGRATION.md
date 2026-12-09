@@ -1,9 +1,14 @@
-# Arithmetic migration onto the main Lake project
+# Elkies28 project: source integration and migration record
 
-**Status: source restructuring completed and checked byte-for-byte; final Lean
-validation and merge are NOT YET complete.** The default target remains
-`K28Audit.All`. `K28Arithmetic.Audit` is an additional audit, not a substitute for
-it. Neither document nor the new interface proves the original rank 28 target.
+**Status: the root `K28Arithmetic.Audit` subsequently completed with RC0 on
+37,513 Lake jobs, as recorded below and in the fixed Batch 15 receipt.** This is
+an integration result, not a proof of rank 28. The current project-wide diagram
+is [PROOF_FLOW.mmd](PROOF_FLOW.mmd). Intermediate "NOT YET" passages below are
+retained as a dated record of obstacles encountered before that completion.
+
+The default target remains `K28Audit.All`. `K28Arithmetic.Audit` is an additional
+audit, not a substitute for it. Neither document nor the new interface proves
+the original rank 28 target.
 
 ## Baseline and structure
 

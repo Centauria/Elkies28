@@ -14,10 +14,10 @@ The known upper-bound proof (Klagsbrun–Sherman–Weigandt,
 [arXiv:1606.07178](https://arxiv.org/abs/1606.07178)) depends on GRH, so it does
 not settle the unconditional statement above.
 
-The current working tree is a deliberately reduced checkpoint: it preserves the
-Lean closure of one completed supporting result, `dim W = 2`, and its audit
-modules. **That local result is not a proof of `rank_elkies28`.** The overall
-project goal remains the exact rank theorem.
+The current project combines the completed supporting result `dim W = 2`
+with the integrated arithmetic sources described below. **Neither the local
+result nor the integration is a proof of `rank_elkies28`.** The overall project
+goal remains the exact rank theorem.
 
 ## Completed supporting result: `dim W = 2`
 
@@ -55,10 +55,11 @@ by itself prove the rank-28 theorem or close the entire remaining upper bound.
 
 ## Current repository layout
 
-- `proof/`: the project-internal import closure for the supporting result,
-  comprising 474 Lean modules.
-- `proof/K28Audit/`: seven focused audit modules for the real objects, Kummer
-  inputs, Frobenius evaluations, independence, and the final equality.
+- `proof/`: 9,632 Lean source modules in the current project source closure,
+  including the supporting result, its audit, and the integrated arithmetic
+  sources. This is a source count, not a count of freshly rebuilt modules.
+- `proof/K28Audit/`: focused audit modules for the real objects, Kummer inputs,
+  Frobenius evaluations, independence, and the final equality.
 - `lakefile.toml`: the root Lake configuration; the `K28Proof` library uses
   `proof` as its source directory.
 - `lake-manifest.json`, `lean-toolchain`: dependency and Lean toolchain pins.
@@ -134,14 +135,14 @@ of the exact rank target. Completing `rank_elkies28` remains the objective of
 this project.
 
 
-## Arithmetic migration checkpoint
+## Project source and integration status
 
-This branch also incorporates the previously independently validated arithmetic
+The project incorporates the previously independently validated arithmetic
 migration. It keeps the `rank_elkies28` objective separate from the `dim W = 2`
 supporting result; it does not turn the migration or an `assert_axioms_only`
 checkpoint into a proof of rank 28.
 
-The new arithmetic layer adds the actual ordinary prime family and map,
+The integrated arithmetic layer adds the actual ordinary prime family and map,
 finite sparse relation/valuation data, main-compatible class-field and analysis
 libraries, and bounded local components. Public entrypoints are
 `proof/K28Arithmetic.lean` and `proof/K28Arithmetic/Audit.lean`. The expanded
@@ -162,7 +163,7 @@ The actual root `K28Arithmetic.Audit` subsequently completed with RC0 on
 37,513 Lake jobs. The independent private replay also passed full `K28Arithmetic`
 and `K28Arithmetic/Audit`, the eight bounded arithmetic audit assertions, and
 221 standard-only axiom reports. See
-[the current proof flow and its scope](docs/PROOF_FLOW-CURRENT.md); that root
+[the current proof flow and its scope](docs/PROOF_FLOW.md); that root
 integration is a migration-engineering result, not a rank proof. The still-missing
 arithmetic inputs are not hidden
 behind migrated definitions: remaining non-scalar row certificates, genuine
@@ -170,7 +171,7 @@ ordinary generation and saturation, exact integral kernel, actual class number,
 and final Selmer/descent assembly remain work in progress.
 
 See `docs/ARITHMETIC_BATCH15-VERIFICATION.json`,
-`docs/ARITHMETIC_MIGRATION.md`, `docs/PROOF_PATH.md`, and
+`docs/PROJECT_MIGRATION.md`, `docs/PROOF_PATH.md`, and
 `research/elkies28-rank/checks/IdealBasicCollisionCensus/VERIFICATION.md`.
 Only source files and documentation are integrated here; local Lean logs,
 `.olean` files, native IR, replay scratch directories and caches are not.

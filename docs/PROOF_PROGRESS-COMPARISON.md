@@ -1,5 +1,9 @@
 # 旧图与当前证明路径的实质差别
 
+**项目文档索引**：这是迁移过程中的旧图对比记录，不是当前状态页。
+下文“当前”“下一道阻塞”均指该记录形成时；当前项目图见
+[PROOF_FLOW.mmd](PROOF_FLOW.mmd)。
+
 比较基线：用户提供的较早 Mermaid 图，而不是把“旧图未画出的节点”自动解释为当时不存在。
 
 ## 1. 实质进展
@@ -59,8 +63,8 @@ from LowerBoundLocal
 
 整合中已得到模块边界的反面证据：试图只做 vendored 文件单侧重导出，会在“必须导入非 `module` 的 `LowerBoundLocal`”和“真实 `module` 消费者无法导入非 `module` 重导出文件”之间失败。那个路线没有被画成绿色修复。
 
-最新色标图：[ARITHMETIC_PROGRESS-CURRENT.mmd](ARITHMETIC_PROGRESS-CURRENT.mmd)。
-形式化覆盖清单：[ARITHMETIC_PROOF_PATH-STATUS.md](ARITHMETIC_PROOF_PATH-STATUS.md)。
+当前项目色标主图：[PROOF_FLOW.mmd](PROOF_FLOW.mmd)。
+历史形式化覆盖快照：[PROOF_COVERAGE.md](PROOF_COVERAGE.md)。
 
 
 ## 5. 当前进度更新：ClassGroup 与 classGroupMk 已完成有界修复
@@ -72,3 +76,12 @@ from LowerBoundLocal
 独立重放为 44 成功 + 6 预期失败、68 个 fresh artifacts 与 68 条标准公理报告。聚焦根构建为 RC 0（20,533 jobs，44.20 秒）。技术力投入已改为具体边界修复配合剩余重复声明普查，不再为每个发现都重新书写一笔孤立“完成迁移”的报告。
 
 下一个实际阻塞为 `HeightOneSpectrum.comapOfNeBot`，仍未解决；更重要地，所有生成、133,640 个非 scalar 行、整数核、真实 ordinary class number 以及 rank 的原有数学缺口均未改变。
+
+
+## 颜色的统一
+
+当前项目图 [PROOF_FLOW.mmd](PROOF_FLOW.mmd) 已统一：蓝色与绿色曾经混入的
+“main 原有/后续集成”区别取消了。证明和真实数据构造是否已经完成，
+不按 Git 来源区分；绿色统一表示已形式化完成，黄色表示条件接口，
+红色表示未供给的数学输入，灰色仅表示工程收据。上述历史配色描述保留
+作旧图对比，不是当前分类规则。
