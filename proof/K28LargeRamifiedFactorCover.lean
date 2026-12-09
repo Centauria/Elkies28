@@ -286,8 +286,8 @@ theorem largeRamified_hcover :
 /-- Evaluation of the class-group equivalence on a transported prime class. -/
 lemma factorClassGroupEquiv_ofK28 (v : HeightOneSpectrum (𝓞 K28Cubic.K)) :
     factorClassGroupEquiv_K28 (ofK28 v).classGroupMk = v.classGroupMk := by
-  rw [factorClassGroupEquiv_K28, HeightOneSpectrum.classGroupMk,
-    HeightOneSpectrum.classGroupMk, ClassGroup.mulEquiv_mk0]
+  rw [factorClassGroupEquiv_K28, HeightOneSpectrum.classGroupMk_eq_mk0,
+    HeightOneSpectrum.classGroupMk_eq_mk0, ClassGroup.mulEquiv_mk0]
   apply congrArg (fun I : (Ideal (𝓞 K28Cubic.K))⁰ => ClassGroup.mk0 I)
   apply Subtype.ext
   exact Ideal.map_comap_eq_self_of_equiv factorIntegersRingEquiv_K28 v.asIdeal
