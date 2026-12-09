@@ -216,3 +216,30 @@ a full 93-block Lean build: `GeneratedColumns.All` remains deliberately
 uncompiled, and resource use for the complete column closure is still measured
 work. No `[20,70)` ordinaryPi theorem is claimed until its generated row modules
 and interval aggregate have passed Lean verification.
+
+## Generic shard source checkpoint
+
+`ShardRowSupport` was independently compiled at default heartbeat settings and
+committed as `e9857f68`. It supplies generic ordinary-prime, small-prime,
+ramified and quadratic local wrappers, pairwise distinctness for one row, the
+common denominator factorization and the arbitrary-row certificate constructor.
+
+The parameterized row generator now accepts `--start`, `--stop`, `--plan`,
+`--out` and `--check`. Its SHA-256 is
+`68ad99871af337316f941c243fc36c270514b9dc9091db06c28b2d4fdebfc30b`.
+The separate checker `scripts/non-scalar/check_shard_rows.py` (SHA-256
+`b36211ab42eea9b5d63eddc2139e58cc788d7a01557e4ce1ce7f866ec98f20e2`)
+does not import the generator. Root replayed and independently checked both
+current outputs:
+
+- `[20,70)`: 50 row modules and one balanced interval module, 1,079 local
+  occurrences, 607 ordinary occurrences and 82 referenced column blocks;
+- `[70,170)`: 100 row modules and one balanced interval module, 2,169 local
+  occurrences, 1,229 ordinary occurrences and 92 referenced column blocks.
+
+These checks compare every generated `a,b`, signed/scaled list, local exponent,
+column reference and interval endpoint against the pinned plans. Bounded local
+Lean probes also passed for actual rows 20, 25, 31 and 70, covering every local
+family emitted here. **The complete row modules and balanced intervals are not
+yet verified merely because their sources are generated or committed.** Final
+column artifacts and full per-row/interval Lean receipts remain required.
