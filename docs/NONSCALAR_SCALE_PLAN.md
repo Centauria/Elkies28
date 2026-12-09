@@ -61,10 +61,15 @@ is private local working material, not a new ignore rule and not a committed
 proof dependency.
 
 The separate two-line change in
-`proof/K28LargeRamifiedFactorCover.lean` is this session's main-API migration
-from `classGroupMk` to `classGroupMk_eq_mk0`. It is retained for a fresh
-source-tree verification and a separate reviewed commit; it was not silently
-mixed into the pilot commit.
+`proof/K28LargeRamifiedFactorCover.lean` was this session's main-API migration
+from `classGroupMk` to `classGroupMk_eq_mk0`. It was verified in a fresh private
+source tree based on the pilot commit, with no reused project oleans. The
+`K28LargeRamifiedFactorCover` build returned RC0 in 13:00.32 with maximum RSS
+7,387,300 KB. The verified source was byte-identical to the worktree file
+(SHA-256 `37f698114e5803488b3850a6a3fe695bdf2ab1d4fb11c92d7fb2745682391136`),
+and `factorClassGroupEquiv_ofK28` reported only `propext`,
+`Classical.choice`, and `Quot.sound`. It was committed separately as
+`b35ac30a` (`Adapt large ramified cover to classGroup API`).
 
 ## Dependency-ordered implementation plan
 
