@@ -170,7 +170,7 @@ behind migrated definitions: remaining non-scalar row certificates, genuine
 ordinary generation and saturation, exact integral kernel, actual class number,
 and final Selmer/descent assembly remain work in progress.
 
-See `docs/ARITHMETIC_BATCH15-VERIFICATION.json`,
+See `research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH15-VERIFICATION.json`,
 `docs/PROJECT_MIGRATION.md`, `docs/PROOF_PATH.md`, and
 `research/elkies28-rank/checks/IdealBasicCollisionCensus/VERIFICATION.md`.
 Only source files and documentation are integrated here; local Lean logs,

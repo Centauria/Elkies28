@@ -159,23 +159,23 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 其实际 root 审计最终通过，见本节最末的“Root K28Arithmetic.Audit 已完成”。
 
 - `proof/` 当前登记 9,632 个 Lean 源模块，9,149 个非 main provider 的来源和输出 SHA 已核验；这不是全部源码已通过 Lean 编译。
-- `FullIdeleCohomology` 已在局部兼容设置下真实构建通过（8.4 秒），并已提交第一批。`Lib.PadicComparison.Descent.TestCategory` 也通过显式给出两处 tensor elaboration 的模块与映射完成修复；其公开声明未改、没有新增 freeness/flatness 等假设，并纳入第二批（详见[第二批兼容性验收](ARITHMETIC_BATCH02.md)）。第三批继续独立验证 `ExistenceTheorem` 与 `RayClassGroup`：前者显式处理加法、有限商和角色分离；后者保留 canonical 的有限 adele 商群交换性实例。13 个实际声明的公理报告均为标准三公理，详见[第三批兼容性验收](ARITHMETIC_BATCH03.md)。第四批已从原 `fun_prop` 超时改为显式逐项矩阵/标量/Cayley-transform 连续性证明，四条相关声明通过标准三公理检查，详见[第四批兼容性验收](ARITHMETIC_BATCH04.md)。第五批 `MinorBasis` 和 `ProjectiveSpace` 已用显式多项式类型/局部标量塔完成兼容修复，十条相关声明标准三公理检查通过，详见[第五批兼容性验收](ARITHMETIC_BATCH05.md)。第六批 `FittingIdealsAndLengths` 与 `HallAlgebra` 及三个直接 consumer 也已实际构建；`Free O φ.range` 在已有 DVR 条件内推导，相关三条公理报告与三个 public consumers 均合规，详见[第六批兼容性验收](ARITHMETIC_BATCH06.md)。第七批两个离散级数模块和三个真实根模块 consumer 也已最终 RC0；13 个签名与九条标准公理报告通过，详见[第七批兼容性验收](ARITHMETIC_BATCH07.md)。
+- `FullIdeleCohomology` 已在局部兼容设置下真实构建通过（8.4 秒），并已提交第一批。`Lib.PadicComparison.Descent.TestCategory` 也通过显式给出两处 tensor elaboration 的模块与映射完成修复；其公开声明未改、没有新增 freeness/flatness 等假设，并纳入第二批（详见[第二批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH02.md)）。第三批继续独立验证 `ExistenceTheorem` 与 `RayClassGroup`：前者显式处理加法、有限商和角色分离；后者保留 canonical 的有限 adele 商群交换性实例。13 个实际声明的公理报告均为标准三公理，详见[第三批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH03.md)。第四批已从原 `fun_prop` 超时改为显式逐项矩阵/标量/Cayley-transform 连续性证明，四条相关声明通过标准三公理检查，详见[第四批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH04.md)。第五批 `MinorBasis` 和 `ProjectiveSpace` 已用显式多项式类型/局部标量塔完成兼容修复，十条相关声明标准三公理检查通过，详见[第五批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH05.md)。第六批 `FittingIdealsAndLengths` 与 `HallAlgebra` 及三个直接 consumer 也已实际构建；`Free O φ.range` 在已有 DVR 条件内推导，相关三条公理报告与三个 public consumers 均合规，详见[第六批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH06.md)。第七批两个离散级数模块和三个真实根模块 consumer 也已最终 RC0；13 个签名与九条标准公理报告通过，详见[第七批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH07.md)。
 - `K28Arithmetic.Audit` 尚未获得全目标 RC0。较早总装中出现 11 个失败 target 和 35 条 `error:` 行（包含级联）。
 - `FinitePadicAuxiliaryField`（9.1 秒）及其下游 `Factorization`（5.4 秒）现已真实构建通过。原始数据子类型对象保留原返回类型，由已证明的存在性定理和 `Classical.choose` 提取，而不是错误地改成 `theorem`；没有把不同计算代表当作原 opaque 见证的同一份证明。九个相关签名与公理报告均为标准三公理。
-- 最新输出 hash 收据已在[第一批兼容性验收](ARITHMETIC_BATCH01.md)更新，不代表尚未通过的所有依赖均已构建。
+- 最新输出 hash 收据已在[第一批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH01.md)更新，不代表尚未通过的所有依赖均已构建。
 - `lakefile.toml` 没有遗留全局旧选项实验；局部选项只放在实际需要的迁移模块中。
-- 第八批现已纳入六个迁移源码修复及其实际 consumer：`HolomorphicFamilies`/`GaloisCovers`、`GlobalFundamentalClass`/`GlobalClassFormation`/`K28QuadraticBackward`、`HighestVectorsAndFiltration`/`SquareIntegrability`、`ZeroTerm`/`ThetaInvariance`。这些是当前 Main 依赖下的 fresh private 编译，23 个要求声明的展开签名与标准三公理报告均已通过，详见[第八批兼容性验收](ARITHMETIC_BATCH08.md)。另外，`smxeb0f9h/d3/m3` 的六个未改源码 adelic 模块已由 root aggregate 真正构建，另由 coordinator 核对其源码/对象收据并完成 23 条标准公理报告；该验收不包括 `Characters`、完整总装或 rank。没有将任何未编译候选或条件接口当成算术主结论。
-- 第九批 `smxes0ewr/m1/d2` 的 `KernelFixes` 已通过独立镜像重放和实际 root Lake 构建：KernelFixes 9.3 秒，唯一直接 importer `Grading` 10 秒，四条展开签名与五条标准三公理报告均通过，详见[第九批验收](ARITHMETIC_BATCH09.md)。该组件仅使用声明局部实例优先级以及原有证明步骤，不改变公开定理前提或结论，也未新增假设或外部结果。第十批 `smxes0ewr/m2/d1` 的 `Characters` 也已独立重放并在 root Lake 构建通过：Characters 12.0 秒，唯一直接 importer `AttachedRepresentations` 3.8 秒，六条展开签名及标准三公理报告均通过，详见[第十批验收](ARITHMETIC_BATCH10.md)。公开定理未改，也没有提高 heartbeat 限额；这些验收仍不等于全部迁移通过。
+- 第八批现已纳入六个迁移源码修复及其实际 consumer：`HolomorphicFamilies`/`GaloisCovers`、`GlobalFundamentalClass`/`GlobalClassFormation`/`K28QuadraticBackward`、`HighestVectorsAndFiltration`/`SquareIntegrability`、`ZeroTerm`/`ThetaInvariance`。这些是当前 Main 依赖下的 fresh private 编译，23 个要求声明的展开签名与标准三公理报告均已通过，详见[第八批兼容性验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH08.md)。另外，`smxeb0f9h/d3/m3` 的六个未改源码 adelic 模块已由 root aggregate 真正构建，另由 coordinator 核对其源码/对象收据并完成 23 条标准公理报告；该验收不包括 `Characters`、完整总装或 rank。没有将任何未编译候选或条件接口当成算术主结论。
+- 第九批 `smxes0ewr/m1/d2` 的 `KernelFixes` 已通过独立镜像重放和实际 root Lake 构建：KernelFixes 9.3 秒，唯一直接 importer `Grading` 10 秒，四条展开签名与五条标准三公理报告均通过，详见[第九批验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH09.md)。该组件仅使用声明局部实例优先级以及原有证明步骤，不改变公开定理前提或结论，也未新增假设或外部结果。第十批 `smxes0ewr/m2/d1` 的 `Characters` 也已独立重放并在 root Lake 构建通过：Characters 12.0 秒，唯一直接 importer `AttachedRepresentations` 3.8 秒，六条展开签名及标准三公理报告均通过，详见[第十批验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH10.md)。公开定理未改，也没有提高 heartbeat 限额；这些验收仍不等于全部迁移通过。
 - 另有既有的 `K28ScalarAllIntervals.log` 修改，未纳入本次文档或后续 scoped 提交。
 
-第八批源码字节与成功 private 候选已逐字节匹配；**真正的 root Lake 选中目标验证现已 RC0**（29,605 jobs，23 个要求的展开签名与标准三公理报告，详见[第八批收据](ARITHMETIC_BATCH08-ROOT-VALIDATION.json)）。较早完整 post-Batch08 `K28Arithmetic.Audit` 的 RC1 暴露出 `KernelFixes` 和 `Characters`；二者随后分别在第九、十批独立重放、验收并通过实际 root Lake 选中目标构建。第十一批已通过 `smxev7otx` 两个匹配的独立修复进入 `New.Reduction.Zeros.PrimeError`：coordinator fresh replay 的八个 target 与26条公理报告通过，实际 root Lake 的29,761 jobs 及12条展开签名与标准三公理报告也通过，详见[第十一批验收](ARITHMETIC_BATCH11.md)。这次中间 aggregate 失败之后，`smxewx8z8` 的行列式去重已通过定向重放与实际 root Lake 构建，详见[第十二批验收](ARITHMETIC_BATCH12.md)。其后新问题转为 `FractionalIdeal.toPrincipalIdeal_eq_one_iff` 的重复声明；完整 `K28Arithmetic.Audit` 仍未通过。原始 rank 目标保持不变，仍缺133,640条 non-scalar 行、ordinary generation/saturation、整数核精确性、实际类数和最后下降接线。
+第八批源码字节与成功 private 候选已逐字节匹配；**真正的 root Lake 选中目标验证现已 RC0**（29,605 jobs，23 个要求的展开签名与标准三公理报告，详见[第八批收据](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH08-ROOT-VALIDATION.json)）。较早完整 post-Batch08 `K28Arithmetic.Audit` 的 RC1 暴露出 `KernelFixes` 和 `Characters`；二者随后分别在第九、十批独立重放、验收并通过实际 root Lake 选中目标构建。第十一批已通过 `smxev7otx` 两个匹配的独立修复进入 `New.Reduction.Zeros.PrimeError`：coordinator fresh replay 的八个 target 与26条公理报告通过，实际 root Lake 的29,761 jobs 及12条展开签名与标准三公理报告也通过，详见[第十一批验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH11.md)。这次中间 aggregate 失败之后，`smxewx8z8` 的行列式去重已通过定向重放与实际 root Lake 构建，详见[第十二批验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH12.md)。其后新问题转为 `FractionalIdeal.toPrincipalIdeal_eq_one_iff` 的重复声明；完整 `K28Arithmetic.Audit` 仍未通过。原始 rank 目标保持不变，仍缺133,640条 non-scalar 行、ordinary generation/saturation、整数核精确性、实际类数和最后下降接线。
 
 
 ### 第十三批增量：FractionalIdeal 的参数化兼容修复经过验证
 
 `smxf2qvy5` 的 `toPrincipalIdeal_eq_one_iff` 去重，已经通过 26 个成功目标、五个预期边界失败、36 个 fresh artifacts 及 12 条标准公理报告。迁移后的 target 不包含旧声明末尾的显式 `[IsDomain R]`：这泛化了旧上下文的同一数学结论，但不是 binder-identical 的旧 API。其他已比较的消费者公开 type 保持一致。
 
-随后选定根构建与 `K28Audit.All` 已达到 RC0（19,221 jobs），主审计 34 条标准公理报告通过，详见[第十三批验收](ARITHMETIC_BATCH13.md)。先前运行器超时不计为 Lean 失败；保留部分 cache 后成功续跑 189.08 秒，也没有宣称这是一次完整 fresh 全库构建。
+随后选定根构建与 `K28Audit.All` 已达到 RC0（19,221 jobs），主审计 34 条标准公理报告通过，详见[第十三批验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH13.md)。先前运行器超时不计为 Lean 失败；保留部分 cache 后成功续跑 189.08 秒，也没有宣称这是一次完整 fresh 全库构建。
 
 下一处实际冲突是 `ClassGroup.mk_eq_one_iff_exists` 和 `ClassGroup.mk_toPrincipalIdeal`，由 `smxf8ne75` 作为一组修复。完整 `K28Arithmetic.Audit` 仍未通过，所有关键行关系、生成、整数核、类数及最终 rank 缺口仍然开放。
 
@@ -186,7 +186,7 @@ Elkies28.K28TwoLocal.ker_eq_Nrange :
 
 coordinator 的 50 项重放得到 44 个预期成功与 6 个预期边界失败，68 条报告全部只含标准三公理。选定真实根消费者构建也 RC0（20,533 jobs，44.20 秒，含已有 cache）。两个 ClassGroup 定理的 IsDomain 参数位置不同，仍不能称完整保持旧 API，更不能把此说成整段迁移完成。
 
-其余当前阻塞是 `HeightOneSpectrum.comapOfNeBot`。`smxfcuvit` 正分别进行该具体冲突修复及实际剩余 import 闭包的重复声明普查；其余 133,640 non-scalar 行、generation、整数核、真实类数、最终 Selmer/descent 和 rank 缺口没有因此关闭。详见[第十四批验收](ARITHMETIC_BATCH14.md)。
+其余当前阻塞是 `HeightOneSpectrum.comapOfNeBot`。`smxfcuvit` 正分别进行该具体冲突修复及实际剩余 import 闭包的重复声明普查；其余 133,640 non-scalar 行、generation、整数核、真实类数、最终 Selmer/descent 和 rank 缺口没有因此关闭。详见[第十四批验收](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH14.md)。
 
 
 ### 第十五批增量：DedekindDomain.Ideal.Basic 及完整私有 Arithmetic/Audit
@@ -197,9 +197,9 @@ coordinator 的 50 项重放得到 44 个预期成功与 6 个预期边界失败
 
 Audit 始终带着全部行关系/满射的实际前提；`rank_ge_92618` 仅为已核验矩阵的秩界。继续需要 133,640 non-scalar rows、ordinary generation/saturation、
 integral exact kernel、真实 ordinary class number 与最终 Selmer/descent。
-实际 root 集成的最新状态另见[第十五批验证收据](ARITHMETIC_BATCH15-VERIFICATION.json)，不以私有成功冒充 root 全目标通过。
+实际 root 集成的最新状态另见[第十五批验证收据](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH15-VERIFICATION.json)，不以私有成功冒充 root 全目标通过。
 
 
 ### Root K28Arithmetic.Audit 已完成的更新时间
 
-`jmxfh42c4` 的真实 root `K28Arithmetic.Audit` 已返回 **RC 0**，构建任务 37,513 个，Arithmetic 专属断言实际为 8 项；连同 `K28Audit.All` 的 34 项审计与检查辅助命题均按范围通过。无论是右 F2 核、15,515 scalar 行还是 finite-index 接口，都不能替代全体 non-scalar 生成关系/ordinary integer surjection/true class number/integral kernel 的未供给输入。详细收据见[第十五批验证记录](ARITHMETIC_BATCH15-VERIFICATION.json)，其文字不以 K28Arithmetic 完整可编译冒充 rank 28 证明。
+`jmxfh42c4` 的真实 root `K28Arithmetic.Audit` 已返回 **RC 0**，构建任务 37,513 个，Arithmetic 专属断言实际为 8 项；连同 `K28Audit.All` 的 34 项审计与检查辅助命题均按范围通过。无论是右 F2 核、15,515 scalar 行还是 finite-index 接口，都不能替代全体 non-scalar 生成关系/ordinary integer surjection/true class number/integral kernel 的未供给输入。详细收据见[第十五批验证记录](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH15-VERIFICATION.json)，其文字不以 K28Arithmetic 完整可编译冒充 rank 28 证明。

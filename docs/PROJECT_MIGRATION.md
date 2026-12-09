@@ -50,7 +50,7 @@ nested comments, line comments and strings before scanning imports. The
 `ARITHMETIC_PROVIDER-MAP.tsv` records each provider's original path, output path,
 module and input hash. `ARITHMETIC_PROVIDERS.sha256` is the output receipt for
 9,149 migrated non-main files, including repaired hashes for the two repaired
-files. Run `sha256sum -c docs/ARITHMETIC_PROVIDERS.sha256` from the repository root.
+files. Run `sha256sum -c research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_PROVIDERS.sha256` from the repository root.
 All 9,149 entries passed again after migration commit `f42c7c1`.
 Canonical `.scratch/dk-sw-layer-36/source` and the historical `research/` trees
 are read only in this restructuring; they are not used as mutable build roots.
@@ -89,7 +89,7 @@ b2376ada8838f4e03ad43e10c1c0999788a2a7b70ce0d68e5f0a4e0f94bda4ea and
 existence-extraction metadata is in `ARITHMETIC_TRANSPARENCY.json`.
 
 Both modules and the downstream consumer now compile: see
-[ARITHMETIC_BATCH01.md](ARITHMETIC_BATCH01.md). Their seven public declarations,
+[ARITHMETIC_BATCH01.md](../research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH01.md). Their seven public declarations,
 the new existence theorem and `fullIdeleToClass_equivariant` have nine signature
 and axiom reports using only the three standard axioms. This is a bounded
 verification result, not completion of the migrated aggregate. A separate fourth
@@ -436,6 +436,6 @@ checker propositions. All checks were satisfied, with only standard axioms.
 This closes the root migration validation boundary of the selected migrated
 component. It does not transform existing `ordinary_class_card_dvd_presented_card`
 or `rank_ge_92618` into full non-scalar relations, ordinary generation, exact
-integral kernel, or the original rank theorem. `docs/ARITHMETIC_BATCH15-VERIFICATION.json`
+integral kernel, or the original rank theorem. `research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH15-VERIFICATION.json`
 now records this concrete root receipt; prior private replay and cache results
 are separately distinguished.

@@ -129,8 +129,8 @@ non-scalar 段是 `[0, 133640)`，恰有 **133,640** 行。
 root 检查范围为 `propext`、`Classical.choice`、`Quot.sound`。
 这一 root 运行包含缓存依赖，不能把全部 jobs 说成全新逐文件编译。
 
-详见 `docs/ARITHMETIC_BATCH15-VERIFICATION.json` 和
-`docs/ARITHMETIC_BATCH15.md`。这次仅做图上声明的源码对照与文档写入，
+详见 `research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH15-VERIFICATION.json` 和
+`research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_BATCH15.md`。这次仅做图上声明的源码对照与文档写入，
 没有再跑 4.5 小时的 Lean 审计。
 
 特别是，审计通过的 `ordinary_class_card_dvd_presented_card` 仍具有全部

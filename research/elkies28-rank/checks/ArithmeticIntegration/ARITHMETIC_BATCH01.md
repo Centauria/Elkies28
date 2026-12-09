@@ -131,7 +131,7 @@ propext, Classical.choice, Quot.sound
 
 更新后重新运行：
 ```bash
-sha256sum -c docs/ARITHMETIC_PROVIDERS.sha256
+sha256sum -c research/elkies28-rank/checks/ArithmeticIntegration/ARITHMETIC_PROVIDERS.sha256
 ```
 
 全部 **9,149** 个输出通过。canonical provider 输入没有改动；验证中显式保留
