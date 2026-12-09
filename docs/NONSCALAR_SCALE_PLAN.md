@@ -1,8 +1,9 @@
 # Scaling the genuine non-scalar certificate
 
-Status: active continuation after commit `2049e4a50faff8c97e7e61b438a219085b8d95c9`.
-That commit proves twenty rows. It does not prove ordinary generation, an
-integral-kernel statement, or `rank_elkies28`.
+Status: active continuation after the verified `[0,20)` and `[20,70)` stages.
+The remaining `[70,133640)` rows and the final aggregate are still open.
+Neither completed interval is an ordinary-generation, integral-kernel, or
+`rank_elkies28` theorem.
 
 ## Exact objective
 
@@ -451,3 +452,57 @@ that validation succeeds, writes nothing, and must report
 its `productionReady` field means only that the frozen environment preparation
 is marked ready. A successful dry run, source scan, fake-process unit test, or
 diagnostic smoke test is not a completed Lean certificate or a full-DAG claim.
+
+### Verified `[20,70)` production DAG checkpoint
+
+The genuine bounded DAG run used the committed controller and the frozen
+environment manifest, with three one-core workers pinned to CPUs 36, 37 and 38,
+`LEAN_NUM_THREADS=1`, `-T1`, and no heartbeat/recDepth override. The environment
+contained 938 authenticated source mirrors, 94 prepared column bindings and
+1032 unified frozen modules; its manifest SHA-256 is
+`bce117ce78b9d533f26d42831b66d69040a1343fae9e6e0b8f1dbe6e1ddeb8e5`.
+The run log is private at `.scratch/non-scalar-driver-v3/production-20-70-v5.log`.
+
+The final result was `complete:true`, `requestedDagAccepted:true`,
+`finalReceiptValid:true`, `executed:55`, `cached:0`, `pending:0`, `blocked:0`,
+with `sourceBoundJobs:55` and no failure or timeout. The plan hash is
+`fc1daae31e733f4cc21bea49cbb42b653cd963ff117389965beed1817a4d88ca`;
+the execution DAG and receipt-chain hashes are
+`47042297c5c5c559223afbcc8c78f4f454beb12d72656a9ed352b17282b466c9` and
+`a3d7ccbf53255c45969eacbaa46c626d508d9c3bd538679beaa6bc110bc4c1e9`.
+`formalProofCompleted:false` and `fullDagAccepted:false` are intentional for
+this partial interval; they are not the requested-interval acceptance fields.
+
+All 50 row receipts and the final
+`Elkies28.NonScalar.GeneratedShards.R000020R000070.ordinaryPiOn_20_70`
+receipt passed their exact fully-qualified axiom audits with only
+`propext`, `Classical.choice` and `Quot.sound`. The independent private
+acceptance checker (`.scratch/non-scalar-driver-v3/verify_20_70.py`) rechecked
+all source hashes, output artifacts, interval dependencies and the no-gap row
+range. Maximum row RSS was 8,034,140 KiB and maximum row wall time was
+15.71860375115648 seconds; the interval took 6.18859373498708 seconds. No
+temporary artifact files remained. These figures are measured receipts, not a
+resource-limit increase or a claim about the unrun rows.
+
+### Batch source-packaging checkpoint (not yet a Lean batch proof)
+
+`scripts/non-scalar/generate_non_scalar_batch.py` is now a deterministic
+source-only packer with SHA-256
+`25ad842eadf0e27cec2cbbdd6de5679a9ceecffdff36239bd5dce46a73eca823`.
+It preserves each authenticated Row body and old fully-qualified theorem,
+adding only the explicit original-namespace terminator required when bodies
+are concatenated. Its canonical manifest binds plan, generator, checker, raw
+source, body spans, batch offsets, coverage and hashes; it contains no proof
+completion flag. Root independently ran its 10 private structural and tamper
+tests (11.770 seconds, all OK), including exact 2-row and 5-row samples. The
+samples and independent checker are private under
+`.scratch/non-scalar-batch-codegen/`; no batch Lean process has run yet.
+
+The planned controller integration is the reviewed Root/proof publication
+route: after generator `--check` and the independent checker, publish the
+authenticated Batch bytes atomically to their canonical Root/proof module path,
+keep manifests and logs private, and compile only that Batch artifact. The
+interval must import exactly the Batch covering its rows (never both Batch and
+covered Rows), while retaining the old row theorem names and checking one
+standard-only axiom report per row. This integration and its first real batch
+compile remain pending; the source packer is not itself a certificate.
