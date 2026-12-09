@@ -261,12 +261,26 @@ definitions and a direct `List.Forall` conjunction instead of dependent local
 index substitution or increased heartbeats. `DivisibleShardSupport` connects
 all `p ∣ b` rows at seven and thirteen to their exact `(1,2)` certificates.
 
-Full private or generated-row probes for rows 20, 70, 554, 4591, 133631 and
-133639 passed at default heartbeats with standard-only axioms. The bounded
-row-133627 probe also checks its actual matrix row and divisible local factors.
-The current checker independently re-audited all 250 legacy row and interval
-sources (using a private comparison that omits only their already diagnosed
-anonymous qualified-namespace `end`), all thirteen new tail-row intervals and
-both new large-place intervals. **The complete 250-row and tail intervals are
-not verified merely because their sources are generated or committed; their
-full Lean receipts are still in progress.** No `[0,133640)` relation is claimed.
+The independent checker has audited all four generated intervals and all 263
+row sources. The full interval gate is now verified, not merely source-checked.
+All 250 individual rows 20–269 compiled at default heartbeats with standard-only
+axioms; their maximum wall time and RSS were 8.72 seconds and 7,920,624 KiB.
+Root compared every current row with its compiled receipt: except for the
+64-hex-digit generator-version comment, all proof and data bytes were identical,
+and every reported private `.olean` hash matched. All three current intervals
+likewise match the compiled explicit-end copies apart from that comment.
+
+The only stale-interval issue was Lean 4.36 requiring an explicit name after a
+qualified namespace's `end`, not a mathematical or resource failure. The fixed
+intervals and the balanced `Gate20_270` compiled RC0. The exact endpoint is
+`Elkies28.NonScalar.GeneratedShards.Gate20_270.ordinaryPiOn_20_270 :
+OrdinaryPiOn 20 270`; it and `ordinaryPiOn_20_170` have only `propext`,
+`Classical.choice` and `Quot.sound`. The aggregate took 6.44 seconds with
+8,567,888 KiB maximum RSS. Evidence is retained privately in
+`.scratch/non-scalar-interval-gate/continuation-complete.json`, its 250-row
+receipt ledger and the final aggregate log.
+
+The thirteen tail rows and the two large-place rows also have complete compiled
+row certificates. **The full `[0,133640)` interval and all remaining row
+intervals are still open; this is not an ordinary-generation or rank theorem.**
+The bounded Lake/project-artifact driver is the next production-control task.
