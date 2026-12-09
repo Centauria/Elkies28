@@ -14,6 +14,7 @@
 
 # Local logs, replay streams and verification receipts
 *.log
+*.log.previous-*
 *.partial.*
 *.verified.json
 **/run.jsonl
