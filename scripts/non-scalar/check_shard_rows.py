@@ -60,11 +60,36 @@ def block(column: int) -> str:
     return f"R{start:05d}R{min(start + 1000, 92638):05d}"
 
 
+ROOT_CERT_FAMILIES = {"ordinary", "large48463Ramified", "large48463Simple"}
+
+
+def is_root_cert(entry: dict) -> bool:
+    return entry["family"] in ROOT_CERT_FAMILIES
+
+
 def local_name(entry: dict) -> str:
     if entry["family"] == "ordinary":
         return f"ordinary_{entry['retained']:05d}"
     return entry["family"]
 
+
+def root_cert_reference(column: int, declaration: str) -> str:
+    if column >= 92638:
+        raise RuntimeError(f"root certificate has auxiliary column {column}")
+    if column in (4899, 4900):
+        declarations = {
+            "rootCert": f"cert{column}",
+            "ordinaryPrime": f"ordinaryPrime{column}_eq_cert",
+            "ordinaryPrime_absNorm": f"ordinaryPrime{column}_absNorm",
+        }
+        require(declaration in declarations,
+                f"unsupported large certificate declaration {declaration}")
+        return f"Elkies28.NonScalar.Large48463RootCert.{declarations[declaration]}"
+    if declaration not in ("rootCert", "ordinaryPrime", "ordinaryPrime_absNorm"):
+        raise RuntimeError(f"unsupported root certificate declaration {declaration}")
+    leaf = (f"ordinaryPrime_{column:05d}_absNorm" if declaration == "ordinaryPrime_absNorm"
+            else f"{declaration}_{column:05d}")
+    return f"Elkies28.NonScalar.GeneratedColumns.Blocks.{block(column)}.{leaf}"
 
 def normalize_extensions(text: str, prefix: str, expected: list[int]) -> str:
     """Replace checked named Fin definitions by their literal representations."""
@@ -112,7 +137,7 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
                 f"row {number}: wrong generator hash")
         source_text = text
         expected_ordinary = [entry["retained"] for entry in row["scaledEntries"]
-                             if entry["family"] == "ordinary"]
+                             if is_root_cert(entry)]
         text = normalize_extensions(text, prefix, expected_ordinary)
         require(FORBIDDEN.search(text) is None, f"row {number}: forbidden construct")
         require("import NonScalar.ShardRowSupport" in text and
@@ -144,7 +169,7 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
                 "Elkies28.NonScalar.ClassRowBridge.encodeSignedRow" in text,
                 f"row {number}: missing actual matrix decode")
         expected_positions = [entry["retained"] for entry in row["scaledEntries"]
-                              if entry["family"] == "ordinary"]
+                              if is_root_cert(entry)]
         positions_text = re.search(
             rf"^def {prefix}_ordinaryPositions .*? := (\[.*?\])$", text, re.M | re.S
         )
@@ -152,6 +177,19 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
         positions = [int(value) for value in re.findall(r"⟨(\d+), by decide⟩",
                                                        positions_text.group(1))]
         require(positions == expected_positions, f"row {number}: ordinary positions mismatch")
+        certificates_text = re.search(
+            rf"^def {prefix}_ordinaryCertificates : List RootCert := \[(.*?)\]$",
+            text, re.M | re.S,
+        )
+        require(certificates_text is not None,
+                f"row {number}: missing ordinary certificate list")
+        certificate_references = re.findall(
+            r"Elkies28\.NonScalar\.[A-Za-z0-9_.]+", certificates_text.group(1)
+        )
+        expected_references = [root_cert_reference(entry["retained"], "rootCert")
+                               for entry in row["scaledEntries"] if is_root_cert(entry)]
+        require(certificate_references == expected_references,
+                f"row {number}: ordinary certificate order/references mismatch")
         for entry in row["scaledEntries"]:
             column, exponent = entry["retained"], entry["exponent"]
             name = local_name(entry)
@@ -161,20 +199,22 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
             require(re.search(target, text) is not None,
                     f"row {number}: missing/exponent-mismatched local theorem {name}")
             local_occurrences += 1
-            if entry["family"] == "ordinary":
+            if is_root_cert(entry):
                 ordinary_occurrences += 1
                 require(f"simp only [{prefix}_ext_{column:05d}]" in source_text,
                         f"row {number}: missing named-Fin local reduction at {column}")
-                block_name = block(column)
-                used_blocks.add(block_name)
-                require(f"import NonScalar.GeneratedColumns.Blocks.{block_name}" in text,
-                        f"row {number}: missing block import {block_name}")
-                qualified = f"GeneratedColumns.Blocks.{block_name}."
-                for declaration in (f"rootCert_{column:05d}",
-                                    f"ordinaryPrime_{column:05d}",
-                                    f"ordinaryPrime_{column:05d}_absNorm"):
-                    require(qualified + declaration in text,
-                            f"row {number}: missing actual column reference {declaration}")
+                if entry["family"] == "ordinary":
+                    block_name = block(column)
+                    used_blocks.add(block_name)
+                    require(f"import NonScalar.GeneratedColumns.Blocks.{block_name}" in text,
+                            f"row {number}: missing block import {block_name}")
+                else:
+                    require("import NonScalar.Large48463RootCert" in text,
+                            f"row {number}: missing large root-certificate import")
+                for declaration in ("rootCert", "ordinaryPrime", "ordinaryPrime_absNorm"):
+                    qualified = root_cert_reference(column, declaration)
+                    require(qualified in text,
+                            f"row {number}: missing actual column reference {qualified}")
         norm_section = source_text.split(f"theorem {prefix}_scaled_absNorm", 1)[1].split(
             f"def {prefix}_certificate", 1
         )[0]

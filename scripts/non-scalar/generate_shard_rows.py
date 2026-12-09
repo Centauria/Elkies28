@@ -51,6 +51,21 @@ RAW_ONLY_FAMILIES = SMALL_FAMILIES | {
     "seventeenSimple", "nineteenSimple",
 }
 AUX_FAMILIES = {"quadraticSeven", "quadraticEleven", "quadraticThirteen"}
+LARGE48463_ROOT_CERTS = {
+    "large48463Ramified": {
+        "column": 4899, "p": 48463, "rawRoot": 34187, "translatedRoot": 5956,
+        "ramificationIndex": 2, "cert": "cert4899",
+        "ordinaryPrime": "ordinaryPrime4899_eq_cert",
+        "ordinaryPrimeAbsNorm": "ordinaryPrime4899_absNorm",
+    },
+    "large48463Simple": {
+        "column": 4900, "p": 48463, "rawRoot": 20044, "translatedRoot": 36551,
+        "ramificationIndex": 1, "cert": "cert4900",
+        "ordinaryPrime": "ordinaryPrime4900_eq_cert",
+        "ordinaryPrimeAbsNorm": "ordinaryPrime4900_absNorm",
+    },
+}
+ROOT_CERT_FAMILIES = {"ordinary", *LARGE48463_ROOT_CERTS}
 THREE_CERT = {
     "threeFirst": ("002", "cert002", "primeOfCert002"),
     "threeSecond": ("003", "cert003", "primeOfCert003"),
@@ -134,6 +149,21 @@ def cert_ref(column: int, declaration: str) -> str:
     return f"Elkies28.NonScalar.GeneratedColumns.Blocks.{block(column)}.{name}"
 
 
+def is_root_cert(entry: dict[str, Any]) -> bool:
+    return entry["family"] in ROOT_CERT_FAMILIES
+
+
+def root_cert_ref(entry: dict[str, Any], declaration: str) -> str:
+    family, column = entry["family"], entry["retained"]
+    if family == "ordinary":
+        return cert_ref(column, declaration)
+    spec = LARGE48463_ROOT_CERTS[family]
+    require(column == spec["column"], f"wrong large 48463 column at {column}")
+    name = {"rootCert": spec["cert"], "ordinaryPrime": spec["ordinaryPrime"],
+            "ordinaryPrime_absNorm": spec["ordinaryPrimeAbsNorm"]}[declaration]
+    return f"Elkies28.NonScalar.Large48463RootCert.{name}"
+
+
 def fin(column: int) -> str:
     return f"⟨{column}, by decide⟩"
 
@@ -151,7 +181,7 @@ def fmt_scaled_entries(row: dict[str, Any]) -> str:
 
     def coordinate(x: dict[str, Any]) -> str:
         j = x["retained"]
-        return f"{pre}_ext_{j:05d}" if x["family"] == "ordinary" else fin(j)
+        return f"{pre}_ext_{j:05d}" if is_root_cert(x) else fin(j)
 
     entries = row["scaledEntries"]
     if not entries:
@@ -181,7 +211,7 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
     }
     require(plan["summary"] == computed_summary, "summary mismatch")
     c1, k = plan["constants"]["c1"], plan["constants"]["k"]
-    ordinary_used: set[int] = set()
+    generated_ordinary_used: set[int] = set()
     for row in plan["rows"]:
         a, b = row["a"], row["b"]
         require(b != 0 and a != 0, f"zero scalar row {row['row']}")
@@ -192,17 +222,26 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
         require(len(raw) == len(row["rawEntries"]), f"duplicate raw row {row['row']}")
         require(list(raw) == sorted(raw), f"unsorted raw row {row['row']}")
         for x in row["rawEntries"]:
-            require(x["family"] in RAW_ONLY_FAMILIES,
-                    f"unsupported raw family {x['family']} at row {row['row']}")
+            family = x["family"]
+            require(family in RAW_ONLY_FAMILIES | ROOT_CERT_FAMILIES,
+                    f"unsupported raw family {family} at row {row['row']}")
             require(x["c1Correction"] == BASE_DEN.get(x["retained"], 0),
                     f"raw denominator correction row {row['row']} retained {x['retained']}")
             require(x["scaledExponent"] == x["exponent"] + x["c1Correction"],
                     f"raw correction row {row['row']} retained {x['retained']}")
-            if x["family"] in ("large48463Ramified", "large48463Simple") or x["p"] == 48463:
-                raise RuntimeError(f"unsupported 48463 family at row {row['row']}")
-            if x["family"] == "ordinary":
+            if x["p"] == 48463 and family not in LARGE48463_ROOT_CERTS:
+                raise RuntimeError(f"mislabeled 48463 family {family} at row {row['row']}")
+            if family == "ordinary":
                 require(x["p"] >= 29, f"small ordinary prime row {row['row']}")
                 require(b % x["p"] != 0, f"ordinary p divides b at row {row['row']}")
+            elif family in LARGE48463_ROOT_CERTS:
+                spec = LARGE48463_ROOT_CERTS[family]
+                require((x["original"], x["retained"], x["p"], x["root"],
+                         x["ramificationIndex"], x["rootModel"]) ==
+                        (spec["column"], spec["column"], spec["p"], spec["translatedRoot"],
+                         spec["ramificationIndex"], "theta"),
+                        f"wrong {family} source data at row {row['row']}")
+                require(b % spec["p"] != 0, f"48463 divides b at row {row['row']}")
         scaled = {x["retained"]: x for x in row["scaledEntries"]}
         require(len(scaled) == len(row["scaledEntries"]), f"duplicate scaled row {row['row']}")
         require(list(scaled) == sorted(scaled), f"unsorted scaled row {row['row']}")
@@ -214,10 +253,10 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
                         f"bad auxiliary row {row['row']}")
                 require(exponent == BASE_DEN[retained], f"auxiliary exponent row {row['row']}")
                 continue
-            require(family in SMALL_FAMILIES | {"ordinary"} | set(DIVISIBLE_LINEAR),
+            require(family in SMALL_FAMILIES | ROOT_CERT_FAMILIES | set(DIVISIBLE_LINEAR),
                     f"unsupported scaled family {family} at row {row['row']}")
-            if family in ("large48463Ramified", "large48463Simple") or x["p"] == 48463:
-                raise RuntimeError(f"unsupported 48463 family at row {row['row']}")
+            if x["p"] == 48463 and family not in LARGE48463_ROOT_CERTS:
+                raise RuntimeError(f"mislabeled 48463 family {family} at row {row['row']}")
             if x["kind"] == "denominator":
                 require(retained not in raw and not x["rawPresent"] and x["rawExponent"] == 0,
                         f"denominator/raw mismatch row {row['row']} retained {retained}")
@@ -232,10 +271,17 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
                         f"scaled exponent mismatch row {row['row']} retained {retained}")
                 require(family == raw[retained]["family"],
                         f"family mismatch row {row['row']} retained {retained}")
-            if family == "ordinary":
-                require(x["p"] >= 29 and b % x["p"] != 0,
-                        f"unsupported ordinary local row {row['row']} retained {retained}")
-                ordinary_used.add(retained)
+            if is_root_cert(x):
+                require(b % x["p"] != 0,
+                        f"RootCert prime divides b at row {row['row']} retained {retained}")
+                if family == "ordinary":
+                    require(x["p"] >= 29,
+                            f"unsupported ordinary local row {row['row']} retained {retained}")
+                    generated_ordinary_used.add(retained)
+                else:
+                    spec = LARGE48463_ROOT_CERTS[family]
+                    require(retained == spec["column"] and x["p"] == spec["p"],
+                            f"wrong {family} local data at row {row['row']}")
             if family in DIVISIBLE_LINEAR:
                 p, expected_j, _ = DIVISIBLE_LINEAR[family]
                 require(divisible == p and retained == expected_j and exponent == 1 and
@@ -249,7 +295,7 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
         } | {j for j, correction in BASE_DEN.items() if j not in raw and correction > 0}
         require(set(scaled) == expected_scaled, f"scaled coverage row {row['row']}")
     # Refuse a typo in a generated block before producing a large shard.
-    for retained in sorted(ordinary_used):
+    for retained in sorted(generated_ordinary_used):
         path = ROOT / f"proof/NonScalar/GeneratedColumns/Blocks/{block(retained)}.lean"
         text = path.read_text()
         declarations = (
@@ -314,19 +360,22 @@ def render_local(row: dict[str, Any], entry: dict[str, Any]) -> list[str]:
     pre = f"row{r:05d}"
     family, j, e = entry["family"], entry["retained"], entry["exponent"]
     name = local_name(r, entry)
-    target_coordinate = f"{pre}_ext_{j:05d}" if family == "ordinary" else fin(j)
+    target_coordinate = f"{pre}_ext_{j:05d}" if is_root_cert(entry) else fin(j)
     target = (f"(ClassRowFinal.extendedPrime {target_coordinate}).asIdeal ^ {e} ∣\n"
               f"      Ideal.span {{scaledRaw {pre}_a {pre}_b}}")
     out = [f"/-- Actual {family} local certificate at retained {j}. -/",
            f"theorem {pre}_{name}_dvd : {target} := by"]
-    if family == "ordinary":
-        p, raw_root = entry["p"], entry["root"]
+    if is_root_cert(entry):
+        p = entry["p"]
+        raw_root = (entry["root"] if family == "ordinary"
+                    else LARGE48463_ROOT_CERTS[family]["rawRoot"])
         hprime = (f"by rw [ShardRowSupport.extendedPrime_eq_ordinaryPrime _ (by decide),\n"
-                  f"      {cert_ref(j, 'ordinaryPrime')}]")
+                  f"      {root_cert_ref(entry, 'ordinaryPrime')}]")
         out += [
             f"  simp only [{pre}_ext_{j:05d}]",
             f"  apply ShardRowSupport.extendedPrime_pow_dvd_span_of_cert",
-            f"    {pre}_a {pre}_b {fin(j)} {cert_ref(j, 'rootCert')} ({hprime}) {pre}_hab",
+            f"    {pre}_a {pre}_b {fin(j)} {root_cert_ref(entry, 'rootCert')}"
+            f" ({hprime}) {pre}_hab",
             f"  · change ¬ ({p} : ℤ) ∣ {pre}_b",
             f"    norm_num [{pre}_b]",
             f"  · change ({pre}_a : ZMod {p}) + ({pre}_b : ZMod {p}) * ({raw_root} : ZMod {p}) = 0",
@@ -447,13 +496,17 @@ def render_local(row: dict[str, Any], entry: dict[str, Any]) -> list[str]:
 def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: str) -> str:
     r, a, b = row["row"], row["a"], row["b"]
     pre = f"row{r:05d}"
-    ordinary = [x for x in row["scaledEntries"] if x["family"] == "ordinary"]
-    blocks = sorted({block(x["retained"]) for x in ordinary})
+    # Both large certificate families explicitly share the ordinary RootCert path.
+    root_cert_entries = [x for x in row["scaledEntries"] if is_root_cert(x)]
+    blocks = sorted({block(x["retained"]) for x in root_cert_entries
+                     if x["family"] == "ordinary"})
     c1, k = 64023127168000, 3436517841995946837496929249
     s = a * c1 - b * k
     dyadic_e = min(vp(s, 2), vp(b, 2))
     dyadic_s0, dyadic_b0 = s // 2**dyadic_e, b // 2**dyadic_e
     support_imports = ["import NonScalar.ShardRowSupport"]
+    if any(x["family"] in LARGE48463_ROOT_CERTS for x in root_cert_entries):
+        support_imports.append("import NonScalar.Large48463RootCert")
     if divisible_certificate_prime(row) is not None:
         support_imports.append("import NonScalar.DivisibleShardSupport")
     support_imports.append("import NonScalar.ClassRowBridge")
@@ -469,7 +522,7 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
         "set_option maxRecDepth 1000000", "",
         f"def {pre}_a : ℤ := {li(a)}", f"def {pre}_b : ℤ := {li(b)}",
         *[f"def {pre}_ext_{x['retained']:05d} : Fin 92641 := {fin(x['retained'])}"
-          for x in ordinary],
+          for x in root_cert_entries],
         f"def {pre}_scaledNorm : ℤ := {li(row['scaledNorm'])}", "",
         f"theorem {pre}_hab : {pre}_a ≠ 0 ∨ {pre}_b ≠ 0 := by",
         f"  norm_num [{pre}_a, {pre}_b]", "",
@@ -506,17 +559,17 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
         f"theorem {pre}_scaled_sorted : {pre}_scaled.Pairwise fun x y => x.1 < y.1 := by",
         "  decide +kernel", "",
         f"def {pre}_ordinaryPositions : List (Fin 92638) := [",
-        "    " + ", ".join(fin(x["retained"]) for x in ordinary) + "]", "",
+        "    " + ", ".join(fin(x["retained"]) for x in root_cert_entries) + "]", "",
         f"def {pre}_ordinaryCertificates : List RootCert := [",
-        "    " + ",\n    ".join(cert_ref(x["retained"], "rootCert") for x in ordinary) + "]", "",
+        "    " + ",\n    ".join(root_cert_ref(x, "rootCert") for x in root_cert_entries) + "]", "",
         f"theorem {pre}_ordinary_map :",
         f"    {pre}_ordinaryPositions.map K28OrdinaryPresentation.ordinaryPrime =",
         f"      {pre}_ordinaryCertificates.map primeOfCert := by",
         f"  simp only [{pre}_ordinaryPositions, {pre}_ordinaryCertificates,",
         "    List.map_cons, List.map_nil]",
     ]
-    if ordinary:
-        out += ["  rw [" + ",\n    ".join(cert_ref(x["retained"], "ordinaryPrime") for x in ordinary) + "]"]
+    if root_cert_entries:
+        out += ["  rw [" + ",\n    ".join(root_cert_ref(x, "ordinaryPrime") for x in root_cert_entries) + "]"]
     else:
         out += ["  rfl"]
     out += [
@@ -568,15 +621,16 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
         elif j >= 92638:
             out += [f"    exact ShardRowSupport.extendedPrime_absNorm_{j}"]
         else:
+            require(is_root_cert(entry), f"missing RootCert norm API for {family}")
             out += ["    rw [ShardRowSupport.extendedPrime_eq_ordinaryPrime _ (by decide)]",
-                    f"    exact {cert_ref(j, 'ordinaryPrime_absNorm')}"]
+                    f"    exact {root_cert_ref(entry, 'ordinaryPrime_absNorm')}"]
     out += [
         f"  rw [ShardRowSupport.absNorm_integralPrimePowerProduct, {pre}_norm_scaledRaw]",
         f"  simp only [{pre}_scaled, List.map_cons, List.map_nil, List.prod_cons, List.prod_nil]",
     ]
-    if ordinary:
+    if root_cert_entries:
         out += ["  simp only [" + ", ".join(
-            f"{pre}_ext_{x['retained']:05d}" for x in ordinary) + "]"]
+            f"{pre}_ext_{x['retained']:05d}" for x in root_cert_entries) + "]"]
     out += [
         "  rw [" + ", ".join(f"hnorm_{x['retained']:05d}" for x in row["scaledEntries"]) + "]",
         f"  norm_num [{pre}_scaledNorm]", "",
@@ -633,7 +687,8 @@ def render_interval(plan: dict[str, Any], shard: str, plan_sha: str, generator_s
             next_intervals.append((left[0], right[1], name))
         intervals = next_intervals
     out += [f"  exact {intervals[0][2]}", "",
-            f"#print axioms ordinaryPiOn_{start}_{stop}", "", "end", ""]
+            f"#print axioms ordinaryPiOn_{start}_{stop}", "",
+            f"end Elkies28.NonScalar.GeneratedShards.{shard}", ""]
     return "\n".join(out)
 
 

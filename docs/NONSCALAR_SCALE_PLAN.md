@@ -202,8 +202,10 @@ reports.
 and 4900 with the actual ramified/simple places above 48463, give absolute-norm
 and separation proofs, and expose ordinary `RootCert` wrappers. Root directly
 recompiled both modules at default heartbeats with standard-only axiom reports.
-The separate exact-order probes cover rows 554 and 4591; their generated full
-row certificates are still interval-verification work.
+The complete generated certificates for rows 554 and 4591, and their two
+one-row intervals, compiled directly at default heartbeats. Their `ordinaryPi`
+and interval reports use only `propext`, `Classical.choice` and `Quot.sound`;
+the generator and both sources also passed root's independent byte audit.
 
 The global retained-column generator has also been replayed and independently
 audited after removing all heartbeat overrides. Its final receipt is:
@@ -216,14 +218,13 @@ audited after removing all heartbeat overrides. Its final receipt is:
 - private plan SHA-256
   `4d88498bdf510e03bcd68dad679165b315ef3f8b949fe8abe098193efcb0401e`.
 
-The integrating agent compiled `Common`, `Special` and the representative
-`R04000R05000` block at default heartbeat settings in 5.67, 5.67 and 44.35
-seconds respectively; the block's maximum RSS was 8,207,852 KiB. The generator's
-byte check and the separate full-output/coverage audit both passed. This is not
-a full 93-block Lean build: `GeneratedColumns.All` remains deliberately
-uncompiled, and resource use for the complete column closure is still measured
-work. No `[20,70)` ordinaryPi theorem is claimed until its generated row modules
-and interval aggregate have passed Lean verification.
+All 93 blocks subsequently passed independent Lean compilation in two disjoint
+one-core/default-heartbeat streams. Every source and output hash matched the
+81.0 MB final generation; total elapsed work was 4,306.083 seconds, maximum RSS
+was 8,247,808 KiB, and representative reports contained only the standard three
+axioms. The combined 93-entry ledger has SHA-256
+`dbd2c733931ec93b4071a79157173bbd217c4c33667c2027353b28dcd632aef5a296`;
+`GeneratedColumns.All` remains deliberately uncompiled.
 
 ## Generic shard source checkpoint
 
@@ -234,9 +235,11 @@ common denominator factorization and the arbitrary-row certificate constructor.
 
 The parameterized row generator now accepts `--start`, `--stop`, `--plan`,
 `--out` and `--check`. Its SHA-256 is
-`c3f45615c813c718611e309382e2613003f976e18ac51e68916a63d0f31e7602`.
-The separate checker `scripts/non-scalar/check_shard_rows.py` (SHA-256
-`6802e2f00945c5d5a1efd3fd6aa18b121a12d4ca039c4c2c120d40bdc6cf573b`)
+`31bee73805e8098510f44c1c5a2cc75fce3ad7b1b671c8a6eeb6968d80741799`.
+It includes both large-place root certificates and emits the explicit qualified
+`end` required by Lean v4.36 for interval namespaces. The separate checker
+`scripts/non-scalar/check_shard_rows.py` (SHA-256
+`5d1d19357b1aa85d51449ca8639c5eb429d432c132f13bdcfc32f630e028c33f`)
 does not import the generator. Root replayed and independently checked both
 current outputs:
 
@@ -258,9 +261,12 @@ definitions and a direct `List.Forall` conjunction instead of dependent local
 index substitution or increased heartbeats. `DivisibleShardSupport` connects
 all `p ∣ b` rows at seven and thirteen to their exact `(1,2)` certificates.
 
-Full private or generated-row probes for rows 20, 70, 133631 and 133639 passed
-at default heartbeats with standard-only axioms. The bounded row-133627 probe
-also checks its actual matrix row and divisible local factors. **The complete
-intervals are not verified merely because their sources are generated or
-committed.** Final column artifacts and full per-row/interval Lean receipts
-remain required.
+Full private or generated-row probes for rows 20, 70, 554, 4591, 133631 and
+133639 passed at default heartbeats with standard-only axioms. The bounded
+row-133627 probe also checks its actual matrix row and divisible local factors.
+The current checker independently re-audited all 250 legacy row and interval
+sources (using a private comparison that omits only their already diagnosed
+anonymous qualified-namespace `end`), all thirteen new tail-row intervals and
+both new large-place intervals. **The complete 250-row and tail intervals are
+not verified merely because their sources are generated or committed; their
+full Lean receipts are still in progress.** No `[0,133640)` relation is claimed.
