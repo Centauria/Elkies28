@@ -576,6 +576,7 @@ class Environment:
                     f"external root has a colliding NonScalar package: {root}")
         self.generic_artifacts = self.data.get("genericArtifacts", [])
         require(type(self.generic_artifacts) is list, "genericArtifacts must be a list")
+        self.generic_by_id: dict[str, dict[str, Any]] = {}
         self.generic_by_module: dict[str, dict[str, Any]] = {}
         self.generic_by_path: dict[str, dict[str, Any]] = {}
         expected_shared: list[dict[str, str]] = []
@@ -586,6 +587,11 @@ class Environment:
             path = Path(record["path"])
             require(path.is_absolute() and not PART_RE.search(path.name),
                     f"orphan/partial generic artifact: {path}")
+            # Preserve the legacy last-wins ID lookup, but do not rebuild a
+            # 134k-entry dictionary for every receipt/closure verification.
+            # These manifest records are immutable after Environment init;
+            # CONTENT.verify below still rechecks the current file every time.
+            self.generic_by_id[record["id"]] = record
             require(record["rootId"] in self.external_roots,
                     f"unknown artifact root: {record['rootId']}")
             root = self.external_roots[record["rootId"]]
@@ -830,9 +836,8 @@ class Environment:
         return sorted(record["id"] for record in bundle)
 
     def validate_external_ids(self, artifact_ids: Iterable[str]) -> None:
-        by_id = {record["id"]: record for record in self.generic_artifacts}
         for artifact_id in artifact_ids:
-            record = by_id.get(artifact_id)
+            record = self.generic_by_id.get(artifact_id)
             require(record is not None, f"unknown generic artifact id: {artifact_id}")
             CONTENT.verify(Path(record["path"]), record["sha256"])
 
@@ -1508,8 +1513,8 @@ def valid_receipt(job: Job, path: Path, environment: Environment,
     try:
         job.dependency_fingerprints = dependency_fingerprints
         closure = prepare_lean(job, environment) if job.is_lean else None
-        if job.is_lean:
-            compute_fingerprint(job, environment)
+        # prepare_lean has already bound closureSha256 and recomputed the job
+        # fingerprint; doing it here again cannot add a filesystem check.
         receipt = load_json(path)
         if (receipt.get("schema") != RECEIPT_SCHEMA or
                 receipt.get("driverSha256") != DRIVER_SHA256 or receipt.get("id") != job.id or
