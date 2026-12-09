@@ -31,6 +31,16 @@ QC = -34204047183877252430617691343556174395562524645130029485840263956366070909
 BASIS_DEN = 5230988218979450344035818867738487706759578760811828636017440945759885024494436
 BASIS_C = -10461976437958900688071637735476975413519157521623657272034881891519770048988872
 BASIS_B = -285408176577074155876027850088370385791007719995434048
+MID_D = -69043295714402138353376748510210837676894689434302674
+MID_C0 = -477846132838016545483767311994021463925059998869756371697804672685402165684154843
+MID_C1 = 1286292667421777548566287022027195060870
+C1 = 64023127168000
+K = 3436517841995946837496929249
+DIVISIBLE_LINEAR = {
+    "sevenLinear": (7, 8, 3),
+    "thirteenLinear": (13, 10, 4),
+}
+DIVISIBLE_AUX = {"quadraticSeven": 7, "quadraticThirteen": 13}
 SMALL_FAMILIES = {
     "twoFirst", "twoSecond", "threeFirst", "threeSecond", "threeThird",
     "fiveFirst", "fiveSecond", "fiveThird", "seventeenRamified",
@@ -76,6 +86,41 @@ def vp(value: int, prime: int) -> int:
     return result
 
 
+def mid_residue(a: int, b: int, root: int) -> int:
+    return a * MID_D * C1 - b * (MID_D * K + MID_C0 + root * MID_C1 + root * root)
+
+
+def divisible_certificate_prime(row: dict[str, Any]) -> int | None:
+    """Authenticate the narrow p|b tail path; ordinary rows return None."""
+    r, a, b = row["row"], row["a"], row["b"]
+    candidates = [p for p in (7, 13) if b % p == 0]
+    require(len(candidates) <= 1, f"ambiguous divisible prime row {r}")
+    if not candidates:
+        return None
+    p = candidates[0]
+    family = "sevenLinear" if p == 7 else "thirteenLinear"
+    j, root = (8, 3) if p == 7 else (10, 4)
+    aux = 92638 if p == 7 else 92640
+    s, norm = row["scaledLinear"], row["scaledNorm"]
+    require(s % p == 0, f"scaledLinear not divisible by {p} at row {r}")
+    require(vp(norm, p) == 5, f"scaled norm digit is not five at row {r}")
+    residue = mid_residue(a, b, root)
+    require(residue % p == 0 and residue % (p * p) != 0,
+            f"bad divisible second-order residue at row {r}")
+    linear = [x for x in row["scaledEntries"] if x["retained"] == j]
+    quadratic = [x for x in row["scaledEntries"] if x["retained"] == aux]
+    require(len(linear) == 1 and linear[0]["family"] == family and
+            linear[0]["exponent"] == 1 and linear[0]["p"] == p,
+            f"missing divisible linear exponent one at row {r}")
+    require(len(quadratic) == 1 and quadratic[0]["exponent"] == 2,
+            f"missing divisible quadratic exponent two at row {r}")
+    raw = [x for x in row["rawEntries"] if x["retained"] == j]
+    require(len(raw) == 1 and raw[0]["family"] == family and
+            raw[0]["exponent"] == -1 and raw[0]["scaledExponent"] == 1,
+            f"divisible linear raw exponent is not minus one at row {r}")
+    return p
+
+
 def block(column: int) -> str:
     start = column // 1000 * 1000
     stop = min(start + 1000, 92638)
@@ -98,6 +143,21 @@ def fmt_entries(entries: list[dict[str, Any]], exponent: str) -> str:
         return "[]"
     return "[\n    " + ",\n    ".join(
         f"({fin(x['retained'])}, {li(x[exponent])})" for x in entries
+    ) + "\n  ]"
+
+
+def fmt_scaled_entries(row: dict[str, Any]) -> str:
+    pre = f"row{row['row']:05d}"
+
+    def coordinate(x: dict[str, Any]) -> str:
+        j = x["retained"]
+        return f"{pre}_ext_{j:05d}" if x["family"] == "ordinary" else fin(j)
+
+    entries = row["scaledEntries"]
+    if not entries:
+        return "[]"
+    return "[\n    " + ",\n    ".join(
+        f"({coordinate(x)}, {li(x['exponent'])})" for x in entries
     ) + "\n  ]"
 
 
@@ -125,6 +185,8 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
     for row in plan["rows"]:
         a, b = row["a"], row["b"]
         require(b != 0 and a != 0, f"zero scalar row {row['row']}")
+        require(b % 11 != 0, f"unsupported eleven divides b at row {row['row']}")
+        divisible = divisible_certificate_prime(row)
         require(row["scaledLinear"] == a * c1 - b * k, f"scaledLinear row {row['row']}")
         raw = {x["retained"]: x for x in row["rawEntries"]}
         require(len(raw) == len(row["rawEntries"]), f"duplicate raw row {row['row']}")
@@ -152,7 +214,7 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
                         f"bad auxiliary row {row['row']}")
                 require(exponent == BASE_DEN[retained], f"auxiliary exponent row {row['row']}")
                 continue
-            require(family in SMALL_FAMILIES | {"ordinary"},
+            require(family in SMALL_FAMILIES | {"ordinary"} | set(DIVISIBLE_LINEAR),
                     f"unsupported scaled family {family} at row {row['row']}")
             if family in ("large48463Ramified", "large48463Simple") or x["p"] == 48463:
                 raise RuntimeError(f"unsupported 48463 family at row {row['row']}")
@@ -174,6 +236,11 @@ def validate(plan: dict[str, Any], start: int, stop: int) -> None:
                 require(x["p"] >= 29 and b % x["p"] != 0,
                         f"unsupported ordinary local row {row['row']} retained {retained}")
                 ordinary_used.add(retained)
+            if family in DIVISIBLE_LINEAR:
+                p, expected_j, _ = DIVISIBLE_LINEAR[family]
+                require(divisible == p and retained == expected_j and exponent == 1 and
+                        x["p"] == p and x["kind"] == "raw",
+                        f"non-divisible or unsupported scaled {family} at row {row['row']}")
         # Derive support from the actual signed row and the common denominator.
         # A raw entry can cancel a baseline denominator contribution completely.
         expected_scaled = {
@@ -225,12 +292,30 @@ def local_name(row: int, entry: dict[str, Any]) -> str:
     return family
 
 
+def render_divisible_arguments(row: dict[str, Any]) -> list[str]:
+    """Discharge hb, hs, hx, the second-order residue, and exact norm digit."""
+    pre = f"row{row['row']:05d}"
+    return [
+        f"  · norm_num [{pre}_b]",
+        f"  · norm_num [{pre}_a, {pre}_b, K28Cubic.c1, K28Cubic.k]",
+        f"  · exact {pre}_ne_zero",
+        "  · norm_num [QuadraticScaledLocal.midResidue, QuadraticScaledLocal.midD,",
+        "      QuadraticScaledLocal.midC0, QuadraticScaledLocal.midC1,",
+        f"      {pre}_a, {pre}_b, K28Cubic.c1, K28Cubic.k]",
+        f"  · rw [Ideal.absNorm_span_singleton, {pre}_norm_scaledRaw]",
+        f"    norm_num [{pre}_scaledNorm]",
+        f"  · rw [Ideal.absNorm_span_singleton, {pre}_norm_scaledRaw]",
+        f"    norm_num [{pre}_scaledNorm]",
+    ]
+
+
 def render_local(row: dict[str, Any], entry: dict[str, Any]) -> list[str]:
     r, a, b = row["row"], row["a"], row["b"]
     pre = f"row{r:05d}"
     family, j, e = entry["family"], entry["retained"], entry["exponent"]
     name = local_name(r, entry)
-    target = (f"(ClassRowFinal.extendedPrime {fin(j)}).asIdeal ^ {e} ∣\n"
+    target_coordinate = f"{pre}_ext_{j:05d}" if family == "ordinary" else fin(j)
+    target = (f"(ClassRowFinal.extendedPrime {target_coordinate}).asIdeal ^ {e} ∣\n"
               f"      Ideal.span {{scaledRaw {pre}_a {pre}_b}}")
     out = [f"/-- Actual {family} local certificate at retained {j}. -/",
            f"theorem {pre}_{name}_dvd : {target} := by"]
@@ -239,6 +324,7 @@ def render_local(row: dict[str, Any], entry: dict[str, Any]) -> list[str]:
         hprime = (f"by rw [ShardRowSupport.extendedPrime_eq_ordinaryPrime _ (by decide),\n"
                   f"      {cert_ref(j, 'ordinaryPrime')}]")
         out += [
+            f"  simp only [{pre}_ext_{j:05d}]",
             f"  apply ShardRowSupport.extendedPrime_pow_dvd_span_of_cert",
             f"    {pre}_a {pre}_b {fin(j)} {cert_ref(j, 'rootCert')} ({hprime}) {pre}_hab",
             f"  · change ¬ ({p} : ℤ) ∣ {pre}_b",
@@ -320,24 +406,39 @@ def render_local(row: dict[str, Any], entry: dict[str, Any]) -> list[str]:
             f"    ShardRowSupport.{api}_pow_dvd_span {pre}_a {pre}_b",
             f"      {pre}_{name}_cert {pre}_{name}_cert_valid",
         ]
+    elif family in DIVISIBLE_LINEAR:
+        short = "seven" if family == "sevenLinear" else "thirteen"
+        require(b % (7 if short == "seven" else 13) == 0,
+                f"scaled {family} without p divides b at row {r}")
+        out += [
+            f"  apply DivisibleShardSupport.{short}Linear_pow_dvd_span_of_divisible",
+            f"    {pre}_a {pre}_b",
+        ] + render_divisible_arguments(row)
     elif family in AUX_FAMILIES:
         short = {"quadraticSeven": "seven", "quadraticEleven": "eleven",
                  "quadraticThirteen": "thirteen"}[family]
-        power = {"seven": "sq", "eleven": "", "thirteen": "sq"}[short]
-        wrapper = (f"{short}_quadratic_{power + '_' if power else ''}dvd_span")
-        aux = {"seven": "92638", "eleven": "92639", "thirteen": "92640"}[short]
-        linear = {"seven": "Seven", "eleven": "Eleven", "thirteen": "Thirteen"}[short]
-        out += [
-            f"  rw [ClassRowFinal.extendedPrime_aux_{aux}]",
-            f"  apply QuadraticScaledLocal.{wrapper}",
-            f"  · norm_num [QuadraticScaledLocal.{linear}LinearCertificate,",
-            "      QuadraticScaledLocal.midResidue, QuadraticScaledLocal.midD,",
-            f"      QuadraticScaledLocal.midC0, QuadraticScaledLocal.midC1, {pre}_a, {pre}_b,",
-            "      K28Cubic.c1, K28Cubic.k]",
-            f"  · exact {pre}_ne_zero",
-            f"  · rw [QuadraticScaledLocal.absNorm_span_scaledRaw, {pre}_norm_scaledRaw]",
-            f"    norm_num [{pre}_scaledNorm]",
-        ]
+        p = {"seven": 7, "eleven": 11, "thirteen": 13}[short]
+        if short in ("seven", "thirteen") and b % p == 0:
+            wrapper = f"{short}Quadratic_sq_dvd_span_of_divisible"
+            out += [
+                f"  apply DivisibleShardSupport.{wrapper} {pre}_a {pre}_b",
+            ] + render_divisible_arguments(row)
+        else:
+            power = {"seven": "sq", "eleven": "", "thirteen": "sq"}[short]
+            wrapper = (f"{short}_quadratic_{power + '_' if power else ''}dvd_span")
+            aux = {"seven": "92638", "eleven": "92639", "thirteen": "92640"}[short]
+            linear = {"seven": "Seven", "eleven": "Eleven", "thirteen": "Thirteen"}[short]
+            out += [
+                f"  rw [ClassRowFinal.extendedPrime_aux_{aux}]",
+                f"  apply QuadraticScaledLocal.{wrapper}",
+                f"  · norm_num [QuadraticScaledLocal.{linear}LinearCertificate,",
+                "      QuadraticScaledLocal.midResidue, QuadraticScaledLocal.midD,",
+                f"      QuadraticScaledLocal.midC0, QuadraticScaledLocal.midC1, {pre}_a, {pre}_b,",
+                "      K28Cubic.c1, K28Cubic.k]",
+                f"  · exact {pre}_ne_zero",
+                f"  · rw [QuadraticScaledLocal.absNorm_span_scaledRaw, {pre}_norm_scaledRaw]",
+                f"    norm_num [{pre}_scaledNorm]",
+            ]
     else:
         raise RuntimeError(f"no local renderer for {family}")
     return out + [""]
@@ -352,12 +453,14 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
     s = a * c1 - b * k
     dyadic_e = min(vp(s, 2), vp(b, 2))
     dyadic_s0, dyadic_b0 = s // 2**dyadic_e, b // 2**dyadic_e
+    support_imports = ["import NonScalar.ShardRowSupport"]
+    if divisible_certificate_prime(row) is not None:
+        support_imports.append("import NonScalar.DivisibleShardSupport")
+    support_imports.append("import NonScalar.ClassRowBridge")
     out = [
         "-- Generated by scripts/non-scalar/generate_shard_rows.py; do not edit.",
         f"-- source-plan-sha256 {plan_sha}", f"-- generator-sha256 {generator_sha}",
-        "import NonScalar.ShardRowSupport",
-        "import NonScalar.ClassRowBridge",
-    ] + [f"import NonScalar.GeneratedColumns.Blocks.{x}" for x in blocks] + [
+    ] + support_imports + [f"import NonScalar.GeneratedColumns.Blocks.{x}" for x in blocks] + [
         "", f"namespace Elkies28.NonScalar.GeneratedShards.{shard}.Row{r:05d}", "",
         "open Polynomial NumberField IsDedekindDomain",
         "open Elkies28 Elkies28.K28RowSixteen Elkies28.K28CompactRoot",
@@ -365,6 +468,8 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
         "open Elkies28.NonScalar.PrimeBridge", "", "noncomputable section", "",
         "set_option maxRecDepth 1000000", "",
         f"def {pre}_a : ℤ := {li(a)}", f"def {pre}_b : ℤ := {li(b)}",
+        *[f"def {pre}_ext_{x['retained']:05d} : Fin 92641 := {fin(x['retained'])}"
+          for x in ordinary],
         f"def {pre}_scaledNorm : ℤ := {li(row['scaledNorm'])}", "",
         f"theorem {pre}_hab : {pre}_a ≠ 0 ∨ {pre}_b ≠ 0 := by",
         f"  norm_num [{pre}_a, {pre}_b]", "",
@@ -382,7 +487,7 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
         f"def {pre}_signed : List (Fin 92638 × ℤ) := {fmt_entries(row['rawEntries'], 'exponent')}", "",
         f"def {pre}_raw : List (Fin 92641 × ℤ) := {fmt_entries(row['rawEntries'], 'exponent')}", "",
         f"def {pre}_den : List (Fin 92641 × ℕ) := ShardRowSupport.shardDenominatorList", "",
-        f"def {pre}_scaled : List (Fin 92641 × ℕ) := {fmt_entries(row['scaledEntries'], 'exponent')}", "",
+        f"def {pre}_scaled : List (Fin 92641 × ℕ) := {fmt_scaled_entries(row)}", "",
         f"theorem {pre}_decode :",
         f"    Elkies28.PackedCSR.decode 131072 32 (FullData.rowCode {r}) =",
         f"      Elkies28.NonScalar.ClassRowBridge.encodeSignedRow {pre}_signed := by",
@@ -436,12 +541,19 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
         f"theorem {pre}_scaled_dvd : ∀ p ∈ {pre}_scaled,",
         "    (ClassRowFinal.extendedPrime p.1).asIdeal ^ p.2 ∣",
         f"      Ideal.span {{scaledRaw {pre}_a {pre}_b}} := by",
-        "  intro p hp",
-        f"  simp only [{pre}_scaled, List.mem_cons, List.not_mem_nil, or_false] at hp",
-        "  rcases hp with " + "|".join(["rfl"] * len(row["scaledEntries"])),
+        "  apply (List.forall_iff_forall_mem",
+        "    (p := fun q : Fin 92641 × Nat =>",
+        "      (ClassRowFinal.extendedPrime q.1).asIdeal ^ q.2 ∣",
+        f"        Ideal.span {{scaledRaw {pre}_a {pre}_b}})).mp",
+        f"  simp only [{pre}_scaled, List.Forall]",
     ]
-    for entry in row["scaledEntries"]:
-        out += [f"  · exact {pre}_{local_name(r, entry)}_dvd"]
+    certificates = [f"{pre}_{local_name(r, x)}_dvd" for x in row["scaledEntries"]]
+    if certificates:
+        out += ["  exact ⟨"]
+        out += [f"    {certificate}," for certificate in certificates[:-1]]
+        out += [f"    {certificates[-1]}", "  ⟩"]
+    else:
+        out += ["  trivial"]
     out += ["", f"theorem {pre}_scaled_absNorm :",
             f"    (K28NonScalar.integralPrimePowerProduct ClassRowFinal.extendedPrime {pre}_scaled).absNorm =",
             f"      (Algebra.norm ℤ (scaledRaw {pre}_a {pre}_b)).natAbs := by"]
@@ -461,6 +573,11 @@ def render_row(row: dict[str, Any], shard: str, plan_sha: str, generator_sha: st
     out += [
         f"  rw [ShardRowSupport.absNorm_integralPrimePowerProduct, {pre}_norm_scaledRaw]",
         f"  simp only [{pre}_scaled, List.map_cons, List.map_nil, List.prod_cons, List.prod_nil]",
+    ]
+    if ordinary:
+        out += ["  simp only [" + ", ".join(
+            f"{pre}_ext_{x['retained']:05d}" for x in ordinary) + "]"]
+    out += [
         "  rw [" + ", ".join(f"hnorm_{x['retained']:05d}" for x in row["scaledEntries"]) + "]",
         f"  norm_num [{pre}_scaledNorm]", "",
         f"def {pre}_certificate : RowScaledCertificate ClassRowFinal.extendedPrime (Fin.castAdd 3) id :=",

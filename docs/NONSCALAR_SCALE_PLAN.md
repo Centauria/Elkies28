@@ -227,9 +227,9 @@ common denominator factorization and the arbitrary-row certificate constructor.
 
 The parameterized row generator now accepts `--start`, `--stop`, `--plan`,
 `--out` and `--check`. Its SHA-256 is
-`b21eba4dfe2c73ee5267520f635863e75a4df5c0828729d65ca8788c6798d2d2`.
+`c3f45615c813c718611e309382e2613003f976e18ac51e68916a63d0f31e7602`.
 The separate checker `scripts/non-scalar/check_shard_rows.py` (SHA-256
-`2cb4f4cb3ee331615ba0350a3182727452018a6048c791ec3f9ae86e8d47a896`)
+`6802e2f00945c5d5a1efd3fd6aa18b121a12d4ca039c4c2c120d40bdc6cf573b`)
 does not import the generator. Root replayed and independently checked both
 current outputs:
 
@@ -240,12 +240,20 @@ current outputs:
 - `[170,270)`: 100 row modules and one balanced interval module, 2,167 local
   occurrences, 1,222 ordinary occurrences and 92 referenced column blocks.
 
+- `[133627,133640)`: 13 row modules and one balanced interval module, 276 local
+  occurrences, 146 ordinary occurrences and 49 referenced column blocks.
+
 These checks compare every generated `a,b`, signed/scaled list, local exponent,
-column reference and interval endpoint against the pinned plans. Bounded local
-Lean probes also passed for actual rows 20, 25, 31 and 70, covering every local
-family emitted here. Every row explicitly imports `ClassRowBridge` and uses
-`Elkies28.PackedCSR.decode` with `ClassRowBridge.encodeSignedRow`; actual matrix,
-raw/scaled merge and sortedness probes for rows 20 and 70 have standard-only
-axiom reports. **The complete row modules and balanced intervals are not
-yet verified merely because their sources are generated or committed.** Final
-column artifacts and full per-row/interval Lean receipts remain required.
+column reference and interval endpoint against the pinned plans. Every row
+explicitly imports `ClassRowBridge` and uses `Elkies28.PackedCSR.decode` with
+`ClassRowBridge.encodeSignedRow`. The generator uses named `Fin 92641`
+definitions and a direct `List.Forall` conjunction instead of dependent local
+index substitution or increased heartbeats. `DivisibleShardSupport` connects
+all `p ∣ b` rows at seven and thirteen to their exact `(1,2)` certificates.
+
+Full private or generated-row probes for rows 20, 70, 133631 and 133639 passed
+at default heartbeats with standard-only axioms. The bounded row-133627 probe
+also checks its actual matrix row and divisible local factors. **The complete
+intervals are not verified merely because their sources are generated or
+committed.** Final column artifacts and full per-row/interval Lean receipts
+remain required.

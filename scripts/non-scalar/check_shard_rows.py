@@ -66,6 +66,26 @@ def local_name(entry: dict) -> str:
     return entry["family"]
 
 
+def normalize_extensions(text: str, prefix: str, expected: list[int]) -> str:
+    """Replace checked named Fin definitions by their literal representations."""
+    definitions = re.findall(
+        rf"^def {prefix}_ext_(\d+) : Fin 92641 := ⟨(\d+), by decide⟩$",
+        text, re.M,
+    )
+    names = [int(name) for name, _ in definitions]
+    require(len(names) == len(set(names)), f"{prefix}: duplicate extended definitions")
+    require(set(names) == set(expected) and len(names) == len(expected),
+            f"{prefix}: named ordinary Fin coverage mismatch")
+    for name, value in definitions:
+        require(int(name) == int(value),
+                f"{prefix}: extended Fin name/value mismatch {name} != {value}")
+    return re.sub(
+        rf"\b{prefix}_ext_(\d+)\b",
+        lambda match: f"⟨{int(match.group(1))}, by decide⟩",
+        text,
+    )
+
+
 def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
     plan = json.loads(plan_path.read_text())
     start, stop = plan["start"], plan["stop"]
@@ -90,10 +110,17 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
                 f"row {number}: wrong source-plan hash")
         require(f"-- generator-sha256 {generator_hash}" in text,
                 f"row {number}: wrong generator hash")
+        source_text = text
+        expected_ordinary = [entry["retained"] for entry in row["scaledEntries"]
+                             if entry["family"] == "ordinary"]
+        text = normalize_extensions(text, prefix, expected_ordinary)
         require(FORBIDDEN.search(text) is None, f"row {number}: forbidden construct")
         require("import NonScalar.ShardRowSupport" in text and
                 "import NonScalar.ClassRowBridge" in text,
                 f"row {number}: missing sparse-row decode bridge import")
+        require("List.forall_iff_forall_mem" in text and
+                f"simp only [{prefix}_scaled, List.Forall]" in text,
+                f"row {number}: missing direct Forall local dispatcher")
         require(definition_integer(text, f"{prefix}_a") == row["a"],
                 f"row {number}: a mismatch")
         require(definition_integer(text, f"{prefix}_b") == row["b"],
@@ -136,6 +163,8 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
             local_occurrences += 1
             if entry["family"] == "ordinary":
                 ordinary_occurrences += 1
+                require(f"simp only [{prefix}_ext_{column:05d}]" in source_text,
+                        f"row {number}: missing named-Fin local reduction at {column}")
                 block_name = block(column)
                 used_blocks.add(block_name)
                 require(f"import NonScalar.GeneratedColumns.Blocks.{block_name}" in text,
@@ -146,6 +175,12 @@ def audit(plan_path: Path, shard: Path, generator: Path) -> dict:
                                     f"ordinaryPrime_{column:05d}_absNorm"):
                     require(qualified + declaration in text,
                             f"row {number}: missing actual column reference {declaration}")
+        norm_section = source_text.split(f"theorem {prefix}_scaled_absNorm", 1)[1].split(
+            f"def {prefix}_certificate", 1
+        )[0]
+        for column in expected_ordinary:
+            require(f"{prefix}_ext_{column:05d}" in norm_section,
+                    f"row {number}: missing named-Fin norm reduction at {column}")
         for suffix in ("_scaled_pairwise", "_scaled_dvd", "_scaled_absNorm",
                        "_certificate", "_scaledFactorization", "_ordinaryPi"):
             require(f" {prefix}{suffix}" in text, f"row {number}: missing {suffix}")
