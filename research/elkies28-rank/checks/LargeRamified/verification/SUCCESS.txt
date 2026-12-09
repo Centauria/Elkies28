@@ -1,1 +1,0 @@
-SUCCESS: large ramified factor cover and exact mod-two localization kernel compiled; not dimW=2 or hg.

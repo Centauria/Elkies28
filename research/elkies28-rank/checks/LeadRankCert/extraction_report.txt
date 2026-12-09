@@ -1,9 +1,0 @@
-payload            : RelationReduced.csr
-payload sha256     : d41a44d0126b8b49b4cd8affad9481678c4ce9086adb52f266b424bd523c94f2
-rows x cols        : 149155 x 92638
-distinct leads     : 15520
-max support size   : 19
-total support bits : 46662
-generated          : data_128.lean
-generated          : data_256.lean
-generated          : data_512.lean

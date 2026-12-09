@@ -1,36 +1,86 @@
 # Elkies28
 
-本仓库现在只保留 **K28 三个大分歧素理想在真实类群模二商中的独立性**这一目标的证明闭包，以及逐命题审计模块。旧的探索、重放缓存和辅助脚本不进入本分支。
+Research toward the exact Lean 4 target from
+`FormalConjectures.Wikipedia.EllipticCurveRank`:
 
-## 最终结论
+```lean
+theorem rank_elkies28 : finrank ℤ elkies28.Point = 28
+```
 
-在 `proof/K28FinalDimTwo.lean` 中：
+**Overall status: unresolved.** No proof of the exact `rank = 28` target or its
+negation has been produced. The lower bound was independently checked both by
+Lean and by an exact finite-field certificate in the historical research tree.
+The known upper-bound proof (Klagsbrun–Sherman–Weigandt,
+[arXiv:1606.07178](https://arxiv.org/abs/1606.07178)) depends on GRH, so it does
+not settle the unconditional statement above.
+
+The current working tree is a deliberately reduced checkpoint: it preserves the
+Lean closure of one completed supporting result, `dim W = 2`, and its audit
+modules. **That local result is not a proof of `rank_elkies28`.** The overall
+project goal remains the exact rank theorem.
+
+## Completed supporting result: `dim W = 2`
+
+For the three actual large ramified prime ideals of K28, let `W` be the span of
+their classes in the real localized class group modulo two. The theorem
+[`Elkies28.K28Final.dimW_eq_two`](proof/K28FinalDimTwo.lean) states:
 
 ```lean
 theorem Elkies28.K28Final.dimW_eq_two :
-  Module.finrank (ZMod 2)
-    ↥Elkies28.LargeRamifiedFactorCover.largeRamifiedW = 2
+  Module.finrank (ZMod 2) largeRamifiedW = 2
 ```
 
-这里 `W` 是三个真实大分歧素理想对应类在真实局部化类群模二商中的 `F₂`-张成。两个真实的 Kummer/类特征加性泛函由 `chi110_actualFunctional` 和 `chi101_actualFunctional` 给出，实际求值为：
+Two genuine Kummer/class-character additive functionals are constructed in
+[`proof/K28ActualFunctionals.lean`](proof/K28ActualFunctionals.lean). Their
+values on the three real classes, in the order `(20650099, P1, P2)`, are proved
+in [`proof/K28FinalDimTwo.lean`](proof/K28FinalDimTwo.lean):
 
 ```lean
-chi110_actual_eval : ∀ i, chi110_actualFunctional (largeRamifiedClass i) = ![1, 0, 1] i
-chi101_actual_eval : ∀ i, chi101_actualFunctional (largeRamifiedClass i) = ![1, 1, 0] i
+chi110_actual_eval : ∀ i,
+  chi110_actualFunctional (largeRamifiedClass i) = ![1, 0, 1] i
+
+chi101_actual_eval : ∀ i,
+  chi101_actualFunctional (largeRamifiedClass i) = ![1, 1, 0] i
 ```
 
-`proof/K28Audit/Independence.lean` 从这两个泛函的求值矩阵重新证明 `2 ≤ finrank W`，再与已有的 `finrank_largeRamifiedW_le_two` 合并，得到严格等式。没有引入 `dim W = 2`、精确呈现、类群生成假设或额外公理作为前提。
+[`proof/K28Audit/Independence.lean`](proof/K28Audit/Independence.lean) combines
+the two functionals into a map from `W` to `F₂ × F₂`, proves that map surjective
+from the concrete evaluations, and obtains `2 ≤ finrank W`. Together with the
+already proved upper bound `finrank_largeRamifiedW_le_two`, this gives the strict
+equality. No exact class-group presentation, class-group generation hypothesis,
+`dim W = 2` assumption, or additional axiom is used as an input.
 
-## 构建与独立核验
+This is one ingredient in the wider descent/class-group analysis. It does not
+by itself prove the rank-28 theorem or close the entire remaining upper bound.
 
-需要 Lean 4.36 和 Lake；mathlib 版本由 `lake-manifest.json` 固定。
+## Current repository layout
+
+- `proof/`: the project-internal import closure for the supporting result,
+  comprising 474 Lean modules.
+- `proof/K28Audit/`: seven focused audit modules for the real objects, Kummer
+  inputs, Frobenius evaluations, independence, and the final equality.
+- `lakefile.toml`: the root Lake configuration; the `K28Proof` library uses
+  `proof` as its source directory.
+- `lake-manifest.json`, `lean-toolchain`: dependency and Lean toolchain pins.
+- `docs/`: build, dependency, source-closure, and axiom documentation for the
+  current checkpoint.
+
+The old exploratory proofs, replay scaffolding, caches, logs, and research
+notes were removed from the current working tree during the checkpoint cleanup.
+They remain available in Git history; their removal does not change the overall
+research objective.
+
+## Building and auditing the current checkpoint
+
+The current checkpoint uses Lean 4.36 and Lake. The mathlib revision is fixed by
+`lake-manifest.json`:
 
 ```bash
 lake exe cache get
 lake build K28Audit.All
 ```
 
-也可以分别构建：
+Individual parts can also be checked independently:
 
 ```bash
 lake build K28Audit.Core
@@ -41,64 +91,83 @@ lake build K28Audit.DimTwo
 lake build K28FinalDimTwo
 ```
 
-`K28Audit.All` 使用 `assert_axioms_only` 检查所有公开结论，允许的公理只有：
+`K28Audit.All` uses `assert_axioms_only` to reject any dependency outside:
 
 ```text
 propext, Classical.choice, Quot.sound
 ```
 
-构建日志中的 `#print sig` 和 `#print axioms` 提供展开签名及公理报告；原始 `.olean`、`.lake` 和编译日志均为本地产物，不提交到 Git。
+The `#print sig` and `#print axioms` commands in the proof and audit modules
+provide expanded signatures and axiom reports. Build artifacts and local logs
+are not committed to Git.
 
-## 目录
+These commands verify the `dim W = 2` checkpoint only. They are not a successful
+build of the still-open `rank_elkies28` theorem.
 
-- `proof/`：最终目标的项目内编译闭包，474 个 Lean 模块。
-- `proof/K28Audit/`：7 个独立审计模块及总审计模块。
-- `lakefile.toml`：唯一的 Lake 构建配置，库 `K28Proof` 的 `srcDir` 为 `proof`。
-- `lake-manifest.json`、`lean-toolchain`：依赖和工具链锁定文件。
-- `docs/`：构建、闭包、依赖及公理说明。
+## Historical research record
 
-## 本分支的算术迁移（进行中）
+Before the checkpoint cleanup, the root README indexed the broader research
+program in `research/elkies28-rank/`. The pre-restructuring README and its
+research tree can be inspected at commit `e4b8f17`:
 
-在保留上述主目标与 `K28Audit.All` 默认目标的同时，本分支把已验收的 ordinary
-K28、scalar CSR、BDF 和有限矩阵组件接入同一 Lake 工程，而没有重新发明大分歧素
-理想维数的工作。公共入口是 `proof/K28Arithmetic.lean`，补充审计是
-`proof/K28Arithmetic/Audit.lean`。
+- `problem.md`: exact target and success conditions;
+- `proof.md`: remaining obstruction and completed checks;
+- `exploration-addendum.md`: reductions, K3/geometric certificates, parity and
+  odd-prime results;
+- `notes.md`: literature search and mathematical obstruction;
+- `checks/StatementAudit.lean`: focused curve and statement audit;
+- `checks/LowerBoundLocal.lean`: historical rigorous lower-bound certificate;
+- `checks/F2Independence.sage` and `checks/F2Independence.txt`: independent exact
+  `F₂` certificate for the 28 published points;
+- `formal/README.md`: index of standalone reductions and their hypotheses.
 
-已经完成源码结构调整、来源去重、六处 `opaque → theorem` 透明化、一处数据见证
-的透明化提取及 9,149 条 hash 收据。其中前两类命题和 `FullIdeleCohomology` 的
-局部兼容修复已实际编译通过，第一类数据见证及其下游也已通过；详见
-[第一批兼容性验收](docs/ARITHMETIC_BATCH01.md)；第二批
-`TestCategory` 也已独立重放并在目标位置构建通过，见
-[第二批兼容性验收](docs/ARITHMETIC_BATCH02.md)；第三批 CFT 的
-`ExistenceTheorem` 和 `RayClassGroup` 也已分别独立重放并在目标位置构建通过，见
-[第三批兼容性验收](docs/ARITHMETIC_BATCH03.md)；第四批
-`WeakApproximation` 的连续性证明也已独立验证，见
-[第四批兼容性验收](docs/ARITHMETIC_BATCH04.md)；第五批为
-[MinorBasis / ProjectiveSpace](docs/ARITHMETIC_BATCH05.md)，以及第六批
-[Fitting / Hall](docs/ARITHMETIC_BATCH06.md) 和第七批
-[离散级数兼容修复](docs/ARITHMETIC_BATCH07.md)。
-
-原 main 的 `K28Audit.All` 已实际完成 RC0（19,211 个构建任务），末尾公理审计只含标准
-三公理；这不是 arithmetic 端点或 rank 28 的证明。第一次候选构建还暴露了 Lake 漏
-登记 import provider 的问题，现已把当前 `proof/` 中全部 9,632 个模块纳入
-`globs`，默认目标保持不变。
-
-全部迁移后端点的构建、透明化模块及其下游验证**仍在进行中**，也不表示已经
-合入 main。最终 `finrank ℤ elkies28.Point = 28` 仍未证明。尤其是右 $\mathbb F_2$
-核等式不提供 integral Smith 分解，也不提供 ordinary generation 或完整类群精确
-呈现；原有手写 Smith 解释已经被具体反模型推翻，没有纳入迁移。
-
-源清单、API 差异、七处透明化、实际数学边界及剩余编译步骤见
-[ARITHMETIC_MIGRATION.md](docs/ARITHMETIC_MIGRATION.md)。输出源文件可用
-`sha256sum -c docs/ARITHMETIC_PROVIDERS.sha256` 校验。
-
-本 VM 使用当前的 Lake 任务池线程变量，而不使用当前版本不支持的 Lake `-j1` 参数：
+For example:
 
 ```bash
-LEAN_NUM_THREADS=1 lake build K28Audit.All
-LEAN_NUM_THREADS=1 lake build K28ValuationAtoms K28Row16ValuationAtom K28OddPrimaryFiniteIndex
+git show e4b8f17:research/elkies28-rank/problem.md
+git show e4b8f17:research/elkies28-rank/proof.md
+git show e4b8f17:research/elkies28-rank/formal/README.md
 ```
 
-后台构建及中间 `.lake` 文件不提交；正在运行的重放不会因这项结构调整被停止。
-旧 `research/` 记录、未提交的既有日志及其他人的工作目录保留不动，未来的 merge
-仍需通过实际编译与公理审计后再进行范围明确的集成。
+Those historical audits are evidence about particular components, not a proof
+of the exact rank target. Completing `rank_elkies28` remains the objective of
+this project.
+
+
+## Arithmetic migration checkpoint
+
+This branch also incorporates the previously independently validated arithmetic
+migration. It keeps the `rank_elkies28` objective separate from the `dim W = 2`
+supporting result; it does not turn the migration or an `assert_axioms_only`
+checkpoint into a proof of rank 28.
+
+The new arithmetic layer adds the actual ordinary prime family and map,
+finite sparse relation/valuation data, main-compatible class-field and analysis
+libraries, and bounded local components. Public entrypoints are
+`proof/K28Arithmetic.lean` and `proof/K28Arithmetic/Audit.lean`. The expanded
+Lake registry uses `globs` for the full import closure while preserving
+`defaultTargets = ["K28Audit.All"]`.
+
+Notable interface changes in `LowerBoundLocal` are the existing migrated versions
+of `Matrix.det_blockDiagonal'`, `FractionalIdeal.toPrincipalIdeal_eq_one_iff`,
+`ClassGroup.mk_eq_one_iff_exists`, `ClassGroup.mk_toPrincipalIdeal`,
+`IsDedekindDomain.HeightOneSpectrum.classGroupMk` and its `comapOfNeBot` family.
+Full elaborated-signature reviews found the old specialized mathematical
+conclusions to survive, but some implicit-binder and universe orders differ.
+The migrated projection keeps `simp` while not preserving the old-local inferred
+`defeq` and `backward_defeq` attributes. These changes must not be interpreted as
+a guarantee of source-level API identity.
+
+Current evidence includes private full `K28Arithmetic` and
+`K28Arithmetic/Audit` compiles, the eight bounded arithmetic audit assertions,
+and 221 standard-only axiom reports. Independent root integration remains a
+separate verification report. The still-missing arithmetic inputs are not hidden
+behind migrated definitions: remaining non-scalar row certificates, genuine
+ordinary generation and saturation, exact integral kernel, actual class number,
+and final Selmer/descent assembly remain work in progress.
+
+See `docs/ARITHMETIC_BATCH15-VERIFICATION.json`,
+`docs/ARITHMETIC_MIGRATION.md`, `docs/PROOF_PATH.md`, and
+`research/elkies28-rank/checks/IdealBasicCollisionCensus/VERIFICATION.md`.
+Only source files and documentation are integrated here; local Lean logs,
+`.olean` files, native IR, replay scratch directories and caches are not.
