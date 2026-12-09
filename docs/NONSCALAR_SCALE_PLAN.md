@@ -198,6 +198,13 @@ compiled by the integrating agent. All thirteen `p ∣ b` exceptional tail rows
 also have generated exact `(1,2)` local certificates with standard-only axiom
 reports.
 
+`Large48463Local` and `Large48463RootCert` now identify retained columns 4899
+and 4900 with the actual ramified/simple places above 48463, give absolute-norm
+and separation proofs, and expose ordinary `RootCert` wrappers. Root directly
+recompiled both modules at default heartbeats with standard-only axiom reports.
+The separate exact-order probes cover rows 554 and 4591; their generated full
+row certificates are still interval-verification work.
+
 The global retained-column generator has also been replayed and independently
 audited after removing all heartbeat overrides. Its final receipt is:
 
