@@ -174,9 +174,10 @@ The first corrected source plans have these exact results:
 | `[0,20)` | 20 | 434 | 442 | 252 | `6f87b9eb8abe7e18c81bf45aa962d4368b5b7e2ac38a15a0ec59566739e59476` |
 | `[20,70)` | 50 | 1060 | 1079 | 607 | `da2aa48adcf9f7bc40afcb638c432be952f8f96751897ebdf252072912705084` |
 | `[70,170)` | 100 | 2118 | 2169 | 1229 | `e411d483e51b09907277b5762c27bdb150d32790a69b13972f9d13328710c10f` |
+| `[170,270)` | 100 | 2110 | 2167 | 1222 | `13ecc3b77c9d5a7fedb89b40ff26fa2ce30868db17169d4d35bd6a926b6d50fe` |
 | `[133627,133640)` | 13 | 266 | 276 | 146 | `d4feebdf1f7a02563bc87642f545bb5c0fbf0519719875cff5445e6a7724d496` |
 
-`scripts/non-scalar/check_shard_plan.py` independently reparsed all four plans,
+`scripts/non-scalar/check_shard_plan.py` independently reparsed all five plans,
 streamed the sources again without importing the planner, and passed every
 entry, norm, dimension and summary comparison. It rejected a changed raw
 exponent, a changed scaled exponent and a deleted row. The `[0,20)` plan also
@@ -235,7 +236,9 @@ current outputs:
 - `[20,70)`: 50 row modules and one balanced interval module, 1,079 local
   occurrences, 607 ordinary occurrences and 82 referenced column blocks;
 - `[70,170)`: 100 row modules and one balanced interval module, 2,169 local
-  occurrences, 1,229 ordinary occurrences and 92 referenced column blocks.
+  occurrences, 1,229 ordinary occurrences and 92 referenced column blocks;
+- `[170,270)`: 100 row modules and one balanced interval module, 2,167 local
+  occurrences, 1,222 ordinary occurrences and 92 referenced column blocks.
 
 These checks compare every generated `a,b`, signed/scaled list, local exponent,
 column reference and interval endpoint against the pinned plans. Bounded local
