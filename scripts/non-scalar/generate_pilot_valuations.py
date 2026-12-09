@@ -26,7 +26,7 @@ PILOT_MANIFEST = Path("proof/NonScalar/GeneratedLookup/Pilot000020.manifest.json
 OUTPUT = Path("proof/NonScalar/GeneratedPilotValuations.lean")
 MANIFEST = Path("proof/NonScalar/GeneratedPilotValuations.manifest.json")
 CHUNK_DIR = Path("proof/NonScalar/GeneratedPilotValuations")
-CHUNKS = ((0, 4), (4, 8), (8, 12), (12, 16), (16, 20))
+CHUNKS = tuple((row, row + 1) for row in range(20))
 NROWS, NCOLS, NKEEP, NONSCALAR = 149155, 92945, 92638, 133640
 C1 = 64023127168000
 C2 = 10309553525987840512490787747
@@ -327,7 +327,7 @@ def render_chunk(start: int, stop: int, entries: list[dict[str, Any]], rows: dic
         prime_theorem = item["ordinary_prime_theorem"]
         lines.extend([
             f"/-- Original {original}, retained {retained}: p={p}, rawRoot={root_value}, actual exponent {exponent}. -/",
-            f"theorem {name}_multiplicity : multiplicity ({datum}.primeIdeal)",
+            f"theorem {name}_multiplicity : multiplicity ({datum}.primeIdeal.asIdeal)",
             f"    (Ideal.span {{scaledRaw {a_name} {b_name}}}) = {exponent} := by",
             f"  rw [datum_primeIdeal_eq_certOfDatum {datum} ⟨{original}, by decide⟩]",
             f"  apply Elkies28.K28RawKummer.multiplicity_scaledRaw_primeOfCert {a_name} {b_name}",
@@ -337,6 +337,7 @@ def render_chunk(start: int, stop: int, entries: list[dict[str, Any]], rows: dic
             f"    norm_num [{b_name}]",
             f"  · change ({a_name} : ZMod {p}) + ({b_name} : ZMod {p}) * ({root_value} : ZMod {p}) = 0",
             f"    norm_num [{a_name}, {b_name}]",
+            "    decide +kernel",
             f"  · rw [row{row:05d}_scaledNorm]",
             f"    change {p} ^ {exponent} ∣ ({lean_int(int(rows[row]['scaled_norm']))} : ℤ).natAbs",
             "    norm_num",
