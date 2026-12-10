@@ -95,7 +95,7 @@ def pack_batch(start: int, stop: int, shard: str) -> tuple[str, str]:
     for row_number, body, namespace in bodies:
         output.extend((f"-- batch-row {row_number}\n", body,
                        f"end {namespace}\n\n"))
-    return module, "".join(output)
+    return module, "".join(output).rstrip("\n") + "\n"
 
 
 def interval_source(start: int, stop: int, shard: str, batch_module: str) -> str:
