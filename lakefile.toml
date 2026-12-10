@@ -6618,6 +6618,8 @@ globs = [
   "K28RepeatedLiteral",
   "K28RepeatedRoots",
   "K28SignedSparse",
+  "K28SignedAllRowCertificate",
+  "K28ExactCRTIndex",
   "K28MinorExponentIndex",
   "K28ModFourChecker",
   "K28ModFourInput",
