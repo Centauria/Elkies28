@@ -506,3 +506,63 @@ interval must import exactly the Batch covering its rows (never both Batch and
 covered Rows), while retaining the old row theorem names and checking one
 standard-only axiom report per row. This integration and its first real batch
 compile remain pending; the source packer is not itself a certificate.
+
+### Optimized `[20,70)` DAG replay
+
+The external-artifact ID lookup was indexed once per environment, without
+removing any per-file content verification or the final complete receipt pass.
+The resulting controller SHA-256 is
+`dde62c9e34c087fbdb335fc2611a9a79dd4c395562dce747640d5f962e1139e9`.
+Its fresh replay used the same frozen environment manifest
+`bce117ce78b9d533f26d42831b66d69040a1343fae9e6e0b8f1dbe6e1ddeb8e5`,
+three one-core workers on CPUs 36–38, direct pinned Lean, `-T1`, and no
+heartbeat or recursion-depth override. The private log is
+`.scratch/non-scalar-driver-v4/production-20-70-v2.log`; the work directory is
+`.scratch/non-scalar-driver-v4/` and the permitted unified build root is
+`.scratch/non-scalar-driver-v3/build/`.
+
+The final execution identity reports `complete:true`,
+`requestedDagAccepted:true`, `finalReceiptValid:true`, `executed:55`,
+`cached:0`, `pending:0`, `blocked:0`, `sourceBoundJobs:55`, and no failure or
+timeout. Its plan, execution-DAG and receipt-chain hashes are respectively
+`0454bdbec2a629e050cfafaa2330089bd78d52e5aab72712d5602023d0802ade`,
+`78826eef4a25707e4bb35d7d4cf33afdcfa069f0f3fbb177d32d4f5adab6c160`, and
+`3926e610acb6ed9f7ed0bb7cb1fcf4517a93fe386cf18b73916f0c28e8aa2f90`.
+`formalProofCompleted:false` and `fullDagAccepted:false` remain intentional for
+this partial interval. The outer `/usr/bin/time` measurement was 25:59.24
+wall seconds, 1773.62 user seconds and 284.14 system seconds, with 8,442,924
+KiB maximum RSS for the timed process tree; these are run measurements, not a
+new resource policy.
+
+The independent checker `.scratch/non-scalar-driver-v4/verify_20_70.py`
+rechecked every Row source hash, final artifact, interval dependency and
+standard-only axiom report: 50 row reports plus the exact
+`Elkies28.NonScalar.GeneratedShards.R000020R000070.ordinaryPiOn_20_70` report.
+Maximum Row RSS/wall were 8,039,224 KiB and 11.939536964986473 seconds;
+Interval wall was 6.241034422069788 seconds and no temporary artifact remained.
+This is a genuine accepted 50-row DAG, not a full 133640-row or rank claim.
+
+### Authenticated Batch publication checkpoint
+
+`scripts/non-scalar/batch_publication.py` and the promoted independent checker
+`scripts/non-scalar/check_non_scalar_batch.py` were committed as `0eadee63`.
+The publisher authenticates private Batch/manifest bytes, current raw/source/
+tool pins and every selected Row before atomically publishing only the canonical
+Batch source below `ROOT/proof`. It requires the existing production lock,
+per-target ownership, non-symlink regular paths, fsync and post-publication
+hashes. Cached validation reruns the independent checker and rejects missing,
+divergent or tampered canonical sources; it never creates Row oleans/receipts
+or a private import binding. Root independently reran all 23 publication and
+mutation tests successfully.
+
+A full 100-row source-only Batch for `[70,170)` was also generated and checked
+byte-for-byte, then audited by the independent checker. It has 94 imports,
+3,884,648 bytes, Batch SHA-256
+`cccfadfbdc7f07da3d9b6ded6fdf45f2857f50f19748b702af3f538c659e4bfc`, and
+manifest SHA-256 `1cf20a86b81344fb6db8051c3de988b1b15bac4dd6835e7ab26e38eb679b4b05`.
+Its authenticated source plan is the pinned `[70,170)` plan above; the
+standalone Rows and private manifest are under `.scratch/non-scalar-batch-golden/`
+and `.scratch/non-scalar-batch-70-170/`. This remains source/control evidence,
+not a Lean Batch certificate. The controller integration will keep standalone
+Rows in private work directories and publish only Batch/BatchInterval canonical
+sources, avoiding 133640 duplicate Row files in the Git worktree.
