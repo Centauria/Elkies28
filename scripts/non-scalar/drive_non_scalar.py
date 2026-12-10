@@ -2616,13 +2616,16 @@ def main(argv: list[str] | None = None) -> int:
                                              args.max_workers, args.lean_reserve_gib,
                                              args.jobs), indent=2, sort_keys=True))
             return 0
+        # ProductionLock opens every directory before entering its critical section.
+        # Create a fresh work directory first, rather than reaching this mkdir only
+        # after the lock has already rejected the missing directory.
+        if args.jobs:
+            work_dir.mkdir(mode=0o700, parents=True, exist_ok=True)
         with ProductionLock(args.root.resolve(), args.workspace.resolve(),
                             args.build_root.resolve(), work_dir) as production_lock:
             require(environment.preparation.get("productionReady") is True and
                     environment.preparation.get("genuineQueryReceipts"),
                     "production requires authenticated source-bound Lake queries; dry-run alone is not proof execution")
-            if args.jobs:
-                work_dir.mkdir(mode=0o700, parents=True, exist_ok=True)
             runner = RealRunner(environment, args.timeout)
             # Only opt-in Batch mode receives borrowed lock ownership for source
             # publication tokens. Legacy Row mode retains the exact None plumbing.
