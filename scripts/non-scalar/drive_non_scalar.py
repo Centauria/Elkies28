@@ -10,10 +10,12 @@ fallback. The pinned Lean executable is invoked directly because ``lake env``
 prepends workspace search roots.
 
 Only aligned 100-row (or exact boundary-partial) leaves are generated.  At most
-three physically pinned, one-core Lean jobs and 24 GiB of reservations run at
-once, retaining seven GiB of a 31-GiB budget.  The verified prepared Common and
-93 column-block oleans are inputs, not 94 redundant jobs.  GeneratedColumns.All
-is forbidden everywhere.  A dry run performs preparation validation but writes
+three physically pinned, one-core Lean jobs run at once, while Python/source/
+audit jobs have a separate bounded worker class (16 by default) in the same
+executor. All jobs share 24 GiB of reservations, retaining seven GiB of a
+31-GiB budget and at least one GiB for Python work. The verified prepared Common
+and 93 column-block oleans are inputs, not 94 redundant jobs. GeneratedColumns.All
+is forbidden everywhere. A dry run performs preparation validation but writes
 nothing and does not require not-yet-generated row sources.
 """
 from __future__ import annotations
@@ -55,6 +57,10 @@ TOTAL_GIB = 31
 HEADROOM_GIB = 7
 RESERVATION_GIB = TOTAL_GIB - HEADROOM_GIB
 DEFAULT_LEAN_GIB = 8
+DEFAULT_MAX_WORKERS = 2
+DEFAULT_PYTHON_WORKERS = 16
+MAX_PYTHON_WORKERS = 32
+PYTHON_HEADROOM_GIB = 1
 DEFAULT_TIMEOUT_SECONDS = 900
 CACHE_ENTRIES = 65536
 MAX_PATH_BYTES = 4096
@@ -231,25 +237,12 @@ def stat_signature(path: Path) -> tuple[int, ...]:
 
 
 def read_stat_stable(before: os.stat_result, after: os.stat_result) -> bool:
-    """Allow access-time updates without hiding a content/metadata race.
-
-    Some filesystems/update policies advance ctime together with atime on a
-    read.  The byte hash is still checked by every caller; only a read that
-    advances atime, leaves identity/size/mtime unchanged, and does not move
-    ctime backwards is treated as access-time bookkeeping.  A restored mtime
-    with unchanged atime remains a cache/race failure.
-    """
+    """Ignore atime/ctime bookkeeping; callers authenticate the actual bytes."""
     stable = (before.st_dev, before.st_ino, before.st_mode, before.st_nlink,
               before.st_size, before.st_mtime_ns, before.st_uid, before.st_gid)
     current = (after.st_dev, after.st_ino, after.st_mode, after.st_nlink,
                after.st_size, after.st_mtime_ns, after.st_uid, after.st_gid)
-    if stable != current:
-        return False
-    if (before.st_atime_ns == after.st_atime_ns and
-            before.st_ctime_ns == after.st_ctime_ns):
-        return True
-    return (after.st_atime_ns > before.st_atime_ns and
-            after.st_ctime_ns >= before.st_ctime_ns)
+    return stable == current
 
 
 class ProductionLock:
@@ -2389,17 +2382,28 @@ class Scheduler:
     def __init__(self, dag: Dag, work_dir: Path, max_workers: int,
                  lean_gib: int, job_budget: int, runner: Runner,
                  cpu_ids: list[int] | None = None,
-                 production_lock: ProductionLock | None = None):
+                 production_lock: ProductionLock | None = None,
+                 python_workers: int = DEFAULT_PYTHON_WORKERS):
         require(1 <= max_workers, "max-workers must be positive")
+        require(1 <= python_workers <= MAX_PYTHON_WORKERS,
+                f"python-workers must be within 1..{MAX_PYTHON_WORKERS}")
         require(0 <= job_budget, "jobs budget must be nonnegative")
         require(1 <= lean_gib <= RESERVATION_GIB, "oversize Lean reservation")
         self.dag, self.work_dir, self.runner = dag, work_dir, runner
         self.production_lock = production_lock
         self.max_workers = min(max_workers, 3)
+        self.python_workers = python_workers
+        self.max_total_workers = self.max_workers + self.python_workers
         self.lean_gib = lean_gib
         self.job_budget = job_budget
-        self.cpu_count = min(self.max_workers, 3, RESERVATION_GIB // lean_gib, len(cpu_ids or []))
-        require(self.cpu_count >= 1, "no Lean job fits reservation or has a pinned CPU")
+        # Always leave one Python reservation available, even when every Lean
+        # slot is occupied. Non-Lean jobs still use their actual 1 GiB reserves
+        # and may therefore reach fewer than python_workers concurrent jobs.
+        self.cpu_count = min(self.max_workers, 3,
+                             (RESERVATION_GIB - PYTHON_HEADROOM_GIB) // lean_gib,
+                             len(cpu_ids or []))
+        require(self.cpu_count >= 1,
+                "no Lean job fits reservation with Python headroom or has a pinned CPU")
         self.cpu_ids = (cpu_ids or list(range(self.cpu_count)))[:self.cpu_count]
         require(self.cpu_ids and len(set(self.cpu_ids)) == len(self.cpu_ids),
                 "one-core CPU identifiers must be unique")
@@ -2411,7 +2415,7 @@ class Scheduler:
         running: dict[concurrent.futures.Future, tuple[Job, int | None, dict[str, str]]] = {}
         used_gib = executed = cached = 0
         failure: str | None = None
-        with concurrent.futures.ThreadPoolExecutor(max_workers=self.max_workers) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=self.max_total_workers) as pool:
             while pending or running:
                 progressed = False
                 for identifier in list(self.dag.jobs):
@@ -2435,16 +2439,21 @@ class Scheduler:
                         cached += 1
                         progressed = True
                         continue
-                    if failure or executed >= self.job_budget or len(running) >= self.max_workers:
+                    if failure or executed >= self.job_budget or len(running) >= self.max_total_workers:
                         continue
                     if used_gib + job.reserve_gib > RESERVATION_GIB:
                         continue
+                    lean_running = sum(value[0].is_lean for value in running.values())
                     core = None
                     if job.is_lean:
-                        occupied = {value[1] for value in running.values()}
+                        if lean_running >= self.cpu_count:
+                            continue
+                        occupied = {value[1] for value in running.values() if value[0].is_lean}
                         core = next((cpu for cpu in self.cpu_ids if cpu not in occupied), None)
                         if core is None:
                             continue
+                    elif len(running) - lean_running >= self.python_workers:
+                        continue
                     pending.remove(identifier)
                     used_gib += job.reserve_gib
                     executed += 1
@@ -2495,7 +2504,9 @@ class Scheduler:
                 "blocked": len(blocked), "failure": failure, "jobBudget": self.job_budget,
                 "jobBudgetExhausted": executed >= self.job_budget and bool(pending),
                 "peakReservationLimitGiB": RESERVATION_GIB,
-                "maxWorkers": self.max_workers, "maxLeanWorkers": self.cpu_count}
+                "maxWorkers": self.max_workers, "maxLeanWorkers": self.cpu_count,
+                "maxPythonWorkers": self.python_workers,
+                "maxTotalWorkers": self.max_total_workers}
 
 
 def execution_source_dag_summary(dag: Dag, work_dir: Path,
@@ -2535,8 +2546,15 @@ def execution_source_dag_summary(dag: Dag, work_dir: Path,
 
 
 def dry_run_summary(dag: Dag, start: int, stop: int, work_dir: Path,
-                    max_workers: int, lean_gib: int, jobs_budget: int) -> dict[str, Any]:
+                    max_workers: int, lean_gib: int, jobs_budget: int,
+                    python_workers: int = DEFAULT_PYTHON_WORKERS,
+                    cpu_ids: list[int] | None = None) -> dict[str, Any]:
     counts = Counter(job.kind for job in dag.jobs.values())
+    max_workers = min(max_workers, 3)
+    cpu_count = len(cpu_ids) if cpu_ids is not None else 3
+    max_lean_workers = min(max_workers,
+                           (RESERVATION_GIB - PYTHON_HEADROOM_GIB) // lean_gib,
+                           cpu_count)
     environment = dag.environment
     generated_sources = sorted({job.source for job in dag.jobs.values()
                                 if job.is_lean and job.source})
@@ -2573,11 +2591,14 @@ def dry_run_summary(dag: Dag, start: int, stop: int, work_dir: Path,
             len(record["artifactBundle"]["files"])
             for record in environment.unified_bindings.values()),
         "genuineQueryReceipts": environment.preparation.get("genuineQueryReceipts", []),
-        "defaultProductionWorkers": 1,
+        "defaultProductionWorkers": DEFAULT_MAX_WORKERS,
+        "defaultProductionPythonWorkers": DEFAULT_PYTHON_WORKERS,
+        "defaultProductionCommand": "--max-workers 2 --python-workers 16",
         "forbiddenModule": FORBIDDEN_IMPORT, "leanReserveGiB": lean_gib,
         "totalReserveGiB": RESERVATION_GIB, "headroomGiB": HEADROOM_GIB,
-        "maxWorkers": min(max_workers, 3),
-        "maxLeanWorkers": min(3, RESERVATION_GIB // lean_gib), "jobsBudget": jobs_budget,
+        "maxWorkers": max_workers, "maxLeanWorkers": max_lean_workers,
+        "maxPythonWorkers": python_workers,
+        "maxTotalWorkers": max_workers + python_workers, "jobsBudget": jobs_budget,
         "receiptValidation": "not attempted in dry-run; generated file bytes are never fabricated",
         "projectClosure": "recursively resolved and byte-verified before every execution or cache reuse",
         "remainingExecutionPrecondition": "generated source jobs and every planned Lean/audit/cache receipt must validate for the requested interval",
@@ -2595,8 +2616,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--dry-run", action="store_true", help="validate pins and print DAG; write nothing")
     parser.add_argument("--jobs", type=int, default=0,
                         help="maximum new jobs; zero only validates cached receipts")
-    parser.add_argument("--max-workers", type=int, default=1,
-                        help="default 1 while root has external Lean workers; explicitly choose up to 3 only when they finish")
+    parser.add_argument("--max-workers", type=int, default=DEFAULT_MAX_WORKERS,
+                        help="maximum concurrent Lean jobs, within 1..3 (default: 2)")
+    parser.add_argument("--python-workers", type=int, default=DEFAULT_PYTHON_WORKERS,
+                        help="maximum concurrent Python/source/audit jobs, within 1..32 (default: 16)")
     parser.add_argument("--lean-reserve-gib", type=int, default=DEFAULT_LEAN_GIB)
     parser.add_argument("--batch-size", type=int, default=0,
                         help="opt-in rows per Batch within each aligned leaf; 0 preserves legacy Row mode")
@@ -2627,6 +2650,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         parser.error("--batch-size must be nonnegative (0 is legacy Row mode)")
     if not (1 <= args.max_workers <= 3):
         parser.error("--max-workers must be within 1..3")
+    if not (1 <= args.python_workers <= MAX_PYTHON_WORKERS):
+        parser.error("--python-workers must be within 1..32")
     if not (1 <= args.lean_reserve_gib <= RESERVATION_GIB):
         parser.error("--lean-reserve-gib must be within 1..24")
     if args.timeout <= 0:
@@ -2645,7 +2670,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.dry_run:
             print(json.dumps(dry_run_summary(dag, args.start, args.stop, work_dir,
                                              args.max_workers, args.lean_reserve_gib,
-                                             args.jobs), indent=2, sort_keys=True))
+                                             args.jobs, args.python_workers,
+                                             args.cpu_ids), indent=2, sort_keys=True))
             return 0
         # ProductionLock opens every directory before entering its critical section.
         # Create a fresh work directory first, rather than reaching this mkdir only
@@ -2662,7 +2688,8 @@ def main(argv: list[str] | None = None) -> int:
             # publication tokens. Legacy Row mode retains the exact None plumbing.
             publication_lock = production_lock if args.batch_size else None
             result = Scheduler(dag, work_dir, args.max_workers, args.lean_reserve_gib,
-                               args.jobs, runner, args.cpu_ids, publication_lock).run()
+                               args.jobs, runner, args.cpu_ids, publication_lock,
+                               args.python_workers).run()
             result.update({"schema": "elkies28-non-scalar-dag-run-v5-module-bundles",
                            "start": args.start, "stop": args.stop,
                            "batchSize": args.batch_size,

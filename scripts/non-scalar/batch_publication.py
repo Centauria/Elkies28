@@ -143,6 +143,26 @@ def _safe_directory(root: Path, path: Path, label: str) -> Path:
     return candidate
 
 
+_READ_METADATA_FIELDS = ("st_dev", "st_ino", "st_mode", "st_nlink", "st_size",
+                         "st_mtime_ns", "st_uid", "st_gid")
+
+
+def _read_metadata_stable(before: os.stat_result, after: os.stat_result) -> bool:
+    return all(getattr(before, name) == getattr(after, name)
+               for name in _READ_METADATA_FIELDS)
+
+
+def _read_stat_stable(before: os.stat_result, after: os.stat_result) -> bool:
+    """Ignore read bookkeeping; callers authenticate the actual file bytes."""
+    return _read_metadata_stable(before, after)
+
+
+def _read_observations_stable(observations: tuple[os.stat_result, ...]) -> bool:
+    """Atime and ctime are not proof evidence and are deliberately ignored."""
+    return bool(observations) and all(
+        _read_metadata_stable(observations[0], current) for current in observations[1:])
+
+
 def _read_regular(path: Path, label: str) -> bytes:
     before = _require_regular_stat(path, label)
     flags = os.O_RDONLY | getattr(os, "O_NOFOLLOW", 0)
@@ -158,9 +178,8 @@ def _read_regular(path: Path, label: str) -> bytes:
     finally:
         os.close(descriptor)
     current = _require_regular_stat(path, label)
-    fields = ("st_dev", "st_ino", "st_mode", "st_nlink", "st_size", "st_mtime_ns", "st_ctime_ns")
-    require(all(getattr(before, name) == getattr(after, name) == getattr(current, name)
-                for name in fields), f"{label} changed while being read: {path}")
+    require(_read_observations_stable((before, opened, after, current)),
+            f"{label} changed while being read: {path}")
     return data
 
 
