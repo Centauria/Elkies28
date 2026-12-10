@@ -1486,8 +1486,9 @@ def render_aggregate(job: Job) -> str:
         require(job.module == f"NonScalar.GeneratedShards.{shard}.BatchInterval",
                 "wrong BatchInterval module identity")
     proof, final = balanced_terms(children)
-    imports = ([*data["imports"]] if batch_interval
-               else ["NonScalar.OrdinaryPiOn", *data["imports"]])
+    # Both aggregate forms need the OrdinaryPiOn type and concatenation theorem;
+    # Batch-only imports deliberately do not import covered Row modules.
+    imports = ["NonScalar.OrdinaryPiOn", *data["imports"]]
     require(FORBIDDEN_IMPORT not in imports and all(name != FORBIDDEN_IMPORT for name in imports),
             "forbidden All import")
     require(not batch_interval or all(".Row" not in name for name in imports),
