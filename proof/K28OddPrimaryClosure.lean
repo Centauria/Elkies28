@@ -41,6 +41,10 @@ noncomputable def twoPrimaryAddEquiv {G : Type*} [AddCommGroup G] {n : ℕ}
   AddEquiv.ofBijective (AddCommGroup.primaryComponent G 2).subtype
     ⟨Subtype.coe_injective, fun x => ⟨⟨x, mem_twoPrimary h x⟩, rfl⟩⟩
 
+theorem card_two_smul {G : Type*} [AddCommGroup G] [Finite G]
+    {n : ℕ} (h : Nat.card G = 2 ^ n) (x : G) : (2 ^ n : ℕ) • x = 0 := by
+  rw [← h]
+  exact card_nsmul_eq_zero'
 /-- Every odd-prime primary component is trivial when a power of two
 annihilates the group. -/
 theorem oddPrimary_subsingleton {G : Type*} [AddCommGroup G] {n p : ℕ}
