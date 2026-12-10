@@ -206,6 +206,8 @@ def main() -> int:
     parser.add_argument("--work-dir", type=Path,
                         default=ROOT / ".scratch/non-scalar-source-dag")
     parser.add_argument("--workers", type=int, default=16)
+    parser.add_argument("--aggregates-only", action="store_true",
+                        help="reuse already generated Batch files and regenerate only aggregates")
     args = parser.parse_args()
     if not 1 <= args.workers <= 32:
         parser.error("--workers must be within 1..32")
@@ -223,13 +225,18 @@ def main() -> int:
     generator_sha = file_digest(Path(row_generator.__file__).resolve())
     work_dir.mkdir(parents=True, exist_ok=True)
     leaves = aggregate.leaf_ranges(0, FULL_ROWS)
-    context = mp.get_context("fork")
-    with context.Pool(args.workers, initializer=init_worker,
-                      initargs=(plan, plan_sha, generator_sha,
-                                str(work_dir / "rows"), str(ROOT / "proof"))) as pool:
-        for number, (start, stop) in enumerate(pool.imap_unordered(generate_leaf, leaves), 1):
-            if number % 25 == 0 or number == len(leaves):
-                print(f"generated {number}/{len(leaves)} Batches; latest [{start},{stop})", flush=True)
+    # Initialize the parent too: aggregate rendering runs in the parent after
+    # the worker pool has exited, and must never fall back to Path() (cwd).
+    init_worker(plan, plan_sha, generator_sha,
+                str(work_dir / "rows"), str(ROOT / "proof"))
+    if not args.aggregates_only:
+        context = mp.get_context("fork")
+        with context.Pool(args.workers, initializer=init_worker,
+                          initargs=(plan, plan_sha, generator_sha,
+                                    str(work_dir / "rows"), str(ROOT / "proof"))) as pool:
+            for number, (start, stop) in enumerate(pool.imap_unordered(generate_leaf, leaves), 1):
+                if number % 25 == 0 or number == len(leaves):
+                    print(f"generated {number}/{len(leaves)} Batches; latest [{start},{stop})", flush=True)
     final = generate_aggregates()
     print(f"generated complete source DAG; final theorem {final[2]}", flush=True)
     print("No Lean command was run; commit the generated .lean sources and clean-build the final module.", flush=True)
