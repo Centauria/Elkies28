@@ -563,6 +563,65 @@ manifest SHA-256 `1cf20a86b81344fb6db8051c3de988b1b15bac4dd6835e7ab26e38eb679b4b
 Its authenticated source plan is the pinned `[70,170)` plan above; the
 standalone Rows and private manifest are under `.scratch/non-scalar-batch-golden/`
 and `.scratch/non-scalar-batch-70-170/`. This remains source/control evidence,
-not a Lean Batch certificate. The controller integration will keep standalone
-Rows in private work directories and publish only Batch/BatchInterval canonical
+not a Lean Batch certificate. The controller integration keeps standalone
+Rows in private work directories and publishes only Batch/BatchInterval canonical
 sources, avoiding 133640 duplicate Row files in the Git worktree.
+
+### Batch DAG execution and singleton correction
+
+The promoted controller (`d7663e51`, then `1608704b`) really compiled both
+Batch modules for `[70,170)` with direct pinned Lean and exact per-row reports:
+`[70,100)` had 30 reports, 162.23271310562268 wall seconds and 9,192,844 KiB
+maximum RSS; `[100,170)` had 70 reports, 364.51356090791523 wall seconds and
+10,341,288 KiB maximum RSS. These are genuine Batch proofs, but the first run
+was not accepted because its BatchInterval proof had a type error. The second
+run independently confirmed the error: raw `ordinaryPi` equalities were passed
+directly to `ordinaryPiOn_concat`, which requires `OrdinaryPiOn` intervals.
+Importing `OrdinaryPiOn` alone did not fix that mismatch.
+
+The controller now wraps every exact old-FQ Row theorem as a parenthesized
+`ordinaryPiOn_singleton ⟨row, by decide⟩ ...` before balancing concatenations.
+A private transformed BatchInterval using the already compiled 30-row Batch
+artifact then passed direct pinned Lean with only `propext`,
+`Classical.choice` and `Quot.sound`; this was a diagnostic, not DAG acceptance.
+The fix is committed as `6913af51` (`Adapt packed rows to singleton interval
+proofs`). A fresh complete `[70,170)` replay with new receipts is in progress
+at `.scratch/non-scalar-batch-driver-v2/`; no final interval or aggregate
+acceptance is claimed until its independent verifier passes. Failed attempt
+receipts/logs are retained under `.scratch/non-scalar-batch-driver-v1-attempt1/`
+and `.scratch/non-scalar-batch-driver-v1-attempt2/`.
+
+### Full source-plan and special-family preflight
+
+The tracked planner generated the complete `[0,133640)` source plan and the
+independent `check_shard_plan.py` passed its semantic audit. The plan is private
+at `.scratch/non-scalar-full-source/source-plan.json` (1,998,395,957 bytes),
+with SHA-256 `1cdf7a1c90243164e6c59d061e1f6cb61cc6f45f530b26890967f27da547540e`.
+It covers 133640 rows, 2801478 raw entries, 2865336 scaled entries and 1610744
+ordinary scaled entries, with maximum raw/scaled entries 26/27 and 92350 used
+retained columns. The independent check log is
+`.scratch/non-scalar-full-source/check-plan.log`; it reports the same hash and
+`independent semantic audit passed`. This is complete source-data coverage, not
+a completed Lean proof.
+
+Generic source generation and independent audits also passed for `[0,20)`,
+`[0,100)`, `[500,560)` and `[4590,4600)`, including the actual large-prime rows
+554 and 4591. Their generated large-prime imports are exactly
+`NonScalar.Large48463RootCert`, whose frozen artifact exists in the unified
+root. The generic `[0,100)` Batch was independently packed and checked (100
+rows, 92 imports, 3,896,911 bytes, Batch SHA-256
+`b8920e694ce9ce5fe934c829be76cec20f2451ebde0410d7ca7be8de39b85643`,
+manifest SHA-256 `b6b7e5ef3cd184ef41ecf2f17486cea4422fbfa2b11d5f5df36268967aa8df82`),
+but has not yet been compiled. Its direct non-external import audit found 92
+imports and no missing unified artifact. The next Lean milestones are the
+accepted singleton-fixed `[70,170)` DAG and then a generic `[0,100)` Batch DAG;
+neither the full source audit nor these source-only packages is a rank claim.
+
+`OrdinaryPiOn 0 133640` is definitionally the desired half-open quantifier over
+all `Fin 149155` rows with `0 ≤ i < 133640`, excluding the scalar tail. The
+aggregate planner uses exact adjacent half-open intervals and does not reference
+the old pilot aggregate proof term. `NonScalar.OrdinaryPiOn` still imports the
+legacy `GeneratedPilotAssembly` for its historical wrappers; that module-level
+legacy dependency is not used by generated BatchInterval proof terms and will
+be documented separately if the final acceptance requires a pilot-free module
+closure.
