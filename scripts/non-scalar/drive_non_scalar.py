@@ -1485,7 +1485,17 @@ def render_aggregate(job: Job) -> str:
                 "BatchInterval children are not exact ordered singleton old FQ Row theorems")
         require(job.module == f"NonScalar.GeneratedShards.{shard}.BatchInterval",
                 "wrong BatchInterval module identity")
-    proof, final = balanced_terms(children)
+    proof_children = children
+    if batch_interval:
+        # A packed Row theorem has type ordinaryPi (...) = 0, whereas the
+        # balanced aggregate consumes OrdinaryPiOn intervals.  Adapt each
+        # exact old-FQ row theorem explicitly; do not import covered Rows.
+        proof_children = [
+            (left, right,
+             f"(ordinaryPiOn_singleton ⟨{left}, by decide⟩ {children[index][2]})")
+            for index, (left, right, _) in enumerate(children)
+        ]
+    proof, final = balanced_terms(proof_children)
     # Both aggregate forms need the OrdinaryPiOn type and concatenation theorem;
     # Batch-only imports deliberately do not import covered Row modules.
     imports = ["NonScalar.OrdinaryPiOn", *data["imports"]]
