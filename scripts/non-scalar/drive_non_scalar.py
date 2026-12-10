@@ -40,6 +40,14 @@ from typing import Any, Callable, Iterable, Protocol
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / "scripts" / "non-scalar"
+# The controller remains a private copy, but uses only the reviewed Root packer
+# and publication APIs.  No external batch-generation CLI is needed: the source
+# plan hash is deliberately computed after its DAG dependencies have completed.
+if str(SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS))
+import generate_non_scalar_batch as batch_packer
+import batch_publication as batch_publisher
+
 NON_SCALAR_ROWS = 133640
 LEAF_SIZE = 100
 COLUMN_COUNT = 93
@@ -58,6 +66,11 @@ PRODUCTION_LEAN_SHA256 = "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97af
 PRODUCTION_LEAN_VERSION = (
     "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit "
     "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)")
+BATCH_PACKER = SCRIPTS / "generate_non_scalar_batch.py"
+BATCH_PUBLISHER = SCRIPTS / "batch_publication.py"
+BATCH_INDEPENDENT_CHECKER = ROOT / batch_publisher.INDEPENDENT_CHECKER_RELATIVE
+BATCH_PACKER_SHA256 = "25ad842eadf0e27cec2cbbdd6de5679a9ceecffdff36239bd5dce46a73eca823"
+BATCH_CHECKER_TIMEOUT = 300
 STANDARD_AXIOMS = frozenset({"propext", "Classical.choice", "Quot.sound"})
 AXIOM_COMMAND = re.compile(r"(?m)^\s*#print\s+axioms\s+([A-Za-z0-9_.']+)\s*$")
 NAMESPACE_COMMAND = re.compile(r"(?m)^\s*namespace\s+([A-Za-z0-9_.']+)\s*$")
@@ -1140,6 +1153,7 @@ class Dag:
     column_hashes: dict[str, str]
     plan_hash: str
     environment: Environment
+    batch_size: int = 0
 
 
 def axiom_expectation(namespace: str, theorem: str) -> dict[str, Any]:
@@ -1149,6 +1163,71 @@ def axiom_expectation(namespace: str, theorem: str) -> dict[str, Any]:
     return {"expectedSourceNamespace": namespace,
             "expectedAxiomRequests": [theorem],
             "expectedAxiomTargets": [f"{namespace}.{theorem}"]}
+
+
+def batch_ranges(start: int, stop: int, batch_size: int) -> list[tuple[int, int]]:
+    """Partition one already aligned leaf, including its exact partial tail."""
+    require(type(batch_size) is int and batch_size > 0, "batch size must be positive")
+    require(0 <= start < stop <= NON_SCALAR_ROWS, "invalid batch leaf interval")
+    return [(cursor, min(cursor + batch_size, stop))
+            for cursor in range(start, stop, batch_size)]
+
+
+def batch_axiom_expectation(shard: str, start: int, stop: int) -> dict[str, Any]:
+    """An ordered, exact expectation for every old FQ Row theorem in a Batch."""
+    require(0 <= start < stop <= NON_SCALAR_ROWS, "invalid Batch axiom interval")
+    namespaces = [f"Elkies28.NonScalar.GeneratedShards.{shard}.Row{row:05d}"
+                  for row in range(start, stop)]
+    requests = [f"row{row:05d}_ordinaryPi" for row in range(start, stop)]
+    require(all(MODULE_RE.fullmatch(namespace) is not None for namespace in namespaces),
+            "invalid Batch row namespace")
+    return {"expectedSourceNamespaces": namespaces,
+            "expectedAxiomRequests": requests,
+            "expectedAxiomTargets": [f"{namespace}.{request}"
+                                     for namespace, request in zip(namespaces, requests)]}
+
+
+def make_batch_generation_job(identifier: str, leaf_start: int, leaf_stop: int,
+                              start: int, stop: int, batch_size: int,
+                              plan_path: Path, rows_dir: Path, private_dir: Path,
+                              deps: list[str], environment: Environment,
+                              tool_hashes: dict[str, str]) -> Job:
+    """Construct a source-only internal action with no guessed plan digest."""
+    shard = shard_name(leaf_start, leaf_stop)
+    module = f"NonScalar.GeneratedShards.{shard}.Batch{start:06d}{stop:06d}"
+    filename = f"Batch{start:06d}{stop:06d}.lean"
+    canonical = module_path(environment.proof_root, module, ".lean")
+    private_source, private_manifest = private_dir / filename, private_dir / batch_packer.MANIFEST_NAME
+    row_sources = [rows_dir / f"Row{row:05d}.lean" for row in range(leaf_start, leaf_stop)]
+    required_tools = (SCRIPTS / "shard_plan.py", SCRIPTS / "generate_shard_rows.py",
+                      SCRIPTS / "check_shard_rows.py", BATCH_PACKER, BATCH_PUBLISHER,
+                      BATCH_INDEPENDENT_CHECKER)
+    require(all(str(path) in tool_hashes for path in required_tools),
+            "Batch static pins do not cover planner/generator/checkers/publisher")
+    data = {
+        "leafStart": leaf_start, "leafStop": leaf_stop,
+        "start": start, "stop": stop, "batchSize": batch_size,
+        "planPath": str(plan_path), "rowsPath": str(rows_dir),
+        "privateDirectory": str(private_dir),
+        "privateBatchSource": str(private_source), "privateManifest": str(private_manifest),
+        "canonicalSource": str(canonical), "batchModule": module,
+        "rowGenerator": str(SCRIPTS / "generate_shard_rows.py"),
+        "rowChecker": str(SCRIPTS / "check_shard_rows.py"),
+        "batchGenerator": str(BATCH_PACKER), "publisher": str(BATCH_PUBLISHER),
+        "independentChecker": str(BATCH_INDEPENDENT_CHECKER),
+        "expectedGeneratorSha256": tool_hashes[str(SCRIPTS / "generate_shard_rows.py")],
+        "expectedCheckerSha256": tool_hashes[str(SCRIPTS / "check_shard_rows.py")],
+        "expectedBatchGeneratorSha256": tool_hashes[str(BATCH_PACKER)],
+        "expectedPublisherSha256": tool_hashes[str(BATCH_PUBLISHER)],
+        "expectedIndependentCheckerSha256": tool_hashes[str(BATCH_INDEPENDENT_CHECKER)],
+        **batch_axiom_expectation(shard, start, stop),
+    }
+    runtime = sorted({str(plan_path), *(str(path) for path in row_sources),
+                      *(str(path) for path in tool_hashes)})
+    return Job(identifier, "internal", deps, 1, static_inputs=dict(tool_hashes),
+               runtime_inputs=runtime,
+               outputs=[str(private_source), str(private_manifest), str(canonical)],
+               action="generate-batch", action_data=data)
 
 
 def lean_job(identifier: str, module: str, source: Path, deps: list[str],
@@ -1201,9 +1280,10 @@ def compute_fingerprint(job: Job, environment: Environment) -> str:
 
 
 def build_dag(start: int, stop: int, work_dir: Path, build_root: Path,
-              environment: Environment, lean_gib: int) -> Dag:
+              environment: Environment, lean_gib: int, batch_size: int = 0) -> Dag:
     require(0 <= start < stop <= NON_SCALAR_ROWS, "invalid requested interval")
     require(1 <= lean_gib <= RESERVATION_GIB, "invalid Lean reservation")
+    require(type(batch_size) is int and batch_size >= 0, "batch size must be nonnegative")
     jobs: dict[str, Job] = {}
     fingerprints: dict[str, str] = {}
     columns_output = work_dir / "manifests" / "prepared-columns.json"
@@ -1223,56 +1303,109 @@ def build_dag(start: int, stop: int, work_dir: Path, build_root: Path,
     pinned_inputs = [ROOT / ".scratch/non-scalar-pilot/input" / name for name in
                      ("Columns.txt", "RelationInput.txt", "RelationInteger.csr")]
     tool_hashes.update({str(path): CONTENT.digest(path) for path in pinned_inputs})
+    if batch_size:
+        for path in (BATCH_PACKER, BATCH_PUBLISHER, BATCH_INDEPENDENT_CHECKER):
+            tool_hashes[str(path)] = CONTENT.digest(path)
+        require(tool_hashes[str(BATCH_PACKER)] == BATCH_PACKER_SHA256 ==
+                batch_publisher.BATCH_GENERATOR_SHA256,
+                "Batch packer differs from the committed generator pin")
+        require(tool_hashes[str(BATCH_INDEPENDENT_CHECKER)] ==
+                batch_publisher.INDEPENDENT_CHECKER_SHA256,
+                "independent Batch checker differs from the publication pin")
     leaves = leaf_ranges(start, stop)
+    generated_proof_root = environment.proof_root if batch_size else ROOT / "proof"
     leaf_finals: list[tuple[int, int, str]] = []
     for leaf_start, leaf_stop in leaves:
         shard = shard_name(leaf_start, leaf_stop)
         private = work_dir / "shards" / f"{leaf_start:06d}-{leaf_stop:06d}"
         plan_path = private / "source-plan.json"
-        out_dir = ROOT / "proof/NonScalar/GeneratedShards" / shard
+        out_dir = generated_proof_root / "NonScalar/GeneratedShards" / shard
+        rows_dir = (private / "standalone") if batch_size else out_dir
         prefix = f"leaf:{leaf_start}:{leaf_stop}"
         plan = external_job(prefix + ":plan", "python", [
             python, str(planner), "--start", str(leaf_start), "--stop", str(leaf_stop),
             "--output", str(plan_path)], [], dict(tool_hashes), [plan_path])
         add_job(jobs, fingerprints, plan, environment)
-        generated_sources = [out_dir / f"Row{row:05d}.lean"
-                             for row in range(leaf_start, leaf_stop)] + [out_dir / "Interval.lean"]
+        generated_sources = [rows_dir / f"Row{row:05d}.lean"
+                             for row in range(leaf_start, leaf_stop)] + [rows_dir / "Interval.lean"]
         generate = external_job(prefix + ":generate", "python", [
             python, str(generator), "--start", str(leaf_start), "--stop", str(leaf_stop),
-            "--plan", str(plan_path), "--out", str(out_dir)], [plan.id],
+            "--plan", str(plan_path), "--out", str(rows_dir)], [plan.id],
             {str(generator): tool_hashes[str(generator)]}, generated_sources)
         generate.runtime_inputs = [str(plan_path)]
         add_job(jobs, fingerprints, generate, environment)
         audit = external_job(prefix + ":audit", "python", [
-            python, str(checker), "--plan", str(plan_path), "--shard", str(out_dir),
+            python, str(checker), "--plan", str(plan_path), "--shard", str(rows_dir),
             "--generator", str(generator)], [generate.id],
             {str(checker): tool_hashes[str(checker)]}, [])
         audit.runtime_inputs = [str(plan_path), *(str(path) for path in generated_sources)]
         add_job(jobs, fingerprints, audit, environment)
-        row_ids = []
-        for row in range(leaf_start, leaf_stop):
-            module = f"NonScalar.GeneratedShards.{shard}.Row{row:05d}"
-            source = out_dir / f"Row{row:05d}.lean"
-            theorem = f"row{row:05d}_ordinaryPi"
-            row_job = lean_job(f"row:{row}", module, source, [audit.id, columns.id],
-                               build_root, lean_gib,
-                               action_data={"row": row,
-                                            **axiom_expectation(f"Elkies28.{module}", theorem)})
-            add_job(jobs, fingerprints, row_job, environment)
-            row_ids.append(row_job.id)
         interval_namespace = f"Elkies28.NonScalar.GeneratedShards.{shard}"
         interval_theorem = f"ordinaryPiOn_{leaf_start}_{leaf_stop}"
-        interval = lean_job(prefix + ":interval",
-                            f"NonScalar.GeneratedShards.{shard}.Interval",
-                            out_dir / "Interval.lean", row_ids, build_root, lean_gib,
-                            action_data={"interval": [leaf_start, leaf_stop],
-                                         **axiom_expectation(interval_namespace, interval_theorem)})
+        if batch_size:
+            batch_ids: list[str] = []
+            batch_modules: list[str] = []
+            batch_records: list[list[Any]] = []
+            for batch_start, batch_stop in batch_ranges(leaf_start, leaf_stop, batch_size):
+                batch_dir = work_dir / "batches" / shard / f"{batch_start:06d}-{batch_stop:06d}"
+                packed = make_batch_generation_job(
+                    f"batch-generate:{batch_start}:{batch_stop}", leaf_start, leaf_stop,
+                    batch_start, batch_stop, batch_size, plan_path, rows_dir, batch_dir,
+                    [audit.id], environment, tool_hashes)
+                add_job(jobs, fingerprints, packed, environment)
+                batch_module = packed.action_data["batchModule"]
+                batch_job = lean_job(
+                    f"batch:{batch_start}:{batch_stop}", batch_module,
+                    Path(packed.action_data["canonicalSource"]), [packed.id, columns.id],
+                    build_root, lean_gib,
+                    static_inputs={str(BATCH_PACKER): tool_hashes[str(BATCH_PACKER)],
+                                   str(BATCH_PUBLISHER): tool_hashes[str(BATCH_PUBLISHER)]},
+                    action_data={"batchSize": batch_size,
+                                 "batchInterval": [batch_start, batch_stop],
+                                 "batchManifest": packed.action_data["privateManifest"],
+                                 **batch_axiom_expectation(shard, batch_start, batch_stop)})
+                add_job(jobs, fingerprints, batch_job, environment)
+                batch_ids.append(batch_job.id)
+                batch_modules.append(batch_module)
+                batch_records.append([batch_start, batch_stop, batch_module])
+            children = [(row, row + 1,
+                         f"Elkies28.NonScalar.GeneratedShards.{shard}.Row{row:05d}."
+                         f"row{row:05d}_ordinaryPi")
+                        for row in range(leaf_start, leaf_stop)]
+            interval = lean_job(prefix + ":interval",
+                                f"NonScalar.GeneratedShards.{shard}.BatchInterval",
+                                out_dir / "BatchInterval.lean", batch_ids,
+                                build_root, lean_gib, action="render-aggregate",
+                                action_data={"aggregateKind": "batch-interval",
+                                             "start": leaf_start, "stop": leaf_stop,
+                                             "children": children, "batches": batch_records,
+                                             "imports": batch_modules,
+                                             "namespace": interval_namespace,
+                                             "theorem": interval_theorem,
+                                             **axiom_expectation(interval_namespace, interval_theorem)})
+        else:
+            row_ids = []
+            for row in range(leaf_start, leaf_stop):
+                module = f"NonScalar.GeneratedShards.{shard}.Row{row:05d}"
+                source = out_dir / f"Row{row:05d}.lean"
+                theorem = f"row{row:05d}_ordinaryPi"
+                row_job = lean_job(f"row:{row}", module, source, [audit.id, columns.id],
+                                   build_root, lean_gib,
+                                   action_data={"row": row,
+                                                **axiom_expectation(f"Elkies28.{module}", theorem)})
+                add_job(jobs, fingerprints, row_job, environment)
+                row_ids.append(row_job.id)
+            interval = lean_job(prefix + ":interval",
+                                f"NonScalar.GeneratedShards.{shard}.Interval",
+                                out_dir / "Interval.lean", row_ids, build_root, lean_gib,
+                                action_data={"interval": [leaf_start, leaf_stop],
+                                             **axiom_expectation(interval_namespace, interval_theorem)})
         add_job(jobs, fingerprints, interval, environment)
         qualified = f"{interval_namespace}.{interval_theorem}"
         leaf_finals.append((leaf_start, leaf_stop, qualified))
     children = leaf_finals
     child_ids = {f"{a}:{b}": f"leaf:{a}:{b}:interval" for a, b, _ in leaf_finals}
-    aggregate_dir = ROOT / "proof/NonScalar/GeneratedAggregates"
+    aggregate_dir = generated_proof_root / "NonScalar/GeneratedAggregates"
     for span in (1000, 10000):
         if len(children) <= 1:
             break
@@ -1321,7 +1454,7 @@ def build_dag(start: int, stop: int, work_dir: Path, build_root: Path,
                                 for identifier, job in jobs.items()})
     final_id = child_ids[f"{start}:{stop}"]
     return Dag(jobs, final_id, children[0][2].rsplit(".", 1)[-1], leaves,
-               column_hashes, plan_hash, environment)
+               column_hashes, plan_hash, environment, batch_size)
 
 
 def render_aggregate(job: Job) -> str:
@@ -1332,10 +1465,33 @@ def render_aggregate(job: Job) -> str:
             "aggregate child coverage mismatch")
     for left, right in zip(children, children[1:]):
         require(left[1] == right[0], "aggregate has a gap")
+    batch_interval = data.get("aggregateKind") == "batch-interval"
+    if batch_interval:
+        batches = [tuple(batch) for batch in data.get("batches", [])]
+        require(batches and data.get("imports") == [batch[2] for batch in batches],
+                "BatchInterval imports must be exactly its ordered Batch modules")
+        expected_children = []
+        for batch_start, batch_stop, module in batches:
+            shard = shard_name(start, stop)
+            expected_module = (f"NonScalar.GeneratedShards.{shard}."
+                               f"Batch{batch_start:06d}{batch_stop:06d}")
+            require(module == expected_module, "BatchInterval has a foreign Batch import")
+            expected_children.extend(
+                (row, row + 1,
+                 f"Elkies28.NonScalar.GeneratedShards.{shard}.Row{row:05d}."
+                 f"row{row:05d}_ordinaryPi")
+                for row in range(batch_start, batch_stop))
+        require(children == expected_children,
+                "BatchInterval children are not exact ordered singleton old FQ Row theorems")
+        require(job.module == f"NonScalar.GeneratedShards.{shard}.BatchInterval",
+                "wrong BatchInterval module identity")
     proof, final = balanced_terms(children)
-    imports = ["NonScalar.OrdinaryPiOn", *data["imports"]]
+    imports = ([*data["imports"]] if batch_interval
+               else ["NonScalar.OrdinaryPiOn", *data["imports"]])
     require(FORBIDDEN_IMPORT not in imports and all(name != FORBIDDEN_IMPORT for name in imports),
             "forbidden All import")
+    require(not batch_interval or all(".Row" not in name for name in imports),
+            "BatchInterval must never import an individual Row module")
     lines = ["-- Generated by scripts/non-scalar/drive_non_scalar.py; do not edit.",
              "-- Exact bounded aggregate over prepared column intervals."]
     lines += [f"import {name}" for name in imports]
@@ -1447,10 +1603,15 @@ def prepare_lean(job: Job, environment: Environment) -> dict[str, Any]:
     require(job.module not in environment.unified_bindings,
             f"generated target would overwrite a frozen unified artifact: {job.module}")
     data = job.action_data
-    require(data.get("expectedAxiomRequests") and data.get("expectedAxiomTargets") and
-            len(data["expectedAxiomRequests"]) == len(data["expectedAxiomTargets"]) and
-            len(set(data["expectedAxiomTargets"])) == len(data["expectedAxiomTargets"]),
+    requests, targets = data.get("expectedAxiomRequests"), data.get("expectedAxiomTargets")
+    require(type(requests) is list and type(targets) is list and requests and targets and
+            len(requests) == len(targets) and len(set(targets)) == len(targets) and
+            all(type(item) is str and item for item in requests + targets),
             f"missing unique exact axiom targets: {job.id}")
+    namespaces = data.get("expectedSourceNamespaces")
+    if namespaces is not None:
+        require(type(namespaces) is list and len(namespaces) == len(requests),
+                f"Batch source namespace/axiom expectation length mismatch: {job.id}")
     closure = environment.closure(job.module, Path(job.source), Path(job.output))
     job.project_closure_digest = closure["closureDigest"]
     compute_fingerprint(job, environment)
@@ -1464,7 +1625,7 @@ def source_axiom_requests(source: Path) -> list[str]:
 def audit_axiom_log(source: Path, log: Path, *,
                     expected_targets: list[str] | tuple[str, ...] | None = None,
                     expected_requests: list[str] | tuple[str, ...] | None = None,
-                    expected_namespace: str | None = None) -> list[dict[str, Any]]:
+                    expected_namespace: str | list[str] | tuple[str, ...] | None = None) -> list[dict[str, Any]]:
     code = strip_lean_comments(source.read_text())
     requests = AXIOM_COMMAND.findall(code)
     namespaces = NAMESPACE_COMMAND.findall(code)
@@ -1483,31 +1644,213 @@ def audit_axiom_log(source: Path, log: Path, *,
             f"anchored #print axioms commands differ from expected requests: {source}: "
             f"{requests} != {expected_requests}")
     if expected_namespace is not None:
-        expected_namespaces = [expected_namespace] if expected_namespace else []
+        if type(expected_namespace) is str:
+            expected_namespaces = [expected_namespace] if expected_namespace else []
+        else:
+            require(type(expected_namespace) in (list, tuple) and
+                    all(type(name) is str for name in expected_namespace),
+                    "invalid expected source namespace list")
+            expected_namespaces = list(expected_namespace)
         require(namespaces == expected_namespaces,
                 f"source namespace differs from axiom target binding: {namespaces} != "
                 f"{expected_namespaces}")
     text = log.read_text()
-    reports: dict[str, list[list[str]]] = {}
+    events: list[tuple[int, str, list[str]]] = []
     for match in AXIOM_DEPENDS.finditer(text):
         name = match.group(1).strip("'")
         axioms = [token.strip() for token in match.group(2).split(",") if token.strip()]
         require(set(axioms) <= STANDARD_AXIOMS, f"forbidden axioms for {name}: {axioms}")
-        reports.setdefault(name, []).append(axioms)
+        events.append((match.start(), name, axioms))
     for match in AXIOM_INDEPENDENT.finditer(text):
-        reports.setdefault(match.group(1).strip("'"), []).append([])
-    result = []
-    for request, target in zip(expected_requests, expected_targets):
-        matches = reports.get(target, [])
-        require(len(matches) == 1,
-                f"expected exactly one fully-qualified '#print axioms {target}' report in {log}; "
-                f"found {len(matches)}")
-        result.append({"theorem": request, "leanName": target, "axioms": matches[0]})
-    return result
+        events.append((match.start(), match.group(1).strip("'"), []))
+    events.sort(key=lambda event: event[0])
+    actual_targets = [name for _, name, _ in events]
+    require(actual_targets == expected_targets,
+            f"fully-qualified axiom reports must be exact, ordered, nonempty, and unique: "
+            f"{actual_targets} != {expected_targets}")
+    return [{"theorem": request, "leanName": target, "axioms": axioms}
+            for request, target, (_, _, axioms) in zip(expected_requests, expected_targets, events)]
+
+
+PUBLICATION_BINDING_KEYS = (
+    "schema", "canonicalPath", "rootRelativePath", "module", "coverage",
+    "batchSha256", "manifestSha256", "sourceAfterSha256", "privateBatchPath",
+    "privateManifestPath", "proofBoundary", "sourceBindingDigest",
+    "batchGeneratorSha256", "sourcePlanSha256", "rowGeneratorSha256",
+    "rowCheckerSha256", "independentAudit", "artifactPolicy",
+)
+
+
+def validated_batch_action(job: Job, environment: Environment) -> dict[str, Any]:
+    require(job.kind == "internal" and job.action == "generate-batch",
+            f"not a generate-batch action: {job.id}")
+    data = job.action_data
+    integer_keys = ("leafStart", "leafStop", "start", "stop", "batchSize")
+    require(all(type(data.get(key)) is int for key in integer_keys),
+            f"non-integer Batch action data: {job.id}")
+    leaf_start, leaf_stop = data["leafStart"], data["leafStop"]
+    start, stop, batch_size = data["start"], data["stop"], data["batchSize"]
+    require(0 <= leaf_start <= start < stop <= leaf_stop <= NON_SCALAR_ROWS and
+            batch_size > 0 and (start - leaf_start) % batch_size == 0 and
+            stop == min(start + batch_size, leaf_stop),
+            f"Batch action has gap/overlap or partial-tail mismatch: {job.id}")
+    shard = shard_name(leaf_start, leaf_stop)
+    module = f"NonScalar.GeneratedShards.{shard}.Batch{start:06d}{stop:06d}"
+    filename = f"Batch{start:06d}{stop:06d}.lean"
+    canonical = module_path(environment.proof_root, module, ".lean")
+    private = Path(data.get("privateDirectory", ""))
+    private_source, private_manifest = private / filename, private / batch_packer.MANIFEST_NAME
+    require(private.is_absolute() and not within(private.resolve(), environment.proof_root) and
+            data.get("batchModule") == module and
+            Path(data.get("canonicalSource", "")) == canonical and
+            Path(data.get("privateBatchSource", "")) == private_source and
+            Path(data.get("privateManifest", "")) == private_manifest and
+            job.outputs == [str(private_source), str(private_manifest), str(canonical)],
+            f"Batch module/source/output identity mismatch: {job.id}")
+    expected_axioms = batch_axiom_expectation(shard, start, stop)
+    require(all(data.get(key) == value for key, value in expected_axioms.items()),
+            f"Batch generation FQ axiom expectation mismatch: {job.id}")
+    plan, rows = Path(data.get("planPath", "")), Path(data.get("rowsPath", ""))
+    require(plan.is_absolute() and rows.is_absolute(),
+            f"Batch plan/rows paths must be absolute: {job.id}")
+    tools = {
+        "rowGenerator": "expectedGeneratorSha256",
+        "rowChecker": "expectedCheckerSha256",
+        "batchGenerator": "expectedBatchGeneratorSha256",
+        "publisher": "expectedPublisherSha256",
+        "independentChecker": "expectedIndependentCheckerSha256",
+    }
+    exact_tool_paths = {
+        "rowGenerator": SCRIPTS / "generate_shard_rows.py",
+        "rowChecker": SCRIPTS / "check_shard_rows.py",
+        "batchGenerator": BATCH_PACKER,
+        "publisher": BATCH_PUBLISHER,
+        "independentChecker": BATCH_INDEPENDENT_CHECKER,
+    }
+    for path_key, sha_key in tools.items():
+        path = Path(data.get(path_key, ""))
+        require(path.is_absolute() and path == exact_tool_paths[path_key],
+                f"unexpected Batch tool identity: {path_key}: {path}")
+        require(HEX64_RE.fullmatch(str(data.get(sha_key, ""))) is not None,
+                f"invalid Batch tool pin: {sha_key}")
+    expected_runtime = {str(plan), *(str(rows / f"Row{row:05d}.lean")
+                                     for row in range(leaf_start, leaf_stop))}
+    require(expected_runtime <= set(job.runtime_inputs) and
+            {data[key] for key in tools} <= set(job.runtime_inputs),
+            f"Batch runtime inputs omit plan/Row/tool sources: {job.id}")
+    return {"data": data, "plan": plan, "rows": rows, "private": private,
+            "privateSource": private_source, "privateManifest": private_manifest,
+            "canonical": canonical, "module": module, "tools": tools}
+
+
+def render_batch_for_job(job: Job, environment: Environment) -> dict[str, Any]:
+    """Compute the post-dependency plan hash and rerender entirely in memory."""
+    checked = validated_batch_action(job, environment)
+    data = checked["data"]
+    plan_sha = CONTENT.digest(checked["plan"])
+    for path_key, sha_key in checked["tools"].items():
+        CONTENT.verify(Path(data[path_key]), data[sha_key])
+    batch, manifest_bytes, metadata = batch_packer.render(
+        checked["plan"], checked["rows"], checked["private"], data["start"], data["stop"],
+        Path(data["rowGenerator"]), Path(data["rowChecker"]), plan_sha,
+        data["expectedGeneratorSha256"], data["expectedCheckerSha256"])
+    manifest = metadata["manifest"]
+    require(manifest.get("schema") == batch_packer.SCHEMA and
+            manifest.get("coverage", {}).get("rowNumbers") ==
+            list(range(data["start"], data["stop"])) and
+            manifest.get("batch", {}).get("module") == checked["module"] and
+            manifest.get("batch", {}).get("path") == checked["privateSource"].name and
+            [row.get("ordinaryPi", {}).get("fqName") for row in manifest.get("rows", [])] ==
+            data["expectedAxiomTargets"],
+            f"packer returned wrong Batch coverage/module/FQ theorem ledger: {job.id}")
+    require(manifest["batch"]["sha256"] == hashlib.sha256(batch).hexdigest() and
+            manifest_bytes == batch_packer.canonical_json(manifest),
+            f"packer returned inconsistent Batch bytes/manifest: {job.id}")
+    return {**checked, "batch": batch, "manifestBytes": manifest_bytes,
+            "metadata": metadata, "manifest": manifest, "planSha256": plan_sha}
+
+
+def publication_binding(receipt: dict[str, Any]) -> dict[str, Any]:
+    require(type(receipt) is dict, "Batch publication receipt must be an object")
+    return {key: receipt[key] for key in PUBLICATION_BINDING_KEYS}
+
+
+def batch_generation_record(rendered: dict[str, Any], publication: dict[str, Any]) -> dict[str, Any]:
+    manifest = rendered["manifest"]
+    return {
+        "schema": "elkies28-non-scalar-batch-generation-receipt-v1",
+        "batchModule": rendered["module"],
+        "canonicalSource": str(rendered["canonical"]),
+        "privateBatchSource": str(rendered["privateSource"]),
+        "privateManifest": str(rendered["privateManifest"]),
+        "coverage": manifest["coverage"],
+        "expectedAxiomTargets": rendered["data"]["expectedAxiomTargets"],
+        "sourcePlanSha256": rendered["planSha256"],
+        "batchSourceSha256": hashlib.sha256(rendered["batch"]).hexdigest(),
+        "batchManifestSha256": hashlib.sha256(rendered["manifestBytes"]).hexdigest(),
+        "rowGeneratorSha256": manifest["bindings"]["rowGenerator"]["sha256"],
+        "rowCheckerSha256": manifest["bindings"]["rowChecker"]["sha256"],
+        "batchGeneratorSha256": manifest["bindings"]["batchGenerator"]["sha256"],
+        "publisherSha256": rendered["data"]["expectedPublisherSha256"],
+        "independentCheckerSha256": rendered["data"]["expectedIndependentCheckerSha256"],
+        "publication": publication,
+        "publicationBinding": publication_binding(publication),
+    }
+
+
+def generate_batch(job: Job, environment: Environment,
+                   production_lock: ProductionLock | None) -> dict[str, Any]:
+    require(production_lock is not None,
+            f"generate-batch requires the entered production lock: {job.id}")
+    rendered = render_batch_for_job(job, environment)
+    batch_packer.write_outputs(rendered["batch"], rendered["manifestBytes"],
+                               rendered["metadata"])
+    data = rendered["data"]
+    with batch_publisher.driver_lock_token(production_lock, root=environment.root) as token:
+        publication = batch_publisher.publish_batch(
+            rendered["private"], token, root=environment.root,
+            independent_checker=Path(data["independentChecker"]),
+            independent_checker_sha256=data["expectedIndependentCheckerSha256"],
+            checker_timeout=BATCH_CHECKER_TIMEOUT)
+    require(rendered["canonical"].read_bytes() == rendered["batch"] and
+            rendered["privateSource"].read_bytes() == rendered["batch"] and
+            rendered["privateManifest"].read_bytes() == rendered["manifestBytes"],
+            f"published Batch source/private pair differs from rendering: {job.id}")
+    return batch_generation_record(rendered, publication)
+
+
+def validate_cached_batch(job: Job, receipt: dict[str, Any], environment: Environment,
+                          production_lock: ProductionLock | None) -> None:
+    """Cached source acceptance reruns both renderers and validates Root bytes."""
+    rendered = render_batch_for_job(job, environment)
+    failures = batch_packer.output_failures(
+        rendered["batch"], rendered["manifestBytes"], rendered["metadata"], for_check=True)
+    require(not failures, f"cached private Batch rerender mismatch: {failures}")
+    stored = receipt.get("batchGeneration")
+    require(type(stored) is dict and type(stored.get("publicationBinding")) is dict and
+            type(stored.get("publication")) is dict,
+            f"cached Batch lacks source-publication binding: {job.id}")
+    require(publication_binding(stored["publication"]) == stored["publicationBinding"],
+            f"cached Batch publication receipt/binding disagree: {job.id}")
+    require(production_lock is not None,
+            f"cached Batch validation requires the entered production lock: {job.id}")
+    data = rendered["data"]
+    with batch_publisher.driver_lock_token(production_lock, root=environment.root) as token:
+        publication = batch_publisher.validate_published_batch(
+            rendered["private"], token, root=environment.root,
+            expected_binding=stored["publicationBinding"],
+            independent_checker=Path(data["independentChecker"]),
+            independent_checker_sha256=data["expectedIndependentCheckerSha256"],
+            checker_timeout=BATCH_CHECKER_TIMEOUT)
+    expected = batch_generation_record(rendered, publication)
+    for key, value in expected.items():
+        if key != "publication":  # before/state/created legitimately change on replay
+            require(stored.get(key) == value, f"cached Batch generation receipt mismatch: {key}")
 
 
 def valid_receipt(job: Job, path: Path, environment: Environment,
-                  work_dir: Path, dependency_fingerprints: dict[str, str]) -> dict[str, Any] | None:
+                  work_dir: Path, dependency_fingerprints: dict[str, str],
+                  production_lock: ProductionLock | None = None) -> dict[str, Any] | None:
     if not path.is_file():
         return None
     try:
@@ -1620,8 +1963,10 @@ def valid_receipt(job: Job, path: Path, environment: Environment,
                     {item["path"] for item in final_bundle["files"]}):
                 return None
             environment.register_generated_receipt(job, receipt)
+        elif job.action == "generate-batch":
+            validate_cached_batch(job, receipt, environment, production_lock)
         return receipt
-    except (OSError, ValueError, KeyError, TypeError, DriverError, json.JSONDecodeError):
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, json.JSONDecodeError):
         return None
 
 
@@ -1681,10 +2026,12 @@ def publish_lean_bundle(job: Job) -> dict[str, Any]:
 
 def audit_job_axioms(job: Job, log: Path) -> list[dict[str, Any]]:
     data = job.action_data
+    namespaces = data.get("expectedSourceNamespaces",
+                          data.get("expectedSourceNamespace", ""))
     return audit_axiom_log(Path(job.source or ""), log,
                            expected_targets=data.get("expectedAxiomTargets"),
                            expected_requests=data.get("expectedAxiomRequests"),
-                           expected_namespace=data.get("expectedSourceNamespace", ""))
+                           expected_namespace=namespaces)
 
 
 def exact_lean_command(job: Job, core: int, environment: Environment) -> list[str]:
@@ -1824,7 +2171,8 @@ class RealRunner:
                 "temporaryArtifactBundle": temporary_bundle}
 
 
-def materialize(job: Job, environment: Environment) -> None:
+def materialize(job: Job, environment: Environment,
+                production_lock: ProductionLock | None = None) -> dict[str, Any] | None:
     if job.action == "render-aggregate":
         target = Path(job.source or "")
         if target.exists():
@@ -1836,6 +2184,8 @@ def materialize(job: Job, environment: Environment) -> None:
         temporary = target.with_suffix(".tmp")
         temporary.write_text(render_aggregate(job))
         os.replace(temporary, target)
+    elif job.action == "generate-batch":
+        return generate_batch(job, environment, production_lock)
     elif job.action == "prepared-columns":
         environment.validate_columns()
         atomic_json(Path(job.outputs[0]), {
@@ -1847,7 +2197,8 @@ def materialize(job: Job, environment: Environment) -> None:
 
 def execute_and_receipt(job: Job, core: int | None, work_dir: Path,
                         runner: Runner, environment: Environment,
-                        dependency_fingerprints: dict[str, str]) -> dict[str, Any]:
+                        dependency_fingerprints: dict[str, str],
+                        production_lock: ProductionLock | None = None) -> dict[str, Any]:
     started = time.monotonic()
     log = work_dir / "logs" / (Path(receipt_path(work_dir, job)).stem + ".log")
     result: dict[str, Any] = {}
@@ -1866,7 +2217,7 @@ def execute_and_receipt(job: Job, core: int | None, work_dir: Path,
     try:
         job.dependency_fingerprints = dependency_fingerprints
         static_hashes = current_hashes(job.static_inputs, job.static_inputs)
-        materialize(job, environment)
+        action_result = materialize(job, environment, production_lock)
         if job.is_lean:
             require(job.output is not None, "missing private Lean output")
             Path(job.output).parent.mkdir(parents=True, exist_ok=True)
@@ -1877,9 +2228,11 @@ def execute_and_receipt(job: Job, core: int | None, work_dir: Path,
             compute_fingerprint(job, environment)
         runtime_hashes = current_hashes(job.runtime_inputs)
         if job.kind == "internal":
-            require(job.action == "prepared-columns", f"unknown internal action: {job.action}")
+            require(job.action in {"prepared-columns", "generate-batch"},
+                    f"unknown internal action: {job.action}")
             result = {"returnCode": 0, "processReturnCode": 0,
-                      "command": [], "action": job.action}
+                      "command": [], "action": job.action,
+                      "batchGeneration": action_result}
         else:
             try:
                 result = runner(job, core, log)
@@ -1957,6 +2310,7 @@ def execute_and_receipt(job: Job, core: int | None, work_dir: Path,
         "processGroupAccounting": result.get("processGroupAccounting"),
         "axiomAuditPassed": bool(job.is_lean and axiom_reports and final_binding and final_bundle),
         "axiomReports": axiom_reports, "allowedAxioms": sorted(STANDARD_AXIOMS),
+        "batchGeneration": result.get("batchGeneration"),
         "environment": environment.environment_provenance,
         "projectClosureDigest": job.project_closure_digest,
         "projectClosureRecord": str(closure_path) if closure_path else None,
@@ -1992,11 +2346,13 @@ def execute_and_receipt(job: Job, core: int | None, work_dir: Path,
 class Scheduler:
     def __init__(self, dag: Dag, work_dir: Path, max_workers: int,
                  lean_gib: int, job_budget: int, runner: Runner,
-                 cpu_ids: list[int] | None = None):
+                 cpu_ids: list[int] | None = None,
+                 production_lock: ProductionLock | None = None):
         require(1 <= max_workers, "max-workers must be positive")
         require(0 <= job_budget, "jobs budget must be nonnegative")
         require(1 <= lean_gib <= RESERVATION_GIB, "oversize Lean reservation")
         self.dag, self.work_dir, self.runner = dag, work_dir, runner
+        self.production_lock = production_lock
         self.max_workers = min(max_workers, 3)
         self.lean_gib = lean_gib
         self.job_budget = job_budget
@@ -2029,7 +2385,8 @@ class Scheduler:
                         continue
                     deps = {dep: succeeded[dep]["fingerprint"] for dep in job.deps}
                     cached_receipt = valid_receipt(job, Path(receipt_path(self.work_dir, job)),
-                                                   self.dag.environment, self.work_dir, deps)
+                                                   self.dag.environment, self.work_dir, deps,
+                                                   self.production_lock)
                     if cached_receipt is not None:
                         succeeded[identifier] = cached_receipt
                         pending.remove(identifier)
@@ -2050,7 +2407,8 @@ class Scheduler:
                     used_gib += job.reserve_gib
                     executed += 1
                     future = pool.submit(execute_and_receipt, job, core, self.work_dir,
-                                         self.runner, self.dag.environment, deps)
+                                         self.runner, self.dag.environment, deps,
+                                         self.production_lock)
                     running[future] = (job, core, deps)
                     progressed = True
                 if running:
@@ -2098,14 +2456,15 @@ class Scheduler:
                 "maxWorkers": self.max_workers, "maxLeanWorkers": self.cpu_count}
 
 
-def execution_source_dag_summary(dag: Dag, work_dir: Path) -> dict[str, Any]:
+def execution_source_dag_summary(dag: Dag, work_dir: Path,
+                                 production_lock: ProductionLock | None = None) -> dict[str, Any]:
     """Rebuild the completed DAG identity from validated bytes, never plan paths."""
     records: dict[str, Any] = {}
     receipt_chain: dict[str, str] = {}
     for identifier, job in dag.jobs.items():
         dependencies = {dep: dag.jobs[dep].fingerprint for dep in job.deps}
         receipt = valid_receipt(job, Path(receipt_path(work_dir, job)),
-                                dag.environment, work_dir, dependencies)
+                                dag.environment, work_dir, dependencies, production_lock)
         require(receipt is not None, f"missing valid completed receipt: {identifier}")
         receipt_digest = canonical_hash(receipt)
         receipt_chain[identifier] = receipt_digest
@@ -2145,6 +2504,11 @@ def dry_run_summary(dag: Dag, start: int, stop: int, work_dir: Path,
         "requestedDagAccepted": False, "fullDagAccepted": False,
         "formalProofCompleted": False,
         "start": start, "stop": stop, "rows": stop - start, "leafSize": LEAF_SIZE,
+        "batchSize": dag.batch_size,
+        "batchGenerationJobs": sum(job.action == "generate-batch" for job in dag.jobs.values()),
+        "batchLeanJobs": sum(job.id.startswith("batch:") for job in dag.jobs.values()),
+        "batchIntervalJobs": sum(job.action_data.get("aggregateKind") == "batch-interval"
+                                 for job in dag.jobs.values()),
         "leafCount": len(dag.leaf_intervals), "firstLeaf": dag.leaf_intervals[0],
         "lastLeaf": dag.leaf_intervals[-1], "jobCounts": dict(sorted(counts.items())),
         "totalJobs": len(dag.jobs), "planSha256": dag.plan_hash,
@@ -2192,6 +2556,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--max-workers", type=int, default=1,
                         help="default 1 while root has external Lean workers; explicitly choose up to 3 only when they finish")
     parser.add_argument("--lean-reserve-gib", type=int, default=DEFAULT_LEAN_GIB)
+    parser.add_argument("--batch-size", type=int, default=0,
+                        help="opt-in rows per Batch within each aligned leaf; 0 preserves legacy Row mode")
     parser.add_argument("--work-dir", type=Path, default=ROOT / ".scratch/non-scalar-driver")
     parser.add_argument("--root", type=Path, default=ROOT,
                         help="trusted repository root; its proof directory is authoritative")
@@ -2215,6 +2581,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         parser.error("require 0 <= start < stop <= 133640")
     if args.jobs < 0:
         parser.error("--jobs must be nonnegative")
+    if args.batch_size < 0:
+        parser.error("--batch-size must be nonnegative (0 is legacy Row mode)")
     if not (1 <= args.max_workers <= 3):
         parser.error("--max-workers must be within 1..3")
     if not (1 <= args.lean_reserve_gib <= RESERVATION_GIB):
@@ -2231,28 +2599,32 @@ def main(argv: list[str] | None = None) -> int:
         environment = load_environment(args.environment_manifest.resolve(), args.root.resolve(),
                                        args.workspace.resolve(), args.build_root.resolve())
         dag = build_dag(args.start, args.stop, work_dir, args.build_root.resolve(),
-                        environment, args.lean_reserve_gib)
+                        environment, args.lean_reserve_gib, args.batch_size)
         if args.dry_run:
             print(json.dumps(dry_run_summary(dag, args.start, args.stop, work_dir,
                                              args.max_workers, args.lean_reserve_gib,
                                              args.jobs), indent=2, sort_keys=True))
             return 0
         with ProductionLock(args.root.resolve(), args.workspace.resolve(),
-                            args.build_root.resolve(), work_dir):
+                            args.build_root.resolve(), work_dir) as production_lock:
             require(environment.preparation.get("productionReady") is True and
                     environment.preparation.get("genuineQueryReceipts"),
                     "production requires authenticated source-bound Lake queries; dry-run alone is not proof execution")
             if args.jobs:
                 work_dir.mkdir(mode=0o700, parents=True, exist_ok=True)
             runner = RealRunner(environment, args.timeout)
+            # Only opt-in Batch mode receives borrowed lock ownership for source
+            # publication tokens. Legacy Row mode retains the exact None plumbing.
+            publication_lock = production_lock if args.batch_size else None
             result = Scheduler(dag, work_dir, args.max_workers, args.lean_reserve_gib,
-                               args.jobs, runner, args.cpu_ids).run()
+                               args.jobs, runner, args.cpu_ids, publication_lock).run()
             result.update({"schema": "elkies28-non-scalar-dag-run-v5-module-bundles",
                            "start": args.start, "stop": args.stop,
+                           "batchSize": args.batch_size,
                            "totalJobs": len(dag.jobs), "requestedDagAccepted": False,
                            "fullDagAccepted": False, "formalProofCompleted": False})
             if result["complete"] and result["finalReceiptValid"]:
-                execution = execution_source_dag_summary(dag, work_dir)
+                execution = execution_source_dag_summary(dag, work_dir, publication_lock)
                 require(execution["sourceBoundJobs"] == len(dag.jobs) and
                         execution.get("executionDagSha256") and execution.get("receiptChainSha256"),
                         "completed DAG lacks a complete execution identity")
