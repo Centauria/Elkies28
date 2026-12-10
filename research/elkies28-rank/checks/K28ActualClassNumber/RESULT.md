@@ -5,7 +5,8 @@ The bounded certificate applies to the actual maximal order of the totally real 
 | Quantity | Certified comparison |
 | --- | --- |
 | Ordinary regulator `R` | `R > 1184689152/625 > 1895502` |
-| Residue of `zeta_K` at `1` | `< 5239885026954618/4398046511104 < 1192` |
+| Residue of `zeta_K` at `1` | `60363/1000000 < Res ζ_K < 5239885026954618/4398046511104` |
+| Class number times regulator | `h_K R_K > 8359481226833580452721141996018411736316317685308529820623623813764` |
 | Ordinary class number `h_K` | `<= 87045475890263265264460557361452463324716148783601812213883729373` |
 
 The class-number comparison uses the displayed integer regulator lower bound. The ratio of its exact strict numerator to denominator is about `8.70455e64`, not a near-integer isolation, and does not give `h_K < 2^22`.
@@ -28,6 +29,21 @@ b20048291a62a65ac683929814da5e5820de3b5ec564fde00fb5eefea4b6b07b  residue_upper_
 348f4d9ba02360d459f11568d0ba965841225d08cdc17bb21bf51423075c922f  replay.py
 7372796efcf4dde97257f98a50f6587db212555c82bb202f7ef9e9ee5e554572  replay.sh
 ```
+
+## Independent two-sided residue replay
+
+- The [lower argument](<RESIDUE_LOWER.md>) uses positivity of the whole completed
+  logarithmic derivative and the double occurrence of the cubic Artin factor
+  in the normal closure. This excludes a zero within `1/2800` of 1 without
+  GRH and bounds the transfer from `s = 1 + 1/2000`. The arithmetic checker
+  recomputes the 6,542 local factors, checks each quadratic splitting sign
+  against the discriminant, and rounds the finite products in the required
+  directions. It also checks a weaker independent inert-tail comparison.
+- WSL CPython `3.14.4`, `/usr/bin/time -v bash replay.sh`, 2026-12-10
+  09:20:59–09:21:15 UTC, exit 0, wall time 16.03 s, peak RSS 13,568 KiB.
+  No numeric cache, class group computation, or new Lean theorem. SHA-256:
+  - `residue_lower_certificate.py`: `81c8cea12e45a58075efce02eb1005f2f9de0d62f3c4155154340d12d24db307`
+  - updated `replay.py`: `384aee95f1532d2ef201206dd1943089de82677a821f853cf677108c3c9b0d0a`
 
 ## What would determine the actual class number
 
