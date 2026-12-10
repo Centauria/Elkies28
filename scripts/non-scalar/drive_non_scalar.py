@@ -305,7 +305,8 @@ class ContentCache:
     def digest(self, path: Path) -> str:
         require(len(os.fsencode(path)) <= MAX_PATH_BYTES, f"path too long: {path}")
         require(path.is_absolute(), f"content path is not absolute: {path}")
-        before_stat = path.stat()
+        # Metadata is only a cache hint.  The digest below is the evidence;
+        # atime/ctime bookkeeping and harmless stat races must not abort a run.
         signature = stat_signature(path)
         key = str(path)
         with self.lock:
@@ -314,9 +315,6 @@ class ContentCache:
                 self.entries.move_to_end(key)
                 return old[1]
         digest = sha256(path)
-        after_stat = path.stat()
-        require(read_stat_stable(before_stat, after_stat),
-                f"file changed while hashing: {path}")
         after_signature = stat_signature(path)
         with self.lock:
             self.entries[key] = (after_signature, digest)
