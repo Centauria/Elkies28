@@ -64,3 +64,19 @@ python3 "$src/SelectRows.py" "$a" minor.sparse minor.ids --replay | tee subset.l
 cmp -- minor.candidate minor.core
 python3 "$src/ExactIndexBound.py" minor.core --scale --v2-at-least "$v2" --out-hex minor-bound.hex | tee bound.log
 sha256sum -- inact.pivots inact.ops minor.ids minor.sparse minor.pivots minor.core minor-bound.hex > results.sha256
+
+# The dyadic minor is singular mod 3. Change one genuine row, regenerate the
+# unit operations, then ignore the integer producer's rank/entries. The
+# independent verifier reads A itself, checks each operation over F₃ and
+# performs its own exact dense elimination on the residual block.
+sha256sum -- "$src"/{make_ternary_minor.py,VerifyTernaryMinor.cpp,test_verify_ternary.py} >>inputs.sha256
+arch=()
+if [[ ${K28_NATIVE:-0} == 1 ]]; then arch=(-march=native); fi
+"$cxx" "${flags[@]}" "${arch[@]}" "$src/VerifyTernaryMinor.cpp" -o verify-f3
+python3 "$src/test_verify_ternary.py" ./verify-f3 | tee ternary.tests.log
+python3 "$src/make_ternary_minor.py" minor.ids inact.pivots minor3.ids minor3.pivots
+python3 "$src/SelectRows.py" "$a" minor3.sparse minor3.ids --replay | tee ternary.subset.log
+./sparse-unit minor3.sparse --inactivate 1 --replay minor3.pivots --ops minor3.ops >ternary.ops.log 2>&1
+./verify-f3 "$a" minor3.ids minor3.ops | tee ternary.rank.log
+grep -Fx 'LITERAL_GF3_MINOR_NONSINGULAR source_rows=149155 n=92638 sparse_pivots=82684 dense_pivots=9954 det_mod3=1' ternary.rank.log
+sha256sum -- minor3.ids minor3.pivots minor3.ops > ternary.sha256

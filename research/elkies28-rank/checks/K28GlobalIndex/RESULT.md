@@ -75,6 +75,15 @@ or cached numeric output is accepted in place of the full comparison.
    only exact integers; the exact 2-valuation of the global index is 20 by
    steps 1–3. Hence the index is `2^20` times an unknown odd integer less than
    `2^63145`.
+5. A second selected maximal minor replaces row 134931 with row 4. The
+   independent `VerifyTernaryMinor.cpp` starts with the signed matrix and the
+   selected row IDs. It checks each row addition and the isolation of each
+   nonzero pivot column in the active matrix over `F₃`, then runs ordinary exact
+   Gaussian elimination on the residual square. The 82,684 sparse and 9,954
+   dense pivots yield determinant `1 mod 3`. Thus `3` does not divide the
+   global index. The tape supplies coordinates, not trusted rank data; toy
+   checks compare determinant signs with scalar elimination and reject invalid
+   tapes. This proves nothing about the other odd primes.
 
 ## Independent end-to-end receipt
 
@@ -103,6 +112,17 @@ or cached numeric output is accepted in place of the full comparison.
   - `verify_mod_two.py`: `cbe58b1596b94f9313b4f0dceca51950c9c013cf0ec1b186339aab5214a7aacd`
   - `verify_mod_four.py`: `95a7ca091d302f6c93add8f0e74ed5046653df36cdc12cbc4a6643d04a6a39a2`
   - `replay_exact_arithmetic.sh`: `108bc3a792dd6d0fe239eb6b3614f2eb95ecf65a377770ce68906cce0512566d`
+
+- Fresh independent ternary replay: `K28_NATIVE=1 K28_M4RI_PREFIX=SDK/usr
+  /usr/bin/time -v bash replay_exact_arithmetic.sh SOURCE FRAME NEW_DIR`, same
+  WSL2/GCC/Python/M4RI as above. UTC 2026-12-10 09:17:14–09:18:20,
+  exit 0; dyadic, bound, and ternary suite took 64.67 s and 534,092 KiB peak RSS.
+  The preceding script hash is for the dyadic-only run. This run regenerated
+  the ternary row list and tape without archived hints. Key SHA-256:
+  - extended `replay_exact_arithmetic.sh`: `f75ab85e1f237a6ffbd11b9eaf1eca16e28be4e407addb4a03c6f82c9cb1e269`
+  - `VerifyTernaryMinor.cpp`: `bbd4a2aac92fda9fc429e9bfec057d916116645e5518aaada34fd600a4ff6c3a`
+  - `minor3.ids`: `d3de74bc4f7dd5f2b309582ed113edd9f13ee92d05d50c6d123696850e1ca8b8`
+  - `minor3.ops`: `22aaf2a8c8a71a33c9ea34eae7ce7a242a935d157980b1975f4e7ba479f6cd7c`
 
 ## NOT YET
 
