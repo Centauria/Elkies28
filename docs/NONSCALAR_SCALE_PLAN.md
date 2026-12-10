@@ -1,9 +1,9 @@
 # Scaling the genuine non-scalar certificate
 
-Status: active continuation after the verified `[0,20)` and `[20,70)` stages.
-The remaining `[70,133640)` rows and the final aggregate are still open.
-Neither completed interval is an ordinary-generation, integral-kernel, or
-`rank_elkies28` theorem.
+Status: the full packed Batch DAG is active after the verified `[0,20)`,
+`[20,70)` and `[70,170)` stages. The complete `[0,133640)` Lean DAG and its
+independent final audit are still open. Neither completed interval is an
+ordinary-generation, integral-kernel, or `rank_elkies28` theorem.
 
 ## Exact objective
 
@@ -625,3 +625,23 @@ legacy `GeneratedPilotAssembly` for its historical wrappers; that module-level
 legacy dependency is not used by generated BatchInterval proof terms and will
 be documented separately if the final acceptance requires a pilot-free module
 closure.
+
+### Source-only Git acceptance
+
+The mathematical acceptance boundary is the committed source tree, not the
+optional provenance machinery. The final source theorem must be exactly
+`OrdinaryPiOn 0 133640` (equivalently, the stated half-open quantifier over the
+actual `FullData.A.row`), and its axiom report must contain only `propext`,
+`Classical.choice` and `Quot.sound`. A clean build from the committed sources
+is the final evidence. Raw `.txt` hashes, access/change times, cache metadata,
+and controller receipts are not logical premises of the theorem and are not
+used as gates in this source-only workflow.
+
+`scripts/non-scalar/generate_source_dag.py` generates the complete 100-row
+Batch tree and its balanced aggregates, including the final
+`NonScalar.GeneratedAggregates.R000000R133640` root. It writes standalone Row
+files only below `.scratch`; the committed source artifacts are the packed
+Batch, BatchInterval and aggregate `.lean` files. Generation alone is not a
+proof. After reviewing and committing those sources, run the ordinary clean
+Lake build and inspect the root `#print axioms` report. No rank or
+ordinary-generation claim follows from this interval theorem alone.
