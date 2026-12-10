@@ -7,7 +7,7 @@ import NonScalar.GeneratedShards.R133200R133300.BatchInterval
 import NonScalar.GeneratedShards.R133300R133400.BatchInterval
 import NonScalar.GeneratedShards.R133400R133500.BatchInterval
 import NonScalar.GeneratedShards.R133500R133600.BatchInterval
-import NonScalar.GeneratedAggregates.R133600R133640
+import NonScalar.GeneratedShards.R133600R133640.BatchInterval
 
 namespace Elkies28.NonScalar.GeneratedAggregates.R133000R133640
 

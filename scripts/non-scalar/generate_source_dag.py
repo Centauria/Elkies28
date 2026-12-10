@@ -159,7 +159,7 @@ def generate_aggregates() -> tuple[int, int, str]:
             name = f"R{start:06d}R{stop:06d}"
             imports = []
             for child_start, child_stop, _qualified in group:
-                if child_stop - child_start == BATCH:
+                if child_stop - child_start <= BATCH:
                     shard = f"R{child_start:06d}R{child_stop:06d}"
                     imports.append(f"NonScalar.GeneratedShards.{shard}.BatchInterval")
                 else:
@@ -174,7 +174,7 @@ def generate_aggregates() -> tuple[int, int, str]:
         # 133640-row interval); close it with one explicit root aggregate.
         imports = []
         for child_start, child_stop, _qualified in children:
-            if child_stop - child_start == BATCH:
+            if child_stop - child_start <= BATCH:
                 shard = f"R{child_start:06d}R{child_stop:06d}"
                 imports.append(f"NonScalar.GeneratedShards.{shard}.BatchInterval")
             else:
