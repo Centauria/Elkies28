@@ -21,7 +21,8 @@ The final source-only acceptance command is an ordinary clean Lake build of the
 final aggregate module, using the locked Lean/Mathlib dependencies:
 
 ```sh
-lake --no-ansi build NonScalar.GeneratedAggregates.R000000R133640
+LAKE_NUM_THREADS=3 LEAN_NUM_THREADS=1 \
+  lake --no-ansi build --fail-fast NonScalar.GeneratedAggregates.R000000R133640
 ```
 
 The final module contains `#print axioms ordinaryPiOn_0_133640`. A successful
