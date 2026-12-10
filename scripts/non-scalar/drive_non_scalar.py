@@ -114,9 +114,9 @@ def atomic_json(path: Path, value: Any) -> None:
     # Do not write a prepared/rendered artifact over a producer process that has
     # visibly started changing it. Publication itself is still atomic os.replace.
     if path.exists():
-        signature = stat_signature(path)
+        before_stat = path.stat()
         before = sha256(path)
-        require(stat_signature(path) == signature and sha256(path) == before,
+        require(read_stat_stable(before_stat, path.stat()) and sha256(path) == before,
                 f"output being concurrently modified: {path}")
     path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
@@ -151,10 +151,12 @@ def module_path(root: Path, module: str, suffix: str = ".olean") -> Path:
 
 
 def binding_fingerprint(module: str, path: Path, expected_sha: str | None = None) -> dict[str, Any]:
-    before = stat_signature(path)
+    before_stat = path.stat()
     actual_sha = CONTENT.verify(path, expected_sha) if expected_sha else CONTENT.digest(path)
+    after_stat = path.stat()
+    require(read_stat_stable(before_stat, after_stat),
+            f"artifact stat changed while reading: {path}")
     after = stat_signature(path)
-    require(before == after, f"artifact stat changed while reading: {path}")
     result = {"namespace": module, "path": str(path), "stat": list(after),
               "statSignature": list(after), "size": after[4], "sizeBytes": after[4],
               "sha256": actual_sha}
@@ -228,6 +230,28 @@ def stat_signature(path: Path) -> tuple[int, ...]:
             stat.st_mtime_ns, stat.st_ctime_ns)
 
 
+def read_stat_stable(before: os.stat_result, after: os.stat_result) -> bool:
+    """Allow access-time updates without hiding a content/metadata race.
+
+    Some filesystems/update policies advance ctime together with atime on a
+    read.  The byte hash is still checked by every caller; only a read that
+    advances atime, leaves identity/size/mtime unchanged, and does not move
+    ctime backwards is treated as access-time bookkeeping.  A restored mtime
+    with unchanged atime remains a cache/race failure.
+    """
+    stable = (before.st_dev, before.st_ino, before.st_mode, before.st_nlink,
+              before.st_size, before.st_mtime_ns, before.st_uid, before.st_gid)
+    current = (after.st_dev, after.st_ino, after.st_mode, after.st_nlink,
+               after.st_size, after.st_mtime_ns, after.st_uid, after.st_gid)
+    if stable != current:
+        return False
+    if (before.st_atime_ns == after.st_atime_ns and
+            before.st_ctime_ns == after.st_ctime_ns):
+        return True
+    return (after.st_atime_ns > before.st_atime_ns and
+            after.st_ctime_ns >= before.st_ctime_ns)
+
+
 class ProductionLock:
     """Serialize every writer sharing Root/W/build/receipt directories.
 
@@ -288,6 +312,7 @@ class ContentCache:
     def digest(self, path: Path) -> str:
         require(len(os.fsencode(path)) <= MAX_PATH_BYTES, f"path too long: {path}")
         require(path.is_absolute(), f"content path is not absolute: {path}")
+        before_stat = path.stat()
         signature = stat_signature(path)
         key = str(path)
         with self.lock:
@@ -296,9 +321,12 @@ class ContentCache:
                 self.entries.move_to_end(key)
                 return old[1]
         digest = sha256(path)
-        require(stat_signature(path) == signature, f"file changed while hashing: {path}")
+        after_stat = path.stat()
+        require(read_stat_stable(before_stat, after_stat),
+                f"file changed while hashing: {path}")
+        after_signature = stat_signature(path)
         with self.lock:
-            self.entries[key] = (signature, digest)
+            self.entries[key] = (after_signature, digest)
             self.entries.move_to_end(key)
             while len(self.entries) > self.capacity:
                 self.entries.popitem(last=False)
@@ -406,6 +434,7 @@ class SourceCache:
         self.lock = threading.Lock()
 
     def read(self, path: Path, *, allow_inherited_heartbeats: bool = False) -> SourceRecord:
+        before_stat = path.stat()
         signature = stat_signature(path)
         key = str(path)
         with self.lock:
@@ -433,10 +462,12 @@ class SourceCache:
                 f"forbidden proof construct/heartbeat override in {path}")
         require(allow_inherited_heartbeats or not heartbeats,
                 f"forbidden proof construct/heartbeat override in {path}")
-        require(stat_signature(path) == signature, f"source changed while reading: {path}")
+        after_stat = path.stat()
+        require(read_stat_stable(before_stat, after_stat),
+                f"source changed while reading: {path}")
         record = SourceRecord(digest, imports, heartbeats, rec_depths)
         with self.lock:
-            self.entries[key] = (signature, record)
+            self.entries[key] = (stat_signature(path), record)
             self.entries.move_to_end(key)
             while len(self.entries) > self.capacity:
                 self.entries.popitem(last=False)
@@ -2187,9 +2218,9 @@ def materialize(job: Job, environment: Environment,
     if job.action == "render-aggregate":
         target = Path(job.source or "")
         if target.exists():
-            signature = stat_signature(target)
+            before_stat = target.stat()
             before = sha256(target)
-            require(stat_signature(target) == signature and sha256(target) == before,
+            require(read_stat_stable(before_stat, target.stat()) and sha256(target) == before,
                     f"aggregate source concurrently modified: {target}")
         target.parent.mkdir(parents=True, exist_ok=True)
         temporary = target.with_suffix(".tmp")
