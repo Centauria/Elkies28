@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Replay selected primes (or one global-index-modulo-eight lane).
+"""Bounded native replay worker; receipt lane identity remains modulo eight.
 
-Public generated native lane:
-  python FlintLane.py RUN CAMPAIGN LANE MATRIX ROW_IDS OPS --p PRIME[,PRIME...]
-On native Windows prefix POSIX data paths with a shared --posix map supplied as
-K28_POSIX_MAP (the dispatcher does this from --prefix **without invoking WSL**).
-Legacy, explicitly POSIX only:
+Current interactive invocation:
+  python -B FlintReplay.py --launch \
+    --run RUN --campaign CAMPAIGN --workers 2 --limit-primes 1
+The native dispatcher invokes this frozen worker directly through the same uv
+Python executable. One or two native workers never use WSL or DSH Python.
+An explicit caller-chosen input share is only a Windows file mapping, not a shell.
+Explicitly POSIX native-Python only (not the current replay route):
   FlintLane.py RUN CAMPAIGN LANE MATRIX ROW_IDS OPS LIMIT --workers 8 --posix
 The independent arithmetic is native FLINT LUP, not the projector's float LU.
 """
@@ -37,10 +39,12 @@ def sha(path):
 
 
 def mapped(path):
-    if os.name=='nt' and str(path).startswith('/'):
-        if str(path).startswith('//'): req(False,'ambiguous POSIX double-slash path')
-        req(os.environ.get('K28_POSIX_MAP'), 'legacy absolute path on Windows needs K28_POSIX_MAP UNC')
-        path=Path(os.environ['K28_POSIX_MAP'])/str(path)[1:]
+    # Path('/recorded/path') has a leading backslash on Windows, not '/'.
+    normalized=str(path).replace('\\','/') if os.name=='nt' else str(path)
+    if os.name=='nt' and normalized.startswith('/'):
+        if normalized.startswith('//'): req(False,'ambiguous POSIX double-slash path')
+        req(os.environ.get('K28_POSIX_MAP'), 'legacy absolute path on Windows needs explicit input-share root')
+        path=Path(os.environ['K28_POSIX_MAP'])/normalized.lstrip('/')
     return Path(path)
 
 
@@ -51,15 +55,15 @@ def main():
     ap.add_argument('rows',type=Path);ap.add_argument('ops',type=Path)
     ap.add_argument('limit',nargs='?',type=int)
     ap.add_argument('--p',help='comma-separated explicit planned primes (finite)')
-    ap.add_argument('--workers',type=int,default=8)
-    ap.add_argument('--posix',action='store_true',help='frozen POSIX shell path only')
+    ap.add_argument('--workers',type=int,default=2 if os.name=='nt' else 8)
+    ap.add_argument('--posix',action='store_true',help='explicitly reviewed POSIX Python path only')
     ap.add_argument('--dry-run',action='store_true',help='validate bounded assignment/build/data/campaign without working')
     if '--self-check' in sys.argv: ap.error('unexpected --self-check')
     args=ap.parse_args()
     run,campaign=args.run.resolve(),mapped(args.campaign)
     req(run.is_dir() and campaign.is_dir(),'run/campaign absent')
-    req(1<=args.workers<=8 and 0<=args.lane<args.workers,'workers 1..8; lane 0..workers-1')
-    if os.name=='nt': req(not args.posix,'legacy POSIX shell is deliberately disabled on Windows')
+    req(1<=args.workers<=(2 if os.name=='nt' else 8) and 0<=args.lane<args.workers,'native workers 1..2; lane 0..workers-1')
+    if os.name=='nt': req(not args.posix,'POSIX Python is deliberately disabled on native Windows')
     cfg=json.loads((campaign/'config.json').read_text('ascii'))
     plan=json.loads((campaign/'plan.json').read_text('ascii'))
     req((cfg.get('version'),cfg.get('n'),cfg.get('m'))==('K28CRT1',92638,149155),'bad campaign dimensions')
@@ -90,7 +94,7 @@ def main():
     suffix='.exe' if native else ''
     binaries={'flint-projector':None,'export-original':None,'flint-lu':None}
     hashes={}
-    required_pins={'ExactBlockedDet.cpp','FlintProjector.cpp','export_original.cpp','flint_lu.cpp','FlintOne.sh','FlintLane.py',*(name+suffix for name in ('flint-projector','export-original','flint-lu'))}
+    required_pins={'ExactBlockedDet.cpp','FlintProjector.cpp','export_original.cpp','flint_lu.cpp','FlintOne.py','FlintLane.py',*(name+suffix for name in ('flint-projector','export-original','flint-lu'))}
     if native: required_pins|={'libopenblas.dll','dll-path.txt','runtime-libraries.txt'}
     for line in (run/'build-hashes.txt').read_text('ascii').splitlines():
         req(line.count(' ')==1,'invalid build hash row')
@@ -120,11 +124,19 @@ def main():
         dirs=(run/'dll-path.txt').read_text('ascii').strip()
         env=dict(os.environ,PATH=str(run)+os.pathsep+dirs+os.pathsep+os.pathsep.join(str(run/k) for k in ('flint-projector','export-original','flint-lu'))+os.pathsep+os.environ.get('PATH',''),OPENBLAS_NUM_THREADS='1',OMP_NUM_THREADS='1')
     else:
+        blas_home=os.environ.get('K28_BLAS_HOME',
+            os.path.join(os.environ.get('K28_INPUT_DIR','/home/centauria/k28-index-compute'),
+                         'openblas-local','sdk','usr'))
+        solver_root=Path(blas_home)/'lib'/'x86_64-linux-gnu'
         env=dict(os.environ,
+                 LD_LIBRARY_PATH=str(solver_root/'openblas-pthread')+os.pathsep+str(solver_root)+
+                     (os.pathsep+os.environ['LD_LIBRARY_PATH'] if os.environ.get('LD_LIBRARY_PATH') else ''),
                  K28_FLINT_SOURCE_SHA256=FLINT_SHA,
+                 K28_PROJECTOR_SOURCE_SHA256=hashes['ExactBlockedDet.cpp'],
                  K28_PROJECTOR_BINARY_SHA256=hashes['flint-projector'],
                  K28_EXPORT_BINARY_SHA256=hashes['export-original'],
                  K28_FLINT_BINARY_SHA256=hashes['flint-lu'],
+                 K28_MATRIX_SHA256=PINNED['matrix'],K28_ROWS_SHA256=PINNED['rows'],K28_OPS_SHA256=PINNED['ops'],
                  K28_EXPECTED_EXPORT_SHA256=hashes['export_original.cpp'])
     if args.dry_run:
         print('FLINT_DRY_OK count='+str(len(indices)),flush=True)
@@ -152,7 +164,7 @@ def main():
             with (work/'flint.log').open('xb') as out: subprocess.run([binaries['flint-lu'],'--core',str(core),str(p),'1','original'],env=env,check=True,stdout=out,stderr=subprocess.STDOUT)
             raw=(work/'flint.log').read_text('ascii')
         else:
-            cmd=[str(run/'FlintOne.sh'),str(run),str(index),str(p),str(args.matrix),str(args.rows),str(args.ops)]
+            cmd=[sys.executable,'-B',str(run/'FlintOne.py'),str(run),str(index),str(p),str(args.matrix),str(args.rows),str(args.ops)]
             raw=subprocess.check_output(cmd,env=env,text=True)
         match=re.search(r'SECOND_EXACT_FLINT_LU prime=(\d+) n=(\d+) det=(\d+) rank=(\d+) outer_factor=(\d+) algorithm=recursive threads=1 lu_seconds=[0-9.eE+\-]+',raw)
         req(match,'missing exact FLINT receipt')

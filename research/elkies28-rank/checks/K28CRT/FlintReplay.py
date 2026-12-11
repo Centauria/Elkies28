@@ -5,7 +5,7 @@ Public sources and comparison data are always read-only. Generated sources,
 binaries, and launch logs belong only to an explicit new --run directory.
 Use --flint-home and --blas-home to identify the caller's native dependency
 installations. The legacy POSIX defaults merely identify an old experiment.
-No command invokes WSL. POSIX shell workers are only a frozen legacy option;
+No command invokes WSL. POSIX Python workers retain their explicit --posix option;
 --build and --launch are supported on native Windows (see FLINT_REPLAY.md).
 
 --workers defaults to zero. --status is a lexical record count, not a proof.
@@ -48,8 +48,9 @@ BINARY_SUFFIX = '.exe' if os.name == 'nt' else ''
 PROJECTION_BINARIES = ('flint-projector' + BINARY_SUFFIX,
                        'export-original' + BINARY_SUFFIX)
 FLINT_BINARY = 'flint-lu' + BINARY_SUFFIX
-DEFAULT_PREFIX = r'\\wsl.localhost\Ubuntu' if os.name == 'nt' else ''
-LEGACY_INPUT = '/home/centauria/k28-index-compute'
+# No WSL or DSH Python is selected or invoked. Native examples use uv explicitly.
+# A recorded POSIX path requires an explicit caller-supplied file-share prefix.
+DEFAULT_PREFIX = ''
 
 
 def require(condition, message):
@@ -116,8 +117,11 @@ def posix_file(flake, prefix):
 
 
 def mapped(path, prefix):
-    text = str(path)
-    if os.name == 'nt' and text.startswith('/') and not text.startswith(('//', '\\\\')):
+    # On Windows, Path('/recorded/path') stringifies to '\\recorded/path'.
+    # Normalize only for this protocol check: it must not become a drive-relative
+    # local path. Existing UNC paths retain ordinary native Path semantics.
+    text = str(path).replace('\\', '/') if os.name == 'nt' else str(path)
+    if os.name == 'nt' and text.startswith('/') and not text.startswith('//'):
         require(prefix, 'select a prefix such as a direct UNC data root')
         return posix_file(text, prefix)
     return Path(path)
@@ -342,7 +346,7 @@ def native_build(args):
     copy_pin(generator, args.run / 'ExactBlockedDet.cpp', PROJECTOR_SHA)
     copy_pin(HERE / 'FlintProjector.cpp', args.run / 'FlintProjector.cpp', digest(HERE / 'FlintProjector.cpp'))
     copy_pin(HERE / 'FlintLu.cpp', args.run / 'flint_lu.cpp', FLINT_SHA)
-    for name in ('FlintOne.sh', 'FlintLane.py'):
+    for name in ('FlintOne.py', 'FlintLane.py'):
         shutil.copyfile(HERE / name, args.run / name)
     # Include a tiny complete CBLAS64 declaration only for this compiler adapter.
     # This avoids accepting a potentially different 32-bit CBLAS ABI silently.
@@ -502,7 +506,7 @@ def build(args):
     try:
         native_build(args)
         names = ['ExactBlockedDet.cpp', 'FlintProjector.cpp', 'export_original.cpp',
-                 'flint_lu.cpp', 'FlintOne.sh', 'FlintLane.py',
+                 'flint_lu.cpp', 'FlintOne.py', 'FlintLane.py',
                  *PROJECTION_BINARIES, FLINT_BINARY, 'libopenblas.dll', 'dll-path.txt', 'runtime-libraries.txt']
         (run / 'build-hashes.txt').write_text(
             ''.join(name + ' ' + digest(run / name) + '\n' for name in names),
@@ -553,7 +557,7 @@ def launch(args,cfg):
     settings_data=settings(run)
     require(Path(settings_data['campaign']).resolve()==campaign.resolve(),'run campaign differs from selected campaign')
     cfg=dict(cfg,files={role:{'path':settings_data[role]} for role in ('matrix','rows','ops')})
-    require(1<=args.workers<=args.max_workers<=8,'explicit --workers 1..max (default 8); default launch refused')
+    require(1<=args.workers<=args.max_workers<=4,'explicit --workers 1..4; scale only after isolated single-worker validation')
     total=len(args.p) if args.p else args.limit_primes
     require(total is not None and 1<=total<=args.max_primes,
             'refuse implicit long campaign: choose explicit --p or --limit-primes <= --max-primes (default 1)')
@@ -789,15 +793,15 @@ def parse():
     ap = argparse.ArgumentParser(description=__doc__)
     actions = ap.add_mutually_exclusive_group(required=True)
     actions.add_argument('--build', action='store_true', help='freeze/build native Windows; no work launched')
-    actions.add_argument('--launch', action='store_true', help='native Windows finite launch; legacy shell only via FlintLane --posix')
+    actions.add_argument('--launch', action='store_true', help='native Windows finite launch; POSIX Python only via FlintLane --posix')
     actions.add_argument('--status', action='store_true')
     actions.add_argument('--verify', '--finished', action='store_true')
     actions.add_argument('--verify-foreign', action='store_true')
     actions.add_argument('--native-one',action='store_true',help='one selected planned prime, explicit foreground execution')
     ap.add_argument('--max-primes',type=int,default=1,help='caps native launch (user must explicitly enlarge; no automatic full run)')
-    ap.add_argument('--max-workers',type=int,default=8,help='user-selectable worker cap, max 8')
+    ap.add_argument('--max-workers',type=int,default=4,help='maximum new native worker concurrency; hard cap 4 per lead')
     ap.add_argument('--run', type=Path, required=True, help='private generated directory, must not exist for --build')
-    ap.add_argument('--workers', type=int, default=0, help='explicit native finite worker count 1..8; default 0 launches none')
+    ap.add_argument('--workers', type=int, default=0, help='explicit native finite worker count 1..2; default 0 launches none')
     ap.add_argument('--projector-source', type=Path, default=LOCAL_ROOT if (LOCAL_ROOT / 'ExactBlockedDet.cpp').is_file() else LEGACY_ROOT)
     ap.add_argument('--generator-base', type=Path, help='alias of --projector-source directory')
     ap.add_argument('--campaign', type=Path)
@@ -823,10 +827,10 @@ def parse():
     if args.generator_base:
         require(args.projector_source in (LOCAL_ROOT, LEGACY_ROOT), 'use only one generator-directory override')
         args.projector_source = args.generator_base
+    require(0 <= args.workers <= args.max_workers <= 2 and args.max_primes >= 1,
+            'worker count/cap must stay within native 1..2 (or zero when not launching)')
     if args.workers:
-        require(1 <= args.workers <= args.max_workers <= 8, 'workers must satisfy 1..8 after --max-workers')
-    elif args.workers < 0 or not 0 < args.max_workers <= 8 or args.max_primes < 1:
-        raise RuntimeError('nonnegative workers, 1..8 worker cap, positive prime cap required')
+        require(args.workers >= 1, 'native launch requires one or two workers')
     require('--campaign' in sys.argv or args.status, 'explicit absolute --campaign is required except for --status')
     if args.campaign:
         args.campaign = mapped(args.campaign.expanduser(), args.prefix)

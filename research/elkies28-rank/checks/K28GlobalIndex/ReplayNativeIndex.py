@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Reconstruct the exact inputs of the one-extra-row index certificate.
 
-Run with `uv run --no-project python -B` on Windows. All inputs must be
+Run with native `python -B` (Python 3.12 baseline) on Windows; no uv is required.
+All inputs must be
 local; only the new output directory is written. No cached determinant
 receipts or class numbers are accepted by this driver.
 """
 from argparse import ArgumentParser
 from datetime import datetime, timezone
-from hashlib import file_digest
+import hashlib
 from pathlib import Path
 from shutil import which
 import os
@@ -52,8 +53,11 @@ def utc():
 
 
 def digest(path):
+    result = hashlib.sha256()
     with path.open('rb') as f:
-        return file_digest(f, 'sha256').hexdigest()
+        for block in iter(lambda: f.read(1 << 20), b''):
+            result.update(block)
+    return result.hexdigest()
 
 
 def report_digests(paths):
