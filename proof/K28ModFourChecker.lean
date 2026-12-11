@@ -175,6 +175,16 @@ theorem pieceOK_join {start mid stop : Nat} (hsm : start ≤ mid) (hms : mid ≤
   · rw [colSum_append, hr.1.2, hs.1.2]
   · rw [List.length_append, hr.2, hs.2]
 
+/-- Join two checked sparse row lists without exposing the list-map expansion
+at every node of a generated certificate. -/
+theorem pieceOK_join_map {start mid stop : Nat} (hsm : start ≤ mid) (hms : mid ≤ stop)
+    {weights : Nat → Mask} {entry : Nat → ℤ} {f : Nat → Nat}
+    {rs ss : List Nat} {a b : Mask} {k l : Nat}
+    (hr : pieceOK start mid weights entry (rs.map f) a k = true)
+    (hs : pieceOK mid stop weights entry (ss.map f) b l = true) :
+    pieceOK start stop weights entry ((rs ++ ss).map f) (addMask a b) (k + l) = true := by
+  simpa only [List.map_append] using pieceOK_join hsm hms hr hs
+
 theorem pieceOK_sound {m : Nat} {weights : Nat → Mask} {entry : Nat → ℤ}
     {rs : List Nat} {sum : Mask} {count : Nat}
     (h : pieceOK 0 m weights entry rs sum count = true) :
@@ -299,6 +309,9 @@ end Elkies28.K28ModFourChecker
 
 #print sig Elkies28.K28ModFourChecker.colSupport_eq_of_total
 #print sig Elkies28.K28ModFourChecker.colSum_eq_sum
+#print sig Elkies28.K28ModFourChecker.pieceOK_join_map
 #print axioms Elkies28.K28ModFourChecker.colSupport_eq_of_total
 #print axioms Elkies28.K28ModFourChecker.colSum_eq_sum
-assert_axioms_only Elkies28.K28ModFourChecker.colSupport_eq_of_total Elkies28.K28ModFourChecker.colSum_eq_sum
+#print axioms Elkies28.K28ModFourChecker.pieceOK_join_map
+assert_axioms_only Elkies28.K28ModFourChecker.colSupport_eq_of_total
+  Elkies28.K28ModFourChecker.colSum_eq_sum Elkies28.K28ModFourChecker.pieceOK_join_map

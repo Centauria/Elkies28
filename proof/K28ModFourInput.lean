@@ -13,10 +13,14 @@ def rawEntry (i c : Nat) : ℤ := lookup (decode 131072 32 (FullData.rowCode i))
 
 def rawCount (i : Nat) : Nat := (FullData.rowCode i) % 131072
 
-def usedRowOK (w : Nat → Mask) (i : Nat) : Bool :=
-  if nonzero (w i) then rowOK 92945 131072 32 (FullData.rowCode i) else true
+def usedRowOKWith (rowCode : Nat → Nat) (w : Nat → Mask) (i : Nat) : Bool :=
+  if nonzero (w i) then rowOK 92945 131072 32 (rowCode i) else true
 
-def usedCount (w : Nat → Mask) (i : Nat) : Nat := if nonzero (w i) then rawCount i else 0
+def usedCountWith (rowCode : Nat → Nat) (w : Nat → Mask) (i : Nat) : Nat :=
+  if nonzero (w i) then rowCode i % 131072 else 0
+
+abbrev usedRowOK := usedRowOKWith FullData.rowCode
+abbrev usedCount := usedCountWith FullData.rowCode
 
 private theorem list_decodeWords_length (base exp k code : Nat) :
     (decodeWords base exp k code).length = k := by
@@ -57,9 +61,9 @@ private theorem usedCount_sound (w : Nat → Mask) {i : Nat} (h : usedRowOK w i 
     usedCount w i = if nonzero (w i) then (rowSupport 92945 rawEntry i).card else 0 := by
   by_cases hw : nonzero (w i) = true
   · have hrow : rowOK 92945 131072 32 (FullData.rowCode i) = true := by
-      simpa [usedRowOK, hw] using h
-    simpa [usedCount, hw] using rawCount_eq_card hrow
-  · simp [usedCount, hw]
+      simpa [usedRowOKWith, hw] using h
+    simpa [usedCountWith, rawCount, hw] using rawCount_eq_card hrow
+  · simp [usedCountWith, hw]
 
 /-- The raw doubled selectors, packed with one residue lane for each list position. -/
 def selectorMask (drops : List Nat) (c : Nat) : Mask :=

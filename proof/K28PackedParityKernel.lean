@@ -42,14 +42,18 @@ private def checkWords (mask : Nat → Nat) (lo acc : Nat) : Nat → Nat → Boo
       checkWords mask (e.1 + 1) (if odd e.2 then acc ^^^ mask e.1 else acc) count (code / base)
 
 /-- Check one row of the actual signed CSR against all twenty candidates. -/
-def rowCheck (mask : Nat → Nat) (i : Nat) : Bool :=
-  let code := FullData.rowCode i
+def rowCheckWith (rowCode : Nat → Nat) (mask : Nat → Nat) (i : Nat) : Bool :=
+  let code := rowCode i
   checkWords mask 0 0 (code % 131072) (code / 131072)
 
+abbrev rowCheck := rowCheckWith FullData.rowCode
+
 /-- Every nonzero raw mask must round-trip through the checked projection. -/
-def supportCheck (mask : Nat → Nat) (c : Nat) : Bool :=
+def supportCheckWith (invCode keepCode : Nat → Nat) (mask : Nat → Nat) (c : Nat) : Bool :=
   if mask c = 0 then true else
-    decide (FullData.invCode c < 92638 ∧ FullData.keepCode (FullData.invCode c) = c)
+    decide (invCode c < 92638 ∧ keepCode (invCode c) = c)
+
+abbrev supportCheck := supportCheckWith FullData.invCode FullData.keepCode
 
 private theorem checkWords_sound {mask : Nat → Nat} {lo acc count code : Nat}
     (h : checkWords mask lo acc count code = true) :
@@ -161,7 +165,7 @@ theorem Amod_mul_Nmod_eq_zero (mask : Nat → Nat)
   by_contra h
   have hr := FlatLead.scan_fin hsupp c
   have hp : FullData.invCode c.val < 92638 ∧ FullData.keepCode (FullData.invCode c.val) = c.val := by
-    simpa [supportCheck, h] using hr
+    simpa [supportCheckWith, h] using hr
   exact hc ⟨⟨FullData.invCode c.val, hp.1⟩, Fin.ext hp.2⟩
 
 private theorem eval_of_minor (mask : Nat → Nat) (free : Fin 20 → Fin 92638)
