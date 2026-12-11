@@ -27,6 +27,29 @@ proof-elaboration check, not acceptance of the whole public wrapper or actual
 K28 arithmetic input. A separate semantic review is requested against this
 version; no older review is being presented as its certificate.
 
+## Verified concrete local reduction
+
+`proof/K28LocalResidueCharacter.lean` now supplies the datum-indexed part that
+was NOT YET in the earlier review:
+
+- the carrier is exactly the valuation-one unit group at a height-one prime;
+- global algebraic-unit inclusion and square-root membership are proved from
+  integer valuations, not postulated on an arbitrary subgroup;
+- the canonical character is `unitGroupToResidueFieldUnits`, transported
+  through a genuine localization/quotient equivalence;
+- an actual root datum defines `Datum.localResidueCharacter` on its own
+  `d.primeIdeal`, through `d.quotientZModEquiv`;
+- compatibility lemmas identify its character on every global algebraic unit
+  with `d.residueMap`, in both scalar and finite-field-unit form.
+
+The generic local constructor exposes the necessary `Fintype` and
+`DecidableEq` requirements on its residue target rather than claiming every
+residue field is finite. K28 supplies these using its checked quotient norm.
+`Datum.factPrime` packages the already proved `d.prime`, not an unstated prime
+or class-number claim. These local constructors do not instantiate the square-
+ideal family, weighted-field-element carrier memberships, unit cover or the
+character-separation proposition.
+
 ## Actual root-datum maps
 
 `proof/K28ModularFieldEmbedding.lean` constructs four declarations from a
@@ -91,9 +114,33 @@ The separate completed mathematical review is
 `.scratch/k28-residue-semantics-review/report.md`: it rejects both older invalid
 interfaces, accepts the final 15-declaration local-character source and its
 injection argument, and separately confirms the four quotient-map results.
-It also explicitly leaves the datum-indexed local constructor NOT YET. This
-conditional connector is therefore not being counted as closing the actual
-class-number, rank-20 or global-index nodes.
+It predates the subsequent concrete constructor below; the older review is not
+being presented as a receipt for that later implementation.
+
+## Completed concrete-constructor replay
+
+The current public receipt is
+`.scratch/k28-local-character-constructed-20261211-220500.txt`, UTC
+`2026-12-11T22:05:03.899647Z` through `22:05:55.9994501Z`, outer exit 0. Its
+three detailed source audits returned 0 at 22:05:17.264112Z, 22:05:29.307027Z
+and 22:05:42.783049Z. The final `03-source-audit.stdout.txt` covers all 20
+constructor/compatibility declarations, including `@[simp]` annotations and the
+existing-primality instance. The terminal count is
+`RESIDUE_CHARACTER_AND_QUOTIENT_MAP_REPLAY_OK [15, 4, 20]`, and the focused
+Lake build returned 0 at 22:05:55.986151Z.
+
+Every raw `#print sig`/`#print axioms` and `assert_axioms_only` check restricts
+these declarations to `{propext, Classical.choice, Quot.sound}`. Replay also
+compiles the previous generic bridge and both other new modules. Imports use
+the pinned cache while the full new source is elaborated. Reported ~12 MiB
+direct-child peaks describe the process wrappers, not all Lean workers or the
+host. A main-agent review of the actual carrier, localization equivalence and
+unit compatibility was performed rather than relying on the subagent report.
+No old incorrect parser receipt is recycled as this current evidence.
+
+This completes only the conditional connector and real local residue
+constructor. The square-ideal family, weighted memberships, unit cover,
+separation, ordinary class two-rank and true class number remain NOT YET.
 
 All receipts, expanded audits, private reviews and build outputs remain under
 `.scratch`; no JSON manifests, caches, logs, binaries or native arithmetic

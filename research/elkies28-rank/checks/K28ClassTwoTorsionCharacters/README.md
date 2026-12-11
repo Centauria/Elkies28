@@ -6,7 +6,7 @@
 an arbitrary Dedekind domain `R` and its fraction field `K`.
 
 Its **field-unit generators** `x : ι → Kˣ` are paired with actual fractional
-ful ideals `J` satisfying `(x_i) = J_i²`. The generators are not assumed to be
+ideals `J` satisfying `(x_i) = J_i²`. The generators are not assumed to be
 integral units; if they were, the ideal-square equations would force every `J_i`
 to be trivial and could not express nontrivial two-torsion classes.
 
@@ -53,6 +53,14 @@ field `K` to `ZMod p` is impossible; raw finite-field products must feed the
 local residue-character interface with their genuine local membership and
 multiplication proof, not be called full-field embeddings.
 
+`proof/K28LocalResidueCharacter.lean` additionally constructs the canonical
+valuation-one local-unit carrier and its reduction, identifies the local
+residue field with the height-one quotient, and defines
+`Datum.localResidueCharacter` on an actual root datum. Separate compatibility
+theorems identify its character on global units with `Datum.residueMap`.
+Thus the local constructor is real, not an arbitrary `L`; the particular
+weighted-family carrier memberships and separation values are still NOT YET.
+
 ## Deliberate limits
 
 No K28 square ideals, unit cover or separating local characters are
@@ -75,7 +83,8 @@ No uv invocation, shell wrapper, Conda, third-party Python package, GP/BNF
 candidate or required M4RI installation is needed. The two actual source files
 are elaborated with raw `#print sig`, `#print axioms` and
 `assert_axioms_only`. Then a focused Lake build includes the previous generic
-square-ideal bridge and both new modules. Imports use the pinned cache; this is
+square-ideal bridge and all three new modules, including the canonical local
+constructor and its datum-specific compatibility lemmas. Imports use the pinned cache; this is
 not a cold all-library replay, and projected job counts are not counts of newly
 compiled theorems. Only a fresh output directory is accepted. Receipts, audits
 and build outputs are private; no logs, build products, caches, binary data or

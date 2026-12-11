@@ -37,6 +37,7 @@ def main() -> int:
     specifications = [
         ("proof/K28ClassTwoTorsionCharacters.lean", "Elkies28.K28ClassTwoTorsionCharacters."),
         ("proof/K28ModularFieldEmbedding.lean", "Elkies28.K28RootDatum."),
+        ("proof/K28LocalResidueCharacter.lean", "Elkies28.K28LocalResidueCharacter."),
     ]
     os.environ.pop("PYTHONOPTIMIZE", None)
     os.environ["PYTHONIOENCODING"] = "utf-8"
@@ -50,28 +51,27 @@ def main() -> int:
         if re.search(r"\bnative_decide\b|\bimplemented_by\b", source):
             raise RuntimeError("forbidden proof implementation in " + relative)
         names = []
-        scope = prefix.rstrip(".")
+        scope : list[str] = []
         namespace_pattern = re.compile(r"^namespace\s+(\S+)\s*$")
         end_pattern = re.compile(r"^end\s+(\S+)\s*$")
         declaration_pattern = re.compile(
-            r"^(?:private\s+|protected\s+|noncomputable\s+)*"
-            r"(?:theorem|lemma|def|structure|abbrev)\s+"
+            r"^(?:@\[[^\]]*\]\s+)*(?:private\s+|protected\s+|noncomputable\s+)*"
+            r"(?:theorem|lemma|def|structure|abbrev|instance)\s+"
             r"([A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*)"
             r"(?![A-Za-z0-9_'.])")
         for line in source.splitlines():
             line = line.strip()
             if match := namespace_pattern.match(line):
-                token = match[1]
-                if token != scope:
-                    scope = scope + "." + token
+                scope.extend(match[1].split("."))
             elif match := end_pattern.match(line):
-                token = match[1]
-                if scope == token:
-                    scope = scope.rsplit(".", 1)[0]
-                elif scope.endswith("." + token):
-                    scope = scope[:-len(token)-1]
+                parts = match[1].split(".")
+                if len(parts) > len(scope) or scope[-len(parts):] != parts:
+                    raise RuntimeError("unmatched namespace in " + relative)
+                del scope[-len(parts):]
             elif match := declaration_pattern.match(line):
-                names.append(scope + "." + match[1])
+                if not scope:
+                    raise RuntimeError("declaration outside project namespace in " + relative)
+                names.append(".".join([*scope, match[1]]))
         if not names:
             raise RuntimeError("no declarations found in " + relative)
         commands = [line for name in names for line in
@@ -90,7 +90,8 @@ def main() -> int:
             raise RuntimeError("axiom whitelist count mismatch for " + relative)
         counts.append(len(names))
     invoke(["lake", "build", "K28ClassTwoTorsionBridge",
-            "K28ClassTwoTorsionCharacters", "K28ModularFieldEmbedding"],
+            "K28ClassTwoTorsionCharacters", "K28ModularFieldEmbedding",
+            "K28LocalResidueCharacter"],
            output / "03-module-build.stdout.txt")
     print("RESIDUE_CHARACTER_AND_QUOTIENT_MAP_REPLAY_OK", counts, "END_UTC", utc())
     print("NOT_YET actual_square_ideals actual_integral_unit_cover actual_separation actual_classNumber")
