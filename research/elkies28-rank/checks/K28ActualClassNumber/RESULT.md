@@ -75,6 +75,23 @@ search `h`/`exp` progress strings are not a proven result.
 
 The lead also reran the final bounded source with `uv run --no-project python -B research/elkies28-rank/checks/K28ActualClassNumber/replay.py` in native CPython 3.14.7 from 2026-12-11 **01:01:20.7045145Z** to **01:01:39.4183217Z**, exit **0**. It confirmed both residue endpoints and the box/regulator/class upper bounds with no arithmetic cache or Lean build. Peak RSS was not measured; the entry point has the two-sided replay SHA-256 given above.
 
+## Lean-checked ordinary class-group quotient and divisor
+
+[`K28ActualClassDivisibility.lean`](<../../../../proof/K28ActualClassDivisibility.lean>) pulls back the two audited localized class characters along the genuine class-group transport, surjective extension to the small S-integer ring, and reduction modulo two. The images of the two previously audited large ramified classes generate `ZMod 2 × ZMod 2`. This proves, independently of the matrix and of `hrows/hpi`, that the **actual ordinary** class group has this quotient, its two-rank is at least `2`, and `4` divides `NumberField.classNumber K28Cubic.K`. It determines neither the whole two-primary structure nor the value of the class number.
+
+Fresh `lake env lean -j1 -o PRIVATE/K28ActualClassDivisibility.olean proof/K28ActualClassDivisibility.lean` ran 2026-12-11 **01:17:14.7602311Z–01:17:28.9770150Z**, exit **0**. The new module was compiled and audited afresh, accepting pinned imported artifacts. Peak RSS not measured. Source SHA-256: `580b97d98b9d942448f58efc6ab32f0bfe180e794c4c6931ed2e6b39ea1a333f`. Earlier local passes failed on the `smallPlaces` namespace and on asking for decidability of top-subgroup membership before simplifying it; neither is counted as successful. Actual output:
+
+```text
+def Elkies28.K28ActualClassDivisibility.classPair : OrdinaryClassGroup28 →+ ZMod 2 × ZMod 2
+theorem Elkies28.K28ActualClassDivisibility.classPair_surjective : Function.Surjective ⇑classPair
+theorem Elkies28.K28ActualClassDivisibility.two_le_ordinary_twoRank : 2 ≤ ClassCount.twoRank OrdinaryClassGroup28
+theorem Elkies28.K28ActualClassDivisibility.four_dvd_classNumber : 4 ∣ classNumber K28Cubic.K
+'Elkies28.K28ActualClassDivisibility.classPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ActualClassDivisibility.classPair_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ActualClassDivisibility.two_le_ordinary_twoRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ActualClassDivisibility.four_dvd_classNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
 ## Unfinished unit and class computations
 
 Neither the proved-order PARI experiments nor the Hecke trials supplied a complete certified BNF or a full unit lattice. The bounded relation experiments found exact even sums on some left-kernel vectors, but not a principal generator for the corresponding half-ideal, nor an independent unit pair. A separate short exact-integer search found no zero or proportional signed original rows and no three/four-term match among the 69,696 pairs searched in groups of at most sixteen rows sharing their first twenty signed coordinates. That search is not exhaustive over all pairs of the 149,155 rows. No inferred logarithms, guessed units, PARI progress values, or matrix order are used as actual class-number data.

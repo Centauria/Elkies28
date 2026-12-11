@@ -6633,6 +6633,7 @@ globs = [
   "K28PrimitiveRowIndex",
   "K28FiniteTwoIndex",
   "K28ActualArithmetic",
+  "K28ActualClassDivisibility",
   "K28ActualPresentedCard",
   "K28ActualClassNumberStrictBound",
   "K28PackedEntryAt",
