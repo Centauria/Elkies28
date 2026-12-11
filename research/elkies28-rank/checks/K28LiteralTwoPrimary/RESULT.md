@@ -37,7 +37,7 @@ literal_twoPrimary_equiv : primaryComponent Presented 2 ≃+ (Fin 20 → ZMod 2)
 literal_twoPrimary_card : Nat.card (primaryComponent Presented 2) = 2 ^ 20
 ```
 
-[K28ActualOddPrimary.lean:45](../../../../proof/K28ActualOddPrimary.lean#L45)
+[K28ActualOddPrimary.lean:35](../../../../proof/K28ActualOddPrimary.lean#L35)
 由此无条件接入：
 
 ```text
@@ -62,11 +62,26 @@ literal_presented_card_of_minor_bound :
 第二条不隐藏其前提：选中行矩阵必须非奇异，原始行必须等于整数组合的
 `d` 倍，需有 primitive Bézout 组合、`d > 0`，以及严格 bound
 `|det(selected)| < 2^21 |d|`。见
-[K28ActualOddPrimary.lean:63](../../../../proof/K28ActualOddPrimary.lean#L63)。
+[K28ActualOddPrimary.lean:48](../../../../proof/K28ActualOddPrimary.lean#L48)。
 
-**没有为数值 `Nat.card Presented = 2^20` 自动填入上述前提。** 因而新的
-Lean 陈述不包含一个名为 `GlobalIndexDatum` 的结构，也没有把完整商结构或
-actual class-number 结论放到 `Fact` 类型类字段里。
+另有两个**明确以同一个实际全局基数为唯一额外算术输入**的新连接：
+
+```text
+literal_full_addEquiv_of_global_card :
+  Nat.card Presented = 2 ^ 20 →
+    Presented ≃+ (Fin 20 → ZMod 2)
+
+literal_odd_primary_subsingleton_of_global_card :
+  Nat.card Presented = 2 ^ 20 → ∀ p, p.Prime → Odd p →
+    Subsingleton (AddCommGroup.primaryComponent Presented p)
+```
+
+它们把已有的有限性、二主部同构和 `K28OddPrimaryClosure` 合成，覆盖全部奇素数，不另加 mod-3、mod-5 抽查条件、类数条件或 ordinary generation 条件。这里 `hcard` 是普通显式证明前提，不是匿名的输入结构字段。
+
+**没有为数值 `Nat.card Presented = 2^20` 自动填入上述前提。** 因而这两个
+偏后的连接并不是无条件 global-index 定理；新 Lean 陈述不包含名为
+`GlobalIndexDatum` 的结构，也没有把完整商结构或 actual class-number
+结论放到 `Fact` 类型类字段里。
 
 ## 2. 外部全局 index 证书，和它与 Lean 的界限
 
@@ -128,8 +143,17 @@ Lean object 根。它不是使用彼时尚不存在的产物来宣告成功。
 运行完毕后，在新建目录
 `.scratch/k28-odd-primary-index/endpoint-20261211-045219-300/` 再次使用
 **上面 fresh 的 `build` 路径，不是主仓库潜在旧 cache** 编译新
-`K28ActualOddPrimary.lean`。四个新 theorem 的 `#print sig` 位于 `odd.txt`；
+`K28ActualOddPrimary.lean`。最初四个新 theorem 的 `#print sig` 位于 `odd.txt`；
 全部四个 `#print axioms` 与 `assert_axioms_only` 输出均符合上面的三axiom白名单。
+
+随后同源补编上述两个完整呈现/全奇主部连接器，实际命令使用同一个已核验
+`literal-fresh-20261211-021215-611/build` 作为 cache boundary、当前源码作为被编译输入，
+`lean --root=proof -j1 -s65536 -M6000`。收据为未提交的
+`.scratch/k28-odd-primary-index/odd-presentation-20261211-123932-145/receipt.txt`，
+实际 UTC `2026-12-11T12:39:34.5239929Z–12:39:50.0831571Z`，退出码 **0**；
+两个新增声明的原始 `#print sig`、`#print axioms` 和 `assert_axioms_only`
+均通过且只含上面三种 axiom。此前几次路径/命名空间和 tactic 错误保留在相邻私有目录，
+没有当作成功收据。此次没有启动所有消费者的 Lake 闭包重编译。
 
 消费者 `K28ActualArithmetic.actual_kernel_eq_of_rows_and_surjective` 保持原有的
 `hrows`（所有原始 ordinary 行之 image 为零）、`hpi`（`ordinaryPi` surjective），

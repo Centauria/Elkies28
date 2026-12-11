@@ -58,6 +58,37 @@ theorem literal_presented_card_of_minor_bound
   exact Nat.lt_of_mul_lt_mul_right
     ((Nat.le_of_dvd (Int.natAbs_pos.mpr hB) hdiv).trans_lt hupper)
 
+/-- The actual two-primary component has exponent two. -/
+private theorem literal_two_primary_exp_two
+    (x : AddCommGroup.primaryComponent Presented 2) : (2 : ℕ) • x = 0 :=
+  fullMatrix_twoPrimary_exp_two K28ProjectedRank.dropCol
+    (K28ModFourInput.literalWeights K28FourData.weights)
+    K28ProjectedRank.eq_zero_of_mulVec_of_drop_zero
+    K28ActualModFourMath.literal_checked x
+
+/-- A proved global cardinal immediately upgrades the actual two-primary
+presentation to the complete finite abelian presentation. The cardinal is an
+explicit input until the numerical global-index certificate is installed;
+this definition does not manufacture that missing arithmetic. -/
+noncomputable def literal_full_addEquiv_of_global_card
+    (hcard : Nat.card Presented = 2 ^ 20) :
+    Presented ≃+ (Fin 20 → ZMod 2) := by
+  letI : Finite Presented := K28ActualModFourMath.finite_literal
+  exact K28OddPrimaryClosure.commGroup_equiv_of_card_twoPrimary 20
+    literal_two_primary_exp_two literal_two_primary_card
+    (by rw [hcard])
+
+/-- Consequently one actual global cardinal excludes every odd-primary
+component, rather than merely excluding a sampled finite list of primes. -/
+theorem literal_odd_primary_subsingleton_of_global_card
+    (hcard : Nat.card Presented = 2 ^ 20) (p : ℕ)
+    (hp : p.Prime) (hodd : Odd p) :
+    Subsingleton (AddCommGroup.primaryComponent Presented p) := by
+  letI : Finite Presented := K28ActualModFourMath.finite_literal
+  have htwo := K28OddPrimaryClosure.nsmul_eq_zero_of_card_twoPrimary_dvd 20
+    literal_two_primary_card (by rw [hcard])
+  exact K28OddPrimaryClosure.oddPrimary_subsingleton hp hodd htwo
+
 #print sig literal_two_primary_card
 #print sig literal_two_pow_dvd_global_index
 #print sig literal_presented_card_of_lt_two_pow_21
@@ -66,8 +97,14 @@ theorem literal_presented_card_of_minor_bound
 #print axioms literal_two_pow_dvd_global_index
 #print axioms literal_presented_card_of_lt_two_pow_21
 #print axioms literal_presented_card_of_minor_bound
+#print sig literal_full_addEquiv_of_global_card
+#print axioms literal_full_addEquiv_of_global_card
+#print sig literal_odd_primary_subsingleton_of_global_card
+#print axioms literal_odd_primary_subsingleton_of_global_card
 assert_axioms_only literal_two_primary_card literal_two_pow_dvd_global_index
   literal_presented_card_of_lt_two_pow_21 literal_presented_card_of_minor_bound
+  literal_full_addEquiv_of_global_card
+  literal_odd_primary_subsingleton_of_global_card
 
 end
 end Elkies28.K28ActualOddPrimary
