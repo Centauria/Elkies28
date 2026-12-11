@@ -6646,6 +6646,7 @@ globs = [
   "K28ActualArithmetic",
   "K28ActualClassDivisibility",
   "K28ClassTwoTorsionBridge",
+  "K28ClassTwoTorsionCharacters",
   "K28ActualPresentedCard",
   "K28ActualClassNumberStrictBound",
   "K28PackedEntryAt",
