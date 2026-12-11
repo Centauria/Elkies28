@@ -1,0 +1,14 @@
+LIBRARY libflint.dll
+EXPORTS
+    nmod_mat_init
+    nmod_mat_init_set
+    nmod_mat_clear
+    nmod_mat_det
+    nmod_mat_lu_classical
+    nmod_mat_lu_classical_delayed
+    nmod_mat_lu_recursive
+    flint_set_num_threads
+    flint_get_num_threads
+    nmod_set_si
+    nmod_mul
+    nmod_neg
