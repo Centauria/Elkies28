@@ -29,9 +29,11 @@
 
 [certify_raw_units.gp](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/certify_raw_units.gp) 使用实际 f、h、D、index 除数表和 raw isomorphism。它要求精确审阅的 PARI/GP 2.18.1，设置 `factor_proven=1`，校验 discriminant、[3,0] 签名、index，并要求 `nfcertify(K)==[]`。特别地，必须检查 `iso=-（x+k）/c1`，防止共轭根对象被误替换。
 
-对于支持集合的每一行，检查 `nfeltnorm(a+b*iso)=nn/dn`。用给定数域最大阶的实际素理想分解和 `nfeltval` 检查全部关系所支持的 degree-one 素理想分支。通过分数理想完整 HNF 以及 `nf/ideal` 一致性，核实未列出的 degree-two 分支和其余素理想 valuation 为零，`q.e=q[3]`、`q.f=q[4]` 是该版本接口的实际取下标检查，而非猜测。特殊性素数及其分歧由完整分支循环处理。
+对于支持集合的每一行，检查 `nfeltnorm(a+b*iso)=nn/dn`。用给定数域最大阶的实际素理想分解和 `nfeltval` 检查全部关系所支持的 degree-one 素理想分支。完整 HNF 和下一节的实际 norm 平衡共同核实剩余分支和其余素理想 valuation 为零，`q.e=q[3]`、`q.f=q[4]` 是该版本接口的实际取下标检查，而非猜测。特殊性素数及其分歧由完整分支循环处理。
 
-两个加权映射都对所有分支求和；每个映射含 119589 个分支键，要求全部加权和为零。因此 \((u_j)=(1)\)，不是单纯从有理 norm ±1 猜测单位：由 \((u_j)=(1)\)，u_j 及其逆都在最大阶中。结论才是普通数域单位群成员。
+两个 degree-one 加权映射各有 119589 个键并要求加权和为零，但仅这一点不能排除高剩余次数分量。修订版实际计算原始分子、分母涉及的全部分支，按 `q.f * nfeltval` 累加有理 norm；**52,161 个有理素数位置的加权 norm 余额都必须为零**。完整原始 HNF 又限定了每一行的估值支持。degree-one 映射全零和完整 norm 平衡共同强制其它剩余次数分支为零（degree-three 分支没有 degree-one 分支，由有理 norm 关系直接给出）。于是 \((u_j)=(1)\)，不只是 norm 为 ±1：元素及逆都在最大阶中，才是真正的普通数域单位。
+
+上一段的关键完整性条件是实际执行的算术，不是注释。旧版草稿缺少实际加权 norm 累计，不能仅凭当时退出码接收同样的完整性论证；新入口要求范数平衡和主理想闭环标记。原始独立元素的完整 fractional-ideal HNF 继续认证每行的支持素数和 degree-one 理想等式，`q.e=q[3]`、`q.f=q[4]` 保证实际接口索引。
 
 GP 可能报错仍以退出码 0 结束，所以入口必须拒绝 `***`/错误 stderr，并完整加载权重、检查计数与最终完成标记。不能只看某个打印行或 RC=0。
 
@@ -126,3 +128,26 @@ D:\Spaces\Lean\Elkies28\.venv\Scripts\python.exe -B research/elkies28-rank/check
 | dixon-extra3-windows.cert | 88560746 | c6b6277ce839e28983d7ba932acb695d0c3d6d8004cddef5056d400acab4b95c |
 
 哈希用于识别输入；数学有效性来自上面的逐项重建、整数核核验、理想分支核验及独立有限域检查。
+
+## 主代理发现并修复的剩余次数分支缺口
+
+后续主代理源码审查发现，此前 GP 的注释提到了 `f>=2` 的加权 norm 关系，但代码实际只累计 degree-one map。单独的旧 `RC=0` 因而不能当作这一步完整性的证明；旧的 f=1 加权算术本身没有被反例推翻。旧收据和失败的中间修复均保留为历史，不将猜测的 norm balance 写成既有定理。
+
+新版 [certify_raw_units.gp](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/certify_raw_units.gp) 实际加入 N3/N4 累计、原始分数分子/分母的完整支持、所有实际素理想分支的 `q.f * nfeltval` 加权与最终结果检查。入口同时要求明确的 norm balance 和 `(u)=O_K` 终止标记，防止缺一项就误认完整。两个单位主理想的论证见上文；该修复没有改变单位候选整数权重，也没有产生满单位格基、regulator 或实际类数。
+
+主代理先从这份公开源生成独立 GP 副本，读取之前经完整逐列核验的命名权重，重新执行 field/prime/weighted-branch/norm-balance 检查。私有收据 `.scratch/k28-unit-integral-review/replay-20261211-163528-556/raw.stdout.txt`：UTC `2026-12-11T16:35:28.673705Z–16:37:35.306756Z`，RC 0、stderr 空、direct-child peak 2016.984375 MiB；含 `WEIGHTED_RATIONAL_PRIME_NORM_BALANCES_ZERO 52161 52161` 和主理想闭环标记。这里明确区分所用整数权重先前已经核验与本次重新执行的 GP 检查。
+
+随后从 **当前公开的完整入口** 重新执行无缓存全重放，不仅依赖前一步生成的副本：作业 `pwsh-dcda89b415ba4c20`，外层 UTC `2026-12-11T16:46:33.5065368Z–16:55:22.6359701Z`，exit 0，聚合收据 `.scratch/k28-odd-primary-index/unit-norm-final-20261211-164633-504.txt`。它明确输出 `VERIFIED_WEIGHTS_DIR_REUSE=False`。阶段如下：
+
+| 阶段（UTC） | 退出码 | direct-child peak MiB |
+|---|---:|---:|
+| 实际 Lean 导出，16:46:33.665–16:47:15.044 | 0 | 11.9921875 |
+| 两个独立源解码器比较，至 16:47:18.932 | 0 | 113.83984375 / 13.6953125 |
+| 六项原始输入重新构造整数权重，16:47:18.932–16:51:10.106 | 0 | 1306.71875 |
+| 强化 GP 原始单位与全部 norm balance，16:51:10.112–16:53:13.118 | 0，stderr 空 | 2016.88671875 |
+| 基础 q producer，16:53:13.119–16:54:17.471 | 0 | 42.30078125 |
+| 基础 checker，16:54:17.471–16:54:17.527 | 0 | 12.90234375 |
+| 高 q=1003242241 producer，16:54:17.527–16:55:22.510 | 0 | 42.25390625 |
+| 独立 base/higher checker，至 16:55:22.621 | 0 | 13.8671875 |
+
+新原始 GP 明细 `.scratch/k28-odd-primary-index/unit-norm-final-20261211-164633-504/05-raw-units.txt` 有 `119589 119589` 个 degree-one 分支键、`52161 52161` 个有理素数位置的已验证 norm balance，及 `VERIFIED_PRINCIPAL_IDEALS_ARE_O_K_NO_OMITTED_F_TWO_COMPONENT`。入口最后为 `RAW_UNITS_AND_SELECTED_COPRIME_UNIT_INDEX_REPLAY_OK gcd(I,30030)=1`、`COMPLETE=True`。本次没有发现 fundamental unit、精确 I、regulator、actual classNumber、全 odd-primary Lean 定理或 ordinary generation。不要从该局部结论改写任何红色节点。

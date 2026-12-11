@@ -140,9 +140,13 @@ def main():
         raw_receipt = (out / "05-raw-units.txt").read_text(encoding="utf-8").splitlines()
         if any("***" in line for line in raw_receipt):
             raise RuntimeError("do not accept a PARI/GP error beside printed markers")
+        if not any(line.startswith("WEIGHTED_RATIONAL_PRIME_NORM_BALANCES_ZERO ")
+                   for line in raw_receipt):
+            raise RuntimeError("missing explicit higher-residue-degree norm balance")
         for line in ("RAW_UNIT_INPUT_COUNTS 78261 78262 78263",
                      "ALL_PRIME_BRANCHES_COUNTED 119589 119589",
-                     "RAW_ALL_BRANCH_UNIT_CERTIFICATION_COMPLETE 119589 119589"):
+                     "RAW_ALL_BRANCH_UNIT_CERTIFICATION_COMPLETE 119589 119589",
+                     "VERIFIED_PRINCIPAL_IDEALS_ARE_O_K_NO_OMITTED_F_TWO_COMPONENT"):
             if line not in raw_receipt:
                 raise RuntimeError("incomplete exact unit receipt: " + line)
         invoke([PYTHON, "-B", HERE / "residue_saturation.py", "1000001137",

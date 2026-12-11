@@ -38,7 +38,9 @@ python -B research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/repl
 
 `certify_raw_units.gp` 检查真实字段模型、精确版本、PROVEN factorization 和 `nfcertify(K)==[]`。它检查所用的原始元素正是 `a+b*iso`，其中 `iso=-(x+k)/c1`，**没有再除以 `dn`**；`nn/dn` 是该原始元素的有理 norm 核验值。
 
-对支持集合中的每一个关系，它检查 norm 和完整的 fractional-ideal HNF。实际 prime ideals 的每个 degree-one/degree-two 分支都由真实索引 `q.e=q[3]`、`q.f=q[4]` 检查。两个整数加权指数映射的所有键均必须为零。这里的 119589 个分支键不是从某个 BNF 或 GRH 条件借来的类群生成性假设。
+对支持集合中的每一个关系，它检查 norm 和完整的 fractional-ideal HNF，并检查原始分子与分母涉及的全部 prime ideals、degree-one/degree-two 分支。实际接口取下标由 `q.e=q[3]`、`q.f=q[4]` 检查。两个整数加权映射覆盖全部已记录的 degree-one 分支，各含 119589 个键。另有**实际执行的** 52,161 个有理素数位置加权 norm balance：按每个真实分支累加 `Σ_i w_i * q.f * nfeltval(r_i,q)`，包括 `f≥2` 的分母分支，而不只是注释中声称这样做。每个原始元素的完整 HNF 同时限定其估值的素数支持；这些输数并不存在某个 BNF 或 GRH 类群生成性前提。
+
+在 degree-one 加权映射全为零后，加权有理 norm 平衡强制其它剩余次数分支也归零（三次域中没有 degree-two 分支时，degree-three 分支由有理 norm 关系单独决定）。因此两个主理想确实为 `(1)`，所以其元素及逆元均在最大阶中；这不仅是有理 norm 为 ±1。缺失这段 norm 平衡的旧实现不能单独作出相同的完整性推断，修订后的源文件与后续收据必须包含它。
 
 有限域生产者重算素数 q=1000001137 的试除证明、三个分裂根、raw isomorphism、每一行的有理 norm 恒等式和整数权重，并用二、三次特征排除所有必要射影类。`check_q_receipt.py` 对生产者提供的单位像重算根、特征和射影覆盖，并用实三次域的精确整数符号检验完成自由秩论证；它不独立重读大权重文件，也不仅凭 producer 的 `certified=True` 标记下结论。GP 的全部分支检查和生产者对原始表的计算仍不可缺少。
 
