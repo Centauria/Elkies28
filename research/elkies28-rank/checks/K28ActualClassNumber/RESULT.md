@@ -45,6 +45,42 @@ b20048291a62a65ac683929814da5e5820de3b5ec564fde00fb5eefea4b6b07b  residue_upper_
   - `residue_lower_certificate.py`: `81c8cea12e45a58075efce02eb1005f2f9de0d62f3c4155154340d12d24db307`
   - updated `replay.py`: `384aee95f1532d2ef201206dd1943089de82677a821f853cf677108c3c9b0d0a`
 
+## Independent mathematical review of the lower certificate
+
+A separate root-initiated mathematical audit and exact-rational recomputation of
+all 6542 Euler factors accepted the analytic lower argument, conditional on the
+stated classical Artin/Hecke factorizations and the already established genuine
+maximal-order declarations. It includes every completed-zero contribution;
+zero real parts below one suffice at real `s>1`, without a critical-line or
+GRH hypothesis. The closed zero-free disk argument excludes the potentially
+vanishing inversion ratio. Index prime 2 is correctly `ram-21`, not an
+erroneous odd-Legendre case. The rational relation and finite-prime rounding
+directions were independently rechecked. Source audit and replay are recorded
+in private `.lake/class-review/`.
+
+For scale only, this gives approximately `8.35948e66 < hR < 1.64995e71`;
+there is **no** supported `hR < 1.04e68` claim. The exact endpoint before
+weakening to the printed integer lower bound is `L0 =
+1671896245366716090544228399203682347263263537061705964124724762752894803/200000`,
+and the upper one from the current residue bound is `U0 =
+1451310256733214017128944280541801381885646426241437839513412206944838449832108561889/8796093022208`.
+These are reviews of the bounded arithmetic, not a new Lean theorem or an exact
+class number.
+
+A separate Hecke 0.41.4/Nemo 0.58.0 exploration was also explicitly checked:
+default GRH factor-base `class_group` and reduced-bound trials did not return,
+so there is no class-group, unit, regulator, or candidate class-number receipt
+from it. Source inspection confirmed its default GRH semantics; its relation
+search `h`/`exp` progress strings are not a proven result.
+
+The lead also reran the final bounded source with `uv run --no-project python -B research/elkies28-rank/checks/K28ActualClassNumber/replay.py` in native CPython 3.14.7 from 2026-12-11 **01:01:20.7045145Z** to **01:01:39.4183217Z**, exit **0**. It confirmed both residue endpoints and the box/regulator/class upper bounds with no arithmetic cache or Lean build. Peak RSS was not measured; the entry point has the two-sided replay SHA-256 given above.
+
+## Unfinished unit and class computations
+
+Neither the proved-order PARI experiments nor the Hecke trials supplied a complete certified BNF or a full unit lattice. The bounded relation experiments found exact even sums on some left-kernel vectors, but not a principal generator for the corresponding half-ideal, nor an independent unit pair. A separate short exact-integer search found no zero or proportional signed original rows and no three/four-term match among the 69,696 pairs searched in groups of at most sixteen rows sharing their first twenty signed coordinates. That search is not exhaustive over all pairs of the 149,155 rows. No inferred logarithms, guessed units, PARI progress values, or matrix order are used as actual class-number data.
+
+The [exact signed matrix presentation](<../K28GlobalIndex/RESULT.md>) now has order `2^20` by external arithmetic, but gives no independent information about the actual regulator or class number without the separate ordinary semantic inputs. A regulator **lower** bound gives a class-number **upper** bound from an upper bound on `hR`, not a lower bound from a lower bound on `hR`.
+
 ## What would determine the actual class number
 
 The present box method cannot reasonably be scaled to an exact answer. With the present residue upper bound, an `R` lower bound of order `3.93e64` would be needed to reach `h_K < 2^22` by the same comparison alone; the box method's quadratic regulator bound would then require binary logarithm radius on the order of `3.32e32`.
