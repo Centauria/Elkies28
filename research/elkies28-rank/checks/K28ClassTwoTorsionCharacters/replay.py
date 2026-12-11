@@ -1,8 +1,10 @@
-"""Direct Python 3.12 replay of the conditional modular-character connector.
+"""Direct Python 3.12 replay of residue characters and actual quotient maps.
 
-This proves generic algebra. It does not supply the actual K28 unit cover,
-field embeddings, square ideals, or ordinary class number. Imported dependencies
-use the pinned project cache; it is not a cold whole-project build.
+The connector needs actual square ideals, an integral-unit cover, and residue
+separation. The second module constructs root-labelled maps from the ring of
+integers, not impossible embeddings of a characteristic-zero field. Neither
+module supplies a class number or ordinary generation. Imports use the pinned
+project cache; this is not a cold whole-project build.
 """
 from __future__ import annotations
 
@@ -32,38 +34,66 @@ def main() -> int:
         raise RuntimeError("choose a fresh output directory; no previous success is reused")
     output = args.output.resolve()
     output.mkdir(parents=True)
-    source = (ROOT / "proof/K28ClassTwoTorsionCharacters.lean").read_text(encoding="utf-8")
-    if re.search(r"(?m)^[ \t]*(?:axiom|opaque|unsafe|sorry|admit)\b", source):
-        raise RuntimeError("forbidden declaration in the actual source")
-    if re.search(r"\bnative_decide\b|\bimplemented_by\b", source):
-        raise RuntimeError("forbidden proof implementation in the actual source")
-    names = re.findall(
-        r"(?m)^[ \t]*(?:(?:private|protected|noncomputable)\s+)*"
-        r"(?:theorem|lemma|def|abbrev)\s+([A-Za-z_][A-Za-z0-9_']*)", source)
-    if not names:
-        raise RuntimeError("no declarations found")
-    prefix = "Elkies28.K28ClassTwoTorsionCharacters."
-    commands = [line for name in names for line in
-                (f"#print sig {prefix + name}", f"#print axioms {prefix + name}")]
-    commands.append("assert_axioms_only")
-    commands.extend("  " + prefix + name for name in names)
-    audit = output / "Audit.lean"
-    audit.write_text(source + "\n\n" + "\n".join(commands) + "\n", encoding="utf-8")
+    specifications = [
+        ("proof/K28ClassTwoTorsionCharacters.lean", "Elkies28.K28ClassTwoTorsionCharacters."),
+        ("proof/K28ModularFieldEmbedding.lean", "Elkies28.K28RootDatum."),
+    ]
     os.environ.pop("PYTHONOPTIMIZE", None)
     os.environ["PYTHONIOENCODING"] = "utf-8"
     os.environ["LEAN_NUM_THREADS"] = "1"
-    print("START_UTC", utc(), "DECLARATIONS", len(names), flush=True)
-    invoke(["lake", "env", "lean", "-j1", str(audit)], output / "01-source-audit.stdout.txt")
-    result = (output / "01-source-audit.stdout.txt").read_text(encoding="utf-8")
-    for name in names:
-        if f"'{prefix + name}' depends on axioms:" not in result:
-            raise RuntimeError("missing raw axiom print for " + name)
-    if sum(line.startswith("axioms ok: ") for line in result.splitlines()) != len(names):
-        raise RuntimeError("axiom whitelist count mismatch")
-    invoke(["lake", "build", "K28ClassTwoTorsionBridge", "K28ClassTwoTorsionCharacters"],
-           output / "02-module-build.stdout.txt")
-    print("CONDITIONAL_CHARACTER_CONNECTOR_REPLAY_OK", len(names), "END_UTC", utc())
-    print("NOT_YET actual_unit_cover actual_field_embeddings actual_square_ideals actual_classNumber")
+    print("START_UTC", utc(), flush=True)
+    counts = []
+    for index, (relative, prefix) in enumerate(specifications, 1):
+        source = (ROOT / relative).read_text(encoding="utf-8")
+        if re.search(r"(?m)^[ \t]*(?:axiom|opaque|unsafe|sorry|admit)\b", source):
+            raise RuntimeError("forbidden declaration in " + relative)
+        if re.search(r"\bnative_decide\b|\bimplemented_by\b", source):
+            raise RuntimeError("forbidden proof implementation in " + relative)
+        names = []
+        scope = prefix.rstrip(".")
+        namespace_pattern = re.compile(r"^namespace\s+(\S+)\s*$")
+        end_pattern = re.compile(r"^end\s+(\S+)\s*$")
+        declaration_pattern = re.compile(
+            r"^(?:private\s+|protected\s+|noncomputable\s+)*"
+            r"(?:theorem|lemma|def|structure|abbrev)\s+"
+            r"([A-Za-z_][A-Za-z0-9_']*(?:\.[A-Za-z_][A-Za-z0-9_']*)*)"
+            r"(?![A-Za-z0-9_'.])")
+        for line in source.splitlines():
+            line = line.strip()
+            if match := namespace_pattern.match(line):
+                token = match[1]
+                if token != scope:
+                    scope = scope + "." + token
+            elif match := end_pattern.match(line):
+                token = match[1]
+                if scope == token:
+                    scope = scope.rsplit(".", 1)[0]
+                elif scope.endswith("." + token):
+                    scope = scope[:-len(token)-1]
+            elif match := declaration_pattern.match(line):
+                names.append(scope + "." + match[1])
+        if not names:
+            raise RuntimeError("no declarations found in " + relative)
+        commands = [line for name in names for line in
+                    (f"#print sig {name}", f"#print axioms {name}")]
+        commands.append("assert_axioms_only")
+        commands.extend("  " + name for name in names)
+        audit = output / f"Audit-{index}.lean"
+        audit.write_text("import K28Audit.AxiomCheck\n" + source + "\n\n" + "\n".join(commands) + "\n", encoding="utf-8")
+        receipt = output / f"{index:02d}-source-audit.stdout.txt"
+        invoke(["lake", "env", "lean", "-j1", str(audit)], receipt)
+        result = receipt.read_text(encoding="utf-8")
+        for name in names:
+            if f"'{name}' depends on axioms:" not in result:
+                raise RuntimeError("missing raw axiom print for " + name)
+        if sum(line.startswith("axioms ok: ") for line in result.splitlines()) != len(names):
+            raise RuntimeError("axiom whitelist count mismatch for " + relative)
+        counts.append(len(names))
+    invoke(["lake", "build", "K28ClassTwoTorsionBridge",
+            "K28ClassTwoTorsionCharacters", "K28ModularFieldEmbedding"],
+           output / "03-module-build.stdout.txt")
+    print("RESIDUE_CHARACTER_AND_QUOTIENT_MAP_REPLAY_OK", counts, "END_UTC", utc())
+    print("NOT_YET actual_square_ideals actual_integral_unit_cover actual_separation actual_classNumber")
     return 0
 
 

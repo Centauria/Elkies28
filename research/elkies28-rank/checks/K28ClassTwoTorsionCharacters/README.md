@@ -1,51 +1,82 @@
-# Conditional modular-character connector
+# Local residue characters and two-torsion independence
 
-`proof/K28ClassTwoTorsionCharacters.lean` adds a generic bridge over a genuine
-Dedekind domain and its fraction field:
+## Generic mathematical interface
 
-1. explicit square equations `(x_t) = J_t²` in the actual fractional-ideal
-   group;
-2. an explicit cover of algebraic units **modulo squares in the field**; and
-3. actual field embeddings into `ZMod p` whose ordinary Mathlib quadratic
-   characters separate every nontrivial binary product from every supplied
-   unit class.
+`proof/K28ClassTwoTorsionCharacters.lean` supplies a conditional connector over
+an arbitrary Dedekind domain `R` and its fraction field `K`.
 
-Together these imply injectivity of the existing `binaryClassHom`. Combining
-that injection with the separately proved `K28ClassTwoTorsionBridge` result
-would imply ordinary two-rank at least 20 and `2^20` dividing the real ordinary
-class number.
+Its **field-unit generators** `x : ι → Kˣ` are paired with actual fractional
+ful ideals `J` satisfying `(x_i) = J_i²`. The generators are not assumed to be
+integral units; if they were, the ideal-square equations would force every `J_i`
+to be trivial and could not express nontrivial two-torsion classes.
 
-## Deliberate bounds
+The input `binaryUnitSquareCover u` says that every algebraic unit is
+represented, modulo a **field-unit square**, by a binary product of the supplied
+integral units `u`. It concerns the unknown unit produced by a principal class,
+not the candidate family `x` itself.
 
-This file does **not** construct any of the three numbered inputs for K28. It
-asserts no unit basis, saturation, regulator, discriminant, ideal factorization,
-class-group generation, or numerical class number. Its unit-cover proposition
-is stated explicitly: a product of the unknown unit and the binary combination
-of supplied units is a square **in the field**. No unknown ring unit is dropped
-as though it were a square.
+`LocalResidueCharacter F` contains a subgroup `S : Subgroup Kˣ`, proofs that all
+integral units belong to `S`, square-root closure `z² ∈ S → z ∈ S`, and a real
+multiplicative map `S →* Fˣ`. Its `eval` is the ordinary Mathlib
+`quadraticChar` of that finite-field unit. The local-unit subgroup at a height-
+one prime is the intended mathematical instantiation. The square-root closure
+is necessary to move from a product's local valuation to that of its root.
 
-For generic-J square ideals this does not identify `J_t` with the retained
-ordinary selector classes. Such an identification is only needed for the
-separate ordinary-Pi compatibility theorem, not for the generic injective
-family conclusion.
+`binaryModularSquareCharacterSeparation x u` supplies, for each nontrivial binary
+product and every allowed unit class, such a local character with explicit
+membership proofs and **separating values**. Then the final theorem proves
+injectivity of `binaryClassHom`: a principal product would give
+`x_c = v·y²`; the unit cover gives `v·u_e = z²`; therefore the same local
+character has incompatible equal and unequal square-class values.
 
-Field embeddings and their values on the actual raw elements remain required;
-a residue computed by an external program is not silently converted into a
-Lean `RingHom`. Conversely, the finite character component establishes only
-square-class evidence, never a class-group equality.
+This is not a hidden axiom or a record claiming the missing K28 arithmetic:
+`S`, its membership data and the multiplicative character are still actual
+inputs that must be constructed and checked. Two independent semantic reviews
+caught and corrected two flawed intermediate interfaces. Do not use older
+versions that demanded `x : ι → Rˣ`, or a ring hom `K →+* ZMod p`.
+
+## Actual finite quotient maps
+
+`proof/K28ModularFieldEmbedding.lean` proves, for an accepted
+`K28RootDatum.Datum`:
+
+- `Datum.quotientZModEquiv` identifies the quotient by its maximal ideal with
+  `ZMod d.rationalPrime`, using the already verified `primeIdeal_absNorm`;
+- `Datum.residueMap : 𝓞 K →+* ZMod d.rationalPrime` is a genuine ring map;
+- `Datum.generator_sub_translatedRoot_mem` identifies its kernel on the theta
+  generator; and
+- `Datum.residueMap_theta` gives the corresponding translated-root residue.
+
+These four declarations come from the actual root datum, not a replacement
+polynomial or a new normalized field. A nonzero map of the **whole** number
+field `K` to `ZMod p` is impossible; raw finite-field products must feed the
+local residue-character interface with their genuine local membership and
+multiplication proof, not be called full-field embeddings.
+
+## Deliberate limits
+
+No K28 square ideals, unit cover or separating local characters are
+instantiated by this component. It therefore proves neither ordinary two-rank
+20 nor `2^20 ∣ h`, and no actual `NumberField.classNumber K28Cubic.K` value.
+It also supplies no exact regulator, saturation above 3, ordinary generation,
+selector identification, unconditional global-index upper bound in Lean, full
+odd-primary matrix theorem, final `hrows/hpi` kernel equality or `rank_elkies28`.
+Those remain separate tasks.
 
 ## Replay
 
-On the pinned project, with Lean/Lake and ordinary CPython 3.12 in `PATH`:
+On the pinned project, using ordinary CPython 3.12 and native Lean/Lake:
 
 ```text
-python -B research/elkies28-rank/checks/K28ClassTwoTorsionCharacters/replay.py --output .scratch/k28-class-character-replay-NEW
+python -B research/elkies28-rank/checks/K28ClassTwoTorsionCharacters/replay.py --output .scratch/k28-local-character-public-NEW
 ```
 
-There is no uv invocation, Bash/PowerShell entry point, third-party Python
-package, PARI calculation, BNF candidate, GRH assumption, or mandatory M4RI.
-The real Lean source is elaborated with raw `#print sig`, `#print axioms`, and
-the repository's `assert_axioms_only` whitelist. The registered focused module
-and its existing ideal-square consumer are then built. Imports use the pinned
-cache; this is not a cold whole-project or Mathlib replay. The output directory
-must be new and is private runtime output, not a Git deliverable.
+No uv invocation, shell wrapper, Conda, third-party Python package, GP/BNF
+candidate or required M4RI installation is needed. The two actual source files
+are elaborated with raw `#print sig`, `#print axioms` and
+`assert_axioms_only`. Then a focused Lake build includes the previous generic
+square-ideal bridge and both new modules. Imports use the pinned cache; this is
+not a cold all-library replay, and projected job counts are not counts of newly
+compiled theorems. Only a fresh output directory is accepted. Receipts, audits
+and build outputs are private; no logs, build products, caches, binary data or
+JSON manifests are committed.
