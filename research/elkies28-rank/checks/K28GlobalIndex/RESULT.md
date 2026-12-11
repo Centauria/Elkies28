@@ -1,137 +1,116 @@
-# K28: exact external rank, dyadic presentation, and index bound
+# K28 literal signed presentation: exact external global index
 
-**Partial.** On the literal signed `FullData.A`, the independently replayed
-integer computations prove full rational column rank 92,638, finite index of
-`fullMatrixRelations` in `OrdinaryCoordinates`, and two-primary subgroup
-`(ℤ/2ℤ)^20` of their quotient. They bound the odd part of the index strictly
-below `2^63145`. These are external exact-arithmetic results with the
-mathematical deduction below; they are not a kernel replay of the entire
-arithmetic in Lean.
+**PARTIAL — matrix arithmetic closed by external replay; Lean numerical import and actual ordinary class number NOT YET.** For `A = FullData.A`, `V = OrdinaryCoordinates`, and `R = fullMatrixRelations` (all signed rows), the replay proves:
 
-## Input and replay
+- `rank_Q A = 92638` and `V/R` is finite;
+- `[V:R] = 1048576 = 2^20`;
+- `V/R ≅ (ℤ/2ℤ)^20`, via its binary quotient. Of the 92,638 Smith diagonal entries, 92,618 are `1` and twenty are `2`. Every odd-primary component is trivial.
 
-`ExportSigned.lean` exports `K28SignedSparse.entries`. The audited theorem
-`Elkies28.K28SignedSparse.mem_entries_iff` identifies each emitted signed
-nonzero term with an entry of `FullData.A`. The separate Python exporter
-parses the actual Lean payload and projection. The two streams agree in all
-149,155 rows, including all 2,848,019 signed nonzero terms in 92,638 retained
-columns. The historical CSR is a third, optional cross-check, not a source
-of truth. Base commit: `de48962e4b8bc27e00208b98b5d31e635f6d30c3`.
+No ordinary ideal relations, ordinary generation, class number, GRH, or incomplete CRT run enter this deduction. The quotient above is **not** identified here with the ordinary class group of `K28Cubic.K`. The graph's Lean/class-number node is not closed.
 
-From a Linux checkout with the pinned Lean and Mathlib dependencies, GNU
-`time`, Python 3, a C++17 compiler, and M4RI development files:
+## Replay
+
+Use native Windows `uv`, LLVM `clang++`, the pinned Lean/Mathlib dependencies, and Julia with ILP64 OpenBLAS. In explicit **Git Bash**, from the repository root:
 
 ```sh
-bash research/elkies28-rank/checks/K28GlobalIndex/replay.sh /path/to/new-output
+K28_BLAS_THREADS=4 research/elkies28-rank/checks/K28GlobalIndex/replay.sh \
+  .scratch/k28-odd-primary-index/inputs \
+  .scratch/k28-odd-primary-index/new-replay
 ```
 
-The output directory must be new. The script records commands, exit codes,
-UTC, peak RSS and input/source hashes there. For a separately built Lean
-export (e.g. when Lean is on Windows and arithmetic runs in WSL), use
-`K28_LEAN_EXPORT` to supply its path:
+Unpack the separately delivered `k28-matrix-certificate-inputs.zip` into `inputs`. The replay uses the four inputs below; the fifth file `v2minor-inact.ops` is only for candidate regeneration. Both directories are private, the output must not already exist, and `--skip-bound` does **not** certify the index. If the toolchain has no `K28SignedSparse.olean` yet, prepare it with `lake build K28SignedSparse`. The replay evaluates the Lean exporter afresh but does not invoke another `lake build`. The launcher delegates to [ReplayNativeIndex.py](<ReplayNativeIndex.py>), which logs actual commands, child exits, UTC, and input/output hashes. On Windows the Lake/Julia launcher RSS is not the child peak; Julia reports its own peak in the bound stage.
 
-```sh
-lake build K28SignedSparse
-lake env lean --run research/elkies28-rank/checks/K28GlobalIndex/ExportSigned.lean /path/to/new-lean.sparse
-K28_LEAN_EXPORT=/path/to/new-lean.sparse bash research/elkies28-rank/checks/K28GlobalIndex/replay.sh /path/to/new-output
+| Private input | SHA-256 |
+|---|---|
+| `v2minor.ids` | `455f748b8fbc2c0e788ffbbdebfdf0f0d4763a5f0aad02864045baef11fae43f` |
+| `v2minor.pivots` | `c351f6b66acbdf2e7d815cbae18549502bb0eb082dae93cc74f8aacb3ba544ff` |
+| `inact64.ops` | `3e74455a4149990d3ee4c5dcfb6d32f9e6f3d93c42ad251caa8d3cf5f56a8236` |
+| `dixon-extra4-full.cert` | `83722b0b9f9aea5fa01eef4914209a4ad163d9e75d3181b034c4985d38273ec2` |
+| `v2minor-inact.ops` (optional producer input) | `08ab4f5c76620ae1e81b98d8183589cb4fefc785e39dad15f55e63812d36e56d` |
+
+Archive SHA-256: `5c86f72d4a3bb483b355ae77457df467512946e3a68d67c84573ed344cde9722`. The inputs are witnesses, not assertions: the driver does not accept success just because a digest matches. No binary, manifest, log, or arithmetic cache is committed.
+
+## Exact checks and conclusion
+
+1. [ExportSigned.lean](<ExportSigned.lean>) evaluates `K28SignedSparse.entries`, identified with actual signed `FullData.A` entries by [`K28SignedSparse.mem_entries_iff`](<../../../../proof/K28SignedSparse.lean>). [source_matrix.py](<source_matrix.py>) independently decodes the current Lean payload and retained projection, and compares *every* signed entry and row, including all zero positions through the canonical sparse representation. Main input: 149,155 rows, 92,638 columns, 2,848,019 nonzeros.
+2. [gf2_frame.py](<gf2_frame.py>) provides the binary frame. [verify_mod_two.py](<verify_mod_two.py>) independently checks an ordered sparse triangular submatrix and performs exact bit-polynomial elimination of the residual block; separately it checks twenty independent right-kernel vectors on **all rows**. Thus the rank over `ZMod 2` is exactly `83418 + 9200 = 92618` and the binary row quotient has order `2^20`. This step alone says nothing about rational rank or the integer index.
+3. Let `B` be the square minor selected by the increasing original row IDs, and `L` its row lattice. [GlobalWitness.py](<../K28CRT/GlobalWitness.py>) decompresses a candidate primitive relation `c B = d A[4,:]`, checks `d > 0`, checks `gcd(d,c_1,…,c_92638)=1`, checks zero coefficients at all other unselected rows, and recomputes the exact dot sum at **every column of the original signed matrix**. The tall tape is only a compression mechanism for `c`; its pivots are not a nonsingularity assumption. The candidate was produced by Dixon lifting (see [PrivateDixon.cpp](<../K28CRT/PrivateDixon.cpp>)); neither that producer's modular solve nor its numerical intermediates are trusted by this verifier.
+4. The *different* tape `v2minor.pivots` is replayed on `B` by [SparseUnitReduce.cpp](<SparseUnitReduce.cpp>). Each pivot is checked to be `±1`. Integral row additions and implicit integral column additions clear its block; removing the unit block preserves absolute determinant. There are 76,892 pivots and 1,418,963 row additions. The checked remainder is square of size 15,746, with 11,987,260 nonzeros. The reducer also supplies a separate `--trace` producer. No equivalence of a row subset with the full lattice is assumed.
+5. [ExactProducts.jl](<../K28TightBound/ExactProducts.jl>) verifies `0 < |det B| < d · 2^21`. Candidate triangular transformations from LU are not assumed accurate. The verification bounds the deviation from identity using exact binary64 integer dot products (checked chunk-size bounds), directed enclosures, and an exact BigInt final comparison, with the [documented IEEE and BLAS semantics](<../K28TightBound/README.md#proof-of-the-numerical-comparison>). This is not a software determinant approximation or a Lean theorem. The checked residual norm is below one, so the minor is nonsingular, yielding full rational rank and finite quotient.
+6. Nonsingularity makes the coordinates of `A[4,:]` in `B` uniquely `c/d`. Primitivity means the class of this row in `V/L` has order **exactly** `d`: if `d` divides every `t c_j`, Bézout forces `d | t`. Put `L' = L + ℤ A[4,:]`. Then
+   `2^20 | [V:R] | [V:L'] = |det B|/d < 2^21`.
+   The first divisibility is the surjective reduction to the binary row quotient, and the second is from `L' ⊆ R`. Both finite indices must therefore equal `2^20`; in particular `L' = R`. The binary reduction is an isomorphism by the equality of its domain and codomain orders. This determines the full Smith data, not just one local rank or a global cardinality.
+
+The minor/tape candidates can be regenerated using [replay_exact_arithmetic.sh](<replay_exact_arithmetic.sh>) on a system with M4RI. For the compact primitive candidate, the historical producer targets a 64-bit `long` system with GMP C++ and CBLAS development files. Its interface is `dixon MATRIX PRIME PANEL ROW_IDS SUBSET_OPS FULL_OPS EXTRA_ROW STEPS CERT_OUT`; for this witness use row `4`, the optional restricted tape as `SUBSET_OPS`, and the all-row tape as `FULL_OPS`. A no-certificate outcome of a bounded lift is not a numerical result. This producer is not required to execute in the native Windows replay, which checks the literal identity separately. The prior dyadic/Hadamard and mod-3 results are not inputs to step 6. In particular the old partial FLINT residue audit and the mod-four computation are not counted as fresh complete proofs of the index.
+
+## Fresh independent receipts
+
+- Base `de48962e4b8bc27e00208b98b5d31e635f6d30c3`, branch `local/k28-odd-primary-index`. Windows x64; Lean 4.36.0 (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`), Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`; uv 0.13.13 / CPython 3.14.7; LLVM clang 23.1.7; Julia 1.13.4 / OpenBLAS 0.3.30 ILP64 Cooperlake, four BLAS threads.
+- Lead end-to-end run: `uv run --no-project python -B research/elkies28-rank/checks/K28GlobalIndex/ReplayNativeIndex.py .scratch/k28-odd-primary-index/inputs .scratch/k28-odd-primary-index/recovery-index-20261211-003821-712`, 2026-12-11 **00:38:21.7171878Z–00:43:33.5097523Z**, exit **0**. Fresh Lean evaluation against installed dependencies, fresh C++ compilation, no cached arithmetic result. Exact primitive check 7.825 s / 1,109,128 KiB; unit replay 18.647 s / 537,452 KiB. Julia peak 8,388.8 MiB; `δ ≤ 5.70675613224678438e-08`. The checked integer floor of the upper bound on `|det B|/d` was `0x1003ae = 1049518`, not the quotient itself. The emitted markers were `EXTERNAL_MATRIX_CERTIFICATE rank_Q=92638 finite=true index=1048576` and `EXTERNAL_PRESENTATION invariant_factors=2^20 elementary=true odd_primary=trivial`.
+- Independent comparison run: `julia --startup-file=no --math-mode=ieee .../test_tightbound.jl`, then the same command with `.../TightBound.jl CORE CERT`, four BLAS threads, 2026-12-11 **00:44:57.3411307Z–00:45:58.0101152Z**, exit **0**. All 318 small tests passed; the alternative second-product implementation also gave nonsingularity and the strict bound (`0x111bc1`, 8,376.7 MiB peak). It uses the additional rounded-BLAS error model documented with the verifier.
+- Archive-to-result replay: unpacked the delivered ZIP into `.scratch/k28-odd-primary-index/packed-input-20261211-005524-937`, then invoked [replay.sh](<replay.sh>) with that path and `.scratch/k28-odd-primary-index/delivery-replay-20261211-005524-937` under native Git Bash. 2026-12-11 **00:55:24.9578020Z–00:58:26.3859193Z** (including unpack), exit **0**. All hashes and decisions matched the first full run; Julia reported 8,387.5 MiB peak.
+- Second independent all-column primitive check: `uv run --no-project python -B research/elkies28-rank/checks/K28CRT/BuildNativeGmp.py --build-dir NEW_DIR --dll JULIA_LIBGMP --row-inputs MATRIX ROWS TAPE CERT`, 2026-12-11 **00:56:49.0294609Z–00:56:55.6935709Z**, exit **0**. Fresh native GMP checker and ABI self-test, same original row and 35,579-bit denominator. Child peak not measured for this invocation.
+- Earlier trials rejected bad path/unsafe output-directory combinations, and attempts to scan all candidate CRT residues did not finish. Those are not receipts for this replay.
+
+Key SHA-256 (LF source files and logical outputs):
+
+| File or output | SHA-256 |
+|---|---|
+| `ReplayNativeIndex.py` | `eef9f8bbb788db16fb30a2fc89a735872f16434398df56f64fe199f658665d2e` |
+| `ExportSigned.lean` | `3a2aa57672385063cdc8b80571de75452932595689e8c4245a76961948ebb632` |
+| `source_matrix.py` | `e1a6e193776cc376fda7456ed8a7ecf51c148386641b8a800dedc4540570a34e` |
+| `gf2_frame.py` | `273fd21084480544aee6a1133290dba48955a75871dcca8518a20550fa7dd2bb` |
+| `verify_mod_two.py` | `cbe58b1596b94f9313b4f0dceca51950c9c013cf0ec1b186339aab5214a7aacd` |
+| `SelectRows.py` | `4566fbb25f421d26ffb6fb267fa66821aea08414f16d5a56fce5b371f0091af9` |
+| `SparseUnitReduce.cpp` | `6c52a7791f9399f33d2512b79e3a8dea8f7c0d55e14a4f8f059c455e076b2092` |
+| `GlobalWitness.py` | `193954f5ed24ebe58c2cd0271b1e7de53a79d359d73c42d88373223b45e37390` |
+| `ExactProducts.jl` | `096524b5093a51911e9b8936fe4352d27f1a0e848aaf73a72458f026d03dd3ff` |
+| `TightBound.jl` | `7082f265c684c67ca1fdfe189df6237dd83c668eee4f0188a61176da4639c714` |
+| `test_tightbound.jl` | `a4a12ed69b517ea077355bdd3934812a94bd97149b14fd9fb8b17998b79f2828` |
+| regenerated `actual.sparse` and `decoded.sparse` | `64b1e77cdacbb86621d120b0771b97df984a786440722c4257e75d3e416c6d45` |
+| regenerated `drop.frame` | `d7b269695181fca7c8b176d13ca5d6398fffc4ec262721e190a21f13289eab2d` |
+| regenerated `minor.sparse` | `5c3684977f8e68aad7bf9bc64805972b55bbd53a66dfada95167266990fadd9b` |
+| regenerated `core.sparse` | `c323e2fa885417edcf03fa28d5e97fd76e6be83f8168daa9754bb7b7ae464910` |
+
+## Lean consumer and signature audit
+
+Fresh `lean -j1 -o PRIVATE/MODULE.olean proof/MODULE.lean`, with the pinned `lake env printenv LEAN_PATH` and a leading private path, passed for `K28ModFourConsequence`, `K28SelectedRowLattice`, `K28PrimitiveRowIndex`, `K28OddPrimaryClosure`, `K28ExactGlobalIndex`, `K28FiniteTwoIndex`, `K28ExactCRTIndex`, `K28PresentedStructure`, `K28ActualPresentedCard`, `K28ActualArithmetic`, and `K28OddPrimaryFiniteIndex` in that order, 2026-12-11 **00:54:25.2428678Z–00:56:24.3459011Z**, all exits **0**. These modules were compiled afresh; imports outside this list were accepted from the existing cache. No fresh peak RSS measurement. A declaration/tactic scan and parsing the 40 actual `#print axioms` reports found no forbidden declarations in this chain and no dependency outside `propext`, `Classical.choice`, `Quot.sound`.
+
+Selected actual `#print sig` / `#print axioms` lines (line wraps preserved in the premise list):
+
+```text
+theorem Elkies28.K28ActualPresentedCard.k28_presented_card_of_certificate : ∀ {s : Fin 92638 → Fin 149155}
+  {r : Fin 149155} {c : Elkies28.K28IntegralKernelObstruction.OrdinaryCoordinates} {d : ℤ},
+  (Elkies28.K28SelectedRowLattice.selectedMatrix s).det ≠ 0 →
+    Matrix.vecMul c (Elkies28.K28SelectedRowLattice.selectedMatrix s) = d • FullData.A r →
+      (∃ u v, u * d + ∑ j, v j * c j = 1) →
+        0 < d →
+          (FullData.A.map ⇑(Int.castRingHom (ZMod 2))).rank = 92618 →
+            (Elkies28.K28SelectedRowLattice.selectedMatrix s).det.natAbs < 2 ^ 21 * d.natAbs →
+              Nat.card Elkies28.K28ModFourConsequence.Presented = 2 ^ 20
+'Elkies28.K28ActualPresentedCard.k28_presented_card_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+theorem Elkies28.K28ActualArithmetic.actual_kernel_eq_of_rows_and_surjective : Nat.card
+      (Elkies28.K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+        Elkies28.K28IntegralKernelObstruction.fullMatrixRelations) =
+    Nat.card Elkies28.K28IntegralKernelObstruction.OrdinaryClassGroup28 →
+  (∀ (i : Fin 149155), Elkies28.K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0) →
+    Function.Surjective ⇑Elkies28.K28OrdinaryPresentation.ordinaryPi →
+      Elkies28.K28IntegralKernelObstruction.fullMatrixRelations = Elkies28.K28OrdinaryPresentation.ordinaryPi.ker
+'Elkies28.K28ActualArithmetic.actual_kernel_eq_of_rows_and_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 ```
 
-`K28_M4RI_PREFIX` can point to an unpacked private M4RI `usr` directory.
-`K28_ARITHMETIC_ONLY=1` explicitly skips the independent Lean export unless
-`K28_LEAN_EXPORT` is set; it does not skip the arithmetic. No historical hash
-or cached numeric output is accepted in place of the full comparison.
+`lake env lean -j1 -o PRIVATE/All.olean proof/K28Audit/All.lean` passed, 2026-12-11 **00:57:15.8994035Z–00:57:36.7004456Z**, exit **0**, accepting other dependencies from the cache. The parallel direct `K28Arithmetic.Audit` check exited **1**, **00:57:15.8854519Z–00:57:18.4818052Z**, because `K28Arithmetic.olean` and twenty of its direct inputs were absent. No fresh top-level `K28Arithmetic.Audit` success is claimed; the cold build attempt had earlier hit `Lean exited with code 3221226505` on generated shards. It is distinct from the successful fresh `K28OddPrimaryFiniteIndex` check.
 
-## What is checked and what follows
-
-1. `gf2_frame.py` and `ProduceModFour.cpp` propose the frame and weights. The
-   independent `verify_mod_two.py` checks the sparse ordered unit pivots,
-   performs its own bit-polynomial elimination on the residual block, and
-   checks all original rows against twenty independent right-kernel vectors.
-   The rank is 83,418 + 9,200 = 92,618 modulo 2. The twenty retained selectors
-   separate its right kernel.
-2. `verify_mod_four.py` checks the entire congruence `WA = 2E (mod 4)` using
-   exact integer sums, separately from the producer. The support consists of
-   73,924 original rows and 1,426,739 nonzero entries. If a nonzero parity
-   kernel vector lifted to a mod-four kernel vector, multiplication by `W`
-   would force its twenty selectors to be zero, contradicting separation.
-   Once rank is full, the Smith description implies no invariant factor is
-   divisible by 4. Exactly twenty invariant factors are even by step 1.
-3. Independently, `replay_exact_arithmetic.sh` proposes an inactivation order,
-   replays each integer unit pivot on the authenticated input, and regenerates
-   the operation tape; seed columns are omitted from pivot search only. With
-   a checked parity kernel frame `N`, it takes twenty seed coordinates on
-   which `N` has odd determinant. Replacing those columns by `AN` and dividing
-   by two is integral and changes the determinant valuation by exactly 20.
-   The verifier checks the resulting residual block of the **specified**
-   92,638-row minor by exact binary elimination after the restricted row
-   additions. It has rank 9,954, so this minor is nonzero and its determinant
-   has 2-adic valuation 20. Supplying a different, singular transformed
-   minor in the toy test is rejected. No determinant value is produced.
-4. A maximal minor generates a sublattice of `fullMatrixRelations`, so the
-   actual index divides its absolute determinant. For a bound, exact unit
-   pivots on the square minor (not on the full row lattice) leave a
-   15,746-by-15,746 core with 11,987,260 nonzeros. The absolute determinant
-   is unchanged. A weighted Hadamard norm bound computes `< 2^63165` using
-   only exact integers; the exact 2-valuation of the global index is 20 by
-   steps 1–3. Hence the index is `2^20` times an unknown odd integer less than
-   `2^63145`.
-5. A second selected maximal minor replaces row 134931 with row 4. The
-   independent `VerifyTernaryMinor.cpp` starts with the signed matrix and the
-   selected row IDs. It checks each row addition and the isolation of each
-   nonzero pivot column in the active matrix over `F₃`, then runs ordinary exact
-   Gaussian elimination on the residual square. The 82,684 sparse and 9,954
-   dense pivots yield determinant `1 mod 3`. Thus `3` does not divide the
-   global index. The tape supplies coordinates, not trusted rank data; toy
-   checks compare determinant signs with scalar elimination and reject invalid
-   tapes. This proves nothing about the other odd primes.
-
-## Independent end-to-end receipt
-
-- Windows pinned Lean 4.36.0 (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`),
-  Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. `lake build
-  K28SignedSparse` accepted the local Lake cache; `lake env lean --run
-  .../ExportSigned.lean NEW_FILE` generated the output anew. Together:
-  2026-12-10 09:03:23–09:05:43 UTC, exit 0. The export's child RSS was not measured.
-- WSL2/Linux `6.6.114.1-microsoft-standard-WSL2`, GCC 15.2.0, Python 3.14.4,
-  M4RI 20240729 (`libm4ri.so` SHA-256
-  `b79cc9a7ae0c3b255c8722a8134ee1082e50cb78a83471a51c4a816254384497`).
-  `K28_LEAN_EXPORT=NEW_FILE K28_M4RI_PREFIX=SDK/usr bash replay.sh NEW_DIR`:
-  2026-12-10 09:05:55–09:08:02 UTC (including initial Git status scan), exit 0;
-  fresh C++ compilation, no arithmetic-cache acceptance. The full mod-two and
-  mod-four verifiers took 2.37 s / 218,772 KiB and 1.25 s / 30,464 KiB;
-  the independent minor replay took 44.09 s / 534,280 KiB.
-- SHA-256:
-  - identical Lean and Python export: `64b1e77cdacbb86621d120b0771b97df984a786440722c4257e75d3e416c6d45`
-  - `frame`: `d7b269695181fca7c8b176d13ca5d6398fffc4ec262721e190a21f13289eab2d`
-  - `mod4.cert`: `761d38650484ee079916ed5b6464f55503ff4096c83e291540b3219145608f6c`
-  - `minor/minor.ids`: `455f748b8fbc2c0e788ffbbdebfdf0f0d4763a5f0aad02864045baef11fae43f`
-  - `minor/minor.core`: `c323e2fa885417edcf03fa28d5e97fd76e6be83f8168daa9754bb7b7ae464910`
-  - `FullData/Payload.lean`: `ca0afdb92da271577ec573b8d7c09a1915b90e6d0f1dbfb172ba76b59d6bb1bb`
-  - `FullData/Projection.lean`: `789b46c3f74f68db79b28efacb107218a1657bd08b6614a5b310b4d3d13086ad`
-  - `FullData/Matrix.lean`: `7e801f85be4658b0efa428f2a24906d6944c7d47fa6afeca2aed4cc7ed21d04e`
-  - `verify_mod_two.py`: `cbe58b1596b94f9313b4f0dceca51950c9c013cf0ec1b186339aab5214a7aacd`
-  - `verify_mod_four.py`: `95a7ca091d302f6c93add8f0e74ed5046653df36cdc12cbc4a6643d04a6a39a2`
-  - `replay_exact_arithmetic.sh`: `108bc3a792dd6d0fe239eb6b3614f2eb95ecf65a377770ce68906cce0512566d`
-
-- Fresh independent ternary replay: `K28_NATIVE=1 K28_M4RI_PREFIX=SDK/usr
-  /usr/bin/time -v bash replay_exact_arithmetic.sh SOURCE FRAME NEW_DIR`, same
-  WSL2/GCC/Python/M4RI as above. UTC 2026-12-10 09:17:14–09:18:20,
-  exit 0; dyadic, bound, and ternary suite took 64.67 s and 534,092 KiB peak RSS.
-  The preceding script hash is for the dyadic-only run. This run regenerated
-  the ternary row list and tape without archived hints. Key SHA-256:
-  - extended `replay_exact_arithmetic.sh`: `f75ab85e1f237a6ffbd11b9eaf1eca16e28be4e407addb4a03c6f82c9cb1e269`
-  - `VerifyTernaryMinor.cpp`: `bbd4a2aac92fda9fc429e9bfec057d916116645e5518aaada34fd600a4ff6c3a`
-  - `minor3.ids`: `d3de74bc4f7dd5f2b309582ed113edd9f13ee92d05d50c6d123696850e1ca8b8`
-  - `minor3.ops`: `22aaf2a8c8a71a33c9ea34eae7ce7a242a935d157980b1975f4e7ba479f6cd7c`
+SHA-256 for the audited sources: `K28ActualPresentedCard.lean` `99fad86c1ccfbd93e13676dde607ea60a69f163f2930e885d35e07fdfeeaadd8`; `K28ActualArithmetic.lean` `91cb0adad43ea47b22e49f3d41f73b5e43113baf088780be22519beb51696186`; `K28ExactCRTIndex.lean` `ed246c67581a4b90b4284b20bd82f35e9b7d4eeef987d17dbc71cdbbd96a6c97`; `K28ModFourConsequence.lean` `862621145ef00b6a4570b444a209d16c14e57043365d7d145a7fe5ef55a850e1`; `K28OddPrimaryClosure.lean` `ea256e7d8b7a5db36a511618a3eb71d7c739bcc142f1d180433c2bbc1ec4cf26`; `K28ExactGlobalIndex.lean` `86136ef3aab1b8a46fafcd7e0f5676db7e9957602e8f57bec72a523e252da32a`.
 
 ## NOT YET
 
-- Exact `Nat.card (OrdinaryCoordinates ⧸ fullMatrixRelations)` and all odd
-  invariant factors. The odd bound is neither an index multiple nor a
-  saturation proof. No equality with the actual class group follows.
-- End-to-end Lean replay of the full mod-four and parity computations. The
-  checked Lean interfaces in `K28ModFourConsequence` accept the congruence and
-  separation as explicit inputs; the external replay does not silently supply
-  Lean proofs of those inputs.
-- The exact ordinary class number and the terminal connector using just
-  `hrows` and `hpi`. This result does not supply either of those premises.
+- [`K28ExactCRTIndex.presented_card_of_det_lt`](<../../../../proof/K28ExactCRTIndex.lean#L70-L111>) and `presented_equiv_of_card_and_rank` formalize the deduction with explicit arithmetic premises. [`K28ActualPresentedCard`](<../../../../proof/K28ActualPresentedCard.lean>) is a consumer, not an unconditional import of the external primitives or the strict bound. Its source includes `#print sig`, `#print axioms`, and `assert_axioms_only`.
+- Not yet: a feasible Lean kernel replay of the actual primitive relation and strict determinant comparison, and an unconditional numeric `k28_presented_card` plus the resulting Lean odd-primary theorem. The prior separate private binary replay yielded `K28ParityData.literal_rank : Amod.rank = 92618`; it does not prove any of these integral facts in Lean.
+- Not yet: the independent ordinary `NumberField.classNumber K28Cubic.K = n`. The [class-number report](<../K28ActualClassNumber/RESULT.md>) gives only residue, regulator, and class bounds, not a full unit lattice or an isolating interval.
+- [`K28ActualArithmetic.actual_kernel_eq_of_rows_and_surjective`](<../../../../proof/K28ActualArithmetic.lean>) still takes the explicit cardinality equality as well as `hrows` and `hpi`. There is not yet a connector needing **only** `hrows/hpi`; neither of those inputs, ordinary exactness, nor `rank_elkies28` is proved here.
