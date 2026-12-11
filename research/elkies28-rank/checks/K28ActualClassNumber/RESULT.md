@@ -96,7 +96,24 @@ theorem Elkies28.K28ActualClassDivisibility.four_dvd_classNumber : 4 ∣ classNu
 
 Neither the proved-order PARI experiments nor the Hecke trials supplied a complete certified BNF or a full unit lattice. The bounded relation experiments found exact even sums on some left-kernel vectors, but not a principal generator for the corresponding half-ideal, nor an independent unit pair. A separate short exact-integer search found no zero or proportional signed original rows and no three/four-term match among the 69,696 pairs searched in groups of at most sixteen rows sharing their first twenty signed coordinates. That search is not exhaustive over all pairs of the 149,155 rows. No inferred logarithms, guessed units, PARI progress values, or matrix order are used as actual class-number data.
 
-The [exact signed matrix presentation](<../K28GlobalIndex/RESULT.md>) now has order `2^20` by external arithmetic, but gives no independent information about the actual regulator or class number without the separate ordinary semantic inputs. A regulator **lower** bound gives a class-number **upper** bound from an upper bound on `hR`, not a lower bound from a lower bound on `hR`.
+The [exact signed matrix presentation](<../K28GlobalIndex/RESULT.md>) now has order `2^20` by external arithmetic, but gives no independent information about the actual regulator or class number without separate ordinary semantic inputs. A regulator **lower** bound gives a class-number **upper** bound from an upper bound on `hR`, not a lower bound from a lower bound on `hR`.
+
+### Two exact compact left relations for unit discovery (matrix layer)
+
+Let `B` consist of the 92,638 selected rows in the [index certificate](<../K28GlobalIndex/RESULT.md>). The selected row list omits both zero-based rows `3` and `4`. Native Python and an independent native GMP verifier both checked `c_r B = d_r A[r]`, with `d_r > 0` and `gcd(d_r, c_r) = 1`, in all 92,638 original retained columns for each `r = 3, 4`. The two resulting integer left-kernel vectors are independent: in coordinates `(3, 4)` they restrict to `(-d_3, 0)` and `(0, -d_4)`. This proves independence in the **relation row coordinate space**, not independence of any two units.
+
+Replayed using the literal signed export and the same row list and operation tape as the index certificate:
+
+```text
+uv run --no-project python -B ../K28CRT/GlobalWitness.py --verify --matrix ACTUAL --rows ROWS --ops OPS --cert CERT --excluded-row R
+native-row-verify.exe ACTUAL ROWS OPS CERT
+```
+
+Use the directory containing this report for the displayed relative path. `R` is `3` with `extra3-windows.cert` (SHA-256 `c6b6277ce839e28983d7ba932acb695d0c3d6d8004cddef5056d400acab4b95c`), or `4` with `dixon-extra4-full.cert` (SHA-256 `83722b0b9f9aea5fa01eef4914209a4ad163d9e75d3181b034c4985d38273ec2`). The latter is already in the index input bundle. `ACTUAL` is the literal signed export, SHA-256 `64b1e77cdacbb86621d120b0771b97df984a786440722c4257e75d3e416c6d45`. The denominator lengths were 35,578 and 35,579 bits. Fresh checks all exited `0` from **2026-12-11 01:30:52.5983921Z** through **01:31:15.3832529Z** (Python respectively 8.271 s and 8.003 s; GMP 3.303 s and 3.097 s; no fresh peak-RSS measurement). The [Python verifier](<../K28CRT/GlobalWitness.py>) SHA-256 was `61e1d765a69f4cf684aa0ffb79e735e5695519b608987dae81810c9958f202c8`; the GMP build procedure and input hashes are in the index result. The Python library entry `verify_relation` returns the weights only after validating the exact identity, so they do not need to be unpacked to a large persistent file.
+
+The companion archive `k28-unit-discovery-row3-20261211-014118-793.zip` (SHA-256 `b6ce191be18756de296b584147eb3dd73e6a71dcee65e2328e060438fcbf135c`) contains only the byte-checked row 3 witness. It is distributed separately from Git, not used by the class-bound replay.
+
+These are exact signed-matrix inputs for the finite-place cancellation of potential compact products. Without separately authenticating the row divisors and proving independence of the archimedean log vectors, neither product is counted as a certified nontorsion unit. Even an independent unit pair does not give its index in the full unit lattice.
 
 ## What would determine the actual class number
 

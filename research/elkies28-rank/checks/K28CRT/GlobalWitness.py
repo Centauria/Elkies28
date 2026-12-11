@@ -53,8 +53,10 @@ class Reader:
         raise ValueError('trailing ' + name + ': ' + extra)
 
 
-def verify(a_path, rows_path, ops_path, cert_path):
-    """Replay exact row identities and gcd; no file digest is a premise."""
+def verify_relation(a_path, rows_path, ops_path, cert_path, excluded_row):
+    """Check the exact primitive identity, then return `(d, signed row weights)`."""
+    if not 0 <= excluded_row < 149155:
+        raise ValueError('excluded row out of range')
     with rows_path.open('r', encoding='ascii') as f:
         header = [f.readline().strip()]
         if header != ['K28ROWS1 149155 92638 92638']: raise ValueError('wrong selected minor header')
@@ -93,20 +95,22 @@ def verify(a_path, rows_path, ops_path, cert_path):
         if sum(seen) != 92638 or sum(pivot)+seeds != 92638: raise ValueError('incomplete global tape')
     with cert_path.open('r', encoding='ascii') as f:
         cert = f.read().split()
-    if cert[:5] != ['K28ROWORDER2','149155','92638','4','9954'] or 4 in chosen or seeds != 9954: raise ValueError('wrong primitive witness header')
-    r = cert[3]
+    if (cert[:5] != ['K28ROWORDER2','149155','92638',str(excluded_row),'9954'] or
+            excluded_row in chosen or seeds != 9954):
+        raise ValueError('wrong primitive witness header')
     vals = [int(t,16) for t in cert[5:]]
     d = vals[0]
     residual = [i for i in selected if not pivot[i]]
     if d <= 0 or len(vals) != 1+len(residual) or len(residual) != 9954: raise ValueError('wrong compact witness width')
     w = [0]*149155
-    w[4] = -d
+    w[excluded_row] = -d
     for i,v in zip(residual, vals[1:]):w[i] = v
     for dest,src,k in reversed(adds): w[src] -= k*w[dest]
-    if w[4] != -d: raise ValueError('excluded coefficient changed')
+    if w[excluded_row] != -d: raise ValueError('excluded coefficient changed')
     g = 0
     for i,v in enumerate(w):
-        if v and i != 4 and i not in chosen: raise ValueError(f'second excluded row used: {i}')
+        if v and i != excluded_row and i not in chosen:
+            raise ValueError(f'second excluded row used: {i}')
         if v: g = math.gcd(g,abs(v))
     if g != 1: raise ValueError('nonprimitive relation')
     # Accumulate directly by column. Holding every weighted entry separately
@@ -130,8 +134,14 @@ def verify(a_path, rows_path, ops_path, cert_path):
     if not all(raw_columns): raise ValueError('raw input does not cover every column')
     for col, total in enumerate(sums):
         if total: raise ValueError(f'relation not zero at original column {col}')
-    print('PYTHON_EXACT_GLOBAL_ROW4_RELATION original_columns=92638 excluded_rows=1 primitive=1')
-    print('RELATION -d * A[4] + integer_combination(B rows) = 0')
+    return d, w
+
+
+def verify(a_path, rows_path, ops_path, cert_path, excluded_row=4):
+    """Replay a primitive row identity; the default verifies the index witness."""
+    d, _ = verify_relation(a_path, rows_path, ops_path, cert_path, excluded_row)
+    print(f'PYTHON_EXACT_GLOBAL_ROW{excluded_row}_RELATION original_columns=92638 excluded_rows=1 primitive=1')
+    print(f'RELATION -d * A[{excluded_row}] + integer_combination(B rows) = 0')
     print('This verifies the primitive relation, not nonsingularity or saturation of the selected minor.')
     print('CRT_COMPLETE=not_calculated_here; CLASS_NUMBER=not_calculated_here')
     return d
@@ -143,12 +153,14 @@ def main():
     p.add_argument('--ops',type=Path,help='full original inactivation tape, possibly .xz (with --verify)')
     p.add_argument('--cert',type=Path,help='exact original row-relation certificate (with --verify)')
     p.add_argument('--matrix',type=Path,help='explicit verified source.sparse; no implicit ambient path')
+    p.add_argument('--excluded-row',type=int,default=4,help='specified omitted row, zero-based')
     # All inputs and outputs are local paths; no filesystem protocol adapter is used.
     a=p.parse_args()
     if a.verify:
         if not all((a.matrix,a.rows,a.ops,a.cert)):
             p.error('--verify needs explicit --matrix --rows --ops --cert')
-        verify(local_file(a.matrix), local_file(a.rows), local_file(a.ops), local_file(a.cert))
+        verify(local_file(a.matrix), local_file(a.rows), local_file(a.ops), local_file(a.cert),
+               a.excluded_row)
         print('READ_ONLY_LOCAL_VERIFIER=True')
         return
     p.error('only the read-only --verify action is supported')
