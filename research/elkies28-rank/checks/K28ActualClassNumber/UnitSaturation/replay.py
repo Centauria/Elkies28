@@ -1,4 +1,4 @@
-"""One full replay: current matrix -> raw units -> exact six-coprime unit index.
+"""One full replay: current matrix -> raw units -> selected coprime unit indices.
 
 Requires only CPython 3.12's standard library, the installed pinned Lean/Lake,
 and a user-supplied native PARI/GP executable. No uv, Bash, PowerShell wrapper,
@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import filecmp
+import math
 from datetime import datetime, timezone
 import os
 from pathlib import Path
@@ -86,7 +87,16 @@ def main():
                         help="new private output directory (default: a fresh one under .scratch)")
     parser.add_argument("--verified-weights-dir", type=Path,
                         help="read-only continuation from a separately authenticated rebuild_weights.py output; the default rebuilds them")
+    parser.add_argument("--higher-q", type=int,
+                        help="optional split prime for additional higher-prime nonpower checks, after the unchanged base-q proof")
+    parser.add_argument("--higher-primes", default="5,7,11,13",
+                        help="new primes at higher-q, all >=5; 2 and 3 are proved by the base-q proof")
     args = parser.parse_args()
+    higher_primes = tuple(int(p) for p in args.higher_primes.split(",")) if args.higher_q is not None else ()
+    if higher_primes:
+        if (higher_primes != tuple(sorted(set(higher_primes))) or
+                any(p < 5 for p in higher_primes)):
+            parser.error("higher-primes must be sorted distinct primes >=5; base-q handles 2 and 3")
     data = args.data.resolve(strict=True)
     extra3 = args.row3_certificate.resolve(strict=True)
     gp = args.gp.resolve(strict=True)
@@ -111,13 +121,15 @@ def main():
         invoke([PYTHON, "-B", export_source / "source_matrix.py", "compare", matrix, decoded], out / "03-matrix-compare.txt")
         raw = args.verified_weights_dir.resolve(strict=True) if args.verified_weights_dir else out / "raw"
         if args.verified_weights_dir:
-            # Explicit cache boundary. Only a previously matrix- and integer-column-
-            # verified weight corpus is admissible here; q replay below independently
-            # authenticates its exact bytes and every literal GP coefficient again.
-            # The unchanged read-only raw numerator table must be byte-identical.
+            # Explicit cache boundary. This branch does NOT authenticate the
+            # previous integer-column receipt or rerun it against the current
+            # matrix: the caller must supply that separately verified corpus.
+            # We byte-compare the raw numerator table below and freshly compare
+            # every GP coefficient to this exact selected stream.
             if not filecmp.cmp(data / "RelationInput.txt", raw / "RelationInput.txt", shallow=False):
                 raise RuntimeError("verified-weights raw numerator table differs from data input")
-            print(f"VERIFIED_WEIGHTS_DIR_REUSE=True SOURCE={raw} PREVIOUS_INTEGER_CHECK_REQUIRED=True", flush=True)
+            print(f"VERIFIED_WEIGHTS_DIR_REUSE=True SOURCE={raw} PREVIOUS_INTEGER_CHECK_REQUIRED=True "
+                  "CACHE_MATRIX_CERTIFICATION_NOT_REPLAYED=True", flush=True)
         else:
             print("VERIFIED_WEIGHTS_DIR_REUSE=False", flush=True)
             invoke([PYTHON, "-B", HERE / "rebuild_weights.py", data, matrix, out / "raw",
@@ -138,10 +150,22 @@ def main():
                 "--weights", raw / "pilot-support.txt",
                 "--gp-weights", raw / "valuation-auth"], out / "06-residue.txt")
         invoke([PYTHON, "-B", HERE / "check_q_receipt.py", out / "06-residue.txt"], out / "07-independent-check.txt")
+        radical = 6
+        if args.higher_q is not None:
+            invoke([PYTHON, "-B", HERE / "residue_saturation.py", str(args.higher_q),
+                    "--raw-input", data / "RelationInput.txt",
+                    "--weights", raw / "pilot-support.txt", "--gp-weights", raw / "valuation-auth",
+                    "--saturation-primes", ",".join(str(p) for p in higher_primes)], out / "08-higher-residue.txt")
+            # This checker first reverifies the completed base proof. It does
+            # not infer rank or finiteness of I from the higher-only output.
+            invoke([PYTHON, "-B", HERE / "check_higher_q_receipt.py",
+                    out / "08-higher-residue.txt", out / "06-residue.txt"],
+                   out / "09-higher-independent-check.txt")
+            radical *= math.prod(higher_primes)
         if not out.is_relative_to(ROOT / ".scratch"):
             print("INPUT_COPY_DESTINATION_IS_NEW_BUT_OUTSIDE_REPOSITORY_SCRATCH", flush=True)
-        print("RAW_UNITS_AND_SIX_COPRIME_UNIT_INDEX_REPLAY_OK", flush=True)
-        print("RESULT unit lattice rank=2; its finite index I satisfies gcd(I,6)=1", flush=True)
+        print(f"RAW_UNITS_AND_SELECTED_COPRIME_UNIT_INDEX_REPLAY_OK gcd(I,{radical})=1", flush=True)
+        print(f"RESULT unit lattice rank=2; its finite index I satisfies gcd(I,{radical})=1", flush=True)
         print("NOT_YET other-primary saturation exact unit index regulator classNumber ordinary generation", flush=True)
         print(f"END_UTC={utc()} COMPLETE=True", flush=True)
     except BaseException:

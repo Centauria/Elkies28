@@ -281,9 +281,15 @@ def literal_gp_weights(directory):
                     yield line
 
 
-def run(q, raw_input, weights, gp_weights=None, want_root_search=True):
+def run(q, raw_input, weights, gp_weights=None, want_root_search=True,
+        saturation_primes=(2, 3)):
     start = time.perf_counter()
     finite_field_self_test()
+    base_mode = {2, 3}.issubset(saturation_primes)
+    assert base_mode or all(p >= 3 for p in saturation_primes)
+    assert len(set(saturation_primes)) == len(saturation_primes)
+    assert all(is_prime_proven_32(p) and q % p == 1 for p in saturation_primes)
+    print(f"REQUESTED_INDEX_PRIMES {list(saturation_primes)}", flush=True)
     assert q % 12 == 1, "selected primes unify q=1 mod 4 and q=1 mod 3"
     assert INDEX % q != 0 and D % q != 0
     print(f"Q_BEGIN q={q} q_mod_12={q%12}", flush=True)
@@ -397,9 +403,11 @@ def run(q, raw_input, weights, gp_weights=None, want_root_search=True):
         print(f"UNIT_NORM_MOD q={q} candidate={k+3} value={norm} expected=1_or_{q-1}", flush=True)
         assert norm in (1, q - 1), (q, k, norm)
 
-    certificates = {2: [], 3: []}
-    for p, reps in ((2, ((1, 0), (0, 1), (1, 1))),
-                    (3, ((1, 0), (0, 1), (1, 1), (1, 2)))):
+    certificates = {p: [] for p in saturation_primes}
+    for p in saturation_primes:
+        reps = ({2: ((1, 0), (0, 1), (1, 1)),
+                 3: ((1, 0), (0, 1), (1, 1), (1, 2))}
+                .get(p, tuple((1, b) for b in range(p)) + ((0, 1),)))
         print(f"P_BEGIN p={p} quotient_exponent={(q-1)//p}", flush=True)
         for aa, bb in reps:
             values = [pow(residues[0][j], aa, q) * pow(residues[1][j], bb, q) % q
@@ -412,23 +420,35 @@ def run(q, raw_input, weights, gp_weights=None, want_root_search=True):
             # therefore rejects u and -u simultaneously as global squares.
             # Mixed real signs independently reject both u and -u.
             p2_cert = nonpower or mixed_signs
-            accepted = nonpower if p == 3 else p2_cert
+            # For odd p, any non-1 p-power character also handles the -u twist.
+            accepted = nonpower if p >= 3 else p2_cert
             reason = ("FINITE_FIELD_CHARACTER" if nonpower else
                       "MIXED_REAL_SIGNS" if p == 2 and mixed_signs else "UNRESOLVED_AT_THIS_Q")
             print(f"P_CHARACTER p={p} rep={aa},{bb} residues={values} characters={chi}", flush=True)
             print(f"P_REAL_SIGNS p={p} rep={aa},{bb} signs={signs}", flush=True)
             print(f"P_NONPOWER_CERT p={p} rep={aa},{bb} accepted={accepted} reason={reason} "
-                  f"torsion_twists_covered={'p_odd' if p == 3 else 'character_and_mixed_sign_argument'}", flush=True)
+                  f"torsion_twists_covered={'p_odd' if p >= 3 else 'character_and_mixed_sign_argument'}", flush=True)
             if accepted:
                 certificates[p].append((aa, bb, reason, q))
-    for p in (2, 3):
-        need = 3 if p == 2 else 4
+    for p in saturation_primes:
+        need = p + 1
         print(f"P_SATURATION_OF_TWO_GENERATOR_SUBGROUP_MOD_TORSION p={p} "
               f"certified={len(certificates[p]) == need} projective_cases={len(certificates[p])}/{need}", flush=True)
-    assert all(len(certificates[p]) == (3 if p == 2 else 4) for p in (2, 3))
-    print("SATURATION_OF_EXPLICIT_RANK_TWO_SUBGROUP gcd_of_unit_index_with_6=1", flush=True)
-    print("NOT_YET saturation_at_other_primes full_regulator unit_index classNumber ordinary_generation", flush=True)
-    print(f"EXPECTED_END_MARKER RESIDUE_SATURATION_COMPLETE q={q} seconds={time.perf_counter()-start:.6f}", flush=True)
+    assert all(len(certificates[p]) == p + 1 for p in saturation_primes)
+    radical = math.prod(saturation_primes)
+    if base_mode:
+        print(f"SATURATION_OF_EXPLICIT_RANK_TWO_SUBGROUP gcd_of_unit_index_with_{radical}=1", flush=True)
+    else:
+        # A higher-only computation proves nonpowers of products of the named
+        # units, not their rank or the existence of a finite unit-lattice index.
+        # check_higher_q_receipt.py must separately validate the base receipt
+        # before combining this with that earlier rank-two/index statement.
+        print("NONPOWERS_FOR_GENERATOR_PROJECTIVE_CLASSES "
+              f"primes={','.join(str(p) for p in saturation_primes)}", flush=True)
+    print(f"REQUESTED_INDEX_PRIMES_EXCLUDED {list(saturation_primes)}", flush=True)
+    print("NOT_YET full_saturation full_regulator unit_index classNumber ordinary_generation", flush=True)
+    print(f"EXPECTED_END_MARKER RESIDUE_SATURATION_COMPLETE q={q} "
+          f"saturation_primes={','.join(str(p) for p in saturation_primes)} seconds={time.perf_counter()-start:.6f}", flush=True)
     return True
 
 
@@ -439,8 +459,12 @@ def main():
     ap.add_argument("--weights", type=Path, required=True)
     ap.add_argument("--gp-weights", type=Path,
                     help="if given, check every literal digit passed to GP")
+    ap.add_argument("--saturation-primes", default="2,3",
+                    help="comma-separated primes; q-1 must be divisible by each")
     args = ap.parse_args()
-    if not run(args.q, args.raw_input, args.weights, args.gp_weights):
+    primes = tuple(sorted({int(p) for p in args.saturation_primes.split(",")}))
+    if not run(args.q, args.raw_input, args.weights, args.gp_weights,
+               saturation_primes=primes):
         raise SystemExit(2)
 
 

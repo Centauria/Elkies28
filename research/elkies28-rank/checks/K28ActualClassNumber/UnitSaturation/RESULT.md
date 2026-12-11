@@ -1,4 +1,4 @@
-# 单位子格的 2、3 饱和证书
+# 单位子格的 2、3 及选定高素数饱和证书
 
 ## 范围
 
@@ -9,11 +9,12 @@
 \(u_4=\prod_i(a_i+b_i\alpha)^{w_{4,i}}\)，终止行本身除外。
 
 本组件验证：\(u_3,u_4\in\mathcal O_K^\times\)，它们在
-\(\mathcal O_K^\times/\{\pm1\}\) 中自由秩为 2，并且它们生成的子格在当地商中的指数 I 满足
+\(\mathcal O_K^\times/\{\pm1\}\) 中自由秩为 2。令它们生成子格在满单位格中的有限指数为 I。基础证书给出 \(\gcd(I,6)=1\)，附加的高素数证书记录合并给出
 \[
-  \gcd(I,6)=1.
+  \gcd(I,30030)=1,
+  \qquad 30030=2\cdot3\cdot5\cdot7\cdot11\cdot13.
 \]
-因此排除了 2、3 饱和方向的失败。**不声称 I 已知、5 及以上素处的饱和、真实 regulator、classNumber、 ordinary generation 或整数核精确性。** 本组件没有 BNF 或 GRH 输入，也不会关闭原任务的红色节点；Lean 中尚未新增该单位命题的形式化定理。
+因此排除了 2、3、5、7、11、13 整除 I 的可能。**不声称 I 已知、未测试素数的饱和、满单位基、真实 regulator、classNumber、ordinary generation 或整数核精确性。** 本组件没有 BNF 或 GRH 输入，也不会关闭原任务的红色节点；Lean 中尚未新增该单位命题的形式化定理。
 
 公开入口：[replay.py](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/replay.py)。全部核验步骤见[重放说明](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/README.md)。
 
@@ -44,7 +45,27 @@ GP 可能报错仍以退出码 0 结束，所以入口必须拒绝 `***`/错误 
 
 若 p=2 或 3 且 p 整除 I，则存在非零指数向量（按 ±1 扭结修正），使相应的 `u3^a u4^b` 成为 p 次幂。p=2 时所有三个 nonzero F2 类都逐一给出某个二次特征为 -1；q≡1 mod 4 保证 -1 不改变二次特征。p=3 时四个射影类逐一给出某个三次特征不为 1；-u=(-v)^3 处理扭结。故 p 不能整除 I。
 
-[check_q_receipt.py](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/check_q_receipt.py) 以另一个实现重新计算根、分裂、原始元素像、素数、所有二次/三次特征和全部射影分类，不信任主程序打印的期望答案。这里只排除 p=2,3，不能把 `gcd(I,6)=1` 改写成满单位基。
+[check_q_receipt.py](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/check_q_receipt.py) 以另一个实现对生产者提供的单位像重新计算根、分裂映射、所有二次/三次特征和全部射影分类，而不把 producer 的认证标志当数学结论。它不再次读取 1.6 GB 权重流或重复全部原始 norm 计算；fresh producer 仍是这些原始数据来源的必要验证部分。这里只排除 p=2,3，不能把 `gcd(I,6)=1` 改写成满单位基。
+
+### 高素数扩展不是丢弃原来的基础结论
+
+在 [residue_saturation.py](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/residue_saturation.py) 的 higher-only 模式下，仍从新整数权重流重新算全部行、模素数分裂、原始元素像和选定的 p 次特征，但只输出这些明确单位乘积的非 p 次幂证据，**不从该文件单独推导自由秩或 I 有限**。基础模数仍然承担秩二及 2、3 饱和证明。
+
+选定 `q=1003242241`，模 q 的三个互异整数根代表为 `[525376456,546688343,934419683]`；q 经试除认证。对 `p=5,7,11,13`，分别核验 `6,8,12,14` 个射影类。每个类由 `(1,b)`（`0≤b<p`）和 `(0,1)` 明确遍历；producer 由原始权重重新计算元素像，[check_higher_q_receipt.py](research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation/check_higher_q_receipt.py) 再从 receipt 中的元素像独立计算每个特征，检查射影覆盖，并对 `(u3,u4)` 的 norm 检查其三个像的乘积为 ±1（模 q）。
+
+高素数 checker **先重新运行基础 checker**，要求基础 q 恰为 `1000001137` 且 `p=2,3` 检查成功；还要求两次 producer 的规范权重 SHA、支持计数和 real-root 索引记录一致。它是特征和组合逻辑的第二实现，不冒充权重流、整行 norm 或实符号的第二遍完整重算。wider replay 仍真实重跑 GP 单位核验以及两个 q 的 producer，之后才合并成 `gcd(I,30030)=1`；0-space 或只通过部分射影类不能产生完整终止标记。
+
+一些早期 broad-q 尝试因为要求一个模数同时重新排除全部已选素数而退出非零，虽然它们的高素数计算结果仍有数学信息；这些不是本组件的完成收据。新协议显式保留已经通过的基础 q 证明，再为新素数产生自己的完整 receipt，并分别通过独立 checker。没有任何结论依赖于失败 q 的返回值 0。
+
+## 缓存与独立核验的边界
+
+扩展重放专门区分三种工作：原始整数权重生成、GP 对所选乘积的全分支单位认证，以及两个有限域 producer/第二实现的射影特征核验。第二实现读取 producer 产生的单位像后重算根映射、模范数与特征；它不重复读取原始权重流，也不重新计算全部行的有理 norm。因此只有成功完成整个入口才构成完整记录，单独一个 checker receipt 不是对所有原始来源的独立复算。
+
+首次扩展记录使用了前一条**完整无缓存整数重放**所给出的那个明确目录 `.scratch/k28-odd-primary-index/unit-public-full-20261211-102429-763/raw`，并显式传入 `--verified-weights-dir`。该输入缓存由先前真实逐列校验提供，不是任意一个名为 `verified` 的目录都被代码自动认证；即使缓存了其整数矩阵来源，后续 GP 与两个 q producer 仍需全部重新执行。说明中不把该续跑视为对缓存整数列核验的再次执行，任意其它缓存同样必须先有真实整数证书。
+
+已增加严格 higher-only 模式；该模式的 producer 不自证自由秩或其有限指数，组合结论必须先由独立 base-q checker 再次通过。成功标记按实际已验证 radical 输出，而不是固定写 `SIX_COPRIME`。这些澄清不改变非 p 次幂的整数模运算本身，也不把选定素数扩展称为完整单位饱和。
+
+私有源码审查为 `.scratch/k28-odd-primary-index/unit-higher-review/report.md`；主代理在审查完成后实际读取并核对了新的端到端 receipt。原 2、3 组件另有 `.scratch/k28-odd-primary-index/unit-public-review/report.md`。所有日志和权重文件留在私有输出目录，不作为源代码附件提交。
 
 ## 重放状态与命令
 
@@ -66,6 +87,24 @@ D:\Spaces\Lean\Elkies28\.venv\Scripts\python.exe -B research/elkies28-rank/check
 - 峰值数字均为各直接子进程的 `PeakWorkingSetSize`，不是全宿主机的聚合峰值。重放不设置算术时间截断。
 
 另一次显式 `--verified-weights-dir` 续跑在 `10:18:05.120433Z–10:20:32.983237Z` 完成，exit 0，明白标出 `VERIFIED_WEIGHTS_DIR_REUSE=True`。它保留为缓存边界的交叉检查，不冒充上述无缓存重放。
+
+### 当前版本的高素数扩展：完整无缓存重放
+
+在上述基础无缓存重放之后，**当前扩展版本**再次从原始六个文件、当前实际 `FullData.A` 和两份 row-order 证书生成全部整数权重，没有使用 `--verified-weights-dir`。真实命令同上，但额外追加：
+
+```text
+--higher-q 1003242241 --higher-primes 5,7,11,13
+```
+
+- 作业 `pwsh-26ccadb36f1a43a2`，外层 UTC `2026-12-11T11:54:28.6334944Z–12:02:28.3981939Z`，exit **0**；聚合收据为 `.scratch/k28-odd-primary-index/unit-extended-30030-full-20261211-115428-630.txt`。
+- 完整重放约 480 秒，明确记录 `VERIFIED_WEIGHTS_DIR_REUSE=False`。当前矩阵导出和独立解码比较全部通过；整数关系阶段 `11:55:10.772Z–11:58:49.304Z`，exit 0，直接子进程峰值 **1306.2734375 MiB**。
+- GP 重新执行全部原始单位分支核验，`11:58:49.313Z–12:00:27.691Z`，exit 0，stderr 为空，峰值 **1551.30859375 MiB**。
+- 基础 q producer `12:00:27.692Z–12:01:27.874Z`，exit 0，峰值 **42.01171875 MiB**；独立基础 checker exit 0，峰值 **12.578125 MiB**。
+- 高 q producer `12:01:27.924Z–12:02:28.288Z`，exit 0，峰值 **42.16796875 MiB**。它重新读取从原始输入构造的权重及 GP 对应文件，不是从先前有限域收据复制答案。
+- 最终高素数 checker 重新通过基础 checker，并独立重算选定全部 40 个高素数射影类和 Q 映射，于 `12:02:28.385Z` exit 0，峰值 **13.6640625 MiB**；原始明细见 `.scratch/k28-odd-primary-index/unit-extended-30030-full-20261211-115428-630/09-higher-independent-check.txt`。
+- 入口最后输出 `RAW_UNITS_AND_SELECTED_COPRIME_UNIT_INDEX_REPLAY_OK gcd(I,30030)=1`，随后仍是 `NOT_YET other-primary saturation exact unit index regulator classNumber ordinary generation`，并写 `COMPLETE=True`。全部直接子进程退出码均为 0。这里仍区分已有 Lean import cache 与本次 fresh 的整数、GP、有限域运算；峰值不是宿主整体峰值。
+
+因此，当前 `RESULT.md` 顶部的 30030 结论确有无缓存重放收据，而先前的显式缓存扩展续跑和更早的 gcd(I,6) 记录保留用于核对缓存边界，不相互替代。
 
 子进程环境每次都清除 `PYTHONOPTIMIZE`，开头独立检查 `sys.flags.optimize == 0`。另做过实际拒绝测试：在父环境 `PYTHONOPTIMIZE=1` 下，子解释器断言仍有效，合成的额外尾部原始 CSR 记录被拒绝。该测试只检查输入/解释器边界，不是 K28 算术结果。
 
