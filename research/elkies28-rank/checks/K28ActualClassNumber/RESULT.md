@@ -94,7 +94,7 @@ theorem Elkies28.K28ActualClassDivisibility.four_dvd_classNumber : 4 ∣ classNu
 
 ## Unfinished unit and class computations
 
-Neither the proved-order PARI experiments nor the Hecke trials supplied a complete certified BNF or a full unit lattice. The bounded relation experiments found exact even sums on some left-kernel vectors, but not a principal generator for the corresponding half-ideal, nor an independent unit pair. A separate short exact-integer search found no zero or proportional signed original rows and no three/four-term match among the 69,696 pairs searched in groups of at most sixteen rows sharing their first twenty signed coordinates. That search is not exhaustive over all pairs of the 149,155 rows. No inferred logarithms, guessed units, PARI progress values, or matrix order are used as actual class-number data.
+The phase described here predates the separate compact-unit component below. Neither those proved-order PARI experiments nor those Hecke trials supplied a complete certified BNF or a full unit lattice. The bounded relation experiments found exact even sums on some left-kernel vectors, but not a principal generator for the corresponding half-ideal, nor an independent unit pair. A separate short exact-integer search found no zero or proportional signed original rows and no three/four-term match among the 69,696 pairs searched in groups of at most sixteen rows sharing their first twenty signed coordinates. That search is not exhaustive over all pairs of the 149,155 rows. No inferred logarithms, guessed units, PARI progress values, or matrix order are used as actual class-number data.
 
 The [exact signed matrix presentation](<../K28GlobalIndex/RESULT.md>) now has order `2^20` by external arithmetic, but gives no independent information about the actual regulator or class number without separate ordinary semantic inputs. A regulator **lower** bound gives a class-number **upper** bound from an upper bound on `hR`, not a lower bound from a lower bound on `hR`.
 
@@ -114,6 +114,21 @@ Use the directory containing this report for the displayed relative path. `R` is
 The companion archive `k28-unit-discovery-row3-20261211-014118-793.zip` (SHA-256 `b6ce191be18756de296b584147eb3dd73e6a71dcee65e2328e060438fcbf135c`) contains only the byte-checked row 3 witness. It is distributed separately from Git, not used by the class-bound replay.
 
 These are exact signed-matrix inputs for the finite-place cancellation of potential compact products. Without separately authenticating the row divisors and proving independence of the archimedean log vectors, neither product is counted as a certified nontorsion unit. Even an independent unit pair does not give its index in the full unit lattice.
+
+### Bounded compact-unit progress, not a class number
+
+The situation has now improved beyond the older search paragraph above. Commit `0def3d4` adds the independently replayed [raw-unit certificate](<UnitSaturation/RESULT.md>). It starts from the two exact row relations above, verifies the **actual** raw products (with `rawAlpha=-(theta+k)/c1`, no extra `/dn`) as units in the maximal order by exact prime-ideal/HNF checks, and proves that they have rank two modulo `±1`. Let `I` be their still-unknown index in the full unit lattice. A base prime and a second finite field, including an independently implemented projective-character checker, give
+`gcd(I,30030)=1`.
+
+This is genuine progress on the unit-generation step, but **does not** prove saturation at 17 or larger primes, determine I, make this pair a fundamental basis, or establish the true regulator. These data are external arithmetic, not a new Lean class-number theorem. The complete non-cached replay rebuilt the matrix-linked weights from the six original inputs and reran the native PARI/GP and finite-field checks; its explicit cache boundaries and NOT YET records are in the component report. The finite-field proof is not a substitute for full unit saturation or the missing class-number arrow.
+
+### Continuing class searches: no BNF certificate yet
+
+One native PARI/GP 2.18.1 job (`pwsh-190cbd8967174cf7`, started 2026-12-11T07:26:17.994547Z) kept the former inspected small-factor-base computation running instead of discarding it at a second arbitrary time cutoff. Two altered relation-search settings were launched in separate output directories corresponding to `.scratch/k28-odd-primary-index/bnf-alternatives/moderate-20261211-100235-589` and `enlarged-20261211-100235-589`; both inspect the same genuine maximal-order inputs before calling BNF. At the 2026-12-11T12:10:45.5923444Z audit, all three remained in `bnfinit` candidate generation: no saved BNF candidate, `bnfcertify` result, class number, fundamental basis or regulator had been returned. Their progress text is not converted into an unconditional theorem. Their real start/end receipts remain private until completion; no fake terminal exit code is reported for an active job.
+
+The running engine was independently checked: it prints **threading engine: single**. There is no verified alternative pthread PARI executable in the repository's `ucrt64` directory. Therefore setting `nbthreads` is not claimed to create physical parallel BNF workers, and the `usethr` flag is not misrepresented as a proof-strength option. Version-matched documentation and source distinguish default `bnfcertify(B)` (flag 0) from the weaker flag 1; only actual default certification returning 1 can support the PARI-domain unconditional certificate step. The different Hecke relation/unit-generation route remains separate; as of this checkpoint it too has no genuine K28 class-unit completion receipt.
+
+No `Axiom3`, GRH fact, hidden class number, or `NumberField.classNumber` axiom is introduced to close this gap. Until the searches and their certification complete, the heading `NOT YET — ordinary class number not determined` remains correct, and the ordinary-generation and kernel-exactness nodes are not changed.
 
 ## What would determine the actual class number
 
