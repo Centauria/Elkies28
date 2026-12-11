@@ -1,20 +1,10 @@
 import K28ModFourConsequence
+import K28Audit.AxiomCheck
 
+/-! These are generic Nakayama consequences, not data or hypotheses about the
+K28 class group. -/
 namespace Elkies28.K28NakayamaAnnihilator
-open K28ModFourConsequence
 noncomputable section
-variable (G : Type*) [AddCommGroup G]
-
-/-- Constructive output of the Nakayama proof: a finite generating set gives
-an explicit nonzero annihilator, rather than merely an oracle statement. -/
-structure ExplicitAnnihilator where
-  generators : Fin 92618 → G
-  spans : ⊤ ≤ Submodule.span ℤ (Set.range generators)
-  value : ℤ
-  nonzero : value ≠ 0
-  annihilate : ∀ x : G, value • x = 0
-
-omit [AddCommGroup G] in
 lemma exists_nonzero_annihilator (G : Type*) [AddCommGroup G]
     [Module.Finite ℤ G] (h : ∀ x : G, ∃ y, (2 : ℤ) • x = (4 : ℤ) • y) :
     ∃ d : ℤ, d ≠ 0 ∧ ∀ x : G, d • x = 0 := by
@@ -38,11 +28,11 @@ lemma finite_of_annihilator (G : Type*) [AddCommGroup G]
     [Module.Finite ℤ G] {d : ℤ} (hd : d ≠ 0) (h : ∀ x : G, d • x = 0) : Finite G :=
   Module.finite_of_fg_torsion G (fun x => ⟨⟨d, mem_nonZeroDivisors_iff_ne_zero.mpr hd⟩, h x⟩)
 
-lemma primary_double_eq_zero {n : Type*} [Fintype n] [DecidableEq n]
-    (h : ∀ x : (n → ℤ) ⧸ rowRelations A, ∃ y, (2 : ℤ) • x = (4 : ℤ) • y)
-    (x : AddCommGroup.primaryComponent ((n → ℤ) ⧸ rowRelations A) 2) :
-    (2 : ℤ) • (x : (n → ℤ) ⧸ rowRelations A) = 0 :=
-  double_eq_zero_of_primary h x.property
+#print sig exists_nonzero_annihilator
+#print sig finite_of_annihilator
+#print axioms exists_nonzero_annihilator
+#print axioms finite_of_annihilator
+assert_axioms_only exists_nonzero_annihilator finite_of_annihilator
 
 end
 end Elkies28.K28NakayamaAnnihilator

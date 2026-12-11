@@ -1,5 +1,5 @@
 import K28ExactCRTIndex
-import K28RightKernelBounds
+import K28ParityCertificate
 import K28Audit.AxiomCheck
 
 /-!
@@ -13,7 +13,7 @@ entire binary right kernel.
 -/
 namespace Elkies28.K28ActualParity
 
-open Elkies28.K28TwoLocal
+open Elkies28.K28PackedParityKernel
 open Elkies28.K28IntegralKernelObstruction
 open Elkies28.K28ModFourConsequence
 open Elkies28.K28SelectedRowLattice
@@ -21,12 +21,8 @@ open scoped Matrix BigOperators
 
 /-- Exact row rank over `ZMod 2`, from the already checked literal right kernel
 and the already checked lower row-rank certificate. -/
-theorem fullMatrix_rank : Amod.rank = 92618 := by
-  have hd := LinearMap.finrank_range_add_finrank_ker Amod.mulVecLin
-  rw [ker_eq_Nrange, Nrange_finrank,
-    Module.finrank_fintype_fun_eq_card, Fintype.card_fin] at hd
-  change Amod.rank + 20 = 92638 at hd
-  omega
+theorem fullMatrix_rank : Amod.rank = 92618 :=
+  K28ParityData.literal_rank
 
 /-- The twenty-dimensional binary quotient, without an integral finite-index
 assumption. -/

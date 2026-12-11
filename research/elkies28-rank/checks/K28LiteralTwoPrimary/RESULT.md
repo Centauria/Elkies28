@@ -94,7 +94,7 @@ primitive relation 和严格 bound 作为可重放输入交给上节第二条连
 
 ## 3. 实际重放
 
-Python-only、标准库启动器为 [replay.py](replay.py)。默认一个 worker，每个
+Python-only、标准库启动器为 [replay.py](replay.py)。默认四个 worker（在逻辑核较少的机器上自动压低），每个
 Lean leaf `-j1`；`K28_LEAN_JOBS` 上限为 4，并至少保留一个逻辑核。
 从仓库根目录执行 `python -B research/elkies28-rank/checks/K28LiteralTwoPrimary/replay.py NEW_SCRATCH_OUTPUT`，其中目标必须是 `.scratch/` 下的新目录。
 它是由原始 Bash 运行移植的 Python 驱动，只调用指定的 Lean/ Lake 环境；
@@ -131,9 +131,11 @@ Lean object 根。它不是使用彼时尚不存在的产物来宣告成功。
 `K28ActualOddPrimary.lean`。四个新 theorem 的 `#print sig` 位于 `odd.txt`；
 全部四个 `#print axioms` 与 `assert_axioms_only` 输出均符合上面的三axiom白名单。
 
-消费者 `_literal_kernel_eq_of_card_ratio` 保持原有的
-`hrows`（所有原始 ordinary 行之 image 为零）、`hpi`（`ordinaryPi` surjective）和
-待独立证明的 cardinality ratio；没有宣称 integer-kernel exactness 已经闭合。
+消费者 `K28ActualArithmetic.actual_kernel_eq_of_rows_and_surjective` 保持原有的
+`hrows`（所有原始 ordinary 行之 image 为零）、`hpi`（`ordinaryPi` surjective），
+以及一个明确前提：`Nat.card Presented = Nat.card OrdinaryClassGroup28`。
+这里没有把该 cardinality equality 称为已经证明，也没有宣称
+integer-kernel exactness 已经闭合。
 另 [K28LiteralCardConnector.lean](../../../../proof/K28LiteralCardConnector.lean)
 把将来的精确呈现商基数与独立真实类数整齐组合后交给原有 real-object
 criterion；它显式带 `hpresented` 和 `hclass`，**不是只带 hrows/hpi 的最终连接器**。

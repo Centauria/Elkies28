@@ -2,7 +2,7 @@
 """Fresh bounded Lean replay of the actual K28 two-primary certificate.
 
 From the repository root: python replay.py FRESH_SCRATCH_OUTPUT
-Optional K28_LEAN_JOBS is 1..4 (default 1), also capped at one fewer than
+Optional K28_LEAN_JOBS is 1..4 (default 4), also capped at one fewer than
 the available logical CPUs. All certificate sources are recompiled against
 the pinned installed Lake/Lean dependency environment.
 Only standard Python library calls are used; no shell or uv is required.
@@ -33,7 +33,7 @@ def main():
     if not out.is_relative_to(root/'.scratch') or out.name in ('.', '..'):
         raise SystemExit('use a new output directory below .scratch/')
     limit = max(1, min(4, (os.cpu_count() or 2) - 1))
-    workers = int(os.environ.get('K28_LEAN_JOBS', '1'))
+    workers = int(os.environ.get('K28_LEAN_JOBS', '4'))
     if not 1 <= workers <= limit:
         raise SystemExit(f'K28_LEAN_JOBS must be 1..{limit} on this machine')
     out.mkdir(parents=True)
