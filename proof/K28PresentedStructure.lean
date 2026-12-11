@@ -35,8 +35,6 @@ theorem rank_exact_of_right_kernel (mask : Nat → Nat) (free : Fin 20 → Fin 9
     (FullData.A.map (Int.castRingHom (ZMod 2))).rank = 92618 :=
   K28PackedParityKernel.rank_eq_92618_of_certificate mask free h hminor
 
-variable (hr : (FullData.A.map (Int.castRingHom (ZMod 2))).rank = 92618)
-
 /-- The finite exact mod-two cardinality from a kernel-bound certificate. -/
 theorem modTwoCard (hr : (FullData.A.map (Int.castRingHom (ZMod 2))).rank = 92618) : Nat.card (ModTwoQuotient FullData.A) = 2 ^ 20 := by
   rw [K28FiniteTwoIndex.modTwoQuotient_card_of_rank, hr, Fintype.card_fin]

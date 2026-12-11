@@ -1,4 +1,4 @@
-import K28ModFourConsequence
+import K28OddPrimaryClosure
 import K28PackedParityKernel
 import K28ProjectedRank
 import K28SignedSparse
@@ -83,7 +83,7 @@ noncomputable def presentedEquivTwoPrimary
     (hIndex : Nat.card Presented ∣ 2 ^ 20) :
     Presented ≃+ AddCommGroup.primaryComponent Presented 2 := by
   letI : Finite Presented := presentedFinite free W hsep hliteralmod4
-  exact equivTwoPrimaryOfCardTwoPow 20
+  exact Elkies28.K28OddPrimaryClosure.equivTwoPrimaryOfCardTwoPow 20
     (twoPrimary_card free W hsep hliteralmod4 hRank) hIndex
 
 /-- The full signed presentation is elementary abelian of rank twenty. -/

@@ -345,12 +345,12 @@ private def primaryEquivOfModTwoQuotient {G H : Type*} [AddCommGroup G] [AddComm
     · change f (x - (2 : ℤ) • y) = f x
       rw [map_sub, (hker _).mpr ⟨y, rfl⟩, sub_zero]
 
-private abbrev modTwoRows (A : Matrix m n ℤ) : Submodule (ZMod 2) (n → ZMod 2) :=
+abbrev modTwoRows (A : Matrix m n ℤ) : Submodule (ZMod 2) (n → ZMod 2) :=
   LinearMap.range (A.map (Int.castRingHom (ZMod 2))).vecMulLinear
 
-private abbrev ModTwoQuotient (A : Matrix m n ℤ) := (n → ZMod 2) ⧸ modTwoRows A
+abbrev ModTwoQuotient (A : Matrix m n ℤ) := (n → ZMod 2) ⧸ modTwoRows A
 
-private def reduceQuotient (A : Matrix m n ℤ) : ((n → ℤ) ⧸ rowRelations A) →ₗ[ℤ] ModTwoQuotient A :=
+def reduceQuotient (A : Matrix m n ℤ) : ((n → ℤ) ⧸ rowRelations A) →ₗ[ℤ] ModTwoQuotient A :=
   (rowRelations A).liftQ (((modTwoRows A).mkQ.restrictScalars ℤ).comp (castVec (ZMod 2))) (by
     rw [Submodule.span_le]
     rintro _ ⟨i, rfl⟩
@@ -364,7 +364,7 @@ private lemma reduceQuotient_apply_mkQ (A : Matrix m n ℤ) (x : n → ℤ) :
     reduceQuotient A ((rowRelations A).mkQ x) = (modTwoRows A).mkQ (castVec (ZMod 2) x) := rfl
 
 omit [Fintype n] [DecidableEq n] in
-private lemma reduceQuotient_surjective (A : Matrix m n ℤ) :
+lemma reduceQuotient_surjective (A : Matrix m n ℤ) :
     Function.Surjective (reduceQuotient A) := by
   intro z
   obtain ⟨v, rfl⟩ := (modTwoRows A).mkQ_surjective z
@@ -416,6 +416,16 @@ noncomputable def primaryEquivPi (A : Matrix m n ℤ) (free : k → n) (W : Matr
   exact e.trans (LinearEquiv.ofFinrankEq _ _ hdim).toAddEquiv
 
 end Primary
+
+#print sig modTwoRows
+#print sig ModTwoQuotient
+#print sig reduceQuotient
+#print sig reduceQuotient_surjective
+#print axioms modTwoRows
+#print axioms ModTwoQuotient
+#print axioms reduceQuotient
+#print axioms reduceQuotient_surjective
+assert_axioms_only modTwoRows ModTwoQuotient reduceQuotient reduceQuotient_surjective
 
 end Algebra
 

@@ -95,6 +95,41 @@ noncomputable def elementaryAddEquivOfCard {G : Type*} [AddCommGroup G] [Finite 
   exact (LinearEquiv.ofFinrankEq G (Fin n → ZMod 2) (by
     rw [hd, Module.finrank_fintype_fun_eq_card, Fintype.card_fin])).toAddEquiv
 
+/-- A cardinal bound by the two-primary subgroup leaves no room for other
+primary components. -/
+theorem nsmul_eq_zero_of_card_twoPrimary_dvd {G : Type*} [AddCommGroup G]
+    [Finite G] (n : ℕ)
+    (hc : Nat.card (AddCommGroup.primaryComponent G 2) = 2 ^ n)
+    (hd : Nat.card G ∣ 2 ^ n) : ∀ x : G, (2 ^ n : ℕ) • x = 0 := by
+  have heq : Nat.card G = 2 ^ n := Nat.dvd_antisymm hd <|
+    hc ▸ AddSubgroup.card_addSubgroup_dvd_card (AddCommGroup.primaryComponent G 2)
+  have htop : AddCommGroup.primaryComponent G 2 = ⊤ :=
+    AddSubgroup.eq_top_of_card_eq (H := AddCommGroup.primaryComponent G 2)
+      (by rw [hc, heq])
+  intro x
+  have hx : (Nat.card (AddCommGroup.primaryComponent G 2) : ℕ) •
+      (⟨x, htop ▸ AddSubgroup.mem_top x⟩ : AddCommGroup.primaryComponent G 2) = 0 :=
+    card_nsmul_eq_zero'
+  have hx' := congrArg Subtype.val hx
+  change (Nat.card (AddCommGroup.primaryComponent G 2) : ℕ) • x = 0 at hx'
+  simpa only [hc] using hx'
+
+/-- The desired equivalence is induced by the inclusion of the two-primary
+component, without assuming mod-four saturation. -/
+noncomputable def equivTwoPrimaryOfCardTwoPow {G : Type*} [AddCommGroup G]
+    [Finite G] (n : ℕ)
+    (hc : Nat.card (AddCommGroup.primaryComponent G 2) = 2 ^ n)
+    (hd : Nat.card G ∣ 2 ^ n) : G ≃+ AddCommGroup.primaryComponent G 2 := by
+  have htop : AddCommGroup.primaryComponent G 2 = ⊤ :=
+    AddSubgroup.eq_top_of_card_eq (H := AddCommGroup.primaryComponent G 2)
+      (by rw [hc, Nat.dvd_antisymm hd
+        (hc ▸ AddSubgroup.card_addSubgroup_dvd_card (AddCommGroup.primaryComponent G 2))])
+  have hmem (x : G) : x ∈ AddCommGroup.primaryComponent G 2 := by
+    rw [htop]
+    trivial
+  exact (AddEquiv.ofBijective (AddCommGroup.primaryComponent G 2).subtype
+    ⟨Subtype.coe_injective, fun x => ⟨⟨x, hmem x⟩, rfl⟩⟩).symm
+
 /-- If the two-primary component already has the greatest possible two-power
 size, this finite group is an elementary abelian two-group of rank `n`.
 The argument needs no global exponent hypothesis: Lagrange identifies the
@@ -136,7 +171,12 @@ theorem closure_of_card_twoPrimary {G : Type*} [AddCommGroup G] [Finite G] (n : 
   let e := commGroup_equiv_of_card_twoPrimary n h₂ hc hd
   ⟨card_of_twoPrimary_card h hc, ⟨e⟩, fun _ hp hodd ↦ oddPrimary_subsingleton hp hodd h⟩
 
+#print sig nsmul_eq_zero_of_card_twoPrimary_dvd
+#print sig equivTwoPrimaryOfCardTwoPow
+#print axioms nsmul_eq_zero_of_card_twoPrimary_dvd
+#print axioms equivTwoPrimaryOfCardTwoPow
 assert_axioms_only mem_twoPrimary twoPrimary_eq_top twoPrimaryAddEquiv
+  nsmul_eq_zero_of_card_twoPrimary_dvd equivTwoPrimaryOfCardTwoPow
   oddPrimary_subsingleton card_of_twoPrimary_card addEquiv_of_twoPrimary
   elementaryAddEquivOfCard commGroup_equiv_of_card_twoPrimary
   commGroup_equiv_of_two_pow_annihilator oddPrimaryClosure
