@@ -137,6 +137,36 @@ theorem row0_raw_at_actual_rawPrime :
   rw [row0_cert_rawPrime]
   exact row0_raw_at_16607
 
+/-- The actual retained coordinate containing the raw 1917 certificate.
+The preceding literal inequality rejects the unrelated coordinate 1600;
+neither result asserts a global identity formula for `keep`. -/
+theorem row0_keep_1917 :
+    FullData.keep (1917 : Fin 92638) = (1917 : Fin 92945) := by
+  decide +kernel
+
+/-- The genuine retained prime is the certified maximal-order prime. -/
+theorem row0_ordinaryPrime_cert :
+    ordinaryPrime (1917 : Fin 92638) = primeOfCert row0_p16607_cert := by
+  rw [ordinaryPrime, row0_keep_1917]
+  exact row0_cert_rawPrime
+
+/-- Only this single entry of the real signed matrix is certified here. -/
+theorem row0_matrix_entry :
+    FullData.A.row (0 : Fin 149155) (1917 : Fin 92638) = (1 : ℤ) := by
+  decide +kernel
+
+/-- The norm-derived exponent at the genuine retained coordinate. -/
+theorem row0_raw_at_ordinaryPrime :
+    rawPrincipalExponents a0 b0 hab0 (ordinaryPrime (1917 : Fin 92638)) = 1 := by
+  rw [row0_ordinaryPrime_cert]
+  exact row0_raw_at_16607
+
+/-- An independent literal retained-table audit, not inferred from the
+original column number or from an external numerical inverse. -/
+theorem row0_keep_1600_ne_1917 :
+    FullData.keep (1600 : Fin 92638) ≠ (1917 : Fin 92945) := by
+  decide +kernel
+
 #print sig row0_cert_rawPrime
 #print sig row0_p16607_cert
 #print axioms row0_p16607_cert
@@ -149,6 +179,16 @@ theorem row0_raw_at_actual_rawPrime :
 #print sig row0_raw_at_actual_rawPrime
 #print axioms row0_cert_rawPrime
 #print axioms row0_raw_at_actual_rawPrime
+#print sig row0_keep_1600_ne_1917
+#print axioms row0_keep_1600_ne_1917
+#print sig row0_keep_1917
+#print axioms row0_keep_1917
+#print sig row0_ordinaryPrime_cert
+#print axioms row0_ordinaryPrime_cert
+#print sig row0_matrix_entry
+#print axioms row0_matrix_entry
+#print sig row0_raw_at_ordinaryPrime
+#print axioms row0_raw_at_ordinaryPrime
 
 end
 end Elkies28.K28LocalizedNonScalarPilot
@@ -157,3 +197,8 @@ assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_raw_at_16607
 assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_scaled_at_16607_and_count_c1_zero
 assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_cert_rawPrime
 assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_raw_at_actual_rawPrime
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_keep_1600_ne_1917
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_keep_1917
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_ordinaryPrime_cert
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_matrix_entry
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_raw_at_ordinaryPrime

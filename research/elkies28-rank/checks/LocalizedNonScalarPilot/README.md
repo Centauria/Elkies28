@@ -20,15 +20,22 @@ all of the following:
 5. the local raw-table row at genuine original column `1917` is exactly the
    ideal `primeOfCert row0_p16607_cert`;
 6. consequently the raw principal exponent is `1` at
-   `rawPrime (1917 : Fin 92945)`.
+   `rawPrime (1917 : Fin 92945)`;
+7. the actual zero-based retained identity at this point is
+   `FullData.keep (1917 : Fin 92638) = (1917 : Fin 92945)`;
+8. `ordinaryPrime (1917 : Fin 92638) = primeOfCert row0_p16607_cert`,
+   and its raw principal exponent is `1`;
+9. the genuine signed matrix entry at retained coordinate 1917 is
+   `FullData.A.row (0 : Fin 149155) (1917 : Fin 92638) = (1 : ℤ)`.
 
 The new route uses `row0_datum102_mem_c009` at C009 zero-based leaf position
 117, the explicit membership path through T00N001, T01N000, and T02N000
 (same pattern as the accepted `ScalarRows/H003.lean:1380-1396`), and
 `rawPrime_ofDatum_of_mem`. Ideal equality uses the existing
 `primeOfCert_certOfDatum`, whose proof identifies both constructions by their
-span presentations via `Datum.primeIdeal_eq_span`. No retained keep index is
-inferred from the original index.
+span presentations via `Datum.primeIdeal_eq_span`. In general no retained keep
+index is inferred from the original index: the accepted pointwise keep equality
+was separately checked against the literal `FullData` payload.
 
 The two rational-prime divisibilities proving the scaled exponent are checked
 against the exact integer norm formula, not against the TSV's evaluation.
@@ -51,10 +58,23 @@ code **0** (`LEAN_RAW_EXIT=0`). It prints and strictly audits both
 as well as the two old valuation results.
 No `sorry` or new axiom is present. The module is registered in the lakefile;
 this command additionally checks the entire file directly from source imports.
-The retained keep projection and full row relation were deliberately not
-attempted. Before the final route, rejected exploratory append paths were not
+A separate literal kernel check has the negative result
+`row0_keep_1600_ne_1917 : FullData.keep 1600 ≠ 1917`; its strict audit passes
+in `lean-retained.log` with literal `LEAN_RETAINED_EXIT=0` and axioms only
+`propext, Quot.sound`. The positive target was actually tested and was proved
+false, not assumed. The corrected actual target is proved in the final whole-file
+`lean-ordinary1917.log`, with actual `LEAN_ORDINARY1917_EXIT=0`:
+`row0_keep_1917`, `row0_ordinaryPrime_cert`, and `row0_matrix_entry` all pass
+and have `axioms ok` from `assert_axioms_only`. The two pointwise keep/matrix
+facts use only `propext, Quot.sound`; the ideal transport and raw exponent
+`row0_raw_at_ordinaryPrime` additionally use `Classical.choice`. Thus `rawPrime
+1917` is **not** retained coordinate 1600, but it **is** retained coordinate
+1917. No full row relation is asserted.
+Before the final raw route, rejected exploratory append paths were not
 accepted as evidence; only the final successful H003-style path is claimed.
-Never confuse the Tee-Object wrapper's status with `LEAN_RAW_EXIT`.
+The file has no added retained-semantics import and does not require the full
+matrix all-entry/order audits.
+Never confuse the Tee-Object wrapper's status with the embedded Lean exit code.
 
 ## Honest remaining classification for a full local row-0 relation
 
@@ -98,7 +118,9 @@ classification, or all-149155 assertion was made by this pilot.
 ## Artifacts
 
 - `proof/K28LocalizedNonScalarPilot.lean`: final strict certificate.
-- `lean-transport.log`: final complete pilot and real raw-column exit/axiom audit.
+- `lean-ordinary1917.log`: final complete pilot, actual retained-column/single
+  matrix-entry checks, all strict axiom guards, and `LEAN_ORDINARY1917_EXIT=0`.
+- `lean-transport.log`: earlier complete pilot and real raw-column audit.
 - `lean-final.log`: earlier complete valuation-only baseline exit/axiom audit.
 - `compact-audit.json`, `compact-audit.log`: external certificate scan.
 - `datum-map.json`, `datum-map.log`: external ordinary root/producer lookup,
