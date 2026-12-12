@@ -1,0 +1,160 @@
+proof/K28NonScalarOutsideCertificate.lean:135:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28NonScalarOutsideCertificate.lean:164:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28NonScalarOutsideCertificate.lean:166:4: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28NonScalarOutsideCertificate.lean:302:61: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proof/K28NonScalarOutsideCertificate.lean:302:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+theorem Elkies28.K28NonScalarOutsideCertificate.scaledRawExponents_eq_zero_of_not_dvd_absNorm : ∀ (a b : ℤ)
+  (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)) (p : ℕ),
+      Ideal.under ℤ v.asIdeal = Ideal.span {↑p} → ¬p ∣ N → (scaledRawExponents a b hab) v = 0
+theorem Elkies28.K28NonScalarOutsideCertificate.count_c1Unit_zero_of_not_dvd : ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K))
+  (p : ℕ),
+  Ideal.under ℤ v.asIdeal = Ideal.span {↑p} →
+    ¬p ∣ K28Cubic.c1.natAbs →
+      FractionalIdeal.count K28Cubic.K v ((FractionalIdeal.spanSingleton (𝓞 K28Cubic.K)⁰) ↑c1Unit) = 0
+theorem Elkies28.K28NonScalarOutsideCertificate.primeCharacter_eq_zero_of_c1_dvd : ∀ (χ : Character) (p : ℕ),
+  Nat.Prime p → ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)), below v = p → p ∣ K28Cubic.c1.natAbs → primeCharacter χ v = 0
+theorem Elkies28.K28NonScalarOutsideCertificate.eq_datum_of_scaledRaw_mem : ∀ (a b : ℤ)
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)) (p : ℕ),
+  Nat.Prime p →
+    below v = p →
+      K28RowSixteen.scaledRaw a b ∈ v.asIdeal →
+        ∀ (d : Datum),
+          p = d.rationalPrime → ¬↑p ∣ b → K28RowSixteen.scaledRaw a b ∈ d.primeIdeal.asIdeal → v = d.primeIdeal
+theorem Elkies28.K28NonScalarOutsideCertificate.scaledRaw_mem_datum_of_norm_dvd : ∀ (a b : ℤ),
+  a ≠ 0 ∨ b ≠ 0 →
+    ∀ (d : Datum),
+      d.rawColumn < 92945 →
+        ¬↑d.rationalPrime ∣ b →
+          ↑a + ↑b * ↑d.rawRoot = 0 →
+            d.rationalPrime ∣ ((Algebra.norm ℤ) (K28RowSixteen.scaledRaw a b)).natAbs →
+              K28RowSixteen.scaledRaw a b ∈ d.primeIdeal.asIdeal
+theorem Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_prime_cover.{u_1} : ∀ {ι : Type u_1}
+  (χ : Character) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Datum) (selected : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+      (∀ (i : ι), selected i = (datum i).primeIdeal) →
+        (∀ (i : ι), K28RowSixteen.scaledRaw a b ∈ (datum i).primeIdeal.asIdeal) →
+          (∀ (i : ι), ¬↑(datum i).rationalPrime ∣ b) →
+            (∀ {p : ℕ}, Nat.Prime p → p ∣ N → p ∣ K28Cubic.c1.natAbs ∨ ∃ i, p = (datum i).rationalPrime) →
+              ∀ v ∉ Set.range selected, ↑((rawPrincipalExponents a b hab) v) • primeCharacter χ v = 0
+theorem Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_norm_dvd.{u_1} : ∀ {ι : Type u_1}
+  (χ : Character) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Datum) (selected : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+      (∀ (i : ι), selected i = (datum i).primeIdeal) →
+        (∀ (i : ι), (datum i).rawColumn < 92945) →
+          (∀ (i : ι), ¬↑(datum i).rationalPrime ∣ b) →
+            (∀ (i : ι), ↑a + ↑b * ↑(datum i).rawRoot = 0) →
+              (∀ (i : ι), (datum i).rationalPrime ∣ ((Algebra.norm ℤ) (K28RowSixteen.scaledRaw a b)).natAbs) →
+                (∀ {p : ℕ}, Nat.Prime p → p ∣ N → p ∣ K28Cubic.c1.natAbs ∨ ∃ i, p = (datum i).rationalPrime) →
+                  ∀ v ∉ Set.range selected, ↑((rawPrincipalExponents a b hab) v) • primeCharacter χ v = 0
+theorem Elkies28.K28NonScalarOutsideCertificate.audit_firstRowDatum106_unique : ∀
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  below v = 619 → K28RowSixteen.scaledRaw auditA auditB ∈ v.asIdeal → v = K28R000.datum106.primeIdeal
+theorem Elkies28.K28NonScalarOutsideCertificate.audit_rawCharacter_zero_at_23 : ∀ (χ : Character)
+  (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  below v = 23 → ↑((rawPrincipalExponents auditA auditB auditHab) v) • primeCharacter χ v = 0
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.under_eq_span_below uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.scaledRawExponents_eq_zero_of_not_mem uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.scaledRawExponents_eq_zero_of_not_dvd_absNorm uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.count_c1Unit_zero_of_not_dvd uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.c1_prime_dvd uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.primeCharacter_eq_zero_of_smallRationalPrime uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.primeCharacter_eq_zero_of_c1_dvd uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.below_datum uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.eq_datum_of_scaledRaw_mem uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.scaledRaw_mem_of_exponent_ne_zero uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.scaledRawExponents_datum_eq_norm_factorization uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.scaledRaw_mem_datum_of_norm_dvd uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_prime_cover uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_norm_dvd uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.audit_firstRowDatum106_mem uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.audit_firstRowDatum106_unique uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28NonScalarOutsideCertificate.audit_rawCharacter_zero_at_23 uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_prime_cover.{u_1} : ∀ {ι : Type u_1}
+  (χ : Elkies28.K28LocalizedMod2Characters.Character) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {Elkies28.K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Elkies28.K28RootDatum.Datum) (selected : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+      (∀ (i : ι), selected i = (datum i).primeIdeal) →
+        (∀ (i : ι), Elkies28.K28RowSixteen.scaledRaw a b ∈ (datum i).primeIdeal.asIdeal) →
+          (∀ (i : ι), ¬↑(datum i).rationalPrime ∣ b) →
+            (∀ {p : ℕ}, Nat.Prime p → p ∣ N → p ∣ K28Cubic.c1.natAbs ∨ ∃ i, p = (datum i).rationalPrime) →
+              ∀ v ∉ Set.range selected,
+                ↑((Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) v) •
+                    Elkies28.K28LocalizedPrincipalRelations.primeCharacter χ v =
+                  0
+theorem Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_norm_dvd.{u_1} : ∀ {ι : Type u_1}
+  (χ : Elkies28.K28LocalizedMod2Characters.Character) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {Elkies28.K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Elkies28.K28RootDatum.Datum) (selected : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+      (∀ (i : ι), selected i = (datum i).primeIdeal) →
+        (∀ (i : ι), (datum i).rawColumn < 92945) →
+          (∀ (i : ι), ¬↑(datum i).rationalPrime ∣ b) →
+            (∀ (i : ι), ↑a + ↑b * ↑(datum i).rawRoot = 0) →
+              (∀ (i : ι), (datum i).rationalPrime ∣ ((Algebra.norm ℤ) (Elkies28.K28RowSixteen.scaledRaw a b)).natAbs) →
+                (∀ {p : ℕ}, Nat.Prime p → p ∣ N → p ∣ K28Cubic.c1.natAbs ∨ ∃ i, p = (datum i).rationalPrime) →
+                  ∀ v ∉ Set.range selected,
+                    ↑((Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) v) •
+                        Elkies28.K28LocalizedPrincipalRelations.primeCharacter χ v =
+                      0
+'Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_prime_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28NonScalarOutsideCertificate.outside_cancellation_of_norm_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -6406,6 +6406,7 @@ globs = [
   "K28LocalizedMod2BoundAudit",
   "K28LocalizedMod2Characters",
   "K28LocalizedNonScalarPilot",
+  "K28NonScalarOutsideCertificate",
   "K28LocalizedPrimeTransport",
   "K28LocalizedPrimeTransportAudit",
   "K28LocalizedPrincipalRelations",

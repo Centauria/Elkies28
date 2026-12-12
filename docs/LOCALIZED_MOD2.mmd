@@ -7,7 +7,7 @@ flowchart TD
   SmallEnd["已证：g_S0 ≤ 15 → 原始 rank = 28"]:::conditional
   Phi["真实Phi：小局部化mod2特征在保留素理想上取值"]:::done
   A["矩阵已证：ker A_mod2 = im N，dim im N = 20"]:::done
-  Rows["未证：全部真实普通主行关系；scalar 15515已有"]:::todo
+  Rows["未证：cer认证行上的真实localized非scalar关系；全部scalar真普通关系已有"]:::todo
   Raw["已证：五坐标保留/raw标识与真实raw素理想"]:::done
   Places["已证：五个真实transported ordinary primes属于smallPlaces"]:::done
   Minor["已证：实际五坐标Nmod限制秩至少5"]:::done
@@ -34,6 +34,13 @@ flowchart TD
   Rows --> ZeroEnd
   Five --> Defect
   Gen --> Delta --> ZeroEnd
+  Cert["已证：真实pivot/residual选定核=完整mod2核；scalar尾按真实源索引消去"]:::done
+  Cert --> Rows
+  FirstRow["已证：第一条complete nonscalar localized row"]:::done
+  OrdGen["未证：真实ordinaryPiModTwo ordinaryPrime满射"]:::todo
+  GenTransport["已证：ordinary mod2满射 ⇒ localized evaluation kernel=底"]:::conditional
+  OrdGen --> GenTransport --> Delta
+  FirstRow -. "仅一行，不是所需family" .-> Rows
   Lower --> Target
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;

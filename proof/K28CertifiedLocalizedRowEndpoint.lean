@@ -2,6 +2,7 @@ import K28CertifiedRowKernel
 import K28LocalizedRowBound
 import K28LocalizedWeakEndpoint
 import K28OrdinaryRankGeneration
+import K28ScalarAllIntervals
 import K28Audit.AxiomCheck
 
 /-!
@@ -57,6 +58,24 @@ theorem finrank_V0_le_fifteen_add_evaluationKernel_of_certifiedLocalizedRows
   Elkies28.K28LocalizedWeakEndpoint.finrank_V0_le_fifteen_add_evaluationKernel_of_localizedRows
     (localizedRowRelations_of_certifiedLocalizedRows hrows)
 
+/-- On the certified family, only equations arising from non-scalar source rows
+remain after localization. -/
+def certifiedNonScalarLocalizedRowRelations : Prop :=
+  ∀ (χ : Character) (k : Fin (p + d)), (certifiedRow k).val < 133640 →
+    K28TwoLocal.Amod.mulVec (characterEvaluation χ) (certifiedRow k) = 0
+
+/-- The established scalar ordinary relations specialize at the actual source
+indices of the certified rows. -/
+theorem certifiedLocalizedRowRelations_of_nonScalar
+    (hrows : certifiedNonScalarLocalizedRowRelations) : certifiedLocalizedRowRelations := by
+  intro χ k
+  by_cases hs : (certifiedRow k).val < 133640
+  · exact hrows χ k hs
+  · exact Elkies28.K28LocalizedMod2Characters.Amod_mulVec_characterEvaluation_coordinate_of_row
+      χ (certifiedRow k)
+      (Elkies28.K28ScalarFactorization.ordinaryPi_A_allScalarRows
+        (certifiedRow k) (Nat.le_of_not_gt hs))
+
 /-- Genuine ordinary modulo-square generation, together with the selected
 localized row relations, proves the original Elkies rank theorem. -/
 theorem rank_elkies28_of_certifiedLocalizedRows_and_ordinaryModTwo_surjective
@@ -67,6 +86,15 @@ theorem rank_elkies28_of_certifiedLocalizedRows_and_ordinaryModTwo_surjective
     (localizedRowRelations_of_certifiedLocalizedRows hrows)
     (Elkies28.K28OrdinaryRankGeneration.characterEvaluation_ker_eq_bot_of_ordinaryModTwo_surjective hsurj)
 
+/-- After the real scalar-tail substitution, the first remaining row arithmetic
+input is the certified non-scalar localized family. -/
+theorem rank_elkies28_of_nonScalar_and_ordinaryModTwo_surjective
+    (hrows : certifiedNonScalarLocalizedRowRelations)
+    (hsurj : Function.Surjective (ordinaryPiModTwo ordinaryPrime)) :
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+  rank_elkies28_of_certifiedLocalizedRows_and_ordinaryModTwo_surjective
+    (certifiedLocalizedRowRelations_of_nonScalar hrows) hsurj
+
 end
 end Elkies28.K28CertifiedLocalizedRowEndpoint
 
@@ -74,7 +102,12 @@ end Elkies28.K28CertifiedLocalizedRowEndpoint
 #print sig Elkies28.K28CertifiedLocalizedRowEndpoint.localizedRowRelations_of_certifiedLocalizedRows
 #print sig Elkies28.K28CertifiedLocalizedRowEndpoint.finrank_V0_le_fifteen_add_evaluationKernel_of_certifiedLocalizedRows
 #print sig Elkies28.K28CertifiedLocalizedRowEndpoint.rank_elkies28_of_certifiedLocalizedRows_and_ordinaryModTwo_surjective
+#print sig Elkies28.K28CertifiedLocalizedRowEndpoint.certifiedNonScalarLocalizedRowRelations
+#print sig Elkies28.K28CertifiedLocalizedRowEndpoint.certifiedLocalizedRowRelations_of_nonScalar
+#print sig Elkies28.K28CertifiedLocalizedRowEndpoint.rank_elkies28_of_nonScalar_and_ordinaryModTwo_surjective
 
 assert_axioms_only Elkies28.K28CertifiedLocalizedRowEndpoint.localizedRowRelations_of_certifiedLocalizedRows
 assert_axioms_only Elkies28.K28CertifiedLocalizedRowEndpoint.finrank_V0_le_fifteen_add_evaluationKernel_of_certifiedLocalizedRows
 assert_axioms_only Elkies28.K28CertifiedLocalizedRowEndpoint.rank_elkies28_of_certifiedLocalizedRows_and_ordinaryModTwo_surjective
+assert_axioms_only Elkies28.K28CertifiedLocalizedRowEndpoint.certifiedLocalizedRowRelations_of_nonScalar
+assert_axioms_only Elkies28.K28CertifiedLocalizedRowEndpoint.rank_elkies28_of_nonScalar_and_ordinaryModTwo_surjective
