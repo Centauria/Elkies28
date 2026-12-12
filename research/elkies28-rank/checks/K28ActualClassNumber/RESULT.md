@@ -208,6 +208,15 @@ This is genuine progress on the unit-generation step, but **does not** determine
 
 The [SelectedPrimes component](<UnitSaturation/SelectedPrimes/RESULT.md>) independently rebuilt the full raw-unit chain and extended the same external coprimality result to `gcd(I,11741730)=1`, where `11741730=2*3*5*7*11*13*17*23`. It checked all 18 projective pairs at 17 and all 24 at 23 in a second independent checker, and merged only the two successful disjoint higher-prime receipts. This is still **not** exact or full unit saturation: p=19 remains unresolved at two split finite fields, and a direct large-product root attempt failed at its 1.2 GB PARI stack limit without producing a candidate. The accepted root replay `pwsh-307e7df7647b408d`, 2026-12-12T09:59:01.4903020Z–10:07:39.9980515Z, exited 0; it did not reuse the previously built weights. The component retains the explicit NOT YET for exact I, regulator, class number, global Lean index and kernel equality.
 
+### Parent consumer replay
+
+At the ordinary matrix/class-divisibility/kernel-connector base, root ran
+`$env:LAKE_JOBS='2'; lake build K28Arithmetic.Audit K28OddPrimaryFiniteIndex K28LiteralCardConnector`.
+The existing Lean 4.36.0 consumer/import closure completed with exit code 0
+from 2026-12-12T09:39:28.405Z to 2026-12-12T10:00:35.670Z. This used cached
+inputs; it is not a fresh cold all-module build, and no numerical certificate
+is claimed to have been installed by this check.
+
 ### Continuing class searches: no BNF certificate yet
 
 One native PARI/GP 2.18.1 job (`pwsh-190cbd8967174cf7`, started 2026-12-11T07:26:17.994547Z) kept the former inspected small-factor-base computation running instead of discarding it at a second arbitrary time cutoff. Two altered relation-search settings were launched in separate output directories corresponding to `.scratch/k28-odd-primary-index/bnf-alternatives/moderate-20261211-100235-589` and `enlarged-20261211-100235-589`; both inspect the same genuine maximal-order inputs before calling BNF. At the 2026-12-11T12:10:45.5923444Z audit, all three remained in `bnfinit` candidate generation: no saved BNF candidate, `bnfcertify` result, class number, fundamental basis or regulator had been returned. Their progress text is not converted into an unconditional theorem. Their real start/end receipts remain private until completion; no fake terminal exit code is reported for an active job.
