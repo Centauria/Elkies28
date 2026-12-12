@@ -19,7 +19,7 @@ def main():
     p=ArgumentParser(description=__doc__)
     p.add_argument('--gp',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True)
-    p.add_argument('--data',type=Path)
+    p.add_argument('--data',type=Path,help='optional zip with exactly the same three literal input files')
     args=p.parse_args()
     if sys.version_info[:2]!=(3,12) or sys.flags.optimize:
         raise RuntimeError('unoptimized native CPython 3.12 required for assertions')

@@ -75,7 +75,7 @@ recent corrected replay ran after all these fixes. A different old pair of
 78263-row unit weights is **not** byte- or mathematically-identified with this
 78455-row pair. A six-element claim `v=[1,1,1,1,1,1]` was correctly rejected.
 
-Ad-hoc 160/800/2400-bit interval experiments did not isolate an archimedean
+Ad-hoc 160/800/2400/6000-bit interval experiments did not isolate an archimedean
 logarithmic determinant certificate from accumulated nonzero signs. They are
 not used to claim independence or a regulator. These experiments show the
 remaining numerical rank task has not been solved by finite-place checking.
