@@ -6827,6 +6827,8 @@ globs = [
   "K28Small48463CertificateCore",
   "K28Small48463Simple",
   "K28SmallBadLocalization",
+  "K28SmallFiveCertificate",
+  "K28SmallFiveMinor",
   "K28SmallDyadicFibre",
   "K28SmallFibreCases",
   "K28SmallLocalization",
