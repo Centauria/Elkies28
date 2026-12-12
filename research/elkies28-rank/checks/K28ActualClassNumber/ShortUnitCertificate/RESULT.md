@@ -76,9 +76,14 @@ recent corrected replay ran after all these fixes. A different old pair of
 78455-row pair. A six-element claim `v=[1,1,1,1,1,1]` was correctly rejected.
 
 Ad-hoc 160/800/2400/6000-bit interval experiments did not isolate an archimedean
-logarithmic determinant certificate from accumulated nonzero signs. They are
-not used to claim independence or a regulator. These experiments show the
-remaining numerical rank task has not been solved by finite-place checking.
+logarithmic determinant certificate. These are not accepted proofs. A root
+review subsequently identified a private calibration error in them: the
+scripts changed a copied global precision but their imported
+`log_interval`/`atanh2` still read the defining module's `BITS=160,Q` globals.
+The very small printed numbers were therefore mislabelled raw scales and are
+not evidence of logarithmic rank collapse (nor of independence). Any later
+success must set the globals in the defining module and independently check
+the scale and residuals; no such success is recorded here.
 
 ## NOT YET
 
