@@ -1,0 +1,14 @@
+theorem Elkies28.RowCertDataPilot.N0_decimal : N0 =
+  18845240886659289236527952644600195671330851540558138237138146904772691066880000000
+theorem Elkies28.RowCertDataPilot.N1_decimal : N1 =
+  5858777849722217153498372585265173206354709253699123890529952675383704125440000000
+theorem Elkies28.RowCertDataPilot.row0_scaledRaw_norm_literal : (Algebra.norm ℤ) (K28RowSixteen.scaledRaw a0 b0) = -↑N0
+theorem Elkies28.RowCertDataPilot.row0_absNorm_literal : Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a0 b0}) = N0
+theorem Elkies28.RowCertDataPilot.row1_scaledRaw_norm_literal : (Algebra.norm ℤ) (K28RowSixteen.scaledRaw a1 b1) = -↑N1
+theorem Elkies28.RowCertDataPilot.row1_absNorm_literal : Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a1 b1}) = N1
+'Elkies28.RowCertDataPilot.N0_decimal' depends on axioms: [propext]
+'Elkies28.RowCertDataPilot.N1_decimal' depends on axioms: [propext]
+'Elkies28.RowCertDataPilot.row0_scaledRaw_norm_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RowCertDataPilot.row0_absNorm_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RowCertDataPilot.row1_scaledRaw_norm_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.RowCertDataPilot.row1_absNorm_literal' depends on axioms: [propext, Classical.choice, Quot.sound]

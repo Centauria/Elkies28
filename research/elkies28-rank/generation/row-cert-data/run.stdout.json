@@ -1,0 +1,16 @@
+{
+  "row0Control": "pass",
+  "secondSourceRow": 1,
+  "a": -14792492632496,
+  "b": 5,
+  "selectedCount": 13,
+  "normFactorCount": 21,
+  "deletedRawCoordinateCount": 0,
+  "normFactorizationComplete": true,
+  "candidateK": [
+    57766
+  ],
+  "output": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\row-cert-data\\pilot.json",
+  "countOutput": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\row-cert-data\\metadata\\count.json",
+  "caveat": "external discovery only; no Lean whole-row theorem established"
+}

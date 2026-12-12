@@ -1,0 +1,44 @@
+{
+  "externalDiscoveryOnly": true,
+  "candidateKIsNotSourceRowI": true,
+  "pivotRowsDecoded": 83418,
+  "residualRowsDecoded": 9200,
+  "relevantRowCount": 92618,
+  "sourceCandidatesScannedThrough": 1,
+  "successfulSourceRows": [
+    0,
+    1
+  ],
+  "row0NaturalOccurrences": [
+    {
+      "family": "pivot",
+      "candidateK": 11730,
+      "sourceRow": 0
+    }
+  ],
+  "secondCandidateNaturalOccurrences": [
+    {
+      "family": "pivot",
+      "candidateK": 57766,
+      "sourceRow": 1
+    }
+  ],
+  "secondCandidateK": [
+    57766
+  ],
+  "secondSourceRowI": 1,
+  "attempts": [
+    {
+      "sourceRow": 1,
+      "accepted": true,
+      "naturalCertifiedFamilyOccurrences": [
+        {
+          "family": "pivot",
+          "candidateK": 57766,
+          "sourceRow": 1
+        }
+      ]
+    }
+  ],
+  "remark": "Decoded metadata/counts are external discovery, not Lean certification; absence from these tables is not a semantic row claim."
+}

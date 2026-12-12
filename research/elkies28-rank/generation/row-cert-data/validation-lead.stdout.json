@@ -1,0 +1,32 @@
+{
+  "exactFileChecks": "pass",
+  "records": [
+    {
+      "record": "row0PositiveControl",
+      "sourceRowTested": 0,
+      "rawEntries": 21,
+      "selected": 12,
+      "deleted": 0,
+      "remainingCofactor": 1
+    },
+    {
+      "record": "secondNonScalarCandidate",
+      "sourceRowTested": 1,
+      "rawEntries": 23,
+      "selected": 13,
+      "deleted": 0,
+      "remainingCofactor": 1
+    }
+  ],
+  "uniqueDatumFilesRead": 18,
+  "uniqueDatumsRead": 25,
+  "row0ControlKeepCounterexample": [
+    46754,
+    46750
+  ],
+  "secondRowKeepCounterexample": [
+    51875,
+    51866
+  ],
+  "semanticStatus": "discovery plus separately compiled arithmetic literals, not a Lean whole-row theorem"
+}
