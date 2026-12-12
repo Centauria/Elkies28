@@ -6421,6 +6421,7 @@ globs = [
   "K28ModularFieldEmbedding",
   "K28LocalResidueCharacter",
   "K28DatumRawResidue",
+  "K28CertifiedRowKernel",
   "K28CheckedCharacterPrimes",
   "K28IntegralTriple",
   "K28ZModBinaryPower",

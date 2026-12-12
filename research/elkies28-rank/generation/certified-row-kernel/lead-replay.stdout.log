@@ -1,0 +1,61 @@
+proof/K28CertifiedRowKernel.lean:100:0: warning: Definition `checkedFrame` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+def Elkies28.K28CertifiedRowKernel.certifiedRow : Fin (Elkies28.FinalProof.p + Elkies28.FinalProof.d) →
+  Fin Elkies28.FinalProof.rows
+def Elkies28.K28CertifiedRowKernel.R : Matrix (Fin (Elkies28.FinalProof.p + Elkies28.FinalProof.d))
+  (Fin Elkies28.FinalProof.n) (ZMod 2)
+theorem Elkies28.K28CertifiedRowKernel.rank_ge_92618_certifiedRows : 92618 ≤ Elkies28.K28CertifiedRowKernel.R.rank
+theorem Elkies28.K28CertifiedRowKernel.ker_R_finrank_le_twenty : Module.finrank (ZMod 2)
+    ↥Elkies28.K28CertifiedRowKernel.R.mulVecLin.ker ≤
+  20
+theorem Elkies28.K28CertifiedRowKernel.Nrange_le_ker_R : Elkies28.K28TwoLocal.Nmod.mulVecLin.range ≤
+  Elkies28.K28CertifiedRowKernel.R.mulVecLin.ker
+theorem Elkies28.K28CertifiedRowKernel.ker_R_eq_Nrange : Elkies28.K28CertifiedRowKernel.R.mulVecLin.ker =
+  Elkies28.K28TwoLocal.Nmod.mulVecLin.range
+theorem Elkies28.K28CertifiedRowKernel.ker_R_eq_ker_Amod : Elkies28.K28CertifiedRowKernel.R.mulVecLin.ker =
+  Elkies28.K28TwoLocal.Amod.mulVecLin.ker
+theorem Elkies28.K28CertifiedRowKernel.Amod_mulVec_eq_zero_of_R_mulVec_eq_zero : ∀ (x : Fin 92638 → ZMod 2),
+  Elkies28.K28CertifiedRowKernel.R.mulVec x = 0 → Elkies28.K28TwoLocal.Amod.mulVec x = 0
+def Elkies28.K28CertifiedRowKernel.certifiedRowRelations : Prop
+theorem Elkies28.K28CertifiedRowKernel.R_mulVec_characterEvaluation : ∀
+  (χ : Elkies28.K28LocalizedMod2Characters.Character),
+  Elkies28.K28CertifiedRowKernel.certifiedRowRelations →
+    Elkies28.K28CertifiedRowKernel.R.mulVec (Elkies28.K28LocalizedMod2Characters.characterEvaluation χ) = 0
+theorem Elkies28.K28CertifiedRowKernel.localizedRowRelations_of_certifiedRows : Elkies28.K28CertifiedRowKernel.certifiedRowRelations →
+  Elkies28.K28LocalizedRows.localizedRowRelations
+theorem Elkies28.K28CertifiedRowKernel.characterEvaluation_range_le_Nrange_of_certifiedRows : Elkies28.K28CertifiedRowKernel.certifiedRowRelations →
+  Elkies28.K28LocalizedMod2Characters.characterEvaluation.range ≤ Elkies28.K28TwoLocal.Nmod.mulVecLin.range
+theorem Elkies28.K28CertifiedRowKernel.finrank_V0_le_fifteen_add_evaluationKernel_of_certifiedRows : Elkies28.K28CertifiedRowKernel.certifiedRowRelations →
+  Module.finrank (ZMod 2) Elkies28.K28LocalizedMod2Characters.ModTwoClassGroup ≤
+    15 + Module.finrank (ZMod 2) ↥Elkies28.K28LocalizedMod2Characters.characterEvaluation.ker
+theorem Elkies28.K28CertifiedRowKernel.rank_elkies28_le_twenty_eight_add_evaluationKernel_of_certifiedRows : Elkies28.K28CertifiedRowKernel.certifiedRowRelations →
+  Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point ≤
+    28 + Module.finrank (ZMod 2) ↥Elkies28.K28LocalizedMod2Characters.characterEvaluation.ker
+theorem Elkies28.K28CertifiedRowKernel.rank_elkies28_of_certifiedRows_and_zero_evaluationKernel : Elkies28.K28CertifiedRowKernel.certifiedRowRelations →
+  Elkies28.K28LocalizedMod2Characters.characterEvaluation.ker = ⊥ →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+axioms ok: Elkies28.K28CertifiedRowKernel.rank_ge_92618_certifiedRows uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.ker_R_finrank_le_twenty uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.Nrange_le_ker_R uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.ker_R_eq_Nrange uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.ker_R_eq_ker_Amod uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.Amod_mulVec_eq_zero_of_R_mulVec_eq_zero uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.R_mulVec_characterEvaluation uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.localizedRowRelations_of_certifiedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.characterEvaluation_range_le_Nrange_of_certifiedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.finrank_V0_le_fifteen_add_evaluationKernel_of_certifiedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.rank_elkies28_le_twenty_eight_add_evaluationKernel_of_certifiedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowKernel.rank_elkies28_of_certifiedRows_and_zero_evaluationKernel uses [propext,
+ Classical.choice,
+ Quot.sound]
