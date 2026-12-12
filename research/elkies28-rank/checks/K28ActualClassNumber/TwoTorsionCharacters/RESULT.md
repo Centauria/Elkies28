@@ -135,14 +135,98 @@ Its SHA256 is `cb51529396f45ec712f9afc59ed7433054179fe4894f2eb711f44fd73489fdda`
 
 Every full replay, including the root direct run, freshly verified `sum_i W[t,i]*rawEntry[i,c] mod 4 = 2` exactly at selector `rawDrops[t]` and 0 elsewhere, for all **92,945** raw columns. This includes 92,638 nonempty and 307 globally empty columns. Signed small examples verify W-times-A orientation. The old 92,618-column mod-2 rank is not used as a substitute.
 
-## Explicit unfinished ideal work
+## Complete public producer and both independent replays, 2026-12-12
 
-This finite result does not prove actual ideal-class independence. Still required:
+The lead subsequently ran the public **default full mode**, not the earlier direct-check-only continuation:
 
-1. full original principal ideal valuations of all raw rows over all relevant finite primes, with their true supports (including exceptional/2-adic factors), not merely raw-CSR modulo four;
-2. the exact weighted square equation for every intended height-one ideal, `(x_t)=a_t^2`, with matrix/raw orientation and complete factors;
-3. the bridge from those `a_t` to the actual ordinary ideal classes and the principality criterion.
+```text
+<B> -B research/elkies28-rank/checks/K28ActualClassNumber/TwoTorsionCharacters/replay.py
+  --mode full
+  --raw-input <unit-input>/RelationInput.txt
+  --raw-csr <unit-input>/RelationInteger.csr
+  --unit-data <separately-verified-unit-output>/raw
+  --lean-root .scratch/k28-odd-primary-index/literal-fresh-20261211-021215-611/build/lib/lean
+  --output .scratch/k28-two-torsion-characters-public/full-main-20261212-005149-105
+```
 
-Until these are supplied, there is no certified embedding of 20 order-two classes. A possible unit-times-square witness, even if later established, still requires the above full prime-support and height-one square equations before any ordinary class-group conclusion.
+`<B>` is direct standard-library CPython 3.12.14. Explicit output root is `.scratch/k28-two-torsion-characters-public/full-main-20261212-005149-105/`, whose root aggregate is `pwsh_full_d990e58372104e2c.txt`. Outer return code 0; UTC `2026-12-12T00:51:49.1063924Z`--`01:11:31.2180189Z`.
 
-Not claimed: an actual numerical class number, `h=n`, `h<2^21`, ordinary generation, full unit basis beyond the stated square-unit conclusion, numerical Lean global index/cardinality, or `rank_elkies28`. No raw inputs, new execution logs, or generated JSON/weight caches are stored in this public directory.
+| Stage | UTC | direct-child peak RSS |
+|---|---|---|
+| Lean export, `00-export` | 00:51:51.176647Z--00:52:04.825710Z | 12.01953125 MiB |
+| complete 20-by-92945 raw-W replay | 00:52:04.827710Z--00:52:07.012650Z | 109.01953125 MiB |
+| primary 36-coordinate search | 00:52:07.014650Z--01:01:17.232438Z | 140.375 MiB |
+| second full per-q replay | 01:01:17.235439Z--01:10:40.907419Z | 58.60546875 MiB |
+| third direct factorwise checker | 01:10:40.915417Z--01:11:31.196453Z | 149.62890625 MiB |
+
+Every stage returned 0 and had empty stderr. The producer was actually rerun: all
+5,369,580 factor characters, all 1,048,575 nonempty X products and all
+4,194,300 unit-image separations. `04-independent-producer.stdout.txt` has
+all 12 distinct `SECOND_FULL_Q_REPLAY_OK` records, followed by
+`SECOND_AGGREGATE_F2_VERIFIED rank=22 coordinates=36 relations=[['minus_one']]`
+and `INDEPENDENT_CHARACTER_CHECK_COMPLETE`. `05-direct.stdout.txt` has
+raw-unit support counts 78261 and 78262, `ROOT_DIRECT_F2_VERIFIED rank=22
+unit_image_rank=2 x_relative_rank=20`, and
+`ROOT_DIRECT_FACTOR_CHARACTER_REPLAY_OK`.
+
+The newly exported weight file has the same SHA
+`cb51529396f45ec712f9afc59ed7433054179fe4894f2eb711f44fd73489fdda`.
+The optional `--lean-root` names the separately fresh-replayed fixed-import
+objects; it does not claim that this wrapper rebuilt their 539 modules. The
+ordinary build path remains available when that explicit cache is absent.
+There was no GP, BNF, GRH, uv, Conda, or M4RI computation in this character
+replay. The only external arithmetic tools used by its weight export were the
+pinned Lean 4.36.0/Mathlib and their explicitly described import objects.
+
+## Explicit scope and downstream integration, 2026-12-12
+
+This arithmetic is a square-class **observation in genuine prime residue fields**,
+not a square-ideal or class-number theorem by itself.
+
+The separate `../RealTwoTorsionIdeals/` component now supplies the other external
+arithmetic leg: all 73,924 literal used rows, all 73,927 true prime-ideal
+branches, complete HNF/norm checks, and the exact twenty half-ideal tables.
+Those ideals retain every signed other-raw factor; none is identified with an
+ordinary selector. That component has its own replay and evidence boundary.
+
+Under these external arithmetic certificates, the already formalized generic
+interfaces give the following mathematical implication:
+
+* Dirichlet rank two and the explicit {-1,u3,u4} non-square evidence give every
+  required ring-unit square class.
+* The canonical local residue construction, raw elements in its valuation-zero
+  carrier, and exactly 36 verified evaluations supply the generic
+  `binaryModularSquareCharacterSeparation` condition.
+* Together with the twenty actual square ideals and the generic
+  `proof/K28ClassTwoTorsionBridge.lean`, this yields an ordinary 2-rank lower
+  bound of 20 and `2^20 | NumberField.classNumber K28Cubic.K`.
+
+**That implication has not yet been instantiated in Lean with the concrete
+objects.** In particular, constructing the datum-local raw carrier/evaluation
+lemmas, the unit-cover proof, and the certified finite-character separation data
+is remaining work. This folder does not claim an unconditional new Lean theorem
+`2^20 | h`, an exact actual h, h<=2^21, a full regulator, numerical
+`Nat.card(V/R)`, ordinary rows/surjectivity, a kernel theorem, or
+`rank_elkies28`.
+
+Coercions that must be avoided in the remaining integration:
+
+1. Never substitute an impossible ring hom from the characteristic-zero number
+   field into a finite field. Use the actual height-one valuation-one local
+   carrier and its canonical residue character.
+2. Ring-unit generators do not admit nontrivial square ideals. The generators
+   x_t are genuine field units with possibly nontrivial fractional-ideal powers.
+3. Apply the unit-square cover to the unknown ring unit in a principality
+   hypothesis, not to the candidate x_t itself.
+4. A field-unit square equation does not automatically imply an algebra-unit
+   square equation; the criterion permits an additional unknown ring unit.
+5. The local quadratic character of -1 is 1 because all twelve q are 1 mod 4.
+   The possible {-1,u3,u4} combinations require four local characters; the
+   genuine-real-field embedding supplies the separate sign obstruction.
+6. The full unit-index coprimality already proved at 2 is also sufficient to
+   rule out all four nontrivial {u3,u4} square classes; that route avoids the
+   separate negativity question, but does not give the complete unit index.
+
+Private primary/direct JSON and all execution logs are receipts, not committed
+proof inputs. No new statement is based on a failed early wrapper path or an
+incorrect normalization probe.

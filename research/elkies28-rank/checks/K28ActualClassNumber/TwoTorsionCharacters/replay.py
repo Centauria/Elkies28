@@ -17,8 +17,10 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[5]
@@ -56,6 +58,8 @@ def main():
                         help="directory containing pilot-support.txt and valuation-auth/v{3,4}-01..08.gp")
     parser.add_argument("--output", required=True, type=Path,
                         help="fresh private output directory for all generated weights, logs, and JSON")
+    parser.add_argument("--lean-root", type=Path,
+                        help="optional explicitly supplied, separately verified fixed-import build/lib/lean tree")
     parser.add_argument("--weights", type=Path,
                         help="optional explicit prior literal-W export; raw W*CSR is still fully replayed")
     parser.add_argument("--mode", choices=("full", "direct-check"), default="full")
@@ -81,7 +85,14 @@ def main():
         parser.error("--raw-input and --raw-csr must be actual files")
     if not unit_data.is_dir() or not unit_stream.is_file() or not unit_dir.is_dir():
         parser.error("--unit-data must contain pilot-support.txt and valuation-auth/")
+    lean_root = args.lean_root.resolve(strict=True) if args.lean_root else None
     weights = args.weights.resolve(strict=True) if args.weights else None
+    if lean_root is not None and not (lean_root / "K28ActualModFourMath.olean").is_file():
+        parser.error("--lean-root must contain the reviewed K28ActualModFourMath.olean")
+    if weights is None and lean_root is not None:
+        prefix = str(lean_root)
+        previous = os.environ.get("LEAN_PATH")
+        os.environ["LEAN_PATH"] = prefix + (os.pathsep + previous if previous else "")
     fresh_export_required = weights is None
     if weights is not None and not weights.is_file():
         parser.error("--weights must be a literal-weight export file")
@@ -107,6 +118,7 @@ def main():
             "fresh_lean_export_requested": fresh_export_required and not args.preflight_only,
             "fresh_lean_export_executed": any(record["label"] == "01-lean-literal-weight-export"
                                               for record in records),
+            "explicit_lean_object_root": str(lean_root) if lean_root else None,
             "explicit_prior_weight_export": str(weights) if (weights and not fresh_export_required) else None,
             "explicit_verified_primary_continuation": str(primary_cache) if primary_cache else None,
             "root": str(ROOT),
@@ -115,7 +127,7 @@ def main():
                             "unit_stream": str(unit_stream), "native_unit_weight_directory": str(unit_dir)},
             "source_cubic": str(ROOT / "proof/K28Cubic.lean"),
             "source_cubic_sha256": digest(ROOT / "proof/K28Cubic.lean"),
-            "boundaries": ["finite_field_characters_only", "no_height_one_square_equations",
+            "boundaries": ["finite_field_characters_only", "no_height_one_square_equations_in_this_component",
                             "no_actual_class_number", "no_ordinary_generation_or_Lean_global_index"],
             "commands": records,
         }
@@ -170,11 +182,24 @@ def main():
 
     if weights is None:
         weights = out / "literal-weights.txt"
-        # `lake env lean` selects dependencies and runs only this exporter; it is
-        # not a Lake build target and never invokes a whole-library build.
+        # Follow the earlier successful exporter's path policy exactly: native
+        # Lean is found on PATH, dependency paths come from Lake, the optional
+        # verified root comes first, and the ordinary build root comes last.
+        lean = shutil.which("lean")
+        lake = shutil.which("lake")
+        if not lean or not lake:
+            raise RuntimeError("native lean and lake are required for a fresh export")
+        base = subprocess.check_output(
+            [lake, "env", "printenv", "LEAN_PATH"], cwd=ROOT, text=True).strip()
+        current_build = str((ROOT / ".lake/build/lib/lean").resolve())
+        paths = [entry for entry in base.split(os.pathsep)
+                 if str(Path(entry).resolve()) != current_build]
+        if lean_root:
+            paths.insert(0, str(lean_root))
+        paths.append(current_build)
+        os.environ["LEAN_PATH"] = os.pathsep.join(path for path in paths if path)
         run("01-lean-literal-weight-export",
-            [shutil.which("lake") or "lake", "env", "lean", "-j1", "--run",
-             HERE / "ExportWeights.lean", weights])
+            [lean, "-j1", "--run", HERE / "ExportWeights.lean", weights])
     else:
         print(f"EXPLICIT_PRIOR_WEIGHT_EXPORT={weights} fresh_full_raw_CSR_check=True", flush=True)
     run("02-raw-W", [PYTHON, "-B", HERE / "verify_weights.py", weights, raw_csr,
