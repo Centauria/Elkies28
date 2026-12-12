@@ -92,14 +92,14 @@ theorem Elkies28.K28ActualClassDivisibility.four_dvd_classNumber : 4 ∣ classNu
 'Elkies28.K28ActualClassDivisibility.four_dvd_classNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-## External mathematical two-torsion lower bound; no concrete Lean instance yet
+## Two-torsion lower bound: external construction and new short Lean theorem
 
 The completed native certificates and the independent semantic audit now
 support the following **external mathematical statement about the genuine
 ordinary ideal class group**: twenty explicit ideal classes generate an
 independent elementary two-torsion subgroup of rank 20. Consequently,
 `2^20 = 1048576` divides `NumberField.classNumber K28Cubic.K` mathematically.
-This is not an instantiated Lean theorem of that proposition yet, and it is not
+The larger literal-matrix construction is not itself kernel-reified. It does not give
 an exact class-number equality.
 
 The actual arithmetic inputs are independently replayed in the following
@@ -142,16 +142,37 @@ and does not need `hrows`, `hpi` or a selector-class identification. The
 The independent semantic audit is retained at
 `.scratch/k28-two-torsion-completion-review/REPORT.md`.
 
-**NOT YET:** the concrete twenty `J_t`/`x_t`, literal unit objects, their full
-factorisation proofs, the 36 datum-local objects, and the exhaustive
-unit-cover and character-separation propositions have not been imported into
-kernel-checked concrete Lean declarations. Therefore there is no new public
-Lean theorem `20 ≤ twoRank OrdinaryClassGroup28` or `2^20 ∣ classNumber`
-merely from this external result. The exact class number, full unit
-saturation/regulator, numerical global index in Lean, ordinary generation and
-the final kernel connector with only `hrows/hpi` remain open. The previous
-Lean theorem `four_dvd_classNumber` is not being rewritten as an equality or
-mislabelled as this external lower bound.
+### New independent, kernel-checked 22-ideal route
+
+The [ShortTwoTorsion component](ShortTwoTorsion/RESULT.md), committed in
+`a3ee3f70f110f9f1210f7c08d6c135af2f490f37`, proves the actual theorem
+
+```lean
+Elkies28.K28ActualTwoTorsionShort.twenty_le_twoRank_and_two_pow_twenty_dvd_classNumber :
+  20 ≤ ClassCount.twoRank K28IntegralKernelObstruction.OrdinaryClassGroup28 ∧
+    2 ^ 20 ∣ NumberField.classNumber K28Cubic.K
+```
+
+It uses 22 genuine fractional ideals, exact square-ideal identities, genuine
+local residue characters and the rank-two Dirichlet unit-square cover. It is
+independent of the preceding larger raw-matrix construction: no claim is made
+that all of the old literal factorisation proofs were imported into Lean.
+There are no BNF, GRH, full-unit-saturation, `hrows` or `hpi` inputs.
+
+The terminal theorem and 27 separate helper declarations all have raw
+`#print axioms` output and `assert_axioms_only` checks using only `propext`,
+`Classical.choice` and `Quot.sound`. The component report records the exact
+arithmetic replay, deterministic source comparison, actual public Lake build,
+expanded consumer audit, UTC endpoints, direct-child memory and cache boundary.
+The checked datum-local objects and generic joint-unit cover also have their
+own entries in the same commit.
+
+**NOT YET retained:** this lower bound is not an exact class-number equality.
+The exact ordinary class number, full unit saturation/true regulator,
+numerical global index in Lean, full odd-primary integration, ordinary
+generation and the final integer-kernel connector with only `hrows/hpi`
+remain open. The older `four_dvd_classNumber` theorem is not being rewritten
+as an equality.
 
 ## Unfinished unit and class computations
 
