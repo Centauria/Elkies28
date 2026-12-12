@@ -14,6 +14,7 @@ from produce import produce
 from check_matrix import verify
 from independent_check import check
 from log_rank import check as check_log_rank
+from independent_residues import check as check_residues
 
 
 def main():
@@ -55,6 +56,15 @@ def main():
         assert len(precision) <= 4
         assert int(precision) in (800, 1600)
         lb.enclose(name, (int(low, 16), int(high, 16)), int(precision), sys.stdout)
-    print('SHORT_UNIT_CERTIFICATE_COMPLETE exact finite valuations=0 and rank=2; this is not a full unit or class-number certificate',flush=True)
+    groups=[(1000001137,[2,3]),(1003242241,[5,7,11,13,29]),(1003806481,[17,19,23])]
+    residue_paths=[]
+    for step,(q,primes) in enumerate(groups,6):
+        receipt=out/f'{step:02d}-residues-{q}.txt'
+        sub=receipt.with_suffix('')
+        invoke([sys.executable,'-B',HERE/'residue_extension.py',str(q),*map(str,primes),
+                '--source',out/'expanded.hex','--raw',data/'RelationInput.txt','--output',sub],receipt)
+        residue_paths.append(receipt)
+    assert check_residues(out,residue_paths)==6469693230
+    print('SHORT_UNIT_CERTIFICATE_COMPLETE exact finite valuations=0, rank=2, tested index primes 2..29; not full saturation or class number',flush=True)
     print('END_UTC',utc(),flush=True)
 if __name__=='__main__':main()

@@ -282,7 +282,8 @@ def literal_gp_weights(directory):
 
 
 def run(q, raw_input, weights, gp_weights=None, want_root_search=True,
-        saturation_primes=(2, 3)):
+        saturation_primes=(2,3), expected_support=None, expected_union=None,
+        expected_weight_l1_bits=None, expected_digest=None):
     start = time.perf_counter()
     finite_field_self_test()
     base_mode = {2, 3}.issubset(saturation_primes)
@@ -388,13 +389,23 @@ def run(q, raw_input, weights, gp_weights=None, want_root_search=True,
         else:
             raise AssertionError("extra GP weights after the matrix-derived stream")
         print("EVERY_GP_WEIGHT_DIGIT_EQUALS_MATRIX_DERIVED_WEIGHT", flush=True)
-    assert counts == [78261, 78262], counts
-    assert sum(counts) == 156523 and len(seen_union) == 78263
-    assert weight_l1_bits == [2784540248, 2784615673], weight_l1_bits
+    # Existing consumers retain the original authenticated identity.  A new
+    # verifier must authenticate its OWN dense stream rather than inherit it.
+    if expected_support is None:
+        expected_support = [78261, 78262]
+        expected_union = 78263
+        expected_weight_l1_bits = [2784540248, 2784615673]
+        expected_digest = "88fc5090a979c6f6b4b9d127d535f883f0ec71b8719785e20cf88941e93ae114"
+    else:
+        assert expected_union is not None and expected_weight_l1_bits is not None
+        assert expected_digest is not None
+    assert counts == expected_support, counts
+    assert sum(counts) == sum(expected_support) and len(seen_union) == expected_union
+    assert weight_l1_bits == expected_weight_l1_bits, weight_l1_bits
     print(f"SUPPORT_COUNTS {counts} union={len(seen_union)} nonzero_terms={sum(counts)}", flush=True)
     print(f"WEIGHT_L1_BITS {weight_l1_bits} max_abs_weight_bits={max_weight_bits} negative_counts={negative_counts}", flush=True)
     print(f"SUPPORT_LF_SHA256 {digest.hexdigest()}", flush=True)
-    assert digest.hexdigest() == "88fc5090a979c6f6b4b9d127d535f883f0ec71b8719785e20cf88941e93ae114"
+    assert digest.hexdigest() == expected_digest, digest.hexdigest()
     for k in range(2):
         print(f"UNIT_RESIDUES q={q} candidate={k+3} values={residues[k]}", flush=True)
         print(f"UNIT_REAL_SIGNS candidate={k+3} values={real_signs[k]}", flush=True)

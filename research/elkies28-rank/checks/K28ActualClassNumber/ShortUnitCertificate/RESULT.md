@@ -132,6 +132,64 @@ A separate review reproduced these enclosures at 1600 and 3200 bits and found
 the intervals overlap. This establishes that the authenticated field units
 span a rank-two logarithmic subgroup, not that its index is one.
 
+## Tested unit-index primes, exact second review
+
+Three independent finite-field nonpower runs now cover each prime through 29.
+The corresponding q/prime sets are `q=1000001137` with `[2,3]`,
+`q=1003242241` with `[5,7,11,13,29]` and `q=1003806481` with `[17,19,23]`.
+The public extension invokes the old exact finite-field engine with the new
+pair's explicitly parameterized actual stream identity, not a rewritten copy
+of that old source. Every projective class has a non-1 character at one of the
+three split-prime embeddings. This handles torsion and yields
+`gcd(I,6469693230)=1`; there is no implicit full saturation.
+
+Root job `pwsh-4c06316e37938719` reran the compact seed, literal-row norm check,
+full signed left-kernel check, split raw-residue check and exact PARI finite
+place certificate, then exact quadratic/cubic/higher characters. It found all
+`p+1` nonpower identities at every tested index prime. Independently,
+`pwsh-9eaffcf9348d4e8c` reproduced the exact pair and all residue computations
+from the compact seed (before the final public location cleanup). Its receipt
+is `.scratch/k28-short-unit-residue-independent-review/receipt.txt`; the reviewed
+implementation is now the path-parameterized `independent_residues.py`.
+
+The final complete source entry was independently replayed as
+`pwsh-3073db06121c4ef0`, exit 0. Its (individually checked) output directory is
+`.scratch/k28-short-unit-certificate-public-10`; the prefixed numbered receipts
+include source export and exact GP finite-place evidence, exact dyadic rank
+bounds, all three residue runs and their separately reconstructed streams.
+The combined final independent checker root run
+`pwsh-345aee3601ec4e9f` also exited 0 and confirmed each character and projective
+set, before the final public source entry. It is a component of the public-10
+replay as well. For the earlier development transcript the wrong path
+`.../research/.scratch` and then the wrong `.../.scratch/pair.txt` lookups failed;
+these were path fixes, not successful arithmetic receipts. No data were removed
+or relabelled as successful in those runs. Exact root times are retained in the
+number-stamped .scratch receipts, not a checked-in log file. Public-10's
+individual start/end records are UTC `2026-12-12T18:25:00.238381+00:00`
+through `2026-12-12T18:28:03.923095+00:00`; all child returns are 0. Actual
+child peak working sets are 11.88671875, 5.3203125 and 5.31640625 MiB for
+Lean export, source decode and comparison; 103.4765625 MiB for the complete
+PARI ideal verification; and 5.30859375, 5.31640625 and 5.3203125 MiB for
+the three residue producers. The subsequent independent compact-seed replay is
+inside the root Python process, not separately measured as a child. The root
+transcript records those children, version requirements, failures and the exact
+terminal marker; it accepts cached imports from the pinned Lean installation,
+not a cold full-repository build.
+
+### Additional independent arithmetic rank certificate
+
+The direct gcd of two of the actual 2×2 row-coordinate minors is 1. More
+precisely, among the first three original compact coordinates, gcd of the
+minors based on rows 0 and 1, and rows 0 and 2 respectively is 1. The complete
+gcd computation was done in `.scratch/k28-left-lattice-primitivity/run01.txt`:
+two nonzero minors suffice; the remaining minors can not change a gcd of 1.
+This proves that the displayed two-vector lattice is saturated inside its own
+rational row plane. To identify it with the exact full left kernel, one must
+also use its independence and a nonzero actual 92638-column minor (or the already
+Lean-proved rational column rank), not infer primitivity from null residuals.
+The separate exact rank selection/replay is being independently reviewed; it is
+not yet a full-unit-lattice index or class-number result.
+
 ## NOT YET
 
 This is an actual rank-two unit-plane witness. It does not identify its global

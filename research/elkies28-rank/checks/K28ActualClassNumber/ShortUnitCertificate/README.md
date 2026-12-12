@@ -31,6 +31,17 @@ products at three independently authenticated raw residue coordinates. It
 checks each product is nonzero, norm 1, and not the rational unit 1. This is only
 a cross-check; principal-ideal HNF data are the unit proof.
 
+`residue_extension.py` supplies the original exact finite-field nonpower engine
+with this pair's canonical, independently hashed weight stream. It uses three
+split primes `q=1000001137`, `1003242241`, `1003806481`, with respective tested
+index primes `[2,3]`, `[5,7,11,13,29]`, and `[17,19,23]`. All projective
+nonzero classes, including both odd-primary torsion twists, are checked.
+`independent_residues.py` independently reconstructs the compact tape, all
+source-weight products and every character and verifies that these belong to
+the same exact unit-pair receipt. The bounded conclusion is
+`gcd(I,6469693230)=1` for the unknown index `I` of this rank-two subgroup in
+the full Dirichlet unit lattice, not that the subgroup is fully saturated.
+
 ## Replay
 
 The accompanying `input-data.zip` contains the reviewed literal
@@ -44,8 +55,10 @@ Provide native PARI/GP 2.18.1 and a new private output directory:
 
 Python 3.12, standard library only. The driver runs the actual Lean signed
 matrix export, independent decoded comparison, pair expansion, exact matrix
-column authentication, PARI finite-place proof, the separate residue check and
-the exact dyadic logarithmic-rank check.
+column authentication, PARI finite-place proof, exact dyadic logarithmic-rank
+check, three finite-field nonpower runs, and an independent compact-source
+review of every one of those runs. Standard Python is the only replay driver;
+no shell wrapper exists or is needed.
 It writes all receipts and arithmetic output into the new output directory.
 Nothing class-certificate related is inferred from `bnfinit`/`bnfcertify`.
 

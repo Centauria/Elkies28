@@ -51,11 +51,11 @@ def windows_peak_mib(process):
     return memory.PeakWorkingSetSize / (1024 * 1024)
 
 
-def invoke(command, receipt, *, cwd=None):
+def invoke(command, receipt, *, cwd=None, env=None):
     if cwd is not None:
         cwd = cwd.resolve(strict=True)
     print(f"START_UTC={utc()} COMMAND={subprocess.list2cmdline([str(x) for x in command])}", flush=True)
-    environment = dict(os.environ)
+    environment = dict(os.environ if env is None else env)
     # Certificate assertions must not disappear under the caller's PYTHONOPTIMIZE.
     environment.pop("PYTHONOPTIMIZE", None)
     with (receipt.parent / (receipt.name + ".stderr.txt")).open("xb") as errors, receipt.open("xb") as output:
