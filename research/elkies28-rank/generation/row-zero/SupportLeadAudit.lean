@@ -1,0 +1,24 @@
+import K28LocalizedFirstNonScalarRowSupport
+import K28Audit.AxiomCheck
+
+open Elkies28.K28OrdinaryPresentation
+open Elkies28.K28LocalizedMod2Characters
+open Elkies28.K28LocalizedFirstNonScalarRowSupport
+
+#print sig sum_zeroExtend_eval
+#print sig first_row_character_sum_eq_selected
+#print sig firstRowDatum
+#print sig firstRowRetained
+#print sig firstRowRawPrime_eq
+#print sig firstRowKeep_eq
+#print sig firstRowOrdinaryPrime_eq
+#print sig firstRowOrdinary_injective
+
+assert_axioms_only sum_zeroExtend_eval
+assert_axioms_only first_row_character_sum_eq_selected
+assert_axioms_only firstRowDatum_rawColumn
+assert_axioms_only firstRowDatum_rationalPrime
+assert_axioms_only firstRowRawPrime_eq
+assert_axioms_only firstRowKeep_eq
+assert_axioms_only firstRowOrdinaryPrime_eq
+assert_axioms_only firstRowOrdinary_injective
