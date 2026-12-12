@@ -220,7 +220,7 @@ The lead genuinely ran the final public [replay.py](replay.py), using `--from-ra
 - Native GP UTC `2026-12-12T02:01:15.103942Z`–`2026-12-12T02:04:07.919239Z`, return code **0**, elapsed 172.812 seconds.
 - Native stderr was empty: SHA256 `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`. No non-stack diagnostics or observer errors occurred.
 - Instantiated native source SHA256: `20aac54ce9b65c3e55e2b2a55745dc366080771532572ace4e840932ef1f71e8`. Final stdout SHA256: `8d5e332dd6a0d2318ba9756446a1660ac0aa71ae53d7f6929032a6d7a0afd967`.
-- Direct native-child peak working set `1970032640` bytes (`1834.66796875 MiB`); peak private/pagefile `2962821120` bytes (`2825.37890625 MiB`). These are direct-child, not whole-machine, measurements.
+- Direct native-child peak working set `1970032640` bytes (`1878.76953125 MiB`); peak private/pagefile `2962821120` bytes (`2825.56640625 MiB`). These are direct-child, not whole-machine, measurements.
 - All 73924 literal-row norms/HNFs, every relevant rational-prime branch including f≥2, all 73927 full 20-integer weighted branch vectors, raw mod-4 and independent NN/dn balance checks passed before the completion marker.
 - Exactly 1371501 sparse half-ideal components were emitted only after those checks.
 
@@ -255,3 +255,9 @@ The mandatory source inputs have SHA256:
 A separate (uncommitted) `k28-real-two-torsion-inputs.zip` bundle contains those five files, no logs, and a UTF-8 usage note. Its validated size is 12603256 bytes, SHA256 `ad056710c3dc12099886370601e5269d29d2eb3ff38e8152477d75db7aa91a1c`; `ZipFile.testzip()` returned no corrupt entry. The zip is an input delivery convenience, not a mathematical certificate. The user still needs to run the full native replay.
 
 No actual ordinary class-number value, ordinary generation, final numerical global index in Lean, unit-index/regulator result or integer-kernel equality is asserted here.
+
+## Direct sparse-result package
+
+The emitted J-00.tsv through J-19.tsv tables were separately parsed and compared entry-for-entry against the full half-exponent table checked by the final native GP replay. This independent comparison found zero mismatches across 73927 shared prime branches and 1371501 nonzero components.
+
+The separate uncommitted `k28-sparse-square-ideals.zip` contains those 20 tables and a usage note, not logs or a generated JSON receipt. Bundle size: 7366785 bytes; SHA256: `6032e54caedb7429bb00f899a27ed65560e67e5e19b3bd20a268558f96236b8d`; every ZIP CRC check passed. This is convenient access to the verified sparse data, not an additional proof stage. Its retained other/raw residual components and the outstanding class-family/unit-cover/kernel connections are explicitly NOT YET.
