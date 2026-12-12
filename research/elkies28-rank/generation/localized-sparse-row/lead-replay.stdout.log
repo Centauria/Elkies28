@@ -1,0 +1,120 @@
+def Elkies28.K28LocalizedSparseRow.SmallNine : ℕ → Prop
+theorem Elkies28.K28LocalizedSparseRow.outside_cancellation_of_prime_cover_with_small.{u_1} : ∀ {ι : Type u_1}
+  (χ : Character) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Datum) (selected : ι → HeightOneSpectrum (𝓞 K28Cubic.K)),
+      (∀ (i : ι), selected i = (datum i).primeIdeal) →
+        (∀ (i : ι), K28RowSixteen.scaledRaw a b ∈ (datum i).primeIdeal.asIdeal) →
+          (∀ (i : ι), ¬↑(datum i).rationalPrime ∣ b) →
+            (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ i, p = (datum i).rationalPrime) →
+              ∀ v ∉ Set.range selected, ↑((rawPrincipalExponents a b hab) v) • primeCharacter χ v = 0
+theorem Elkies28.K28LocalizedSparseRow.raw_sum_zeroExtend_eval : ∀ (χ : Character) (x : Fin 92638 → ℤ),
+  ∑ c, zeroExtend x c • primeCharacter χ (rawPrime c) = ∑ j, x j • characterEvaluation χ j
+theorem Elkies28.K28LocalizedSparseRow.sum_eq_sum_range_of_injective.{u_1, u_2, u_3} : ∀ {ι : Type u_1} {κ : Type u_2}
+  {M : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κ] [inst_2 : AddCommMonoid M] (s : ι → κ),
+  Function.Injective s → ∀ (f : κ → M), (∀ k ∉ Set.range s, f k = 0) → ∑ k, f k = ∑ i, f (s i)
+theorem Elkies28.K28LocalizedSparseRow.decoded_raw_character_sum_zero_of_principal.{u_1} : ∀ {ι : Type u_1} [Fintype ι]
+  (χ : Character) (es : List Entry) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Datum) (retained : ι → Fin 92638),
+      (∀ (j : ι), ordinaryPrime (retained j) = (datum j).primeIdeal) →
+        (Function.Injective fun j => ordinaryPrime (retained j)) →
+          (∀ (j : ι), K28RowSixteen.scaledRaw a b ∈ (datum j).primeIdeal.asIdeal) →
+            (∀ (j : ι), ¬↑(datum j).rationalPrime ∣ b) →
+              (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ j, p = (datum j).rationalPrime) →
+                (∀ (j : ι),
+                    lookup es ↑(FullData.keep (retained j)) = (rawPrincipalExponents a b hab) (datum j).primeIdeal) →
+                  (∀ (c : Fin 92945),
+                      lookup es ↑c ≠ 0 →
+                        (c ∉ Set.range fun j => FullData.keep (retained j)) →
+                          ∃ p, Nat.Prime p ∧ below (rawPrime c) = p ∧ SmallNine p) →
+                    ∑ c, lookup es ↑c • primeCharacter χ (rawPrime c) = 0
+theorem Elkies28.K28LocalizedSparseRow.Amod_mulVec_characterEvaluation_of_decoded_sparse_row.{u_1} : ∀ {ι : Type u_1}
+  [Fintype ι] (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Datum) (retained : ι → Fin 92638),
+      (∀ (j : ι), ordinaryPrime (retained j) = (datum j).primeIdeal) →
+        (Function.Injective fun j => ordinaryPrime (retained j)) →
+          (∀ (j : ι), K28RowSixteen.scaledRaw a b ∈ (datum j).primeIdeal.asIdeal) →
+            (∀ (j : ι), ¬↑(datum j).rationalPrime ∣ b) →
+              (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ j, p = (datum j).rationalPrime) →
+                ∀ (i : Fin 149155) (es : List Entry),
+                  decode 131072 32 (FullData.rowCode ↑i) = es →
+                    (∀ (j : ι),
+                        lookup es ↑(FullData.keep (retained j)) =
+                          (rawPrincipalExponents a b hab) (datum j).primeIdeal) →
+                      (∀ (c : Fin 92945),
+                          lookup es ↑c ≠ 0 →
+                            (c ∉ Set.range fun j => FullData.keep (retained j)) →
+                              ∃ p, Nat.Prime p ∧ below (rawPrime c) = p ∧ SmallNine p) →
+                        ∀ (χ : Character), Amod.mulVec (characterEvaluation χ) i = 0
+axioms ok: Elkies28.K28LocalizedSparseRow.smallNine_of_c1_dvd uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedSparseRow.outside_cancellation_of_prime_cover_with_small uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedSparseRow.raw_sum_zeroExtend_eval uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedSparseRow.sum_eq_sum_range_of_injective uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedSparseRow.decoded_raw_character_sum_zero_of_principal uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedSparseRow.Amod_mulVec_characterEvaluation_of_decoded_sparse_row uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28LocalizedSparseRow.decoded_raw_character_sum_zero_of_principal.{u_1} : ∀ {ι : Type u_1} [Fintype ι]
+  (χ : Elkies28.K28LocalizedMod2Characters.Character) (es : List Elkies28.PackedCSR.Entry) (a b : ℤ)
+  (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {Elkies28.K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Elkies28.K28RootDatum.Datum) (retained : ι → Fin 92638),
+      (∀ (j : ι), Elkies28.K28OrdinaryPresentation.ordinaryPrime (retained j) = (datum j).primeIdeal) →
+        (Function.Injective fun j => Elkies28.K28OrdinaryPresentation.ordinaryPrime (retained j)) →
+          (∀ (j : ι), Elkies28.K28RowSixteen.scaledRaw a b ∈ (datum j).primeIdeal.asIdeal) →
+            (∀ (j : ι), ¬↑(datum j).rationalPrime ∣ b) →
+              (∀ {p : ℕ},
+                  Nat.Prime p → p ∣ N → Elkies28.K28LocalizedSparseRow.SmallNine p ∨ ∃ j, p = (datum j).rationalPrime) →
+                (∀ (j : ι),
+                    Elkies28.PackedCSR.lookup es ↑(FullData.keep (retained j)) =
+                      (Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) (datum j).primeIdeal) →
+                  (∀ (c : Fin 92945),
+                      Elkies28.PackedCSR.lookup es ↑c ≠ 0 →
+                        (c ∉ Set.range fun j => FullData.keep (retained j)) →
+                          ∃ p,
+                            Nat.Prime p ∧
+                              Elkies28.K28NormParity.below (Elkies28.K28OrdinaryPresentation.rawPrime c) = p ∧
+                                Elkies28.K28LocalizedSparseRow.SmallNine p) →
+                    ∑ c,
+                        Elkies28.PackedCSR.lookup es ↑c •
+                          Elkies28.K28LocalizedPrincipalRelations.primeCharacter χ
+                            (Elkies28.K28OrdinaryPresentation.rawPrime c) =
+                      0
+theorem Elkies28.K28LocalizedSparseRow.Amod_mulVec_characterEvaluation_of_decoded_sparse_row.{u_1} : ∀ {ι : Type u_1}
+  [Fintype ι] (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {Elkies28.K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Elkies28.K28RootDatum.Datum) (retained : ι → Fin 92638),
+      (∀ (j : ι), Elkies28.K28OrdinaryPresentation.ordinaryPrime (retained j) = (datum j).primeIdeal) →
+        (Function.Injective fun j => Elkies28.K28OrdinaryPresentation.ordinaryPrime (retained j)) →
+          (∀ (j : ι), Elkies28.K28RowSixteen.scaledRaw a b ∈ (datum j).primeIdeal.asIdeal) →
+            (∀ (j : ι), ¬↑(datum j).rationalPrime ∣ b) →
+              (∀ {p : ℕ},
+                  Nat.Prime p → p ∣ N → Elkies28.K28LocalizedSparseRow.SmallNine p ∨ ∃ j, p = (datum j).rationalPrime) →
+                ∀ (i : Fin 149155) (es : List Elkies28.PackedCSR.Entry),
+                  Elkies28.PackedCSR.decode 131072 32 (FullData.rowCode ↑i) = es →
+                    (∀ (j : ι),
+                        Elkies28.PackedCSR.lookup es ↑(FullData.keep (retained j)) =
+                          (Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) (datum j).primeIdeal) →
+                      (∀ (c : Fin 92945),
+                          Elkies28.PackedCSR.lookup es ↑c ≠ 0 →
+                            (c ∉ Set.range fun j => FullData.keep (retained j)) →
+                              ∃ p,
+                                Nat.Prime p ∧
+                                  Elkies28.K28NormParity.below (Elkies28.K28OrdinaryPresentation.rawPrime c) = p ∧
+                                    Elkies28.K28LocalizedSparseRow.SmallNine p) →
+                        ∀ (χ : Elkies28.K28LocalizedMod2Characters.Character),
+                          Elkies28.K28TwoLocal.Amod.mulVec (Elkies28.K28LocalizedMod2Characters.characterEvaluation χ)
+                              i =
+                            0
+'Elkies28.K28LocalizedSparseRow.decoded_raw_character_sum_zero_of_principal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28LocalizedSparseRow.Amod_mulVec_characterEvaluation_of_decoded_sparse_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

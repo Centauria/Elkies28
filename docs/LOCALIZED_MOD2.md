@@ -206,6 +206,22 @@ not the prefix family. Any resulting kernel theorem must use its actual rows;
 any ordinary relation reduction must recognize the scalar tail by source-row
 value, not by selected-family index.
 
+`proof/K28LocalizedSparseRow.lean` proves a reusable **decoded-row** consumer,
+without requiring an ordinary integer relation. Its actual output is
+`∀ χ, Amod.mulVec (characterEvaluation χ) i = 0`. The inputs are the literal
+signed-CSR decode, an exact principal scaledRaw ideal norm, selected retained
+primes identified with genuine datum ideals and valuations, finite selected
+prime injectivity, and a complete norm-prime cover. Every other nonzero raw
+entry must have an actual small-rational-fibre witness; being dropped by `keep`
+is not a cancellation proof. The ordinary principal relation is used only after
+those facts, directly in the localized mod-two character evaluation. The whole
+module and its six strict assertions passed independently, with only the
+standard three axioms. These are theorem-level inputs, not hidden assumptions
+that a whole family of rows has already been certified. No per-row arithmetic
+for the remaining certified family is inferred from this construction.
+`proof/K28LocalizedRawRelations.lean` also audits the genuine principal-valuation
+and raw-datum transport APIs, including the leading-coefficient correction.
+
 The bounded computation in
 `research/elkies28-rank/generation/short-class-discovery/` checked exact norms
 from the actual `(1,theta,eta)` basis for all 22 ordinary square-root ideals and
