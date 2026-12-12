@@ -39,8 +39,15 @@ formulas and both decimal products, with `ARITHMETIC_PROBE_RC=0`.
 `arithmetic-lead-replay.stdout.log`, and `arithmetic-lead-replay-result.txt`
 retain those actual results. The arithmetic facts use only the standard three
 axioms (or just `propext` for the two decimal products). The full row-one
-localized relation is a separate task: these artifacts do not claim it, or any
-ordinary modulo-square generation result, as established.
+localized relation was subsequently completed and independently replayed in
+`proof/K28LocalizedRowOne.lean`: `localizedRowOne` proves
+`∀ χ, Amod.mulVec (characterEvaluation χ) 1 = 0`. Its strict assertion uses
+only `propext`, `Classical.choice`, and `Quot.sound`. See the compact
+`research/elkies28-rank/generation/row-one/lead-replay.stdout.log` and result
+receipt. The remaining-obligation list below describes the data pilot before
+that completed semantic integration, not a still-unverified row-one theorem.
+This still proves no ordinary modulo-square generation result or remaining
+certified matrix row.
 
 ## Reproduction
 

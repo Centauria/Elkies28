@@ -241,7 +241,18 @@ three axioms. Its complete row-1 norm factorization includes the small-other
 prime 3, exponent 3 at 19, and thirteen larger selected primes; its residual
 cofactor is one. These facts do not themselves prove a row relation, identify a
 Krylov index with a source matrix row, or discharge the global generation
-obligation. The separate whole-row-1 Lean instantiation remains to be audited.
+obligation. `proof/K28LocalizedRowOne.lean` subsequently completed the whole
+source matrix row using those data. The lead replay returned
+`ROW_ONE_LEAD_RC=0`; `localizedRowOne` proves
+`∀ χ, Amod.mulVec (characterEvaluation χ) 1 = 0` with only the standard three
+axioms. This is a second genuine localized non-scalar row relation, not
+ordinary square generation or proof of the remaining certified family.
+`proof/K28PilotCertifiedRowIndices.lean` additionally proves that certified
+positions 11730 and 57766 select source rows 0 and 1 respectively, and
+`proof/K28PilotLocalizedRows.lean` proves the localized equations at those
+actual selected positions. Their complete lead replays returned zero, with the
+standard (or weaker pure literal) axiom sets. This is an actual two-member
+certificate for the certified family, not a claim for its other members.
 
 The bounded computation in
 `research/elkies28-rank/generation/short-class-discovery/` checked exact norms

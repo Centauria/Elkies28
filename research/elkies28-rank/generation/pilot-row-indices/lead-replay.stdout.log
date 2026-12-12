@@ -1,0 +1,10 @@
+theorem Elkies28.K28PilotIndices.certifiedRow_11730 : certifiedRow 11730 = 0
+theorem Elkies28.K28PilotIndices.certifiedRow_57766 : certifiedRow 57766 = 1
+theorem Elkies28.K28PilotIndices.sourceRow_11730_nonScalar : ↑(certifiedRow 11730) < 133640
+theorem Elkies28.K28PilotIndices.sourceRow_57766_nonScalar : ↑(certifiedRow 57766) < 133640
+theorem Elkies28.K28PilotIndices.sourceRow_pilots_distinct : certifiedRow 11730 ≠ certifiedRow 57766
+axioms ok: Elkies28.K28PilotIndices.certifiedRow_11730 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28PilotIndices.certifiedRow_57766 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28PilotIndices.sourceRow_11730_nonScalar uses [propext, Quot.sound]
+axioms ok: Elkies28.K28PilotIndices.sourceRow_57766_nonScalar uses [propext, Quot.sound]
+axioms ok: Elkies28.K28PilotIndices.sourceRow_pilots_distinct uses [propext, Quot.sound]

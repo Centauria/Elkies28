@@ -1,0 +1,175 @@
+axioms ok: Elkies28.RowOneSupportProbe.support_partition uses [propext, Classical.choice, Quot.sound]
+theorem Elkies28.RowOneSupportProbe.support_partition : ∀ e ∈ entries,
+  (∃ j, e.1 = ↑(FullData.keep (retained j))) ∨ ∃ j, e.1 = ↑(bad j) :=
+fun e he =>
+  Or.casesOn
+    (Eq.mp
+      (Eq.trans support_partition._simp_2
+        (congrArg (Or (e = (0, 2)))
+          (Eq.trans support_partition._simp_2
+            (congrArg (Or (e = (1, 21)))
+              (Eq.trans support_partition._simp_2
+                (congrArg (Or (e = (2, 2)))
+                  (Eq.trans support_partition._simp_2
+                    (congrArg (Or (e = (6, 5)))
+                      (Eq.trans support_partition._simp_2
+                        (congrArg (Or (e = (8, 5)))
+                          (Eq.trans support_partition._simp_2
+                            (congrArg (Or (e = (9, 3)))
+                              (Eq.trans support_partition._simp_2
+                                (congrArg (Or (e = (10, 5)))
+                                  (Eq.trans support_partition._simp_2
+                                    (congrArg (Or (e = (12, 5)))
+                                      (Eq.trans support_partition._simp_2
+                                        (congrArg (Or (e = (13, 3)))
+                                          (Eq.trans support_partition._simp_2
+                                            (congrArg (Or (e = (14, 2)))
+                                              (Eq.trans support_partition._simp_2
+                                                (congrArg (Or (e = (25, 2)))
+                                                  (Eq.trans support_partition._simp_2
+                                                    (congrArg (Or (e = (41, 2)))
+                                                      (Eq.trans support_partition._simp_2
+                                                        (congrArg (Or (e = (92, 2)))
+                                                          (Eq.trans support_partition._simp_2
+                                                            (congrArg (Or (e = (113, 2)))
+                                                              (Eq.trans support_partition._simp_2
+                                                                (congrArg (Or (e = (215, 2)))
+                                                                  (Eq.trans support_partition._simp_2
+                                                                    (congrArg (Or (e = (355, 2)))
+                                                                      (Eq.trans support_partition._simp_2
+                                                                        (congrArg (Or (e = (1387, 2)))
+                                                                          (Eq.trans support_partition._simp_2
+                                                                            (congrArg (Or (e = (2909, 2)))
+                                                                              (Eq.trans support_partition._simp_2
+                                                                                (congrArg (Or (e = (13346, 2)))
+                                                                                  (Eq.trans support_partition._simp_2
+                                                                                    (congrArg (Or (e = (15644, 2)))
+                                                                                      (Eq.trans
+                                                                                        support_partition._simp_2
+                                                                                        (congrArg (Or (e = (19120, 2)))
+                                                                                          (Eq.trans
+                                                                                            support_partition._simp_2
+                                                                                            (congrArg
+                                                                                              (Or (e = (32092, 2)))
+                                                                                              (Eq.trans
+                                                                                                support_partition._simp_2
+                                                                                                (Eq.trans
+                                                                                                  (congrArg
+                                                                                                    (Or
+                                                                                                      (e = (51875, 2)))
+                                                                                                    support_partition._simp_3)
+                                                                                                  (or_false
+                                                                                                    (e =
+                                                                                                      (51875,
+                                                                                                        2)))))))))))))))))))))))))))))))))))))))))))))))))
+      he)
+    (fun h => Eq.symm h ▸ Or.inr (Exists.intro 0 rfl)) fun h =>
+    Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 1 rfl)) fun h =>
+      Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 2 rfl)) fun h =>
+        Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 3 rfl)) fun h =>
+          Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 4 rfl)) fun h =>
+            Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 5 rfl)) fun h =>
+              Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 6 rfl)) fun h =>
+                Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 7 rfl)) fun h =>
+                  Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 8 rfl)) fun h =>
+                    Or.casesOn h (fun h => Eq.symm h ▸ Or.inr (Exists.intro 9 rfl)) fun h =>
+                      Or.casesOn h
+                        (fun h =>
+                          Eq.symm h ▸
+                            Or.inl
+                              (Exists.intro 0
+                                (Eq.mpr (id (congrArg (fun _a => (25, 2).1 = ↑_a) (keep_eq 0))) (Eq.refl (25, 2).1))))
+                        fun h =>
+                        Or.casesOn h
+                          (fun h =>
+                            Eq.symm h ▸
+                              Or.inl
+                                (Exists.intro 1
+                                  (Eq.mpr (id (congrArg (fun _a => (41, 2).1 = ↑_a) (keep_eq 1))) (Eq.refl (41, 2).1))))
+                          fun h =>
+                          Or.casesOn h
+                            (fun h =>
+                              Eq.symm h ▸
+                                Or.inl
+                                  (Exists.intro 2
+                                    (Eq.mpr (id (congrArg (fun _a => (92, 2).1 = ↑_a) (keep_eq 2)))
+                                      (Eq.refl (92, 2).1))))
+                            fun h =>
+                            Or.casesOn h
+                              (fun h =>
+                                Eq.symm h ▸
+                                  Or.inl
+                                    (Exists.intro 3
+                                      (Eq.mpr (id (congrArg (fun _a => (113, 2).1 = ↑_a) (keep_eq 3)))
+                                        (Eq.refl (113, 2).1))))
+                              fun h =>
+                              Or.casesOn h
+                                (fun h =>
+                                  Eq.symm h ▸
+                                    Or.inl
+                                      (Exists.intro 4
+                                        (Eq.mpr (id (congrArg (fun _a => (215, 2).1 = ↑_a) (keep_eq 4)))
+                                          (Eq.refl (215, 2).1))))
+                                fun h =>
+                                Or.casesOn h
+                                  (fun h =>
+                                    Eq.symm h ▸
+                                      Or.inl
+                                        (Exists.intro 5
+                                          (Eq.mpr (id (congrArg (fun _a => (355, 2).1 = ↑_a) (keep_eq 5)))
+                                            (Eq.refl (355, 2).1))))
+                                  fun h =>
+                                  Or.casesOn h
+                                    (fun h =>
+                                      Eq.symm h ▸
+                                        Or.inl
+                                          (Exists.intro 6
+                                            (Eq.mpr (id (congrArg (fun _a => (1387, 2).1 = ↑_a) (keep_eq 6)))
+                                              (Eq.refl (1387, 2).1))))
+                                    fun h =>
+                                    Or.casesOn h
+                                      (fun h =>
+                                        Eq.symm h ▸
+                                          Or.inl
+                                            (Exists.intro 7
+                                              (Eq.mpr (id (congrArg (fun _a => (2909, 2).1 = ↑_a) (keep_eq 7)))
+                                                (Eq.refl (2909, 2).1))))
+                                      fun h =>
+                                      Or.casesOn h
+                                        (fun h =>
+                                          Eq.symm h ▸
+                                            Or.inl
+                                              (Exists.intro 8
+                                                (Eq.mpr (id (congrArg (fun _a => (13346, 2).1 = ↑_a) (keep_eq 8)))
+                                                  (Eq.refl (13346, 2).1))))
+                                        fun h =>
+                                        Or.casesOn h
+                                          (fun h =>
+                                            Eq.symm h ▸
+                                              Or.inl
+                                                (Exists.intro 9
+                                                  (Eq.mpr (id (congrArg (fun _a => (15644, 2).1 = ↑_a) (keep_eq 9)))
+                                                    (Eq.refl (15644, 2).1))))
+                                          fun h =>
+                                          Or.casesOn h
+                                            (fun h =>
+                                              Eq.symm h ▸
+                                                Or.inl
+                                                  (Exists.intro 10
+                                                    (Eq.mpr (id (congrArg (fun _a => (19120, 2).1 = ↑_a) (keep_eq 10)))
+                                                      (Eq.refl (19120, 2).1))))
+                                            fun h =>
+                                            Or.casesOn h
+                                              (fun h =>
+                                                Eq.symm h ▸
+                                                  Or.inl
+                                                    (Exists.intro 11
+                                                      (Eq.mpr
+                                                        (id (congrArg (fun _a => (32092, 2).1 = ↑_a) (keep_eq 11)))
+                                                        (Eq.refl (32092, 2).1))))
+                                              fun h =>
+                                              Eq.symm h ▸
+                                                Or.inl
+                                                  (Exists.intro 12
+                                                    (Eq.mpr (id (congrArg (fun _a => (51875, 2).1 = ↑_a) (keep_eq 12)))
+                                                      (Eq.refl (51875, 2).1)))

@@ -1,0 +1,23 @@
+proof/K28LocalizedRowOne.lean:209:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [hp.dvd_mul, prime_dvd_pow_eq hp (q := 2) (n := 10) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 5) (n := 3) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 7) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 11) (n := 1) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 13) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 17) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 19) (n := 1) (by norm_num) (by decide), or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+axioms ok: Elkies28.K28LocalizedRowOne.rowOneOrdinaryPrime_eq uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedRowOne.localizedRowOne uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedRowOne.pivotCandidate57766_sourceRow_one uses []
+theorem Elkies28.K28LocalizedRowOne.localizedRowOne : ∀ (χ : Character), Amod.mulVec (characterEvaluation χ) 1 = 0 :=
+fun χ =>
+  K28LocalizedFiniteSparseSupport.Amod_mulVec_characterEvaluation_of_finite_bad_support a1 b1 hab1 rowOneNormNat
+    absNorm_scaled rowOneDatum rowOneRetained rowOneOrdinaryPrime_eq ordinary_injective datum_mem cert_hb
+    (fun {p} => smallNine_cover) 1 rowOneEntries rowOne_decode selected_coeff rowOneBad rowOneBadPrime
+    rowOneBad_certified rowOneEntries_bound rowOneEntries_support χ
+theorem Elkies28.K28LocalizedRowOne.pivotCandidate57766_sourceRow_one : KrylovData.pivotRow 57766 = 1 :=
+pivotCandidate57766_sourceRow_one._proof_1

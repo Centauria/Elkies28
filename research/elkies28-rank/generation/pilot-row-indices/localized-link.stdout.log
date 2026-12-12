@@ -1,0 +1,11 @@
+theorem Elkies28.K28PilotLocalizedRows.localizedRowZero_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 11730) = 0
+theorem Elkies28.K28PilotLocalizedRows.localizedRowOne_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 57766) = 0
+theorem Elkies28.K28PilotLocalizedRows.localizedRows_at_pilotPositions : ∀ (χ : Character) (j : Fin 2),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow (pilotPositions j)) = 0
+axioms ok: Elkies28.K28PilotLocalizedRows.localizedRowZero_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28PilotLocalizedRows.localizedRowOne_at_certifiedIndex uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28PilotLocalizedRows.localizedRows_at_pilotPositions uses [propext, Classical.choice, Quot.sound]

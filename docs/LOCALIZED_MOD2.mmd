@@ -36,11 +36,15 @@ flowchart TD
   Gen --> Delta --> ZeroEnd
   Cert["已证：真实pivot/residual选定核=完整mod2核；scalar尾按真实源索引消去"]:::done
   Cert --> Rows
-  FirstRow["已证：第一条complete nonscalar localized row"]:::done
+  FirstRows["已证：源行0与1的完整localized非scalar关系"]:::done
+  PilotIdx["已证：11730 ↦ 源行0；57766 ↦ 源行1"]:::done
+  PilotCases["已证：两个真certified选行局部化关系（仅两个）"]:::done
   OrdGen["未证：真实ordinaryPiModTwo ordinaryPrime满射"]:::todo
   GenTransport["已证：ordinary mod2满射 ⇒ localized evaluation kernel=底"]:::conditional
   OrdGen --> GenTransport --> Delta
-  FirstRow -. "仅一行，不是所需family" .-> Rows
+  FirstRows --> PilotCases
+  PilotIdx --> PilotCases
+  PilotCases -. "仅两个，不是所需family" .-> Rows
   Lower --> Target
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
