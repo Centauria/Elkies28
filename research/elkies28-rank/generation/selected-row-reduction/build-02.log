@@ -1,0 +1,66 @@
+def Elkies28.K28SelectedRowReduction.selectedRow : Fin 92618 → Fin 149155
+def Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations : Prop
+theorem Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations_tail : ∀ (k : Fin 92618),
+  77103 ≤ ↑k →
+    Elkies28.K28OrdinaryPresentation.ordinaryPi (FullData.A.row (Elkies28.K28SelectedRowReduction.selectedRow k)) = 0
+theorem Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations_of_prefix : (∀ (k : Fin 92618),
+    ↑k < 77103 →
+      Elkies28.K28OrdinaryPresentation.ordinaryPi (FullData.A.row (Elkies28.K28SelectedRowReduction.selectedRow k)) =
+        0) →
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations
+def Elkies28.K28SelectedRowReduction.S : Matrix (Fin 92618) (Fin 92638) (ZMod 2)
+theorem Elkies28.K28SelectedRowReduction.selected_S_mulVec_characterEvaluation : ∀
+  (χ : Elkies28.K28LocalizedMod2Characters.Character),
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations →
+    Elkies28.K28SelectedRowReduction.S.mulVec (Elkies28.K28LocalizedMod2Characters.characterEvaluation χ) = 0
+theorem Elkies28.K28SelectedRowReduction.localizedRowRelations_of_selectedRows : (∀ (x : Fin 92638 → ZMod 2),
+    Elkies28.K28SelectedRowReduction.S.mulVec x = 0 → Elkies28.K28TwoLocal.Amod.mulVec x = 0) →
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations → Elkies28.K28LocalizedRows.localizedRowRelations
+theorem Elkies28.K28SelectedRowReduction.characterEvaluation_range_le_Nrange_of_selectedRows : (∀
+    (x : Fin 92638 → ZMod 2),
+    Elkies28.K28SelectedRowReduction.S.mulVec x = 0 → Elkies28.K28TwoLocal.Amod.mulVec x = 0) →
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations →
+    Elkies28.K28LocalizedMod2Characters.characterEvaluation.range ≤ Elkies28.K28TwoLocal.Nmod.mulVecLin.range
+theorem Elkies28.K28SelectedRowReduction.finrank_V0_le_fifteen_add_evaluationKernel_of_selectedRows : (∀
+    (x : Fin 92638 → ZMod 2),
+    Elkies28.K28SelectedRowReduction.S.mulVec x = 0 → Elkies28.K28TwoLocal.Amod.mulVec x = 0) →
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations →
+    Module.finrank (ZMod 2) Elkies28.K28LocalizedMod2Characters.ModTwoClassGroup ≤
+      15 + Module.finrank (ZMod 2) ↥Elkies28.K28LocalizedMod2Characters.characterEvaluation.ker
+theorem Elkies28.K28SelectedRowReduction.rank_elkies28_le_twenty_eight_add_evaluationKernel_of_selectedRows : (∀
+    (x : Fin 92638 → ZMod 2),
+    Elkies28.K28SelectedRowReduction.S.mulVec x = 0 → Elkies28.K28TwoLocal.Amod.mulVec x = 0) →
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point ≤
+      28 + Module.finrank (ZMod 2) ↥Elkies28.K28LocalizedMod2Characters.characterEvaluation.ker
+theorem Elkies28.K28SelectedRowReduction.rank_elkies28_of_selectedRows_and_zero_evaluationKernel : (∀
+    (x : Fin 92638 → ZMod 2),
+    Elkies28.K28SelectedRowReduction.S.mulVec x = 0 → Elkies28.K28TwoLocal.Amod.mulVec x = 0) →
+  Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations →
+    Elkies28.K28LocalizedMod2Characters.characterEvaluation.ker = ⊥ →
+      Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+axioms ok: Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations_tail uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.selectedRowsOrdinaryRelations_of_prefix uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.selected_S_mulVec_characterEvaluation uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.localizedRowRelations_of_selectedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.characterEvaluation_range_le_Nrange_of_selectedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.finrank_V0_le_fifteen_add_evaluationKernel_of_selectedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.rank_elkies28_le_twenty_eight_add_evaluationKernel_of_selectedRows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28SelectedRowReduction.rank_elkies28_of_selectedRows_and_zero_evaluationKernel uses [propext,
+ Classical.choice,
+ Quot.sound]
+ACTUAL_EXIT_CODE=0
