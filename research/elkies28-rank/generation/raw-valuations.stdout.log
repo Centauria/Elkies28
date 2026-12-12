@@ -1,0 +1,44 @@
+theorem Elkies28.K28LocalizedRawRelations.rawPrincipalExponents_eq_scaledRawExponents_sub_count_c1Unit : ∀ (a b : ℤ)
+  (hab : a ≠ 0 ∨ b ≠ 0) (v : HeightOneSpectrum (𝓞 K28Cubic.K)),
+  (Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) v =
+    (Elkies28.K28RawPrincipalRelations.scaledRawExponents a b hab) v -
+      FractionalIdeal.count K28Cubic.K v
+        ((FractionalIdeal.spanSingleton (𝓞 K28Cubic.K)⁰) ↑Elkies28.K28RawPrincipalRelations.c1Unit)
+theorem Elkies28.K28LocalizedRawRelations.rawPrime_ofDatum_of_mem : ∀ (d : Elkies28.K28RootDatum.Datum),
+  Elkies28.K28Column.ofDatum d ∈ Elkies28.K28OrdinaryPresentation.rawData →
+    ∀ (i : Fin 92945), d.rawColumn = ↑i → Elkies28.K28OrdinaryPresentation.rawPrime i = d.primeIdeal
+'Elkies28.K28LocalizedRawRelations.rawPrincipalExponents_eq_scaledRawExponents_sub_count_c1Unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28LocalizedRawRelations.rawPrime_ofDatum_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28LocalizedRawRelations.ordinaryPi_eq_zero_of_principalExponents_eq_finsupp : ∀
+  (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)),
+  (∀ (j : Fin 92638), Elkies28.K28OrdinaryPresentation.ordinaryPrime j = prime j) →
+    ∀ (row : Fin 92638 → ℤ) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0),
+      Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab =
+          Elkies28.K28UniversalPrincipalRelations.finiteExponents prime row →
+        Elkies28.K28OrdinaryPresentation.ordinaryPi row = 0
+theorem Elkies28.K28LocalizedRawRelations.ordinaryPi_eq_zero_of_principalExponents_eq : ∀
+  (prime : Fin 92638 → HeightOneSpectrum (𝓞 K28Cubic.K)),
+  (∀ (j : Fin 92638), Elkies28.K28OrdinaryPresentation.ordinaryPrime j = prime j) →
+    ∀ (row : Fin 92638 → ℤ) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0),
+      (∀ v ∉ Set.range prime, (Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) v = 0) →
+        Function.Injective prime →
+          (∀ (j : Fin 92638), row j = (Elkies28.K28RawPrincipalRelations.rawPrincipalExponents a b hab) (prime j)) →
+            Elkies28.K28OrdinaryPresentation.ordinaryPi row = 0
+'Elkies28.K28LocalizedRawRelations.ordinaryPi_eq_zero_of_principalExponents_eq_finsupp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28LocalizedRawRelations.ordinaryPi_eq_zero_of_principalExponents_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedRawRelations.rawPrincipalExponents_eq_scaledRawExponents_sub_count_c1Unit uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedRawRelations.rawPrime_ofDatum_of_mem uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedRawRelations.ordinaryPi_eq_zero_of_principalExponents_eq_finsupp uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedRawRelations.ordinaryPi_eq_zero_of_principalExponents_eq uses [propext,
+ Classical.choice,
+ Quot.sound]
