@@ -10,7 +10,8 @@ def verify(matrix, weights, raw, unit_input):
         assert 0<=i<149155 and len(x)<600 and len(y)<600 and (int(x,16) or int(y,16))
         assert i not in wi
         wi[i]=int(x,16),int(y,16)
-    # Use a second ordering of accumulations from the producer's tape reversal.    residuals=[[] for _ in range(92638)]
+    # Use a second ordering of accumulations from the producer's tape reversal.
+    residuals=[[] for _ in range(92638)]
     with matrix.open(encoding='ascii') as stream:
         assert stream.readline().split()==['149155','92638']
         nnz=0

@@ -19,6 +19,13 @@ branches above every norm and index denominator. It checks fractional field
 norm identities and zero total valuation at every finite place. The units are
 not the arbitrary field elements from a single ideal principalization.
 
+`log_rank.py` uses 800-bit dyadic rational root isolations and a strengthened
+`atanh` truncation tail to enclose all four independent first-coordinate logs
+and their two-by-two determinant strictly away from zero. It explicitly sets
+the precision in `log_bounds`' own function globals and checks those settings.
+This proves logarithmic rank two, not that these units saturate the full
+Dirichlet unit lattice.
+
 `independent_check.py` reads the finite-place receipt, then recomputes the six
 products at three independently authenticated raw residue coordinates. It
 checks each product is nonzero, norm 1, and not the rational unit 1. This is only
@@ -37,7 +44,8 @@ Provide native PARI/GP 2.18.1 and a new private output directory:
 
 Python 3.12, standard library only. The driver runs the actual Lean signed
 matrix export, independent decoded comparison, pair expansion, exact matrix
-column authentication, PARI finite-place proof and the separate residue check.
+column authentication, PARI finite-place proof, the separate residue check and
+the exact dyadic logarithmic-rank check.
 It writes all receipts and arithmetic output into the new output directory.
 Nothing class-certificate related is inferred from `bnfinit`/`bnfcertify`.
 
@@ -45,7 +53,8 @@ Nothing class-certificate related is inferred from `bnfinit`/`bnfcertify`.
 
 The pair is a candidate unit plane, not a proven fundamental system. No exact
 full-unit index, true regulator, ordinary class number, full odd-primary
-presentation or hrows/hpi-free kernel theorem follows. The archimedean rank
-still needs independent proof. Earlier low-precision geometric-product logs
-included zeros and could not certify this pair's real logarithmic rank; those
-candidate calculations are not accepted by the replay.
+presentation or hrows/hpi-free kernel theorem follows. Earlier low-precision
+geometric-product logs included zeros and did not certify this pair. A separate
+private copying-scale error in diagnostic scripts was corrected; the accepted
+800-bit stage now proves the actual two-unit logarithmic rank without relying
+on those approximate products.

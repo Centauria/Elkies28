@@ -1,6 +1,6 @@
 # ShortUnitCertificate result — bounded component
 
-**PARTIAL: two explicit weighted finite-place vanishing pairs are authenticated by external arithmetic; their archimedean logarithmic rank and full-unit index remain NOT YET proved.**
+**PARTIAL: the two explicit weighted field units have certified logarithmic rank two; their full-unit index, the true regulator and the ordinary class number remain NOT YET proved.**
 
 ## Actual witness produced
 
@@ -66,6 +66,30 @@ The latest root also reran the source GP component independently against
 UTC `2026-12-12T15:27:11.044262+00:00`–`2026-12-12T15:28:25.515577+00:00`,
 peak `103.65234375 MiB`.
 
+### Final root replay including exact logarithmic rank
+
+The final independently reviewed driver was rerun as job
+`pwsh-90d6614f6a1c4ea7`, exit 0, with private transcript
+`.scratch/k28-short-unit-certificate-public-09.txt`. The exact command differs
+from above only in the fresh output directory `...-public-09`. Export,
+independent decoding and comparison use UTC
+`2026-12-12T17:57:43.563854+00:00` to `2026-12-12T17:58:15.547724+00:00`;
+the child peaks are respectively 11.94921875, 5.31640625 and 5.31640625 MiB.
+The exact PARI finite-place check runs UTC
+`2026-12-12T17:58:19.132813+00:00`–`2026-12-12T17:59:13.826485+00:00`,
+exit 0, empty stderr and peak 103.5078125 MiB. The complete transcript ends
+UTC `2026-12-12T17:59:51.906376+00:00` with the one controlled terminal marker
+`SHORT_UNIT_CERTIFICATE_COMPLETE exact finite valuations=0 and rank=2; this is not a full unit or class-number certificate`.
+It includes the corrected all-row residual checker, the split-prime negative
+control, exact rank bounds, raw dyadic-output acceptance and reconstruction of
+their enclosures. This is not a cold rebuild or an exact unit-index certificate.
+
+An intermediate run threw `NameError` after a comment and the residual array
+were accidentally merged on one source line; a later run correctly rejected
+stdout-only label assertions against the raw dyadic data file. Both failures
+are superseded by the complete public-09 source replay, not counted as success
+receipts. There was no finished public-08 replay of this current driver.
+
 ## Corrected producer/checker errors (not arithmetic success receipts)
 
 Early development versions mistook the 96 extra-row selection for all 56517
@@ -83,13 +107,36 @@ scripts changed a copied global precision but their imported
 The very small printed numbers were therefore mislabelled raw scales and are
 not evidence of logarithmic rank collapse (nor of independence). Any later
 success must set the globals in the defining module and independently check
-the scale and residuals; no such success is recorded here.
+the scale and residuals. These ad-hoc experiments were superseded by the
+independently corrected and replayed 800-bit log stage below, not accepted as
+evidence for either zero or nonzero rank.
+
+## Exact rank result (after the newer public log stage)
+
+`log_rank.py` and the replay now enclose the four first-coordinate logarithms
+and their determinant with 800-bit exact integer dyadic intervals. Precision
+is explicitly installed in the defining module's function globals, and its
+analytic-series tail bound is strengthened and checked at that precision.
+
+- `log00,log01,log10,log11` absolute enclosures are respectively
+  `[1259888869197334917829643,1259888869197334917829644]*2^24`,
+  `[2080146708782977214583526,2080146708782977214583527]*2^23`,
+  `[1634159749292724557833594,1634159749292724557833595]*2^24`, and
+  `[1584316344453743532322213,1584316344453743532322214]*2^24`.
+- `subgroup_regulator` has absolute enclosure
+  `[1528509226852813063771127,1528509226852813063771128]*2^129`.
+
+The actual determinant is negative; its stated absolute enclosure is strictly
+away from zero. The full raw interval table is produced as `05-dyadic.txt`.
+A separate review reproduced these enclosures at 1600 and 3200 bits and found
+the intervals overlap. This establishes that the authenticated field units
+span a rank-two logarithmic subgroup, not that its index is one.
 
 ## NOT YET
 
-This is an algebraically explicit unit witness. It does not prove that the two
-units generate a finite-index subgroup pending exact archimedean-rank checking
-and scalar normalization, let alone that their index is 1. No fundamental unit
+This is an actual rank-two unit-plane witness. It does not identify its global
+scalar normalizations or saturation index, let alone show that its index is 1.
+No fundamental unit
 basis, exact regulator, ordinary class number, Lean numerical global index,
 complete odd-primary theorem or kernel equation is obtained. There is no new
 Lean public declaration in the corresponding unfinished abstract-unit
