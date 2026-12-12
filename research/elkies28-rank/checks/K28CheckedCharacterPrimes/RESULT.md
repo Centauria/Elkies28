@@ -1,0 +1,126 @@
+# Replay result: K28CheckedCharacterPrimes
+
+**Status: PASS for all requested finite local data, 2026-12-12.**
+
+## Checked artifact and counts
+
+- Public Lean source: `proof/K28CheckedCharacterPrimes.lean` (18,633 UTF-8 bytes).
+- Exactly **12** fixed rational primes and **36** `Elkies28.K28RootDatum.Datum` records.
+- Exactly **12** private kernel-checked primality proofs and **12** private exponent-avoidance proofs; each is reused by the three roots of its prime.
+- Exactly **39** public declarations were audited: `checkedCharacter000` through `checkedCharacter035`, `asPrimeLocalCharacter`, `integralUnitEval_asPrimeLocalCharacter`, and `asPrimeLocalCharacter_prime`.
+- All **39** `#print sig` outputs, all **39** raw `#print axioms` outputs, and all **39** `assert_axioms_only` checks succeeded.
+- Every raw axiom list is exactly `[propext, Classical.choice, Quot.sound]`.
+- Python independently checked every primality verdict, split, raw cubic evaluation, model-change identity, leading-coefficient nonvanishing, and exponent-norm nondivisibility before comparing the generated Lean bytes.
+- The first three records equal the verified seed. No additional prime search or expensive character-production pass was run.
+
+## Complete datum values
+
+Root order within each prime is the producer's normalized sorted `split_h` output. `r` is `translatedRoot`; `raw` is `rawRoot`.
+
+| declaration | tag | prime | raw | r |
+| --- | ---: | ---: | ---: | ---: |
+| checkedCharacter000 | 92945 | 1000001137 | 409843035 | 250736061 |
+| checkedCharacter001 | 92946 | 1000001137 | 794346149 | 761205342 |
+| checkedCharacter002 | 92947 | 1000001137 | 349313138 | 988060871 |
+| checkedCharacter003 | 92948 | 1000001617 | 42934480 | 9992158 |
+| checkedCharacter004 | 92949 | 1000001617 | 128123132 | 238581922 |
+| checkedCharacter005 | 92950 | 1000001617 | 806776647 | 751427537 |
+| checkedCharacter006 | 92951 | 1000001773 | 525583487 | 30590451 |
+| checkedCharacter007 | 92952 | 1000001773 | 931319679 | 484275403 |
+| checkedCharacter008 | 92953 | 1000001773 | 210443140 | 485135919 |
+| checkedCharacter009 | 92954 | 1000002937 | 50546347 | 605879582 |
+| checkedCharacter010 | 92955 | 1000002937 | 611526521 | 671805963 |
+| checkedCharacter011 | 92956 | 1000002937 | 235387169 | 722320329 |
+| checkedCharacter012 | 92957 | 1000003309 | 409216421 | 296982305 |
+| checkedCharacter013 | 92958 | 1000003309 | 626360994 | 703397019 |
+| checkedCharacter014 | 92959 | 1000003309 | 461018871 | 999627294 |
+| checkedCharacter015 | 92960 | 1000003621 | 608000688 | 403690165 |
+| checkedCharacter016 | 92961 | 1000003621 | 861534275 | 753933599 |
+| checkedCharacter017 | 92962 | 1000003621 | 653726386 | 842383478 |
+| checkedCharacter018 | 92963 | 1000003777 | 55631473 | 340332466 |
+| checkedCharacter019 | 92964 | 1000003777 | 826760581 | 795540249 |
+| checkedCharacter020 | 92965 | 1000003777 | 945933425 | 864134839 |
+| checkedCharacter021 | 92966 | 1000003957 | 223080086 | 538589269 |
+| checkedCharacter022 | 92967 | 1000003957 | 66428871 | 576832052 |
+| checkedCharacter023 | 92968 | 1000003957 | 853902972 | 884586593 |
+| checkedCharacter024 | 92969 | 1000004449 | 281354578 | 54867420 |
+| checkedCharacter025 | 92970 | 1000004449 | 713713728 | 328902125 |
+| checkedCharacter026 | 92971 | 1000004449 | 207483600 | 616234904 |
+| checkedCharacter027 | 92972 | 1000004497 | 990592659 | 225355018 |
+| checkedCharacter028 | 92973 | 1000004497 | 255919240 | 256791744 |
+| checkedCharacter029 | 92974 | 1000004497 | 534431471 | 517857735 |
+| checkedCharacter030 | 92975 | 1000004569 | 671558881 | 337021399 |
+| checkedCharacter031 | 92976 | 1000004569 | 721433167 | 809280580 |
+| checkedCharacter032 | 92977 | 1000004569 | 703517992 | 853707159 |
+| checkedCharacter033 | 92978 | 1000004857 | 418992668 | 3030290 |
+| checkedCharacter034 | 92979 | 1000004857 | 389203901 | 139118967 |
+| checkedCharacter035 | 92980 | 1000004857 | 88173595 | 857855600 |
+
+Tags 92945--92980 are fresh local-character tags, not indices into the existing 92945-column raw CSR. No raw table was extended or modified.
+
+## Actual final replay
+
+Environment: direct bundled **CPython 3.12.14**, standard library only; one sequential Lean process with `-j1`. From `D:\Spaces\Lean\Elkies28`, root ran the final public command:
+
+```text
+.venv/Scripts/python.exe -B research/elkies28-rank/checks/K28CheckedCharacterPrimes/replay.py --output .scratch/k28-checked-primes-public-final-20261212
+```
+
+Measured successful final run:
+
+| stage | seconds | direct-child peak RSS (MiB) |
+| --- | ---: | ---: |
+| fixed-prime arithmetic + generated-byte check | 0.144825 | 5.3125 |
+| fresh Lean elaboration, signatures, raw axioms, assertions | 28.161506 | 11.92578125 |
+| total replay wall time | 28.320879 | — |
+
+UTC start of generator: `2026-12-12T07:30:06.359877Z`; end of Lean:
+`2026-12-12T07:30:34.667942Z`. Wrapper exited 0 at
+`2026-12-12T07:30:34.6886247Z`.
+
+The generated bytes were exactly **18,633** bytes. The replay printed and parsed:
+
+```text
+STATIC_AUDIT_OK datums=36 primes=12 public_declarations=39 assert_without_hash=True
+GENERATE_CHECK_OK records=36 primes=12 bytes=18633
+LEAN_AUDIT_OK signatures=39 raw_axiom_reports=39 assert_axioms_only=39 allowed=[propext, Classical.choice, Quot.sound]
+REPLAY_OK primes=12 datums=36 public_declarations=39 generation_seconds=0.144825 lean_seconds=28.161506 total_seconds=28.320879
+```
+
+The complete successful transcript is privately retained at
+`.scratch/k28-checked-primes-public-final-20261212.stdout.txt`; the fresh object
+is in the supplied private output directory. No receipt, JSON manifest,
+generated object, or candidate cache is committed.
+
+## Independent review and cache boundary
+
+The public source was regenerated byte-for-byte from the actual cubic source
+and existing exact producer functions, then elaborated afresh from its public
+path. The audit parses every returned signature and raw axiom list, rather than
+trusting compilation alone.
+
+`lake env lean` uses existing imported `.olean` caches; it does not rebuild
+dependency sources. Separately, root added the checked-Datum and joint-cover
+entries to `lakefile.toml` and ran:
+
+```text
+LEAN_NUM_THREADS=4 lake build K28CheckedCharacterPrimes K28JointUnitCharacterCover K28ZModBinaryPower
+```
+
+This began at `2026-12-12T07:25:37.3203601Z` and ended at
+`2026-12-12T07:27:18.0176735Z`, exit 0. Lake freshly built all three explicitly
+requested modules, including the three public joint-cover assertions. Its
+21987-job count includes graph/cache traversal and is **not** a claim of a cold
+full-project build. The joint-cover code fixes separate character and unit
+index types and supplies the common unit coefficients before selecting any
+local character.
+
+The related three declarations in `K28ZModBinaryPower` together with its two
+data definitions have individually checked signatures, raw axiom output and
+`assert_axioms_only` results. Ordinary finite multiplications, not a forbidden
+native-decision shortcut or an enormous field enumeration, are used.
+
+
+## Claim boundary / explicit NOT YETs
+
+The passed result is only the displayed rational-prime/root and primitive/local-character certificate together with the stated global-unit/local-character evaluation hook. The following are **NOT YET** claimed or implied: new raw CSR entries, completeness of finite-character coverage, raw character-value replay, full ideal valuations or height-one ideal certification, actual class number, Elkies28 rank, ordinary generation, a complete unit basis, or a global class-group semantic conclusion.
