@@ -1,0 +1,6 @@
+theorem Elkies28.K28SmallFiveCertificate.keep_coord : ∀ (i : Fin 5),
+  FullData.keep (K28SmallFiveCertificate.coord i) = ⟨(K28SmallFiveCertificate.specialColumns i).rawColumn, ⋯⟩
+theorem Elkies28.K28SmallFiveCertificate.ordinaryPrime_coord : ∀ (i : Fin 5),
+  ordinaryPrime (K28SmallFiveCertificate.coord i) = (K28SmallFiveCertificate.specialColumns i).prime
+axioms ok: Elkies28.K28SmallFiveCertificate.keep_coord uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28SmallFiveCertificate.ordinaryPrime_coord uses [propext, Classical.choice, Quot.sound]

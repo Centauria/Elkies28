@@ -1,0 +1,40 @@
+flowchart TD
+  Target["未证：原始 rank_elkies28 = 28"]:::todo
+  Lower["已证：原始 rank ≥ 28"]:::done
+  B0["已证：真实非零实符号泛函消去一维"]:::done
+  B1["已证：g_S + 2 = g_S0"]:::done
+  Small["未证：g_S0 ≤ 15"]:::todo
+  SmallEnd["已证：g_S0 ≤ 15 → 原始 rank = 28"]:::conditional
+  Phi["真实Phi：小局部化mod2特征在保留素理想上取值"]:::done
+  A["矩阵已证：ker A_mod2 = im N，dim im N = 20"]:::done
+  Rows["未证：全部真实普通主行关系；scalar 15515已有"]:::todo
+  Raw["已证：五坐标保留/raw标识与真实raw素理想"]:::done
+  Places["已证：五个真实transported ordinary primes属于smallPlaces"]:::done
+  Minor["已证：实际五坐标Nmod限制秩至少5"]:::done
+  Five["已证：真实five_nsCertificate"]:::done
+  B2["已证：Rows + 真五限制 ⇒ g_S0 ≤ 15+δ"]:::conditional
+  Defect["已证：Rows + 真五限制 ⇒ 原始 rank ≤ 28+δ"]:::conditional
+  ZeroEnd["已证：Rows + 真五限制 + ker Phi=⊥ ⇒ 原始 rank = 28"]:::conditional
+  Gen["未证：retained primes生成真实小局部化mod2商"]:::todo
+  Delta["未证：相应 ker Phi = 底，即δ=0；不能由定义推出"]:::todo
+  Raw --> Places --> Five
+  Minor --> Five
+  Five --> B2
+  Phi --> B2
+  A --> B2
+  Rows --> B2
+  B2 --> Defect
+  B2 -- "还缺δ=0" --> Small
+  BuiltLower["实符号消维与真实dim W=2连接"]:::done
+  B0 --> BuiltLower
+  B1 --> BuiltLower
+  Small --> SmallEnd --> Target
+  Five --> ZeroEnd --> Target
+  Rows --> Defect
+  Rows --> ZeroEnd
+  Five --> Defect
+  Gen --> Delta --> ZeroEnd
+  Lower --> Target
+  classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
+  classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
+  classDef todo fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d;

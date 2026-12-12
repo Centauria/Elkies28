@@ -1,0 +1,36 @@
+typeclass inference of SeminormedRing took 185ms
+typeclass inference of SeminormedRing took 182ms
+theorem Elkies28.K28SmallFiveCertificate.keep_coord : ∀ (i : Fin 5),
+  FullData.keep (K28SmallFiveCertificate.coord i) = ⟨(K28SmallFiveCertificate.specialColumns i).rawColumn, ⋯⟩
+theorem Elkies28.K28SmallFiveCertificate.ordinaryPrime_coord : ∀ (i : Fin 5),
+  ordinaryPrime (K28SmallFiveCertificate.coord i) = (K28SmallFiveCertificate.specialColumns i).prime
+theorem Elkies28.K28SmallFiveCertificate.allFive_mem_smallPlaces : ∀ (i : Fin 5),
+  FactorRingTransport.factorHeightOneSpectrumEquiv_K28.symm (ordinaryPrime (K28SmallFiveCertificate.coord i)) ∈
+    LargeRamifiedFactorCover.smallPlaces
+theorem Elkies28.K28SmallFiveCertificate.allFive_characterEvaluation_zero : ∀ (χ : K28LocalizedMod2Characters.Character)
+  (i : Fin 5), K28LocalizedMod2Characters.characterEvaluation χ (K28SmallFiveCertificate.coord i) = 0
+cumulative profiling times:
+	.olean serialization 5.88ms
+	attribute application 5.55ms
+	declTypeLinter 11.4ms
+	elaboration 48.6ms
+	fix level params 0.101ms
+	instantiate metavars 0.0385ms
+	interpretation 0.0135ms
+	let-to-have transformation 0.0733ms
+	linting 42.7ms
+	module linting 1.61ms
+	parsing 2.26ms
+	process pre-definitions 3.01ms
+	share common exprs 0.73ms
+	tactic execution 42.3ms
+	tacticAnalysis 13.3ms
+	type checking 77.8ms
+	typeclass inference 597ms
+axioms ok: Elkies28.K28SmallFiveCertificate.keep_coord uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28SmallFiveCertificate.ordinaryPrime_coord uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28SmallFiveCertificate.allFive_mem_smallPlaces uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28SmallFiveCertificate.allFive_localizedModTwo_zero uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28SmallFiveCertificate.allFive_characterEvaluation_zero uses [propext,
+ Classical.choice,
+ Quot.sound]

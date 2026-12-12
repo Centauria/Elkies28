@@ -1,0 +1,21 @@
+theorem Elkies28.K28LocalizedFiveEndpoint.five_nsCertificate : NSmallRestrictionCertificate fiveRestriction
+theorem Elkies28.K28LocalizedFiveEndpoint.finrank_V0_le_fifteen_add_evaluationKernel_of_rows : (∀ (i : Fin 149155),
+    ordinaryPi (FullData.A.row i) = 0) →
+  Module.finrank (ZMod 2) ModTwoClassGroup ≤ 15 + Module.finrank (ZMod 2) ↥characterEvaluation.ker
+theorem Elkies28.K28LocalizedFiveEndpoint.rank_elkies28_le_twenty_eight_add_evaluationKernel_of_rows : (∀
+    (i : Fin 149155), ordinaryPi (FullData.A.row i) = 0) →
+  Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point ≤
+    28 + Module.finrank (ZMod 2) ↥characterEvaluation.ker
+theorem Elkies28.K28LocalizedFiveEndpoint.rank_elkies28_of_rows_and_zero_evaluationKernel : (∀ (i : Fin 149155),
+    ordinaryPi (FullData.A.row i) = 0) →
+  characterEvaluation.ker = ⊥ → Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+axioms ok: Elkies28.K28LocalizedFiveEndpoint.five_nsCertificate uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedFiveEndpoint.finrank_V0_le_fifteen_add_evaluationKernel_of_rows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedFiveEndpoint.rank_elkies28_le_twenty_eight_add_evaluationKernel_of_rows uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedFiveEndpoint.rank_elkies28_of_rows_and_zero_evaluationKernel uses [propext,
+ Classical.choice,
+ Quot.sound]

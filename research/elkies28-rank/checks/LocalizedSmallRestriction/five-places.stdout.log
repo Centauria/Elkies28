@@ -1,0 +1,3 @@
+theorem Elkies28.K28SmallFiveCertificate.allFive_mem_smallPlaces : ∀ (i : Fin 5),
+  factorHeightOneSpectrumEquiv_K28.symm (ordinaryPrime (coord i)) ∈ LargeRamifiedFactorCover.smallPlaces
+axioms ok: Elkies28.K28SmallFiveCertificate.allFive_mem_smallPlaces uses [propext, Classical.choice, Quot.sound]
