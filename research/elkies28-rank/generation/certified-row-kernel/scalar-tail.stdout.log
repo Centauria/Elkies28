@@ -1,0 +1,18 @@
+def Elkies28.K28CertifiedRowTail.certifiedNonScalarRowRelations : Prop
+theorem Elkies28.K28CertifiedRowTail.certifiedRowRelations_of_nonScalar : Elkies28.K28CertifiedRowTail.certifiedNonScalarRowRelations →
+  Elkies28.K28CertifiedRowKernel.certifiedRowRelations
+theorem Elkies28.K28CertifiedRowTail.finrank_V0_le_fifteen_of_nonScalar_and_ordinaryModTwo_surjective : Elkies28.K28CertifiedRowTail.certifiedNonScalarRowRelations →
+  Function.Surjective
+      ⇑(Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo Elkies28.K28OrdinaryPresentation.ordinaryPrime) →
+    Module.finrank (ZMod 2) Elkies28.K28LocalizedMod2Characters.ModTwoClassGroup ≤ 15
+theorem Elkies28.K28CertifiedRowTail.rank_elkies28_of_nonScalar_and_ordinaryModTwo_surjective : Elkies28.K28CertifiedRowTail.certifiedNonScalarRowRelations →
+  Function.Surjective
+      ⇑(Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo Elkies28.K28OrdinaryPresentation.ordinaryPrime) →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+axioms ok: Elkies28.K28CertifiedRowTail.certifiedRowRelations_of_nonScalar uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowTail.finrank_V0_le_fifteen_of_nonScalar_and_ordinaryModTwo_surjective uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28CertifiedRowTail.rank_elkies28_of_nonScalar_and_ordinaryModTwo_surjective uses [propext,
+ Classical.choice,
+ Quot.sound]
