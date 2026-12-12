@@ -2,6 +2,8 @@ name = "Elkies28"
 version = "0.1.0"
 defaultTargets = ["K28Audit.All"]
 
+jobServer = false
+
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
@@ -6392,6 +6394,13 @@ globs = [
   "K28LinearFactorNorm",
   "K28LiteralRowKernelCriterion",
   "K28LocalizationCompatibility",
+  "K28LocalizedDimensionAudit",
+  "K28LocalizedDimensionBridge",
+  "K28LocalizedMod2Bound",
+  "K28LocalizedMod2Characters",
+  "K28LocalizedNonScalarPilot",
+  "K28LocalizedPrimeTransport",
+  "K28LocalizedRankEndpoint",
   "K28MaximalBasis",
   "K28MaximalClosure",
   "K28MaximalOrder",
@@ -6785,6 +6794,10 @@ globs = [
   "K28RightKernelBounds",
   "K28RightKernelCore",
   "K28RightKernelIndep",
+  "K28RankEndpointAudit",
+  "K28RealKummerKill",
+  "K28RealSignClosure",
+  "K28SmallRestrictionCertificate",
   "K28RootDatum",
   "K28Row16ValuationAtom",
   "K28RowOKJoin",
