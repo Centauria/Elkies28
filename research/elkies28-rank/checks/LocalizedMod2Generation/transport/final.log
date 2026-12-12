@@ -1,0 +1,13 @@
+theorem Elkies28.K28OrdinaryRankGeneration.characterEvaluation_ker_eq_bot_of_ordinaryModTwo_surjective : Function.Surjective
+    ⇑(ordinaryPiModTwo ordinaryPrime) →
+  characterEvaluation.ker = ⊥
+theorem Elkies28.K28OrdinaryRankGeneration.rank_elkies28_of_rows_and_ordinaryModTwo_surjective : (∀ (i : Fin 149155),
+    K28OrdinaryPresentation.ordinaryPi (FullData.A.row i) = 0) →
+  Function.Surjective ⇑(ordinaryPiModTwo ordinaryPrime) →
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
+axioms ok: Elkies28.K28OrdinaryRankGeneration.characterEvaluation_ker_eq_bot_of_ordinaryModTwo_surjective uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28OrdinaryRankGeneration.rank_elkies28_of_rows_and_ordinaryModTwo_surjective uses [propext,
+ Classical.choice,
+ Quot.sound]

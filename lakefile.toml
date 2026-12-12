@@ -6428,6 +6428,7 @@ globs = [
   "K28ShortSquareRank",
   "K28SquareIdealPair",
   "K28ActualTwoTorsionShort",
+  "K28OrdinaryRankGeneration",
   "K28LocalizedTwoRowRelations",
   "K28MaximalBasis",
   "K28MaximalClosure",
