@@ -252,6 +252,14 @@ is claimed by this discovery.
    nullity calculation, ordinary two-torsion lower bound, or Minkowski
    factor-base far beyond the retained primes does not supply this generation.
 
+The focused review `research/elkies28-rank/generation/b5-square-torsion-review.md`
+rules out using the natural `C[2] → C/2C` map as a free generation theorem:
+for the cyclic group of order four it is zero. More generally its image sees
+only the elementary cyclic 2-primary summands. Even exhaustion of the 22
+explicit square-root classes would still require real retained representatives
+and control of higher 2-primary summands. This review supplies no K28
+generation or upper-bound theorem.
+
 The desired residual is `g(smallPlaces) ≤ 15`, not a finite-place functional
 masquerading as a real sign condition, and not `δ = 0` supplied as an
 assumption. See `research/elkies28-rank/generation/B5-generation-arithmetic.md`
