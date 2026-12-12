@@ -1,0 +1,16 @@
+proof/K28FirstRowRaw.lean:47:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28FirstRowRaw.lean:79:39: warning: This simp argument is unused:
+  smallRaw
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [smallRational]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+axioms ok: Elkies28.K28FirstRowRaw.first_raw_sum uses [propext, Classical.choice, Quot.sound]
