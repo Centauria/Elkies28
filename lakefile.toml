@@ -6398,6 +6398,7 @@ globs = [
   "K28LocalizedDimensionBridge",
   "K28LocalizedDefectEndpoint",
   "K28LocalizedFiveEndpoint",
+  "K28LocalizedFiniteSparseSupport",
   "K28LocalizedFirstNonScalarRow",
   "K28LocalizedFirstNonScalarRowSupport",
   "K28LocalizedObstruction",

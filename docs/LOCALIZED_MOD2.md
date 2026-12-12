@@ -221,6 +221,27 @@ that a whole family of rows has already been certified. No per-row arithmetic
 for the remaining certified family is inferred from this construction.
 `proof/K28LocalizedRawRelations.lean` also audits the genuine principal-valuation
 and raw-datum transport APIs, including the leading-coefficient correction.
+`proof/K28LocalizedFiniteSparseSupport.lean` further reduces the outside-support
+check to entries in the decoded CSR list. It proves that a nonzero lookup
+produces an actual list entry. Each entry must be either a selected retained
+raw coordinate or carry a real `below (rawPrime c)` small-prime witness.
+This avoids a 92945-way case enumeration but leaves every datum, valuation,
+norm and coefficient obligation explicit. All three declarations passed the
+lead's complete replay and standard-three-axiom assertions; no instance of
+this construction for the remaining certified family is thereby supplied.
+
+A bounded data pilot in `research/elkies28-rank/generation/row-cert-data/`
+examined only source rows 0 and 1 by their actual literal CSR data, with row 0
+as a positive control. For row 1 it found 23 signed raw entries, comprising ten
+SmallNine entries and thirteen selected retained datums, including raw 51875
+mapping to retained 51866. Its independent exact Python replay returned zero.
+The lead also directly proved the two exact algebraic norms and their ideal
+absolute norms in Lean: `IntegerLiteralsProbe.lean` passed with the standard
+three axioms. Its complete row-1 norm factorization includes the small-other
+prime 3, exponent 3 at 19, and thirteen larger selected primes; its residual
+cofactor is one. These facts do not themselves prove a row relation, identify a
+Krylov index with a source matrix row, or discharge the global generation
+obligation. The separate whole-row-1 Lean instantiation remains to be audited.
 
 The bounded computation in
 `research/elkies28-rank/generation/short-class-discovery/` checked exact norms

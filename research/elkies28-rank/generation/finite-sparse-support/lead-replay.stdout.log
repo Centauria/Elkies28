@@ -1,0 +1,35 @@
+theorem Elkies28.K28LocalizedFiniteSparseSupport.mem_of_lookup_ne_zero : ∀ {es : List Entry} {c : ℕ},
+  lookup es c ≠ 0 → ∃ e ∈ es, e.1 = c
+theorem Elkies28.K28LocalizedFiniteSparseSupport.smallRawCoordinate_of_finite_support.{u_1, u_2} : ∀ {ι : Type u_1}
+  {κ : Type u_2} (es : List Entry) (retained : ι → Fin 92638) (bad : κ → Fin 92945) (badPrime : κ → ℕ),
+  (∀ (j : κ), Nat.Prime (badPrime j) ∧ below (rawPrime (bad j)) = badPrime j ∧ SmallNine (badPrime j)) →
+    (∀ e ∈ es, e.1 < 92945) →
+      (∀ e ∈ es, (∃ j, e.1 = ↑(FullData.keep (retained j))) ∨ ∃ j, e.1 = ↑(bad j)) →
+        ∀ (c : Fin 92945), lookup es ↑c ≠ 0 → (c ∉ Set.range fun j => FullData.keep (retained j)) → SmallRawCoordinate c
+theorem Elkies28.K28LocalizedFiniteSparseSupport.Amod_mulVec_characterEvaluation_of_finite_bad_support.{u_1, u_2} : ∀
+  {ι : Type u_1} {κ : Type u_2} [Fintype ι] (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (datum : ι → Datum) (retained : ι → Fin 92638),
+      (∀ (j : ι), ordinaryPrime (retained j) = (datum j).primeIdeal) →
+        (Function.Injective fun j => ordinaryPrime (retained j)) →
+          (∀ (j : ι), K28RowSixteen.scaledRaw a b ∈ (datum j).primeIdeal.asIdeal) →
+            (∀ (j : ι), ¬↑(datum j).rationalPrime ∣ b) →
+              (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ j, p = (datum j).rationalPrime) →
+                ∀ (i : Fin 149155) (es : List Entry),
+                  decode 131072 32 (FullData.rowCode ↑i) = es →
+                    (∀ (j : ι),
+                        lookup es ↑(FullData.keep (retained j)) =
+                          (rawPrincipalExponents a b hab) (datum j).primeIdeal) →
+                      ∀ (bad : κ → Fin 92945) (badPrime : κ → ℕ),
+                        (∀ (j : κ),
+                            Nat.Prime (badPrime j) ∧ below (rawPrime (bad j)) = badPrime j ∧ SmallNine (badPrime j)) →
+                          (∀ e ∈ es, e.1 < 92945) →
+                            (∀ e ∈ es, (∃ j, e.1 = ↑(FullData.keep (retained j))) ∨ ∃ j, e.1 = ↑(bad j)) →
+                              ∀ (χ : Character), K28TwoLocal.Amod.mulVec (characterEvaluation χ) i = 0
+axioms ok: Elkies28.K28LocalizedFiniteSparseSupport.mem_of_lookup_ne_zero uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedFiniteSparseSupport.smallRawCoordinate_of_finite_support uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28LocalizedFiniteSparseSupport.Amod_mulVec_characterEvaluation_of_finite_bad_support uses [propext,
+ Classical.choice,
+ Quot.sound]
