@@ -90,9 +90,54 @@ theorem row0_scaled_at_16607_and_count_c1_zero :
   rw [row0_raw_sub_count_c1, hs] at hr
   exact ⟨hs, by omega⟩
 
-/- The `original` index belongs to the real certificate above; no raw-data
-or retained-coordinate equality is asserted by this focused certificate. -/
+/-- The selected root is a member of the one small raw leaf, using only its
+local list definition instead of trying to unfold the full raw column table. -/
+theorem row0_datum102_mem_c009 : Elkies28.K28Column.ofDatum
+    Elkies28.K28R009.datum102 ∈ Elkies28.K28C009.rawData := by
+  let xs := Elkies28.K28C009.rawData
+  have hn : 117 < xs.length := by
+    change 117 < Elkies28.K28C009.rawData.length
+    rw [Elkies28.K28C009.rawData_length]
+    norm_num
+  have hmem := List.getElem_mem hn
+  change xs[117] ∈ xs at hmem
+  exact hmem
 
+/-- The actual complete raw column list contains the selected root datum. -/
+theorem row0_datum102_mem : Elkies28.K28Column.ofDatum Elkies28.K28R009.datum102 ∈
+    Elkies28.K28OrdinaryPresentation.rawData := by
+  have hc := row0_datum102_mem_c009
+  have hn : Elkies28.K28Column.ofDatum Elkies28.K28R009.datum102 ∈
+      Elkies28.K28T00N001.rawData := by
+    rw [Elkies28.K28T00N001.rawData]
+    simp only [List.mem_append]
+    exact Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inr hc)))))))
+  have hm : Elkies28.K28Column.ofDatum Elkies28.K28R009.datum102 ∈
+      Elkies28.K28T01N000.rawData := by
+    rw [Elkies28.K28T01N000.rawData]
+    simp only [List.mem_append]
+    exact Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inr hn)))))))
+  change Elkies28.K28Column.ofDatum Elkies28.K28R009.datum102 ∈
+    Elkies28.K28T02N000.rawData
+  rw [Elkies28.K28T02N000.rawData]
+  simp only [List.mem_append]
+  exact Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (Or.inl (hm))))))))
+
+/-- This connects the true raw column, not just its root/prime numerical labels,
+to the certificate used by the valuation atom. -/
+theorem row0_cert_rawPrime : rawPrime (1917 : Fin 92945) =
+    primeOfCert row0_p16607_cert := by
+  have hd := rawPrime_ofDatum_of_mem Elkies28.K28R009.datum102
+    row0_datum102_mem (1917 : Fin 92945) (by decide)
+  exact hd.trans (primeOfCert_certOfDatum Elkies28.K28R009.datum102 (by decide)).symm
+
+/-- The norm-derived exponent is now at an actual original raw column. -/
+theorem row0_raw_at_actual_rawPrime :
+    rawPrincipalExponents a0 b0 hab0 (rawPrime (1917 : Fin 92945)) = 1 := by
+  rw [row0_cert_rawPrime]
+  exact row0_raw_at_16607
+
+#print sig row0_cert_rawPrime
 #print sig row0_p16607_cert
 #print axioms row0_p16607_cert
 #print sig row0_raw_at_16607
@@ -101,9 +146,14 @@ or retained-coordinate equality is asserted by this focused certificate. -/
 #print axioms row0_raw_at_16607
 #print axioms row0_scaled_at_16607_and_count_c1_zero
 #print axioms row0_p16607_cert_original
+#print sig row0_raw_at_actual_rawPrime
+#print axioms row0_cert_rawPrime
+#print axioms row0_raw_at_actual_rawPrime
 
 end
 end Elkies28.K28LocalizedNonScalarPilot
 
 assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_raw_at_16607
 assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_scaled_at_16607_and_count_c1_zero
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_cert_rawPrime
+assert_axioms_only Elkies28.K28LocalizedNonScalarPilot.row0_raw_at_actual_rawPrime
