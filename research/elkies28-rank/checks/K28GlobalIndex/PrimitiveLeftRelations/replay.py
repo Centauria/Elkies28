@@ -6,12 +6,12 @@ No LLL/BNF/GRH/floating regulator/class number is invoked or inferred.
 """
 from argparse import ArgumentParser
 from pathlib import Path
-import os,shutil,sys
+import hashlib,os,shutil,sys
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[4]
 sys.path.insert(0,str(ROOT/'research/elkies28-rank/checks/K28ActualClassNumber/UnitSaturation'))
-from replay import invoke,utc
+from replay import invoke,utc,PYTHON
 
 
 def main():
@@ -34,21 +34,24 @@ def main():
     export=HERE.parent
     actual=out/'actual.sparse';decoded=out/'decoded.sparse'
     invoke([shutil.which('lake') or 'lake','env','lean','-j1','--run',export/'ExportSigned.lean',actual],out/'01-export.txt',env=child_env)
-    invoke([sys.executable,'-B',export/'source_matrix.py','export',ROOT,decoded],out/'02-decode.txt',env=child_env)
-    invoke([sys.executable,'-B',export/'source_matrix.py','compare',actual,decoded],out/'03-compare.txt',env=child_env)
+    invoke([PYTHON,'-B',export/'source_matrix.py','export',ROOT,decoded],out/'02-decode.txt',env=child_env)
+    invoke([PYTHON,'-B',export/'source_matrix.py','compare',actual,decoded],out/'03-compare.txt',env=child_env)
     native=args.native_exe.resolve(strict=True) if args.native_exe else out/'rank.exe'
     if args.native_exe is None:
         stub=out/'blas.lib'
         invoke([libmaker,'/DEF:'+str(HERE/'blas.def'),'/OUT:'+str(stub),'/MACHINE:X64'],out/'04-import-library.txt',env=child_env)
         invoke([compiler,'-std=c++17','-O2','-DK28_NO_AVX512','-I'+str(HERE),str(HERE/'ExactBlockedDet.cpp'),str(stub),'-o',str(native)],out/'05-compile.txt',env=child_env)
-    print('NATIVE_RUNTIME_ROOT',runtime,flush=True)
+    for path in [HERE/'replay.py',HERE/'ExactBlockedDet.cpp',HERE/'verify_left_kernel.py',HERE/'check_smith_minors.py',dll]:
+        print('SOURCE_OR_RUNTIME_SHA256',str(path.resolve()),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+    invoke([sys.executable,'--version'],out/'00-python-version.txt',env=child_env)
+    invoke([compiler,'--version'],out/'00-compiler-version.txt',env=child_env)
     invoke([native,actual,'1000003','128',HERE/'input-data/v2minor.ids',HERE/'input-data/rank.ops','64'],out/'06-rank.txt',env=child_env)
     rank=(out/'06-rank.txt').read_text(encoding='ascii')
     assert 'EXACT_BLOCKED_DET prime=1000003 n=92638 residual_dim=9954 det=854188 ' in rank
     assert 'sparse_pivots=82684' in rank
     # A printed flag is never a substitute for the native exact reduction.
     # Independently rebuild all original coefficients and every A^T vanishing sum.
-    invoke([sys.executable,'-B',HERE/'verify_left_kernel.py','--matrix',decoded,
+    invoke([PYTHON,'-B',HERE/'verify_left_kernel.py','--matrix',decoded,
             '--pair',ROOT/'research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitCertificate/compact-source-pair.hex',
             '--ids',HERE/'input-data/v2minor.ids','--ops',HERE/'input-data/inact64.ops','--output',out/'expanded.hex'],out/'07-left.txt',env=child_env)
     left=(out/'07-left.txt').read_text(encoding='ascii')
@@ -57,7 +60,8 @@ def main():
     assert 'SIGNED_KERNEL_PASS every_column=92638 nnz=2848019' in left
     # The second checker reads FULL original expanded coordinates, and uses a
     # different raw row/x/y parser and gcd order. It is not a rank or unit claim.
-    invoke([sys.executable,'-B',HERE/'check_smith_minors.py',out/'expanded.hex',out/'08-original-smith.txt'],out/'09-original-smith-receipt.txt',env=child_env)
+    invoke([PYTHON,'-B',HERE/'check_smith_minors.py',out/'expanded.hex',out/'08-original-smith.txt'],out/'09-original-smith-receipt.txt',env=child_env)
+    assert (out/'00-compiler-version.txt').read_bytes().strip()
     print('TWO_RELATION_Z_PLANE primitive inside its own rational span; Smith invariants=(1,1)',flush=True)
     assert 149155-92638==56517
     print('FULL_Q_LEFT_KERNEL_DIMENSION=56517; this pair does NOT span it',flush=True)

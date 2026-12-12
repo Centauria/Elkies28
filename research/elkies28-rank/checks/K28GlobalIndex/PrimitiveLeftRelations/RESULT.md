@@ -84,6 +84,36 @@ interpret the relation vectors as field units; that certificate exists in
 `K28ActualClassNumber/ShortUnitCertificate`, not as a consequence of this
 kernel/primitivity certificate alone.
 
+## Deterministic interpreter correction and independent root rerun
+
+The earlier driver used `sys.executable` for two native `source_matrix.py`
+children. On Windows this can resolve to the unversioned system Python 3.11
+when the caller invokes a non-virtual pinned interpreter. The public driver
+now passes the repository's Python 3.12 `PYTHON` to both children, records
+compiler/interpreter versions and hashes the C++ source, checkers and supplied
+OpenBLAS DLL. There are no other certificate semantic changes.
+
+The integrating agent ran the corrected final source, not a prior receipt:
+
+```powershell
+.venv/Scripts/python.exe -B research/elkies28-rank/checks/K28GlobalIndex/PrimitiveLeftRelations/replay.py --output .scratch/k28-primitive-left-plane-public-root04 --runtime .scratch/k28-index-determinant/toolchain/runtime
+```
+
+Job `pwsh-8394a4a5df7c48b4`: RC=0, aggregate UTC
+`2026-12-12T19:11:38.148355+00:00`–`19:16:28.124337+00:00`.
+Current native Python 3.12.14; clang++ 23.1.7, LLVM revision
+`6532c21545b74e8dbc62183785d397da73e2442e`; OpenBLAS SHA-256
+`ca0762b4269640ff1fb786e2e7fa9b774c3969436ab5801dfac350133cad042c`.
+Replay source SHA-256
+`3a7ddc8dd2e261f026ba7cfe4711eb76299001da8b3c85e2b388d2b2f5abde83`.
+The full determinant is again exactly `854188 mod 1000003`.
+Largest child peak: 847.8125 MiB (detector); compact expansion/all-column
+check peak: 241.59375 MiB. Lean export accepts cached imports (12.01953125 MiB);
+all native code was freshly compiled. The same corrected statements and
+56517-dimensional left nullity were reproduced. A private intermediate version
+printed invalid `native-engine` text before any native command ran; it is not
+this receipt and exposed a mistake, not a successful extra verification.
+
 ## NOT YET
 
 No complete integer left kernel, Dirichlet-unit basis, regulator, full-unit
