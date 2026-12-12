@@ -7450,6 +7450,7 @@ globs = [
   "ListProductIdealCongruence",
   "LocalProductCertificate",
   "LocalizedClassInterface",
+  "LocalizedEvaluationBoundCore",
   "LowerBoundLocal",
   "New.Derivatives.Field.PrimeDecomposition",
   "New.Reduction.Data.FieldsAndPlaces",
