@@ -1,0 +1,10 @@
+{
+  "status": "RUNNER_PLUMBING_ONLY_NOT_PARI",
+  "exitCode": 1,
+  "timedOut": false,
+  "wallSeconds": 0.01600000000325963,
+  "cpuSeconds": 0.015625,
+  "memoryLimitBytes": 1073741824,
+  "wallLimitSeconds": 300,
+  "actualPariAttempts": 0
+}

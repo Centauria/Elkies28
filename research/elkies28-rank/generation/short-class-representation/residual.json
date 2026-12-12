@@ -1,0 +1,227 @@
+{
+  "boundedPrincipalAttempt": {
+    "acceptance": "abs(N(x))=N(R), independent resultant, and principal ideal HNF equality",
+    "candidates": [],
+    "coefficientBox": "[-1,1]^3 in the displayed residual HNF row basis",
+    "nonzeroVectorsTested": 26
+  },
+  "classReduction": "I=R*product(selected P), with each colon/product certified by generator products and norms. In C/2C, q([I])=[R]+sum([P])+2C, where [P] terms are in range(ordinaryPiModTwo). Hence q([I]) lies in that range iff [R]+2C does; R is not asserted two-torsion and q([R]) is not being written.",
+  "colonSteps": [
+    {
+      "colon_generators_old_HNF_plus_new_element": true,
+      "fractional_ideal_closed_under_maximal_order_multiplication": true,
+      "kernel_coefficients_mod_p": [
+        0,
+        0,
+        1
+      ],
+      "new_element_y_over_p": [
+        0,
+        0,
+        26668625501878215526504859049213902035027925273309287834518771931075200
+      ],
+      "norm_divides_exactly_by_p": true,
+      "p": 137,
+      "products_with_both_prime_generators_in_old_ideal": true,
+      "retainedOrdinaryIndex": 38,
+      "translatedRoot": 130
+    },
+    {
+      "colon_generators_old_HNF_plus_new_element": true,
+      "fractional_ideal_closed_under_maximal_order_multiplication": true,
+      "kernel_coefficients_mod_p": [
+        0,
+        0,
+        1
+      ],
+      "new_element_y_over_p": [
+        0,
+        0,
+        101401617877863937363136346194729665532425571381404136252923087190400
+      ],
+      "norm_divides_exactly_by_p": true,
+      "p": 263,
+      "products_with_both_prime_generators_in_old_ideal": true,
+      "retainedOrdinaryIndex": 58,
+      "translatedRoot": 37
+    },
+    {
+      "colon_generators_old_HNF_plus_new_element": true,
+      "fractional_ideal_closed_under_maximal_order_multiplication": true,
+      "kernel_coefficients_mod_p": [
+        0,
+        0,
+        1
+      ],
+      "new_element_y_over_p": [
+        0,
+        0,
+        157700805408808611762264924097557800205949566689586526054312732800
+      ],
+      "norm_divides_exactly_by_p": true,
+      "p": 643,
+      "products_with_both_prime_generators_in_old_ideal": true,
+      "retainedOrdinaryIndex": 127,
+      "translatedRoot": 274
+    },
+    {
+      "colon_generators_old_HNF_plus_new_element": true,
+      "fractional_ideal_closed_under_maximal_order_multiplication": true,
+      "kernel_coefficients_mod_p": [
+        0,
+        0,
+        1
+      ],
+      "new_element_y_over_p": [
+        0,
+        0,
+        4686920242779701363041725089831420340771824135571864536342400
+      ],
+      "norm_divides_exactly_by_p": true,
+      "p": 33647,
+      "products_with_both_prime_generators_in_old_ideal": true,
+      "retainedOrdinaryIndex": 3550,
+      "translatedRoot": 10680
+    }
+  ],
+  "idealHnfConvention": "rows are (1,theta,eta) triples; upper triangular positive diagonal",
+  "idealHnfRowBasisIn_1_theta_eta": [
+    [
+      3,
+      34938066147,
+      2849920249891190761081724199389909381431917110168799595187531803558828800
+    ],
+    [
+      0,
+      52766313600,
+      1513379257034084940163539703522357166212453332369356546844543331822761600
+    ],
+    [
+      0,
+      0,
+      3653601693757315527131165689742304578798825762443372433329071754557302400
+    ]
+  ],
+  "idealNorm": 578361278226869020196257191355508239774844254478538276175910676593618542825297920000,
+  "independentChecks": {
+    "directIdealHnfNorm": 578361278226869020196257191355508239774844254478538276175910676593618542825297920000,
+    "elementNormTensorAndResultantMatch": true,
+    "existingIncompleteFactorizationReplayedWithoutFactorSearch": true,
+    "shortIdealSquareHnfEqualsPrincipalZHnf": true,
+    "unresolvedCofactorMillerRabinWitnessReplayed": 2
+  },
+  "level": "1 external exact arithmetic; no new Lean/kernel verification",
+  "preciseRemainingSearch": "Find integral x in R whose valuations strictly exceeding those of R occur only at retained ordinary primes. Then R*(x)^-1 is supported on retained primes. Equivalently |N(x)|=N(R)*S with S a positive integer supported on rational primes <=200440. This is not proved impossible.",
+  "residualDefinition": "R=I*P137^-1*P263^-1*P643^-1*P33647^-1, with translated-root prime labels as listed",
+  "residualHnfRowBasisIn_1_theta_eta": [
+    [
+      3,
+      34938066147,
+      1302803287442024925923999736759627803522921731159162231728000
+    ],
+    [
+      0,
+      52766313600,
+      3973862952347615671082552220425866241411472597823863165984000
+    ],
+    [
+      0,
+      0,
+      4686920242779701363041725089831420340771824135571864536342400
+    ]
+  ],
+  "residualKnownNormFactorizationWithoutSearch": {
+    "factors": {
+      "11": 2,
+      "13": 2,
+      "17": 4,
+      "19": 2,
+      "2": 14,
+      "3": 5,
+      "5": 4,
+      "7": 2
+    },
+    "unresolvedComposite": 9869344290604588730644084195564034881130895803551
+  },
+  "residualNorm": 741934510046105573509821347925098690503754815144901758384085026129920000,
+  "selectedRetainedPrimes": [
+    {
+      "bothZero": true,
+      "datum": "K28R000.datum023",
+      "etaRes": 66,
+      "p": 137,
+      "rawColumn": 38,
+      "rawRoot": 49,
+      "raw_table_entry": "proof/raw/K28C000.lean",
+      "raw_table_entry_verified": true,
+      "retainedOrdinaryIndex": 38,
+      "translatedRoot": 130,
+      "uResidue": 0,
+      "zResidue": 0
+    },
+    {
+      "bothZero": true,
+      "datum": "K28R000.datum043",
+      "etaRes": 254,
+      "p": 263,
+      "rawColumn": 58,
+      "rawRoot": 23,
+      "raw_table_entry": "proof/raw/K28C000.lean",
+      "raw_table_entry_verified": true,
+      "retainedOrdinaryIndex": 58,
+      "translatedRoot": 37,
+      "uResidue": 0,
+      "zResidue": 0
+    },
+    {
+      "bothZero": true,
+      "datum": "K28R000.datum112",
+      "etaRes": 440,
+      "p": 643,
+      "rawColumn": 127,
+      "rawRoot": 276,
+      "raw_table_entry": "proof/raw/K28C000.lean",
+      "raw_table_entry_verified": true,
+      "retainedOrdinaryIndex": 127,
+      "translatedRoot": 274,
+      "uResidue": 0,
+      "zResidue": 0
+    },
+    {
+      "bothZero": true,
+      "datum": "K28R017.datum135",
+      "etaRes": 987,
+      "p": 33647,
+      "rawColumn": 3550,
+      "rawRoot": 16455,
+      "raw_table_entry": "proof/raw/K28C017.lean",
+      "raw_table_entry_verified": true,
+      "retainedOrdinaryIndex": 3550,
+      "translatedRoot": 10680,
+      "uResidue": 0,
+      "zResidue": 0
+    }
+  ],
+  "selected_shortIdeal_zero_based": 0,
+  "selection_reason": "zero-based row 0 from the existing all22.json; no widening to all22",
+  "sourceSha256": {
+    "proof/FullData/Projection.lean": "789b46c3f74f68db79b28efacb107218a1657bd08b6614a5b310b4d3d13086ad",
+    "proof/K28ActualTwoTorsionShort.lean": "3d6d44df85e808d72f87555d45590a921d7a1cc2643f18119ede744cbec5ddad",
+    "proof/K28IntegralTriple.lean": "6c72f14f6b105c58055dd767ad2a6984bf5b243e18abe9e5b530bfff1b2f44a5",
+    "proof/K28RootDatum.lean": "22842db058c170e94516fe1da5e9395f5135fc27b01ad5c37679e8aa186a848b",
+    "research/elkies28-rank/generation/short-class-discovery/all22.json": "76600a8568aeecd395d929ec0a89741d7248c7ab64d4343d1e1e1dd827ea03ed",
+    "research/elkies28-rank/generation/short-class-discovery/discover.py": "6da2dde0a0f06d5f86ef4bdc12ea045777c5fcee33bd8607259808b59c785a70",
+    "research/elkies28-rank/generation/short-class-representation/exact_residual.py": "0c48224a74a48d2d13d2c1a647b88c26626b87e8139c406e52f54b08a200e235"
+  },
+  "u": [
+    358560307657777026544284747478732350234777596837628,
+    66181933860340056213372,
+    -158298940800
+  ],
+  "valuationArgument": "both generators vanish in checked residueMap; absNorm(P)=p and v_p(N(I))=1 imply exact exponent 1 and no other prime above p divides I",
+  "z": [
+    163672461312259166643125242224098537702538203760357100827,
+    38933215614547627441748044923,
+    576208144512000
+  ]
+}

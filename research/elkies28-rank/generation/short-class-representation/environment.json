@@ -1,0 +1,7 @@
+{
+  "status": "NO_PARI_EXECUTABLE_NO_ARITHMETIC_ATTEMPT",
+  "requestedSlot": 1,
+  "actualPariAttempts": 0,
+  "actualPariCpuSeconds": 0,
+  "exitCode": 2
+}

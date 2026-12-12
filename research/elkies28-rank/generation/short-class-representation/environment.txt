@@ -1,0 +1,13 @@
+$ Get-Command gp | Format-List Name,CommandType,Definition,Source
+
+Name        : gp
+CommandType : Alias
+Definition  : Get-ItemProperty
+Source      :
+$ where.exe gp.exe gp pari-gp pari-gp.exe gp64 gp64.exe sage sage.exe
+INFO: Could not find files for the given pattern(s).
+where exit code: 1
+$ wsl.exe -- bash -lc 'command -v gp; command -v gp.exe; command -v sage'
+
+wsl command-v exit code: 1
+No executable path or PARI version was obtained. In this host PowerShell, gp is an Alias for Get-ItemProperty and was never executed.
