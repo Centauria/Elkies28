@@ -184,11 +184,43 @@ minors based on rows 0 and 1, and rows 0 and 2 respectively is 1. The complete
 gcd computation was done in `.scratch/k28-left-lattice-primitivity/run01.txt`:
 two nonzero minors suffice; the remaining minors can not change a gcd of 1.
 This proves that the displayed two-vector lattice is saturated inside its own
-rational row plane. To identify it with the exact full left kernel, one must
-also use its independence and a nonzero actual 92638-column minor (or the already
-Lean-proved rational column rank), not infer primitivity from null residuals.
-The separate exact rank selection/replay is being independently reviewed; it is
-not yet a full-unit-lattice index or class-number result.
+rational row plane. It does **not** make it the complete left kernel: the
+independently replayed nonzero selected determinant has `det=854188 mod 1000003`,
+so the 149155-by-92638 matrix has rational rank 92638 and left nullity
+**56517**, not two. Nonzero residuals between the pair and the other 56515
+left-kernel directions would be additional required data, not a dimension fix.
+
+## A finite target for saturation, not a finished saturation
+
+Write `I>0` for this pair's algebraic-unit-lattice index, counted with torsion
+`±1`, and let `I*R=RU`, the logarithmic determinant above. (The inverse pair
+used for ideal valuations has the opposite log-signs and the same determinant
+magnitude.) The existing [analytic result](../RESULT.md) has the rigorous upper
+endpoint `HR=1451310256733214017128944280541801381885646426241437839513412206944838449832108561889/8796093022208`
+for `h*R`. The actual two-torsion theorem supplies `2^20 | h`. Hence
+`I <= floor(HR/(2^20*L)) = 151`, where
+`L=1528509226852813063771127*2^129 < RU`. Independently evaluating these exact
+integer/rational quantities gives also `h > 8037`, so with existing
+divisibility `h >= 8040`, and `h < 158610870`; this is no isolation of `h`.
+
+Root recomputation command on 2026-12-12, using the already independently
+replayed exact inputs from this component and the existing analytic component:
+
+```powershell
+.venv/Scripts/python.exe .scratch/k28-class-certificate/NewUnitIndexBounds.py
+.venv/Scripts/python.exe -c "from fractions import Fraction as F; L=1528509226852813063771127*2**129; U=1528509226852813063771128*2**129; HR=F(1451310256733214017128944280541801381885646426241437839513412206944838449832108561889,8796093022208); print(HR//(2**20*L)); print(HR//L+1)"
+```
+
+This ran in unoptimized CPython 3.12.14 and produced exactly `151` and
+`158610870`. The previous class-certificate helper script was read first and
+checked to contain no arithmetic caches, BNF calls or new field assumptions;
+it independently recomputes `149155-92638=56517` and the positive bounds.
+This is a new **finite prime target** for a future saturation certificate. If
+all prime indices up to 151 are excluded, then `I=1`, but `I<=151` does not
+prove that and none of the currently covered primes through 29 is enough.
+The arithmetic are exact bounds, not a regulator evaluation, class-number
+certificate or complete generator theorem. The private BNF searches remain
+unreturned and no value from them is used.
 
 ## NOT YET
 
