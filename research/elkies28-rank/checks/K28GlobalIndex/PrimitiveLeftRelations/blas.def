@@ -1,0 +1,4 @@
+LIBRARY libopenblas.dll
+EXPORTS
+cblas_dgemm
+openblas_set_num_threads
