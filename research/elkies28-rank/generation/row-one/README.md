@@ -21,6 +21,18 @@ strict `assert_axioms_only` checks are in the 23-line
 Only one harmless `simpa` linter warning is present. The target proof is fresh;
 its imports use established dependency caches, not a rebuilt whole project.
 
+## Registered library targets
+
+The exact command was
+`lake build K28LocalizedRowOne:leanArts K28PilotCertifiedRowIndices:leanArts K28PilotLocalizedRows:leanArts`.
+It completed successfully: `REGISTERED_RC=0`, `ELAPSED_MS=281170`, in
+`registered-build-result.txt`. All three target modules were built and their
+axiom assertions replayed, including `localizedRowOne` and the two indexed
+localized equations. The large dependency transcript remains in the ignored
+workspace log; the compact direct replay and result receipt are committed.
+This is targeted registry verification, not a fresh rebuild of the entire
+project or a claim of new arithmetic generation.
+
 ## Semantic content
 
 The source row is actual matrix row 1, with producer input
