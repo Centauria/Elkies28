@@ -92,6 +92,67 @@ theorem Elkies28.K28ActualClassDivisibility.four_dvd_classNumber : 4 ∣ classNu
 'Elkies28.K28ActualClassDivisibility.four_dvd_classNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
+## External mathematical two-torsion lower bound; no concrete Lean instance yet
+
+The completed native certificates and the independent semantic audit now
+support the following **external mathematical statement about the genuine
+ordinary ideal class group**: twenty explicit ideal classes generate an
+independent elementary two-torsion subgroup of rank 20. Consequently,
+`2^20 = 1048576` divides `NumberField.classNumber K28Cubic.K` mathematically.
+This is not an instantiated Lean theorem of that proposition yet, and it is not
+an exact class-number equality.
+
+The actual arithmetic inputs are independently replayed in the following
+components:
+
+1. [Fresh literal square ideals](CandidateFromRaw/RESULT.md) recomputes all
+   73924 `W`-used literal raw rows, all relevant prime ideals including residual
+   degree at least two, full principal-ideal HNFs, and all 73927 weighted
+   branches. It produces exact ordinary fractional-ideal identities
+   `(x_t)=J_t²`. The element is `a+b*iso`, with `iso=-(theta+k)/c1` and **no
+   extra `/dn`**. Other-raw residuals remain in `J_t`; these are generic
+   ordinary classes, not claimed to be bare ordinary-selector classes. The
+   unused matrix rows are not certified by this square-ideal component.
+2. [The raw-unit certificate](UnitSaturation/RESULT.md) verifies two genuine
+   ring units and the square-class character data. At the base prime
+   `q=1000001137`, `q ≡ 1 (mod 4)`, so `χ(-u)=χ(u)`. The nontrivial character
+   bits of `u3,u4,u3u4` therefore also exclude their negatives from field
+   squares. A real embedding excludes `-1` as a field square. Together with
+   the genuine Dirichlet rank two and torsion `±1`, the eight signed square
+   classes cover all units without assuming a fundamental pair, a known full
+   unit index or a regulator.
+3. [The complete finite-character replay](TwoTorsionCharacters/RESULT.md)
+   supplies the square-class separation for the twenty field-element products
+   relative to those unit classes. Thirty-six local prime/root characters are
+   checked by three implementations; modulo the two-unit character image, the
+   twenty-family has rank 20. These are local residue characters, not an
+   impossible full-field homomorphism from characteristic zero to a finite
+   field.
+
+The algebraic bridge is
+`injective_binaryClassHom_of_unit_cover_and_modular_characters` followed by
+`two_pow_twenty_dvd_classNumber_of_injective` in
+[`K28ClassTwoTorsionBridge.lean`](../../../../proof/K28ClassTwoTorsionBridge.lean)
+and
+[`K28ClassTwoTorsionCharacters.lean`](../../../../proof/K28ClassTwoTorsionCharacters.lean).
+It allows arbitrary actual fractional ideals `J_t`, is independent of BNF/GRH,
+and does not need `hrows`, `hpi` or a selector-class identification. The
+`binaryFieldSquareIndependent` strengthened cover interface is in
+[`K28ConcreteUnitSquareCover.lean`](../../../../proof/K28ConcreteUnitSquareCover.lean).
+The independent semantic audit is retained at
+`.scratch/k28-two-torsion-completion-review/REPORT.md`.
+
+**NOT YET:** the concrete twenty `J_t`/`x_t`, literal unit objects, their full
+factorisation proofs, the 36 datum-local objects, and the exhaustive
+unit-cover and character-separation propositions have not been imported into
+kernel-checked concrete Lean declarations. Therefore there is no new public
+Lean theorem `20 ≤ twoRank OrdinaryClassGroup28` or `2^20 ∣ classNumber`
+merely from this external result. The exact class number, full unit
+saturation/regulator, numerical global index in Lean, ordinary generation and
+the final kernel connector with only `hrows/hpi` remain open. The previous
+Lean theorem `four_dvd_classNumber` is not being rewritten as an equality or
+mislabelled as this external lower bound.
+
 ## Unfinished unit and class computations
 
 The phase described here predates the separate compact-unit component below. Neither those proved-order PARI experiments nor those Hecke trials supplied a complete certified BNF or a full unit lattice. The bounded relation experiments found exact even sums on some left-kernel vectors, but not a principal generator for the corresponding half-ideal, nor an independent unit pair. A separate short exact-integer search found no zero or proportional signed original rows and no three/four-term match among the 69,696 pairs searched in groups of at most sixteen rows sharing their first twenty signed coordinates. That search is not exhaustive over all pairs of the 149,155 rows. No inferred logarithms, guessed units, PARI progress values, or matrix order are used as actual class-number data.

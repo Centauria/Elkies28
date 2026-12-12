@@ -16,7 +16,8 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
-MODULES = ("K28DatumRawResidue", "K28UnitSquareCover", "K28RealUnitSquareCover")
+MODULES = ("K28DatumRawResidue", "K28UnitSquareCover",
+           "K28RealUnitSquareCover", "K28ConcreteUnitSquareCover")
 sys.dont_write_bytecode = True
 
 if sys.version_info[:2] != (3, 12):
@@ -48,6 +49,8 @@ def declarations(path: Path) -> list[str]:
             elif stack:
                 stack.pop()
             continue
+        if re.match(r"^\s*(?:@\[[^\]]+\]\s*)?private\b", line):
+            continue  # Lean hashes private names; they are not public declarations.
         match = declaration.match(line)
         if match and match.group(1) not in {"end", "where"}:
             names.append(".".join(stack + [match.group(1)]))
@@ -64,7 +67,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--lake-root", type=Path,
-                        help="existing validated imported Lean library; never used instead of compiling the three new modules")
+                        help="existing validated imported Lean library; never used instead of compiling the four new modules")
     args = parser.parse_args()
     out = args.output.resolve()
     if out.exists():
@@ -120,7 +123,7 @@ def main() -> int:
     assert "sorry" not in text.lower(), text
     assert "assert_axioms_only failure" not in text, text
     started = utc()
-    command = ["lake", "build", "K28DatumRawResidue", "K28UnitSquareCover", "K28RealUnitSquareCover"]
+    command = ["lake", "build", *MODULES]
     proc = subprocess.run(command, cwd=ROOT, env=env,
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     (out / "Lake.stdout.txt").write_bytes(proc.stdout)

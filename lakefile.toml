@@ -6652,6 +6652,7 @@ globs = [
   "K28DatumRawResidue",
   "K28UnitSquareCover",
   "K28RealUnitSquareCover",
+  "K28ConcreteUnitSquareCover",
   "K28ActualPresentedCard",
   "K28ActualClassNumberStrictBound",
   "K28PackedEntryAt",
