@@ -38,8 +38,8 @@ transport is applied.
   `proof/K28LocalizedMod2Characters.lean` uses the actual K28-to-factor ring
   equivalence and `ClassGroup.extendedHom`. Each hypothesis
   `ordinaryPi (FullData.A.row i) = 0` gives the corresponding exact relation on
-  genuine localized square-class characters. The *disjunction* of the complete
-  rows hypothesis then applies the existing `K28TwoLocal.ker_eq_Nrange`.
+  genuine localized square-class characters. The collection of all actual row
+  hypotheses then applies the existing `K28TwoLocal.ker_eq_Nrange`.
   `proof/K28LocalizedMod2Bound.lean` carries the literal evaluation defect
   `δ = dimension(ker(characterEvaluation))`; genuine small-prime vanishing plus
   rank of the `Nmod` restriction gives the conditional `15 + δ` bound. No
@@ -78,11 +78,13 @@ that prime's literal retained coordinate and genuine ordinary-prime equation.
 They certify only this one entry, not the whole row-zero relation, its other
 20 nonzero coordinates, or a general raw/retained index identity.
 
-The scalar tail consists of all 15515 previously certified ordinary rows. An external
-GF2 computation using the literal retained rows selected non-scalar source row
-prefixes 0..77102 to complement them to rank 92618. This is a reproducible
-linear-algebra selection, **not yet a Lean theorem or a real-semantics
-certificate**. No proof below assumes that external rank as an arithmetic fact.
+The scalar tail consists of all 15515 previously certified ordinary rows. The
+current external selection log records rank 77103 at non-scalar source row
+77102, hence proposes the prefix indices 0..77102. That output by itself does
+not certify the joint rank or right kernel after adjoining the scalar tail.
+`proof/K28SelectedRowReduction.lean` keeps the selected-to-full kernel inclusion
+as an explicit mathematical input; neither the prefix semantic relations nor
+this kernel certificate is currently proved by the external calculation.
 
 The five minimum restrictions use retained indices 0, 5, 11, 14, 4899,
 with the exception-table position 15 explicitly mapping to raw 4899. The
@@ -136,6 +138,74 @@ is now proved equal to `rawPrime (1917 : Fin 92945)` by actual raw-list
 membership and ideal-span equality. Its accepted raw principal exponent is
 therefore exactly one at a real original prime column. Original raw labels
 are still not identified with retained indices without a literal keep proof.
+
+## Localized rows, the second obstruction, and ordinary generation
+
+Commits `39d48361` and `7b9942ac` add the genuine localized-row and
+original-curve defect interfaces. The first now allows each hypothesis
+`Amod.mulVec (characterEvaluation χ) i = 0` directly, rather than first proving
+an integral relation. Commit `bcfa56ce` composes this with the checked
+five-prime certificate (commit `39d48361`) to give
+`rank_elkies28_le_twenty_eight_add_evaluationKernel_of_localizedRows`
+and the zero-kernel original-rank consumer in
+`proof/K28LocalizedWeakEndpoint.lean`. These do not claim zero evaluation defect.
+
+Commit `39d48361` also adds `proof/K28LocalizedObstruction.lean`. A nonzero
+localized evaluation kernel produces a nonzero ordinary square-class character
+which really does vanish at all transported `smallKPlaces`, and whose restriction
+to every retained prime is zero. This is a formal obstruction dictionary, not
+an elimination of the obstruction.
+
+Commit `5f3d9afd` contains `proof/K28FirstRowRaw.lean`. Its kernel-checked
+literal signed 21-entry raw CSR row uses nine actual small-prime transports and
+reduces the row-zero evaluation to twelve explicit raw coordinates. Duplicate
+rational fibres above 2 and 5 are handled without assuming raw-prime
+injectivity. The lead-replayed `first_raw_sum` audit has standard three axioms.
+This is not yet a certificate for the whole first non-scalar matrix row.
+
+Commit `17c741d0` selectively ports the independently built ordinary lower bound
+`twenty_le_twoRank_and_two_pow_twenty_dvd_classNumber` from route-A commit
+`fdd083f01d7d5d57a4dbafa43b730011173e3526`, using only the16 checked source
+modules. Their path-aware Git blob hashes agree. The lower bound is genuine,
+but none of the 22 square-root ideal classes has been supplied with a retained
+class representative. Consequently it cannot be used to equate the ordinary
+retained-prime image with the ambient ordinary square-class space. See
+`research/elkies28-rank/generation/b5-explicit-torsion-image.md`.
+
+Commit `ff0ebd5a` proves a correct nondefinitional square-class transport in
+`proof/K28OrdinaryRankGeneration.lean`:
+`characterEvaluation_ker_eq_bot_of_ordinaryModTwo_surjective` consumes genuine
+surjectivity of `ordinaryPiModTwo ordinaryPrime`, lifts the supplied F2
+coordinates to integers, and maps the resulting even difference through the
+actual class-group extension and normalized-factor equivalence. The resulting
+original-rank theorem retains both full ordinary rows and this genuine
+ordinary square-generation input. The input is not inferred from two-rank
+inequalities; a possible F2 ambient dimension 23 with a proper 20-dimensional
+image is compatible with the inequalities that were unsuccessfully tried.
+
+Commit `cbb64f6e` adds `proof/K28SelectedRowReduction.lean`. It reduces the
+ordinary-row obligation to the first 77103 non-scalar rows and the scalar tail,
+but the selected-kernel/full-kernel implication remains an explicit hypothesis.
+This interface does not itself supply rank or kernel arithmetic. A separate
+construction is being tested using the already existing `FinalLogic` pivot and
+residual rows. An external #eval source-data probe in
+`research/elkies28-rank/generation/certified-row-kernel/ProbeRows.lean` found
+92618 rows: 56541 below 77103, 27695 other non-scalar rows and 8382 scalar-tail
+rows. This is not a Lean equality of row families, and this family is emphatically
+not the prefix family. Any resulting kernel theorem must use its actual rows;
+any ordinary relation reduction must recognize the scalar tail by source-row
+value, not by selected-family index.
+
+The bounded computation in
+`research/elkies28-rank/generation/short-class-discovery/` checked exact norms
+from the actual `(1,theta,eta)` basis for all 22 ordinary square-root ideals and
+compared them with a polynomial resultant. None of the ideal norms had a complete
+factorization under the stated trial division and Pollard-rho bounds. This screens
+out these simple membership certificates for the present calculation only. It
+does not prove that a class is outside the retained image. The zero-residue data
+is not an ideal product identity, and no unresolved cofactor is called prime.
+The external replay of `report.py` returned zero; no new Lean theorem or axiom
+is claimed by this discovery.
 
 ## Remaining arithmetic inputs
 
