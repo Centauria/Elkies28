@@ -1,0 +1,26 @@
+LIBRARY libflint.dll
+; Native x86-64 Windows FLINT 3.6.0 integer ABI used by IntegerDeterminant.c.
+; This is not the smaller nmod-only import table of the parent component.
+; Supply the matching libflint.dll runtime, not a DLL renamed to libflint-28.
+; Prepend that private runtime directory (including DLL dependencies) to PATH.
+EXPORTS
+    _fmpz_clear_mpz
+    _fmpz_promote_set_si
+    flint_free
+    flint_get_num_threads
+    flint_set_num_threads
+    fmpz_abs
+    fmpz_bits
+    fmpz_cmp
+    fmpz_cmp_ui
+    fmpz_fdiv_ui
+    fmpz_get_str
+    fmpz_get_ui
+    fmpz_mat_clear
+    fmpz_mat_det_modular_given_divisor
+    fmpz_mat_init
+    fmpz_mat_zero
+    fmpz_neg
+    fmpz_set_str
+    fmpz_sgn
+    fmpz_tdiv_qr
