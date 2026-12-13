@@ -281,6 +281,51 @@ product is used. Altogether only four positions, 11730, 57766, 4720, and 83418,
 are covered; neither the other non-scalar relations nor square generation is
 thereby proved.
 
+A second residual-side example is now independently verified in
+[proof/K28ResidualRow109300.lean](../proof/K28ResidualRow109300.lean). It selects
+source row 109300 at literal `certifiedRow (83436 : Fin 92618)`, equivalently
+residual slot 18. The exact signed algebraic norm is negative; its ideal
+absolute norm is positive. The 23 nonzero CSR entries consist of 14 genuine
+selected datums and nine actual SmallNine fibres. All 14 selected exponents and
+signed coefficients are one. Raw 47066 maps to retained 47062 via the real
+literal `FullData.keep` computation. Lead replayed the whole fixed source in
+85096 ms with return code 0 and the reported source hash. All four strict
+axiom assertions use `[propext, Classical.choice, Quot.sound]`, with the pure
+literal index computation using only `[propext, Quot.sound]`. See
+[the receipt](../research/elkies28-rank/generation/residual-row-109300/lead-replay-result.txt)
+and [lead compiler output](../research/elkies28-rank/generation/residual-row-109300/lead-replay.stdout.log).
+This adds one more exact example, not a theorem for the other residual or
+pivot rows and not ordinary mod-square generation. The completed source-row
+positions now total five: 0, 1, 2, 34672 and 109300.
+
+The prescribed fresh registered build for the four-row wrapper is also
+recorded in
+[registered-build-verified-result.txt](../research/elkies28-rank/generation/residual-row-zero/registered-build-verified-result.txt):
+return code 0, elapsed 14240 ms, matching SHA-256 for its source. The large
+dependency-transcript log is intentionally untracked; selected independently
+checked declarations and signatures are preserved in the scoped logs.
+
+The subsequent exact bounded pair computation is independently replayed in
+[batch-pairs-flat/VERIFICATION.md](../research/elkies28-rank/generation/short-class-representation/batch-pairs-flat/VERIFICATION.md).
+It covers all 231 unordered pairs of the 22 short ideals. Every literal
+left/right square and norm, exact product/reduction identity and factor-back
+guard was checked; none of the 231 reduced ideals was completely factored
+within the retained bound 200440. Lead ran an additional independent audit of
+all 231 status files and simple external checks. This is neither proof of
+nonmembership nor a positive retained representative. Invalid earlier GP
+probes, which had missing literal ideal inputs or parser failures, were not
+used as arithmetic evidence and are not committed as accepted candidates.
+
+The [short-pair source review](../research/elkies28-rank/generation/short-pair-obstruction.md)
+identifies the remaining exact group-theoretic obstruction. The 22 short
+inputs are classes in `C[2]` and establish only `dim C[2] ≥ 20`; their
+quadratic-residue detector acts on field square classes, not on `C/2C`
+characters. Pair-class membership requires a basepoint per connected graph
+component before it can establish direct class membership. Twenty independent
+pair images inside the retained range still imply only `dim range = 20`, not
+surjectivity without an ambient dimension≤20 or a whole-square-class coverage
+condition. These are genuine precision reductions, not solved generation.
+
 The first short-ideal representative search has also been retained as an honest
 bounded B5 artifact in `research/elkies28-rank/generation/short-class-representation/`.
 For `shortIdeal 0` it proves externally the ideal identity

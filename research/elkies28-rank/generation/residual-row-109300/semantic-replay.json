@@ -1,0 +1,235 @@
+{
+  "status": "pass",
+  "sourceRow": 109300,
+  "residualIndex": 18,
+  "certifiedPosition": 83436,
+  "signedAlgebraicNorm": -2637685268192287983680469669858306392259125306797468736857076960741624545280000000,
+  "remainingCofactor": 1,
+  "rawRetainedPrimeCoefficientDatum": [
+    {
+      "raw": 0,
+      "retained": 0,
+      "prime": 2,
+      "field": 2,
+      "coefficient": 1,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 1,
+      "retained": 1,
+      "prime": 2,
+      "field": 21,
+      "coefficient": -10,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 6,
+      "retained": 6,
+      "prime": 5,
+      "field": 7,
+      "coefficient": -3,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 7,
+      "retained": 7,
+      "prime": 5,
+      "field": 2,
+      "coefficient": 1,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 8,
+      "retained": 8,
+      "prime": 7,
+      "field": 5,
+      "coefficient": -2,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 9,
+      "retained": 9,
+      "prime": 11,
+      "field": 3,
+      "coefficient": -1,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 10,
+      "retained": 10,
+      "prime": 13,
+      "field": 5,
+      "coefficient": -2,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 12,
+      "retained": 12,
+      "prime": 17,
+      "field": 5,
+      "coefficient": -2,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 13,
+      "retained": 13,
+      "prime": 19,
+      "field": 3,
+      "coefficient": -1,
+      "class": "small_rational",
+      "datum": null
+    },
+    {
+      "raw": 15,
+      "retained": 15,
+      "prime": 29,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R000.datum000"
+    },
+    {
+      "raw": 29,
+      "retained": 29,
+      "prime": 101,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R000.datum014"
+    },
+    {
+      "raw": 31,
+      "retained": 31,
+      "prime": 107,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R000.datum016"
+    },
+    {
+      "raw": 105,
+      "retained": 105,
+      "prime": 547,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R000.datum090"
+    },
+    {
+      "raw": 174,
+      "retained": 174,
+      "prime": 947,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R000.datum159"
+    },
+    {
+      "raw": 247,
+      "retained": 247,
+      "prime": 1433,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R001.datum032"
+    },
+    {
+      "raw": 606,
+      "retained": 606,
+      "prime": 4517,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R002.datum191"
+    },
+    {
+      "raw": 1232,
+      "retained": 1232,
+      "prime": 10139,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R006.datum017"
+    },
+    {
+      "raw": 1755,
+      "retained": 1755,
+      "prime": 14951,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R008.datum140"
+    },
+    {
+      "raw": 3259,
+      "retained": 3259,
+      "prime": 30347,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28R016.datum044"
+    },
+    {
+      "raw": 21202,
+      "retained": 21202,
+      "prime": 239527,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28Q009.datum185"
+    },
+    {
+      "raw": 24711,
+      "retained": 24711,
+      "prime": 283501,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28Q018.datum094"
+    },
+    {
+      "raw": 29285,
+      "retained": 29285,
+      "prime": 341597,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28Q029.datum268"
+    },
+    {
+      "raw": 47066,
+      "retained": 47062,
+      "prime": 573863,
+      "field": 2,
+      "coefficient": 1,
+      "class": "selected",
+      "datum": "Elkies28.K28Q074.datum049"
+    }
+  ],
+  "independentRecordCheck": {
+    "sourceRow": 109300,
+    "residualIndex": 18,
+    "accepted": true,
+    "rawEntries": 23,
+    "selectedDatumArithmeticChecks": 14,
+    "allNormFactorsPrime": true,
+    "signedNormEqualsSignTimesProductTimesCofactor": true,
+    "rawCsrDatumAndSmallLiteralReplay": true
+  },
+  "sourceDiscoverySha256": "14667e2599e8cda14895aea996ec17dd2887ef4cb0e48c0126b16cc5fb9caf44",
+  "conventions": {
+    "csr": "FullData.rowCode 109300, base 131072*32 little-endian signed fields",
+    "keep": "actual invCode(raw), then keepCode(retained)=raw; raw 47066 -> retained 47062",
+    "norm": "scaledRaw with c1=64023127168000; algebraicNorm is negative, absNorm is its natAbs",
+    "producer": "RelationInput.txt line 109301 supplies a=8531390670796, b=3",
+    "scope": "external semantic replay only; no Lean theorem inferred by this script"
+  }
+}

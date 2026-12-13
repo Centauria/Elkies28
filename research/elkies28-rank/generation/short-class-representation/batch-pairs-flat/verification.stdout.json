@@ -1,0 +1,9 @@
+{
+  "attemptedPairs": 231,
+  "clearedCandidates": [],
+  "gPCompletionMarker": 23,
+  "elapsedMilliseconds": 4625,
+  "everyPairExecutedSixGuards": true,
+  "literalDefinitionAssignmentsBeforeArrays": 66,
+  "stderrOnlyExpectedStackWarnings": true
+}

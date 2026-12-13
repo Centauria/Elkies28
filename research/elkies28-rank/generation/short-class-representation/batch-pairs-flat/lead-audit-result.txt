@@ -1,0 +1,7 @@
+Lead directly ran verify_pairs.py against out/replay2 and inspected its computation.
+PAIR_AUDIT_VERIFY_RC=0
+The successfully returned audit reported confirmed pair 231 of 231 and nondegenerate raw/total factorization block inputs: 66/66.
+The reported SHA256 of lead-replay-verification.json is ac359bef8e284a185ef9224b3fe08f90eb6eef907e1d462615d6877040e9331b7a.
+Every pair has checked literal squares/norm/reduction identities, factorback=0 and no degree-one candidate/candidate file.
+Its stderr is exactly the two expected initial-parisize warnings.
+This receipt records the directly observed tool execution; it is not an additional GP process, and supplies no non-membership or generation theorem.

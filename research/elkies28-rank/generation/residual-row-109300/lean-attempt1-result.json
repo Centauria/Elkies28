@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "rc": 0,
+  "timedOut": false,
+  "elapsedSeconds": 83.943,
+  "peakWorkingSetBytes": null,
+  "sourceBytes": 22385,
+  "sourceSha256": "7b1b962041038e6bb7e72d182bb9c61c4f24f50db03104407a78f8a4c6206ba3",
+  "olean": ".lake/build/lib/lean/K28ResidualRow109300.olean",
+  "ilean": ".lake/build/lib/lean/K28ResidualRow109300.ilean",
+  "command": "lake env lean -j1 -o .lake/build/lib/lean/K28ResidualRow109300.olean -i .lake/build/lib/lean/K28ResidualRow109300.ilean proof/K28ResidualRow109300.lean"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "proof/K28ResidualRow109300.lean",
+    "bytes": 22385,
+    "sha256": "7b1b962041038e6bb7e72d182bb9c61c4f24f50db03104407a78f8a4c6206ba3"
+  },
+  {
+    "path": ".lake/build/lib/lean/K28ResidualRow109300.olean",
+    "bytes": 3428480,
+    "sha256": "dd9a9ccd62fe31a167560ccf6ce8ca7a3ec3d23181e2ed5714ff093c1335992d"
+  },
+  {
+    "path": ".lake/build/lib/lean/K28ResidualRow109300.ilean",
+    "bytes": 94044,
+    "sha256": "bebbfc1e6b8a0657f832a3cfd1f61c5ca8c3facb01f5a1c623f176c20b998fb4"
+  },
+  {
+    "path": "research/elkies28-rank/generation/residual-row-109300/emit_lean.py",
+    "bytes": 23824,
+    "sha256": "acb1659958f6293a0e807bd204240904813f7a68dff2c120db64d6f063819af4"
+  },
+  {
+    "path": "research/elkies28-rank/generation/residual-row-109300/verify_input.py",
+    "bytes": 4327,
+    "sha256": "dd50a648863a6a27ff77919b29b1d21de27abbb597035b1213755d90417a6745"
+  },
+  {
+    "path": "research/elkies28-rank/generation/residual-row-109300/semantic-replay.json",
+    "bytes": 5503,
+    "sha256": "294d83fc540ca85802b06a214e4697bb6732a7fbafc93924e6c984f8e5629249"
+  }
+]
