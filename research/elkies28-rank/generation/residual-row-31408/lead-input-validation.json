@@ -1,0 +1,13 @@
+{
+  "outcome": "independent exact-data and literal-source replay passed",
+  "sourceRow": 31408,
+  "residualSlot": 1,
+  "certifiedPosition": 83419,
+  "expectedSourceSha256": "5ac0bfb17faabfe16327fe6d859ec4ad2839b26bfcf3ea0a2787bb9609ef57fb",
+  "productionSourceSha256": "5ac0bfb17faabfe16327fe6d859ec4ad2839b26bfcf3ea0a2787bb9609ef57fb",
+  "generatedSourceSha256": "5ac0bfb17faabfe16327fe6d859ec4ad2839b26bfcf3ea0a2787bb9609ef57fb",
+  "byteIdentical": true,
+  "productionUnchangedByLeadReplay": true,
+  "level": "external exact-data replay; original production proof checked separately by Lean",
+  "productionFamilyAndGenerationNotImplied": true
+}

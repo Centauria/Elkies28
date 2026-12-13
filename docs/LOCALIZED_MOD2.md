@@ -298,6 +298,29 @@ This adds one more exact example, not a theorem for the other residual or
 pivot rows and not ordinary mod-square generation. The completed source-row
 positions now total five: 0, 1, 2, 34672 and 109300.
 
+A further independently replayed residual-side example is
+[proof/K28ResidualRow31408.lean](../proof/K28ResidualRow31408.lean).
+It proves the actual source row 31408 and the literal identity
+`certifiedRow (83419 : Fin 92618) = 31408`, corresponding to residual slot 1.
+The 21 nonzero CSR entries are 11 selected datums and ten real SmallNine
+fibres; all selected coefficients and raw valuations are one. Its algebraic
+norm is negative, while the ideal absolute norm is positive. The actual keep
+maps include `56844 ↦ 56822` and `86406 ↦ 86182`. No global raw-prime
+injectivity or raw=retained identity is used.
+
+The lead's whole-file replay returned 0 in 124846 ms, with source SHA-256
+`5ac0bfb17faabfe16327fe6d859ec4ad2839b26bfcf3ea0a2787bb9609ef57fb`.
+The isolated input replay reconstructs exactly the same production source.
+The registered build returned 0 in 131390 ms. All four strict axiom audits
+passed; the literal index assertion uses only `propext` and `Quot.sound`.
+Receipts are [direct replay](../research/elkies28-rank/generation/residual-row-31408/lead-replay-result.txt),
+[exact input replay](../research/elkies28-rank/generation/residual-row-31408/lead-input-validation.result.txt),
+and [registered build](../research/elkies28-rank/generation/residual-row-31408/registered-build.result.txt).
+There are now six proved source-row examples, namely 0, 1, 2, 34672, 109300
+and 31408. This remains a finite subset of the required non-scalar rows; the
+remaining ordinary modulo-square generation or zero localized defect is not
+supplied.
+
 The prescribed fresh registered build for the four-row wrapper is also
 recorded in
 [registered-build-verified-result.txt](../research/elkies28-rank/generation/residual-row-zero/registered-build-verified-result.txt):
