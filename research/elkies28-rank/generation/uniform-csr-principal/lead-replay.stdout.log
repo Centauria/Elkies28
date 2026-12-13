@@ -1,0 +1,92 @@
+proof/K28UniformCSRPrincipalRelations.lean:66:52: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+theorem Elkies28.K28UniformCSRPrincipalRelations.below_rawPrime : ∀ (c : Fin 92945),
+  below (rawPrime c) = (rawData.get (Fin.cast ⋯ c)).rationalPrime
+theorem Elkies28.K28UniformCSRPrincipalRelations.rawPrincipalExponents_rawPrime_of_rootCert : ∀ (a b : ℤ)
+  (hab : a ≠ 0 ∨ b ≠ 0) (cert : RootCert),
+  rawPrime cert.original = primeOfCert cert →
+    ¬↑cert.p ∣ b →
+      ↑a + ↑b * cert.r = 0 →
+        (rawPrincipalExponents a b hab) (rawPrime cert.original) =
+          ↑(((Algebra.norm ℤ) (K28RowSixteen.scaledRaw a b)).natAbs.factorization cert.p)
+theorem Elkies28.K28UniformCSRPrincipalRelations.eq_primeOfCert_of_scaledRaw_mem : ∀ (a b : ℤ) (cert : RootCert),
+  ¬↑cert.p ∣ b →
+    ↑a + ↑b * cert.r = 0 →
+      ∀ (v : HeightOneSpectrum (𝓞 K28Cubic.K)) (p : ℕ),
+        Nat.Prime p → below v = p → p = cert.p → K28RowSixteen.scaledRaw a b ∈ v.asIdeal → v = primeOfCert cert
+theorem Elkies28.K28UniformCSRPrincipalRelations.outside_cancellation_of_rootCert_prime_cover.{u_1} : ∀ {ι : Type u_1}
+  (χ : Character) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (cert : ι → RootCert),
+      (∀ (j : ι), ¬↑(cert j).p ∣ b) →
+        (∀ (j : ι), ↑a + ↑b * (cert j).r = 0) →
+          (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ j, p = (cert j).p) →
+            ∀ v ∉ Set.range fun j => primeOfCert (cert j), ↑((rawPrincipalExponents a b hab) v) • primeCharacter χ v = 0
+theorem Elkies28.K28UniformCSRPrincipalRelations.row_relation_of_principal_mapDomain_modTwo.{u_1} : ∀ {ι : Type u_1}
+  [inst : Fintype ι] (χ : Character) (prime : ι → HeightOneSpectrum (𝓞 K28Cubic.K)) (row : ι → ℤ)
+  (e : HeightOneSpectrum (𝓞 K28Cubic.K) →₀ ℤ),
+  universalPi e = 0 →
+    (∀ v ∈ e.support, v ∉ Set.range prime → ↑(e v) • primeCharacter χ v = 0) →
+      (∀ v ∈ Set.range prime, ↑(e v) = ↑((finiteExponents prime row) v)) →
+        ∑ j,
+            ↑(row j) •
+              χ
+                ((modTwoQuot (Additive (ClassGroup ↥(smallPlaces.integer FactorField))))
+                  (ordinaryToSmall (Additive.ofMul (prime j).classGroupMk))) =
+          0
+theorem Elkies28.K28UniformCSRPrincipalRelations.decoded_raw_character_sum_zero_of_rootCert_mapDomain.{u_1} : ∀
+  {ι : Type u_1} [inst : Fintype ι] (χ : Character) (es : List Entry) (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (cert : ι → RootCert),
+      (∀ (j : ι), rawPrime (cert j).original = primeOfCert (cert j)) →
+        (Function.Injective fun j => (cert j).original) →
+          (∀ (j : ι), ¬↑(cert j).p ∣ b) →
+            (∀ (j : ι), ↑a + ↑b * (cert j).r = 0) →
+              (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ j, p = (cert j).p) →
+                (∀ v ∈ Set.range fun j => primeOfCert (cert j),
+                    ↑((rawPrincipalExponents a b hab) v) =
+                      ↑((finiteExponents (fun j => primeOfCert (cert j)) fun j => lookup es ↑(cert j).original) v)) →
+                  (∀ (c : Fin 92945),
+                      lookup es ↑c ≠ 0 → (c ∉ Set.range fun j => (cert j).original) → SmallRawCoordinate c) →
+                    ∑ c, lookup es ↑c • primeCharacter χ (rawPrime c) = 0
+theorem Elkies28.K28UniformCSRPrincipalRelations.Amod_mulVec_characterEvaluation_of_rootCert_mapDomain.{u_1} : ∀
+  {ι : Type u_1} [inst : Fintype ι] (a b : ℤ) (hab : a ≠ 0 ∨ b ≠ 0) (N : ℕ),
+  Ideal.absNorm (Ideal.span {K28RowSixteen.scaledRaw a b}) = N →
+    ∀ (cert : ι → RootCert),
+      (∀ (j : ι), rawPrime (cert j).original = primeOfCert (cert j)) →
+        (Function.Injective fun j => (cert j).original) →
+          (∀ (j : ι), ¬↑(cert j).p ∣ b) →
+            (∀ (j : ι), ↑a + ↑b * (cert j).r = 0) →
+              (∀ {p : ℕ}, Nat.Prime p → p ∣ N → SmallNine p ∨ ∃ j, p = (cert j).p) →
+                ∀ (i : Fin 149155) (es : List Entry),
+                  decode 131072 32 (FullData.rowCode ↑i) = es →
+                    (∀ v ∈ Set.range fun j => primeOfCert (cert j),
+                        ↑((rawPrincipalExponents a b hab) v) =
+                          ↑((finiteExponents (fun j => primeOfCert (cert j)) fun j => lookup es ↑(cert j).original)
+                              v)) →
+                      (∀ (c : Fin 92945),
+                          lookup es ↑c ≠ 0 → (c ∉ Set.range fun j => (cert j).original) → SmallRawCoordinate c) →
+                        ∀ (χ : Character), Amod.mulVec (characterEvaluation χ) i = 0
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.below_rawPrime uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.rawPrincipalExponents_rawPrime_of_rootCert uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.eq_primeOfCert_of_scaledRaw_mem uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.outside_cancellation_of_rootCert_prime_cover uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.row_relation_of_principal_mapDomain_modTwo uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.decoded_raw_character_sum_zero_of_rootCert_mapDomain uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28UniformCSRPrincipalRelations.Amod_mulVec_characterEvaluation_of_rootCert_mapDomain uses [propext,
+ Classical.choice,
+ Quot.sound]

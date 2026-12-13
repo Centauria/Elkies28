@@ -36,6 +36,8 @@ flowchart TD
   Gen --> Delta --> ZeroEnd
   Cert["已证：真实pivot/residual选定核=完整mod2核；scalar尾按真实源索引消去"]:::done
   Cert --> Rows
+  UniformCSR["已证：真实raw RootCert、按素理想聚合系数及小素位消去给出localized关系"]:::done
+  UniformCSR -. "仍需逐行真实prime/范数/支持/fibre-parity数据" .-> Rows
   FirstRows["已证：源行0、1、2、34672、109300、31408、89675的完整localized非scalar关系"]:::done
   PilotIdx["已证：11730↦0；57766↦1；4720↦2；83418↦34672；83436↦109300；83419↦31408；83421↦89675"]:::done
   PilotCases["已证：七个真certified选行局部化关系（仅七个）"]:::done

@@ -345,6 +345,43 @@ The [seven-position wrapper](../proof/K28PilotSevenRows.lean) records exactly
 the known indices 11730, 57766, 4720, 83418, 83436, 83419 and 83421.
 It does not discharge any other certified row or either final arithmetic input.
 
+## Uniform raw-CSR principal relations
+
+[proof/K28UniformCSRPrincipalRelations.lean](../proof/K28UniformCSRPrincipalRelations.lean)
+now proves a compact relation interface directly on raw CSR coordinates. It does
+not enumerate retained coordinates and does not assume `rawPrime` or selected
+actual-prime injectivity. Only injectivity of `RootCert.original`, necessary for
+reindexing the decoded finite sum, is required. The actual identification
+`rawPrime cert.original = primeOfCert cert` remains indispensable: a root label
+or an original-coordinate index alone does not identify the stored column's
+prime ideal. Such an identification can still be supplied by the genuine
+raw-data/ofDatum membership proofs and `primeOfCert_certOfDatum`.
+
+The main exported statement is
+`Amod_mulVec_characterEvaluation_of_rootCert_mapDomain`, concluding
+`Amod.mulVec (characterEvaluation χ) i = 0`. It uses the actual universal
+principal relation and actual Kummer uniqueness, with the literal CSR decode,
+ideal absolute norm, nondivisibility/root-congruence and norm-prime-cover data.
+Selected prime coefficients are accumulated with `Finsupp.mapDomain` **before**
+reducing modulo two. Consequently duplicate actual primes are handled by fibre
+sums; per-index coefficient equality alone is not sufficient for this aggregate
+condition. Every nonzero unselected decoded entry must carry a genuine
+`SmallRawCoordinate` below-prime/small-rational certificate. A zero decoded
+coefficient is vanishing arithmetic, not a claim that a deleted prime class is
+zero in the ordinary class group.
+
+The lead independently replayed the full 276-line source with return code 0 in
+20236 ms and then performed the registered build, which returned 0 in 31353 ms.
+The source SHA-256 is
+`BF01FC7E39192946133E45B568CA077693A45110263953BCD78551C5CAE73703`.
+All seven strict axiom assertions contain only
+`[propext, Classical.choice, Quot.sound]`. See
+[the review](../research/elkies28-rank/generation/uniform-csr-principal/STATUS.md),
+[direct replay](../research/elkies28-rank/generation/uniform-csr-principal/lead-replay.stdout.log),
+and [registered receipt](../research/elkies28-rank/generation/uniform-csr-principal/registered-build.result.txt).
+This is a verified B4 semantic simplification, not completion of all row
+relations or of ordinary modulo-square generation.
+
 The prescribed fresh registered build for the four-row wrapper is also
 recorded in
 [registered-build-verified-result.txt](../research/elkies28-rank/generation/residual-row-zero/registered-build-verified-result.txt):

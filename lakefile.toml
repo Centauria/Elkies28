@@ -6428,6 +6428,7 @@ globs = [
   "K28LocalizedRowBound",
   "K28LocalizedSmallEndpoint",
   "K28LocalizedSparseRow",
+  "K28UniformCSRPrincipalRelations",
   "K28LocalizedWeakEndpoint",
   "K28ClassTwoTorsionBridge",
   "K28ClassTwoTorsionCharacters",
