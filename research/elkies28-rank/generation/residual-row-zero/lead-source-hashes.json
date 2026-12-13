@@ -1,0 +1,17 @@
+[
+  {
+    "Path": "proof/K28LocalizedResidualRow.lean",
+    "Length": 21118,
+    "SHA256": "C9CC47642192DFFFEC8A07DB23A2AB07497BD6B0C7F35EB2280C1E64E2C93A42"
+  },
+  {
+    "Path": "research/elkies28-rank/generation/residual-row-zero/discovery.json",
+    "Length": 137749,
+    "SHA256": "8CDEF3259A5BFB814D06B3C6FAC5D6E5A3F013A11C8A444834E4F97277D2AAA8"
+  },
+  {
+    "Path": ".lake/build/lib/lean/K28LocalizedResidualRow.olean",
+    "Length": 2928072,
+    "SHA256": "37BB5715067F445F15D8C85D95A7C46E8C6EFB0AC571D5787216E852FE7BC6BC"
+  }
+]

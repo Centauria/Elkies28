@@ -1,0 +1,50 @@
+proof/K28PilotFourRows.lean:38:8: error(lean.unknownIdentifier): Unknown identifier `Elkies28.K28PilotCertifiedRowIndices.certifiedRow_11730`
+proof/K28PilotFourRows.lean:40:8: error(lean.unknownIdentifier): Unknown identifier `Elkies28.K28PilotCertifiedRowIndices.certifiedRow_57766`
+proof/K28PilotFourRows.lean:42:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  certifiedRow 4720
+in the target expression
+  ↑(certifiedRow (pilotFourPositions ((fun i => i) ⟨2, ⋯⟩))) < 133640
+
+case «2»
+⊢ ↑(certifiedRow (pilotFourPositions ((fun i => i) ⟨2, ⋯⟩))) < 133640
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    pilotFourPositions ((fun i => i) ⟨2, ⋯⟩)
+  has type
+    Fin 92618
+  but is expected to have type
+    Fin (FinalProof.p + FinalProof.d)
+  in the application
+    certifiedRow (pilotFourPositions ((fun i => i) ⟨2, ⋯⟩))
+proof/K28PilotFourRows.lean:44:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  certifiedRow 83418
+in the target expression
+  ↑(certifiedRow (pilotFourPositions ((fun i => i) ⟨3, ⋯⟩))) < 133640
+
+case «3»
+⊢ ↑(certifiedRow (pilotFourPositions ((fun i => i) ⟨3, ⋯⟩))) < 133640
+
+Note: The target expression is not type-correct under the `implicit` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    pilotFourPositions ((fun i => i) ⟨3, ⋯⟩)
+  has type
+    Fin 92618
+  but is expected to have type
+    Fin (FinalProof.p + FinalProof.d)
+  in the application
+    certifiedRow (pilotFourPositions ((fun i => i) ⟨3, ⋯⟩))
+theorem Elkies28.K28PilotFourRows.localizedRows_at_pilotFourPositions : ∀ (χ : Character) (j : Fin 4),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow (pilotFourPositions j)) = 0
+theorem Elkies28.K28PilotFourRows.pilotFourPositions_nonScalar : ∀ (j : Fin 4),
+  ↑(certifiedRow (pilotFourPositions j)) < 133640
+theorem Elkies28.K28PilotFourRows.localizedNonScalarRows_at_pilotFourPositions : ∀ (χ : Character) (j : Fin 4),
+  ↑(certifiedRow (pilotFourPositions j)) < 133640 →
+    Amod.mulVec (characterEvaluation χ) (certifiedRow (pilotFourPositions j)) = 0
+axioms ok: Elkies28.K28PilotFourRows.localizedRows_at_pilotFourPositions uses [propext, Classical.choice, Quot.sound]
+proof/K28PilotFourRows.lean:58:0: error: axioms REJECTED: Elkies28.K28PilotFourRows.pilotFourPositions_nonScalar depends on [sorryAx]
+axioms ok: Elkies28.K28PilotFourRows.localizedNonScalarRows_at_pilotFourPositions uses [propext,
+ Classical.choice,
+ Quot.sound]

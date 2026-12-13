@@ -267,6 +267,20 @@ assertions use fewer). It proves `localizedNextRow` for source row 2,
 Rows 3–9 were not attempted; only the three concrete indices are collected by
 the new `proof/K28PilotThreeRows.lean`, with no universal-family claim.
 
+The first genuine residual-side example is now formalized in
+[proof/K28LocalizedResidualRow.lean](../proof/K28LocalizedResidualRow.lean).
+It is source row 34672 at the literal position `certifiedRow 83418`, with twenty
+raw entries: eight genuine SmallNine fibres and twelve selected datum plants.
+The explicit source relation `localizedResidualRowZero`, its certified-index
+transport, the literal index computation, and the three `Fin 4` case wrappers in
+[proof/K28PilotFourRows.lean](../proof/K28PilotFourRows.lean) passed lead replay.
+The registered build returned 0 in 186828 ms and all seven axiom assertions
+passed; [the receipt](../research/elkies28-rank/generation/residual-row-zero/registered-build.result.txt)
+retains this result. The first selected valuation is two, and the full norm
+product is used. Altogether only four positions, 11730, 57766, 4720, and 83418,
+are covered; neither the other non-scalar relations nor square generation is
+thereby proved.
+
 The first short-ideal representative search has also been retained as an honest
 bounded B5 artifact in `research/elkies28-rank/generation/short-class-representation/`.
 For `shortIdeal 0` it proves externally the ideal identity

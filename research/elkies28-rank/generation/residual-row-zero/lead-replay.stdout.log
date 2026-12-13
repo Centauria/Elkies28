@@ -1,0 +1,46 @@
+proof/K28LocalizedResidualRow.lean:216:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [hp.dvd_mul, prime_dvd_pow_eq hp (q := 2) (n := 10) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 5) (n := 3) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 7) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 11) (n := 1) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 13) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 17) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 19) (n := 1) (by norm_num) (by decide), or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+axioms ok: Elkies28.K28LocalizedResidualRow.residualZeroOrdinaryPrime_eq uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedResidualRow.localizedResidualRowZero uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedResidualRow.certifiedRow_83418 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28LocalizedResidualRow.localizedResidualRowZero_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28LocalizedResidualRow.residualZeroOrdinaryPrime_eq : ∀ (i : Fin 12),
+  ordinaryPrime (residualZeroRetained i) = (residualZeroDatum i).primeIdeal :=
+fun i =>
+  Eq.mpr (id (congrArg (fun _a => _a = (residualZeroDatum i).primeIdeal) (ordinaryPrime.eq_1 (residualZeroRetained i))))
+    (Eq.mpr (id (congrArg (fun _a => rawPrime _a = (residualZeroDatum i).primeIdeal) (keep_eq i))) (rawPrime_eq i))
+theorem Elkies28.K28LocalizedResidualRow.localizedResidualRowZero : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) 34672 = 0 :=
+fun χ =>
+  K28LocalizedFiniteSparseSupport.Amod_mulVec_characterEvaluation_of_finite_bad_support residualA residualB habResidual
+    residualZeroNormNat residual_absNorm_scaled residualZeroDatum residualZeroRetained residualZeroOrdinaryPrime_eq
+    ordinary_injective datum_mem cert_hb (fun {p} => smallNine_cover) 34672 residualZeroEntries residualZero_decode
+    selected_coeff residualZeroBad residualZeroBadPrime residualZeroBad_certified residualZeroEntries_bound
+    residualZeroEntries_support χ
+theorem Elkies28.K28LocalizedResidualRow.certifiedRow_83418 : certifiedRow 83418 = 34672 :=
+Fin.ext (id certifiedRow_83418._proof_1)
+theorem Elkies28.K28LocalizedResidualRow.localizedResidualRowZero_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 83418) = 0 :=
+fun χ =>
+  Eq.mpr (id (congrArg (fun _a => Amod.mulVec (characterEvaluation χ) _a = 0) certifiedRow_83418))
+    (localizedResidualRowZero χ)
+'Elkies28.K28LocalizedResidualRow.residualZeroOrdinaryPrime_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28LocalizedResidualRow.localizedResidualRowZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28LocalizedResidualRow.certifiedRow_83418' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28LocalizedResidualRow.localizedResidualRowZero_at_certifiedIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

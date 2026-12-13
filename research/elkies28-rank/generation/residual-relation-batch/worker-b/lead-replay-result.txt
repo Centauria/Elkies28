@@ -1,0 +1,5 @@
+Direct lead execution using the pinned bundled Python -B worker-b/pilot.py returned RC=0.
+RESIDUAL_DATA_REPLAY_RC=0
+The returned json status=complete and actual report contained accepted=14, skippedScalarSources=[144030,148020], scalarTailDuplicatesSkipped=2, residualPrefixCoverageComplete=True, and rejectedResidualRows=[].
+This is external exact data validation, not a Lean theorem.
+The returned report is worker-b/lead-replay.stdout.json if available locally; pilot.py regenerates the bounded exact data deterministically.

@@ -1,0 +1,5 @@
+Direct lead execution using the pinned bundled Python -B worker-a/pilot.py returned RC=0.
+WORKER_A_INDEPENDENT_REPLAY_RC=0
+The returned complete report declared inspected source-only ordinals=0..63, materialized arithmetic rows=16, accepted=16, rejectedReasons=[], cofactor=1 on all accepted rows, and no Lean/GP execution.
+This is the result retained from the lead tool execution, not an independent Lean theorem.
+The full returned record is worker-a/lead-replay.stdout.json if available locally; pilot.py regenerates the exact external data deterministically.
