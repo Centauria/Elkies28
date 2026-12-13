@@ -6670,6 +6670,7 @@ globs = [
   "K28QuadraticFactorization",
   "K28QuadraticFrobenius",
   "K28QuadraticInfinity",
+  "K28QuadraticPositivity",
   "K28QuadraticRepresentation",
   "K28QuadraticReflectedZeroFree",
   "K28QuadraticZeroFree",

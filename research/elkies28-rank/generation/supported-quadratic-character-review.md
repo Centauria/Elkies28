@@ -106,3 +106,17 @@ Use the new production radical and full-character identification in `proof/K28Qu
 Then, **before claiming 26**, establish the fixed-T principal-half-ideal statement for the character space in question (or a sharper class-dimensional/local bound); merely invoking an unspecified `AdmissibleS` enlargement is not that statement. The first numerical objective after that should be a six-row, field-specific residue matrix with proven rank and proven containment of the retained-zero character space in its kernel. Until those steps are done, neither a unit-only 26 bound nor a 20 bound is supported.
 
 This was a source-only review: no proofs, Lake files, class computations, or builds were changed or run.
+
+## Later verified algebraic component
+
+The root subsequently implemented and independently rebuilt
+`proof/K28QuadraticPositivity.lean`. Its two theorems prove total positivity of
+the radicand of a quadratic Kummer character that kills all complex
+conjugations, and hence of the radical of every ordinary quadratic
+ideal-class character. Both have real source-level traces using only
+`propext`, `Classical.choice`, and `Quot.sound`.
+
+This addresses only the Archimedean part of the above challenge. It does not
+construct an S-unit or eliminate the correction half-ideal, and it supplies no
+upper bound on the ordinary or localized class quotient. The odd-place support
+and class-torsion obligations in this review remain open.

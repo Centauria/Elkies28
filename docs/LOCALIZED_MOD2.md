@@ -758,6 +758,24 @@ localized evaluation kernel. In particular, `a : Kˣ` is not thereby an
 sequence still has to be treated; the ordinary `C[2]` lower-bound range and
 retained generation remain the actual B5 obstruction.
 
+### Positivity of the ordinary Kummer radical
+
+[proof/K28QuadraticPositivity.lean](../proof/K28QuadraticPositivity.lean) proves
+`K28Backward.isTotallyPositive_of_forall_complexConj_eq_zero`: if any unit-valued
+quadratic Kummer character kills every complex conjugation, its radicand is
+totally positive. The proof extends a real embedding, constructs the prescribed
+complex conjugation, and identifies the resulting radicand with a real square.
+Consequently `K28Backward.isTotallyPositive_of_classCharacter` applies this to
+every radical described by the ordinary class-character Kummer identity, using
+the already-proved ordinary real-place vanishing. No positive-radicand,
+narrow-class, or ordinary-generation premise is added.
+
+The independent registered build completed successfully with the standard three
+axiom assertions for both theorems. This removes a real sign ambiguity in the
+Kummer obstruction. It gives neither S-unit membership, finite-place valuation
+support, principality of a correction ideal, nor ordinary modulo-square
+generation. The finite-place support map and its ideal-class term remain open.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1
