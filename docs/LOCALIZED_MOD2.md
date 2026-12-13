@@ -701,6 +701,63 @@ those original columns. No class-zero assumption or global raw-equals-retained
 index identity is inferred. In particular, the genuine ordinary modulo-square
 generation input and the remaining certified localized relations stay open.
 
+## Quadratic fixed-field radicals and the support gap
+
+The new production module
+[proof/K28QuadraticFixedField.lean](../proof/K28QuadraticFixedField.lean)
+proves `Elkies28.QuadraticRepresentation.exists_kummer_radical_of_nontrivial`.
+For every ordinary embedded number field and nontrivial quadratic ideal-class
+character, it produces `α : classQuadraticH κ` and `a : K` whose image is
+`α^(finrank K (classQuadraticH κ))` (this dimension is already two), with
+`K⟮α⟯ = ⊤`. The proof uses the existing ordinary fixed field, its proved degree
+two, the cyclic quadratic Kummer construction, and the primitive root `−1`.
+It introduces no retained-prime generation, class-number, or bounded-unit input.
+
+The lead's complete-file replay returned zero in 19315 ms, printing the exact
+signature and only `[propext, Classical.choice, Quot.sound]`; the receipt is
+[the fixed-field replay](../research/elkies28-rank/generation/quadratic-fixed-field/lead-replay-result.txt).
+The `classQuadraticH` dependency was also registered and built successfully.
+This validates a genuine algebraic step beyond the previously conditional
+ordinary quadratic obstructor: it supplies a radical in the actual fixed field,
+not an assumed quadratic extension or a new arithmetic axiom.
+
+The following consequences are **not** claimed by this component: identification
+of the ordinary Galois character with `New.quadQZChar`, local parity outside a
+specified finite support, total positivity of a unit representative, ordinary
+`≤20`, `≤23`, or `≤26` bounds, localized evaluation-kernel vanishing, or the
+original rank theorem. In particular, even valuations away from `S` need not
+make a square-class representative an `S`-unit: a square root of the correction
+ideal may have nontrivial class. The ambient even-valuation square-class theory
+retains an ideal-class torsion term. The review
+[supported quadratic characters](../research/elkies28-rank/generation/supported-quadratic-character-review.md)
+distinguishes these exact obligations. Any positivity formula over the 26 bad
+primes is consequently a bound on a unit part only, not for the whole ordinary
+class group. Subsequent character/support identification must retain that fact.
+
+That missing character identification was subsequently completed and independently
+validated in
+[proof/K28QuadraticRepresentation.lean](../proof/K28QuadraticRepresentation.lean).
+`K28Backward.exists_kummer_radical_of_nontrivial` produces a unit-valued `a :
+Kˣ`, with the radical-squared identity and prescribed quadratic fixed field.
+Given those radical hypotheses, `galoisQZOfClassCharacter_eq_quadQZChar` proves
+`galoisQZOfClassCharacter κ = New.quadQZChar a` on the whole absolute Galois
+group. This is not evaluation at finitely many primes: it uses Galois
+restriction, fixed-subgroup membership, and the unique nontrivial element of
+the two-torsion of `New.QZ`.
+
+The lead replay of the complete current source returned 0 in 15553 ms. The
+registered build for this module and the fixed-field extractor ended
+`Build completed successfully (29587 jobs)`. Every public strict axiom
+assertion is exactly `[propext, Classical.choice, Quot.sound]`.
+
+This supplies a reusable algebraic bridge from an ordinary class character to
+its explicit Kummer character. It does **not** produce associated-unit support,
+principality of a correction half-ideal, retained-prime generation, or zero
+localized evaluation kernel. In particular, `a : Kˣ` is not thereby an
+`S`-unit, and the full ideal-class part of the even-valuation square-class
+sequence still has to be treated; the ordinary `C[2]` lower-bound range and
+retained generation remain the actual B5 obstruction.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1
