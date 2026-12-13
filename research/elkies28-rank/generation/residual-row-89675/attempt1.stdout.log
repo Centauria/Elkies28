@@ -1,0 +1,33 @@
+D:\Spaces\Lean\Elkies28-line1\proof\K28ResidualRow89675.lean:214:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [hp.dvd_mul, prime_dvd_pow_eq hp (q := 2) (n := 10) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 5) (n := 3) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 7) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 11) (n := 1) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 13) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 17) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 19) (n := 1) (by norm_num) (by decide), or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+axioms ok: Elkies28.K28ResidualRow89675.residualRow89675OrdinaryPrime_eq uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28ResidualRow89675.localizedResidualRow89675 uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28ResidualRow89675.certifiedRow_83421 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28ResidualRow89675.localizedResidualRow89675_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28ResidualRow89675.residualRow89675OrdinaryPrime_eq : ∀ (i : Fin 13),
+  ordinaryPrime (residualRow89675Retained i) = (residualRow89675Datum i).primeIdeal
+theorem Elkies28.K28ResidualRow89675.localizedResidualRow89675 : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) 89675 = 0
+theorem Elkies28.K28ResidualRow89675.certifiedRow_83421 : certifiedRow 83421 = 89675
+theorem Elkies28.K28ResidualRow89675.localizedResidualRow89675_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 83421) = 0
+'Elkies28.K28ResidualRow89675.residualRow89675OrdinaryPrime_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ResidualRow89675.localizedResidualRow89675' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28ResidualRow89675.certifiedRow_83421' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28ResidualRow89675.localizedResidualRow89675_at_certifiedIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

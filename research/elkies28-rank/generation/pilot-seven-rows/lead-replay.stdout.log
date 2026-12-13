@@ -1,0 +1,10 @@
+theorem Elkies28.K28PilotSevenRows.localizedRows_at_pilotSevenPositions : ∀ (χ : Character) (j : Fin 7),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow (Elkies28.K28PilotSevenRows.pilotSevenPositions j)) = 0
+theorem Elkies28.K28PilotSevenRows.pilotSevenPositions_nonScalar : ∀ (j : Fin 7),
+  ↑(certifiedRow (Elkies28.K28PilotSevenRows.pilotSevenPositions j)) < 133640
+theorem Elkies28.K28PilotSevenRows.localizedRows_on_pilotSevenRange : ∀ (χ : Character) {k : Fin 92618},
+  k ∈ Set.range Elkies28.K28PilotSevenRows.pilotSevenPositions →
+    Amod.mulVec (characterEvaluation χ) (certifiedRow k) = 0
+axioms ok: Elkies28.K28PilotSevenRows.localizedRows_at_pilotSevenPositions uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28PilotSevenRows.pilotSevenPositions_nonScalar uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28PilotSevenRows.localizedRows_on_pilotSevenRange uses [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,157 @@
+{
+  "schema": "elkies28.localized-residual-row-89675.final-validation.v1",
+  "status": "success",
+  "scope": "one actual localized source-row relation only; no family/generation/rank/surjectivity claim",
+  "sourceRow": 89675,
+  "selectedResidualK": 2,
+  "sourceOnlyNonScalarOrdinal": 2,
+  "residualTableIndex": 3,
+  "certifiedResidualPosition": 83421,
+  "producerAB": [
+    4299094192189,
+    5
+  ],
+  "algebraicNorm": "29791412467991128706367832112087072204968340750505274536851084728263096975360000000",
+  "normSign": 1,
+  "absoluteNormFactorCount": 21,
+  "rawEntries": 21,
+  "selectedDatums": 13,
+  "smallNineEntries": 8,
+  "selectedCoefficients": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "selectedRawPrincipalExponents": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "selectedRawCoordinates": [
+    23,
+    126,
+    222,
+    267,
+    275,
+    682,
+    3634,
+    4539,
+    7744,
+    11560,
+    22408,
+    32192,
+    46029
+  ],
+  "selectedRetainedCoordinates": [
+    23,
+    126,
+    222,
+    267,
+    275,
+    682,
+    3634,
+    4539,
+    7744,
+    11560,
+    22408,
+    32192,
+    46025
+  ],
+  "selectedRationalPrimes": [
+    59,
+    641,
+    1193,
+    1579,
+    1621,
+    5233,
+    34457,
+    44519,
+    78607,
+    122719,
+    254729,
+    379277,
+    560827
+  ],
+  "badRawCoordinates": [
+    1,
+    2,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13
+  ],
+  "badRationalPrimes": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ],
+  "deletedNonzero": 0,
+  "unaccountedNonzero": 0,
+  "independentReplay": "pass",
+  "leanAttempts": [
+    {
+      "attempt": 1,
+      "returnCode": 0,
+      "elapsedSeconds": 79.0073177999875,
+      "timedOut": false,
+      "command": "lake env lean -j1 -o .lake/build/lib/lean/K28ResidualRow89675.olean -i .lake/build/lib/lean/K28ResidualRow89675.ilean proof/K28ResidualRow89675.lean",
+      "sourceSha256": "1ca7dd35f6f379a485fabe7e2435a587f11738d1aa6a318372e34d3f6e9f7a31",
+      "olean": "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRow89675.olean",
+      "oleanSha256": "e01b36d5665615adefede11213ecdfd86753f3fb799d996e41e82115f6e897e6",
+      "ilean": "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRow89675.ilean",
+      "ileanSha256": "da1db6f00603b81b5580a50a702a922d1d44d205a4a758bef44867f744787097",
+      "stderrBytes": 0,
+      "stdoutBytes": 2234
+    }
+  ],
+  "assertAxiomsOnly": {
+    "Elkies28.K28ResidualRow89675.residualRow89675OrdinaryPrime_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.K28ResidualRow89675.localizedResidualRow89675": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.K28ResidualRow89675.certifiedRow_83421": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Elkies28.K28ResidualRow89675.localizedResidualRow89675_at_certifiedIndex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "proofSource": "proof/K28ResidualRow89675.lean",
+  "proofSourceSha256": "1ca7dd35f6f379a485fabe7e2435a587f11738d1aa6a318372e34d3f6e9f7a31"
+}

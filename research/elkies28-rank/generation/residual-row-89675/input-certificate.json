@@ -1,0 +1,2173 @@
+{
+  "schema": "elkies28.localized-residual-row-89675.independent-replay.v1",
+  "selectedResidualK": 2,
+  "residualTableIndex": 3,
+  "certifiedResidualPosition": 83421,
+  "sourceRow": 89675,
+  "literalResidualSlot": 3,
+  "packedResidualReplay": {
+    "slot": 3,
+    "decodedSource": 89675,
+    "prefixSources": [
+      34672,
+      31408,
+      139758,
+      89675
+    ],
+    "nonScalarPrefixSources": [
+      34672,
+      31408,
+      89675
+    ],
+    "nonemptySelectedPrefixSources": [
+      34672,
+      31408,
+      89675
+    ],
+    "reconstructedSourceOnlyOrdinal": 2,
+    "reconstructedSelectedK": 2
+  },
+  "packedCSRReplay": {
+    "rowCodeHex": "0x9679a23ee008af1021694083c80208dd881c6420155080226200858801bc2003f08002e30006940018500050c00125000414000c200015400020015",
+    "count": 21,
+    "wordBase": 4194304,
+    "words": [
+      {
+        "word": 2752513,
+        "field": 21,
+        "rawCoordinate": 1,
+        "signedCoefficient": -10
+      },
+      {
+        "word": 262146,
+        "field": 2,
+        "rawCoordinate": 2,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 655366,
+        "field": 5,
+        "rawCoordinate": 6,
+        "signedCoefficient": -2
+      },
+      {
+        "word": 655368,
+        "field": 5,
+        "rawCoordinate": 8,
+        "signedCoefficient": -2
+      },
+      {
+        "word": 393225,
+        "field": 3,
+        "rawCoordinate": 9,
+        "signedCoefficient": -1
+      },
+      {
+        "word": 655370,
+        "field": 5,
+        "rawCoordinate": 10,
+        "signedCoefficient": -2
+      },
+      {
+        "word": 655372,
+        "field": 5,
+        "rawCoordinate": 12,
+        "signedCoefficient": -2
+      },
+      {
+        "word": 393229,
+        "field": 3,
+        "rawCoordinate": 13,
+        "signedCoefficient": -1
+      },
+      {
+        "word": 262167,
+        "field": 2,
+        "rawCoordinate": 23,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 262270,
+        "field": 2,
+        "rawCoordinate": 126,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 262366,
+        "field": 2,
+        "rawCoordinate": 222,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 262411,
+        "field": 2,
+        "rawCoordinate": 267,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 262419,
+        "field": 2,
+        "rawCoordinate": 275,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 262826,
+        "field": 2,
+        "rawCoordinate": 682,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 265778,
+        "field": 2,
+        "rawCoordinate": 3634,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 266683,
+        "field": 2,
+        "rawCoordinate": 4539,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 269888,
+        "field": 2,
+        "rawCoordinate": 7744,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 273704,
+        "field": 2,
+        "rawCoordinate": 11560,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 284552,
+        "field": 2,
+        "rawCoordinate": 22408,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 294336,
+        "field": 2,
+        "rawCoordinate": 32192,
+        "signedCoefficient": 1
+      },
+      {
+        "word": 308173,
+        "field": 2,
+        "rawCoordinate": 46029,
+        "signedCoefficient": 1
+      }
+    ]
+  },
+  "selectedRecord": {
+    "discoveryStatus": "external exact data only; not a Lean row theorem",
+    "sourceRowTested": 89675,
+    "relationInputLine": 89676,
+    "relationInputLiteral": "[4299094192189,5,1453608064662935975859131389359429874738843054849778103,12804625433600]",
+    "producerMetadata": [
+      4299094192189,
+      5,
+      1453608064662935975859131389359429874738843054849778103,
+      12804625433600
+    ],
+    "naturalCertifiedFamilyOccurrences": [
+      {
+        "family": "residual",
+        "candidateK": 83421,
+        "residualIndex": 3,
+        "sourceRow": 89675,
+        "selectedK": 2
+      }
+    ],
+    "a": 4299094192189,
+    "b": 5,
+    "aIsNonzeroOrBIsNonzero": true,
+    "scaledRawDefinition": "scaledRaw a b = (a*c1 - b*k : 𝓞 K28Cubic.K) - b*theta",
+    "scaledNumeratorS": -16907347755806007608193894245,
+    "scaledNumeratorEquality": "4299094192189*64023127168000 - 5*3436517841995946837496929249 = -16907347755806007608193894245",
+    "normConstants": {
+      "c1": 64023127168000,
+      "k": 3436517841995946837496929249,
+      "cubA": -35676022072134269484503481261046298223875964999429256003,
+      "cubC": -81734190921553911625559669772737848345984148653181341176726216553622238508296306498
+    },
+    "normFormula": "linearNorm(s,b) = s^3 + cubA*s*b^2 + cubC*b^3; norm_sub_mul_theta connects this to the actual K28 algebraic norm",
+    "algebraicNorm": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+    "normSign": 1,
+    "absoluteNorm": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+    "remainingCofactor": 1,
+    "factorProduct": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+    "absoluteNormFactorization": [
+      {
+        "rationalPrime": 2,
+        "multiplicity": 20,
+        "primeDivisorExactPower": 1048576,
+        "class": "c1",
+        "c1Multiplicity": 10,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 3,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 3,
+        "class": "small_other",
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 5,
+        "multiplicity": 7,
+        "primeDivisorExactPower": 78125,
+        "class": "c1",
+        "c1Multiplicity": 3,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 7,
+        "multiplicity": 4,
+        "primeDivisorExactPower": 2401,
+        "class": "c1",
+        "c1Multiplicity": 2,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 11,
+        "multiplicity": 2,
+        "primeDivisorExactPower": 121,
+        "class": "c1",
+        "c1Multiplicity": 1,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 13,
+        "multiplicity": 4,
+        "primeDivisorExactPower": 28561,
+        "class": "c1",
+        "c1Multiplicity": 2,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 17,
+        "multiplicity": 4,
+        "primeDivisorExactPower": 83521,
+        "class": "c1",
+        "c1Multiplicity": 2,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 19,
+        "multiplicity": 2,
+        "primeDivisorExactPower": 361,
+        "class": "c1",
+        "c1Multiplicity": 1,
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 59,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 59,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          23
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 641,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 641,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          126
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 1193,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 1193,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          222
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 1579,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 1579,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          267
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 1621,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 1621,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          275
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 5233,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 5233,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          682
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 34457,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 34457,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          3634
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 44519,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 44519,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          4539
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 78607,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 78607,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          7744
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 122719,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 122719,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          11560
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 254729,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 254729,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          22408
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 379277,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 379277,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          32192
+        ],
+        "externalTrialDivisionPrime": true
+      },
+      {
+        "rationalPrime": 560827,
+        "multiplicity": 1,
+        "primeDivisorExactPower": 560827,
+        "class": "selected",
+        "selectedRawCoordinates": [
+          46029
+        ],
+        "externalTrialDivisionPrime": true
+      }
+    ],
+    "factorizationComplete": true,
+    "leanCheckableIntegerLiterals": {
+      "linearNormEquality": "linearNorm (-16907347755806007608193894245) (5) = (29791412467991128706367832112087072204968340750505274536851084728263096975360000000)",
+      "absoluteProductEquality": "29791412467991128706367832112087072204968340750505274536851084728263096975360000000 = 2^20 * 3^1 * 5^7 * 7^4 * 11^2 * 13^4 * 17^4 * 19^2 * 59^1 * 641^1 * 1193^1 * 1579^1 * 1621^1 * 5233^1 * 34457^1 * 44519^1 * 78607^1 * 122719^1 * 254729^1 * 379277^1 * 560827^1",
+      "intendedAlgebraicNormEquality": "Algebra.norm ℤ (scaledRaw (4299094192189) (5)) = (29791412467991128706367832112087072204968340750505274536851084728263096975360000000)",
+      "status": "literal discovery targets; these strings are not compiled Lean theorems"
+    },
+    "rawCSR": {
+      "decode": "FullData.rowCode i; count = code mod 131072; each little-endian word in base 131072*32; field,col = word div/mod 131072; signed(field) = (-1)^(field mod 2)*(field div 2)",
+      "entryCount": 21,
+      "entries": [
+        {
+          "rawCoordinate": 1,
+          "signedField": 21,
+          "signedCoefficient": -10,
+          "rationalPrime": 2,
+          "rawColumnLabel": "j2",
+          "retainedCoordinate": 1,
+          "normMultiplicity": 20,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 2,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column001",
+          "rawColumnName": "Elkies28.K28Special.column001",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 1,
+          "columnConstructor": "ofPrime",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 2,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 3,
+          "rawColumnLabel": "j1",
+          "retainedCoordinate": 2,
+          "normMultiplicity": 1,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 3,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column002",
+          "rawColumnName": "Elkies28.K28Special.column002",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 2,
+          "columnConstructor": "thetaColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 6,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 5,
+          "rawColumnLabel": "j2",
+          "retainedCoordinate": 6,
+          "normMultiplicity": 7,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 5,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column006",
+          "rawColumnName": "Elkies28.K28Special.column006",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 6,
+          "columnConstructor": "qColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 8,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 7,
+          "rawColumnLabel": "j1",
+          "retainedCoordinate": 8,
+          "normMultiplicity": 4,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 7,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column008",
+          "rawColumnName": "Elkies28.K28Special.column008",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 8,
+          "columnConstructor": "qColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 9,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 11,
+          "rawColumnLabel": "j1",
+          "retainedCoordinate": 9,
+          "normMultiplicity": 2,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 11,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column009",
+          "rawColumnName": "Elkies28.K28Special.column009",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 9,
+          "columnConstructor": "qColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 10,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 13,
+          "rawColumnLabel": "j1",
+          "retainedCoordinate": 10,
+          "normMultiplicity": 4,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 13,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column010",
+          "rawColumnName": "Elkies28.K28Special.column010",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 10,
+          "columnConstructor": "qColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 12,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 17,
+          "rawColumnLabel": "j2",
+          "retainedCoordinate": 12,
+          "normMultiplicity": 4,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 17,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column012",
+          "rawColumnName": "Elkies28.K28Special.column012",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 12,
+          "columnConstructor": "qColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 13,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 19,
+          "rawColumnLabel": "j1",
+          "retainedCoordinate": 13,
+          "normMultiplicity": 2,
+          "supportClass": "small_rational",
+          "smallRationalEvidence": {
+            "rawDataColumnRationalPrime": 19,
+            "smallNineMember": true,
+            "laterLeanRoute": "below(rawPrime raw) = p followed by primeCharacter_eq_zero_of_smallRationalPrime"
+          },
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column013",
+          "rawColumnName": "Elkies28.K28Special.column013",
+          "rawColumnDefinition": "proof/K28Special.lean",
+          "rawColumn": 13,
+          "columnConstructor": "qColumn",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 23,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 59,
+          "rawColumnLabel": "r42",
+          "retainedCoordinate": 23,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 23,
+            "rawColumn": 23,
+            "datumName": "Elkies28.K28R000.datum008",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawLeafListPosition": 23,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum008",
+            "rationalPrime": 59,
+            "rawRoot": 42,
+            "translatedRoot": 26,
+            "primeProofName": "Elkies28.K28R000.prime_59",
+            "exponentProofName": "Elkies28.K28R000.exponent_59"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094192399,
+            "rootCongruenceQuotient": 72866003261,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 504939194372730995023183595120119867880819334754326687065272622512933847040000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 126,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 641,
+          "rawColumnLabel": "r638",
+          "retainedCoordinate": 126,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 126,
+            "rawColumn": 126,
+            "datumName": "Elkies28.K28R000.datum111",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawLeafListPosition": 126,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum111",
+            "rationalPrime": 641,
+            "rawRoot": 638,
+            "translatedRoot": 521,
+            "primeProofName": "Elkies28.K28R000.prime_641",
+            "exponentProofName": "Elkies28.K28R000.exponent_641"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094195379,
+            "rootCongruenceQuotient": 6706855219,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 46476462508566503442071500954894028400886647036669695065290303788241960960000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 222,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1193,
+          "rawColumnLabel": "r592",
+          "retainedCoordinate": 222,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 222,
+            "rawColumn": 222,
+            "datumName": "Elkies28.K28R001.datum007",
+            "datumDefinition": "proof/roots/K28R001.lean",
+            "rawDataEntry": "proof/raw/K28C001.lean",
+            "rawLeafListPosition": 22,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum007",
+            "rationalPrime": 1193,
+            "rawRoot": 592,
+            "translatedRoot": 184,
+            "primeProofName": "Elkies28.K28R001.prime_1193",
+            "exponentProofName": "Elkies28.K28R001.exponent_1193"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094195149,
+            "rootCongruenceQuotient": 3603599493,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 24971846159254927666695584335362172845740436505033759041786324164512235520000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 267,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1579,
+          "rawColumnLabel": "r498",
+          "retainedCoordinate": 267,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 267,
+            "rawColumn": 267,
+            "datumName": "Elkies28.K28R001.datum052",
+            "datumDefinition": "proof/roots/K28R001.lean",
+            "rawDataEntry": "proof/raw/K28C001.lean",
+            "rawLeafListPosition": 67,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum052",
+            "rationalPrime": 1579,
+            "rawRoot": 498,
+            "translatedRoot": 645,
+            "primeProofName": "Elkies28.K28R001.prime_1579",
+            "exponentProofName": "Elkies28.K28R001.exponent_1579"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094194679,
+            "rootCongruenceQuotient": 2722668901,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 18867265654205907983766834776495929198839987809059705216498470378887331840000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 275,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1621,
+          "rawColumnLabel": "r325",
+          "retainedCoordinate": 275,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 275,
+            "rawColumn": 275,
+            "datumName": "Elkies28.K28R001.datum060",
+            "datumDefinition": "proof/roots/K28R001.lean",
+            "rawDataEntry": "proof/raw/K28C001.lean",
+            "rawLeafListPosition": 75,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum060",
+            "rationalPrime": 1621,
+            "rawRoot": 325,
+            "translatedRoot": 492,
+            "primeProofName": "Elkies28.K28R001.prime_1621",
+            "exponentProofName": "Elkies28.K28R001.exponent_1621"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094193814,
+            "rootCongruenceQuotient": 2652124734,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 18378416081425742570245423881608311045631302128627559862338732096399196160000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 682,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 5233,
+          "rawColumnLabel": "r4449",
+          "retainedCoordinate": 682,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 682,
+            "rawColumn": 682,
+            "datumName": "Elkies28.K28R003.datum067",
+            "datumDefinition": "proof/roots/K28R003.lean",
+            "rawDataEntry": "proof/raw/K28C003.lean",
+            "rawLeafListPosition": 82,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R003.datum067",
+            "rationalPrime": 5233,
+            "rawRoot": 4449,
+            "translatedRoot": 1847,
+            "primeProofName": "Elkies28.K28R003.prime_5233",
+            "exponentProofName": "Elkies28.K28R003.exponent_5233"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094214434,
+            "rootCongruenceQuotient": 821535298,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 5692989197017223142818236596997338468367731846074006217628718656270417920000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 3634,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 34457,
+          "rawColumnLabel": "r31204",
+          "retainedCoordinate": 3634,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 3634,
+            "rawColumn": 3634,
+            "datumName": "Elkies28.K28R018.datum019",
+            "datumDefinition": "proof/roots/K28R018.lean",
+            "rawDataEntry": "proof/raw/K28C018.lean",
+            "rawLeafListPosition": 34,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R018.datum019",
+            "rationalPrime": 34457,
+            "rawRoot": 31204,
+            "translatedRoot": 21522,
+            "primeProofName": "Elkies28.K28R018.prime_34457",
+            "exponentProofName": "Elkies28.K28R018.exponent_34457"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094348209,
+            "rootCongruenceQuotient": 124766937,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 864596815392841184849749894421658072524257502118735657104538547414548480000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 4539,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 44519,
+          "rawColumnLabel": "r34460",
+          "retainedCoordinate": 4539,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 4539,
+            "rawColumn": 4539,
+            "datumName": "Elkies28.K28R022.datum124",
+            "datumDefinition": "proof/roots/K28R022.lean",
+            "rawDataEntry": "proof/raw/K28C022.lean",
+            "rawLeafListPosition": 139,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R022.datum124",
+            "rationalPrime": 44519,
+            "rawRoot": 34460,
+            "translatedRoot": 39421,
+            "primeProofName": "Elkies28.K28R022.prime_44519",
+            "exponentProofName": "Elkies28.K28R022.exponent_44519"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094364489,
+            "rootCongruenceQuotient": 96567631,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 669184223994050376386887219211731445112611261495210461529932943872573440000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 7744,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 78607,
+          "rawColumnLabel": "r44584",
+          "retainedCoordinate": 7744,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 7744,
+            "rawColumn": 7744,
+            "datumName": "Elkies28.K28R038.datum127",
+            "datumDefinition": "proof/roots/K28R038.lean",
+            "rawDataEntry": "proof/raw/K28C038.lean",
+            "rawLeafListPosition": 144,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R038.datum127",
+            "rationalPrime": 78607,
+            "rawRoot": 44584,
+            "translatedRoot": 39528,
+            "primeProofName": "Elkies28.K28R038.prime_78607",
+            "exponentProofName": "Elkies28.K28R038.exponent_78607"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094415109,
+            "rootCongruenceQuotient": 54690987,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 378991851463497254778427266173331537966953843175611262824571408758292480000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 11560,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 122719,
+          "rawColumnLabel": "r78582",
+          "retainedCoordinate": 11560,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 11560,
+            "rawColumn": 11560,
+            "datumName": "Elkies28.K28R057.datum143",
+            "datumDefinition": "proof/roots/K28R057.lean",
+            "rawDataEntry": "proof/raw/K28C057.lean",
+            "rawLeafListPosition": 160,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R057.datum143",
+            "rationalPrime": 122719,
+            "rawRoot": 78582,
+            "translatedRoot": 52306,
+            "primeProofName": "Elkies28.K28R057.prime_122719",
+            "exponentProofName": "Elkies28.K28R057.exponent_122719"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094585099,
+            "rootCongruenceQuotient": 35032021,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 242761206235310984496026141934721373258976529718342510425044897108541440000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 22408,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 254729,
+          "rawColumnLabel": "r102062",
+          "retainedCoordinate": 22408,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 22408,
+            "rawColumn": 22408,
+            "datumName": "Elkies28.K28Q012.datum191",
+            "datumDefinition": "proof/roots/K28Q012.lean",
+            "rawDataEntry": "proof/raw/K28C112.lean",
+            "rawLeafListPosition": 8,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q012.datum191",
+            "rationalPrime": 254729,
+            "rawRoot": 102062,
+            "translatedRoot": 74644,
+            "primeProofName": "Elkies28.K28Q012.prime_254729",
+            "exponentProofName": "Elkies28.K28Q012.exponent_254729"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299094702499,
+            "rootCongruenceQuotient": 16877131,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 116953360112084327683019334712918718343684232068218673715403761363107840000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 32192,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 379277,
+          "rawColumnLabel": "r375888",
+          "retainedCoordinate": 32192,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 32192,
+            "rawColumn": 32192,
+            "datumName": "Elkies28.K28Q036.datum375",
+            "datumDefinition": "proof/roots/K28Q036.lean",
+            "rawDataEntry": "proof/raw/K28C160.lean",
+            "rawLeafListPosition": 192,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q036.datum375",
+            "rationalPrime": 379277,
+            "rawRoot": 375888,
+            "translatedRoot": 270319,
+            "primeProofName": "Elkies28.K28Q036.prime_379277",
+            "exponentProofName": "Elkies28.K28Q036.exponent_379277"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299096071629,
+            "rootCongruenceQuotient": 11334977,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 78547901581142881604652620939543057461877046988099132129950101715271680000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        },
+        {
+          "rawCoordinate": 46029,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 560827,
+          "rawColumnLabel": "r401922",
+          "retainedCoordinate": 46025,
+          "normMultiplicity": 1,
+          "supportClass": "selected",
+          "datum": {
+            "rawCoordinate": 46029,
+            "rawColumn": 46029,
+            "datumName": "Elkies28.K28Q071.datum212",
+            "datumDefinition": "proof/roots/K28Q071.lean",
+            "rawDataEntry": "proof/raw/K28C230.lean",
+            "rawLeafListPosition": 29,
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q071.datum212",
+            "rationalPrime": 560827,
+            "rawRoot": 401922,
+            "translatedRoot": 361467,
+            "primeProofName": "Elkies28.K28Q071.prime_560827",
+            "exponentProofName": "Elkies28.K28Q071.exponent_560827"
+          },
+          "selectedDatumChecks": {
+            "rawColumnBound": true,
+            "notPDividesB": true,
+            "bModP": 5,
+            "rootCongruenceRemainder": 0,
+            "rootCongruenceExactNumerator": 4299096201799,
+            "rootCongruenceQuotient": 7665637,
+            "pDividesAlgebraicNormNatAbs": true,
+            "absoluteNormDivisibilityQuotient": 53120503235384759839251377184206666592315171613537284290612051003719680000000,
+            "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+            "c1ResidueNonzero": true,
+            "modelChangeRemainder": 0,
+            "translatedMonicRootRemainder": 0,
+            "externalTrialDivisionPrime": true,
+            "certOfDatumFieldsRetained": [
+              "original.rawColumn < 92945",
+              "hp",
+              "hrt",
+              "hc1",
+              "hpExp",
+              "ht"
+            ]
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1,
+          "decodedCoefficientMatchesNormAtom": true,
+          "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+          "exactTrialDivisionPrimality": true
+        }
+      ]
+    },
+    "deletedRawCoordinates": [],
+    "selectedDatumCoordinates": [
+      {
+        "rawCoordinate": 23,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 59,
+        "rawColumnLabel": "r42",
+        "retainedCoordinate": 23,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 23,
+          "rawColumn": 23,
+          "datumName": "Elkies28.K28R000.datum008",
+          "datumDefinition": "proof/roots/K28R000.lean",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawLeafListPosition": 23,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum008",
+          "rationalPrime": 59,
+          "rawRoot": 42,
+          "translatedRoot": 26,
+          "primeProofName": "Elkies28.K28R000.prime_59",
+          "exponentProofName": "Elkies28.K28R000.exponent_59"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094192399,
+          "rootCongruenceQuotient": 72866003261,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 504939194372730995023183595120119867880819334754326687065272622512933847040000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 126,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 641,
+        "rawColumnLabel": "r638",
+        "retainedCoordinate": 126,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 126,
+          "rawColumn": 126,
+          "datumName": "Elkies28.K28R000.datum111",
+          "datumDefinition": "proof/roots/K28R000.lean",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawLeafListPosition": 126,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum111",
+          "rationalPrime": 641,
+          "rawRoot": 638,
+          "translatedRoot": 521,
+          "primeProofName": "Elkies28.K28R000.prime_641",
+          "exponentProofName": "Elkies28.K28R000.exponent_641"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094195379,
+          "rootCongruenceQuotient": 6706855219,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 46476462508566503442071500954894028400886647036669695065290303788241960960000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 222,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 1193,
+        "rawColumnLabel": "r592",
+        "retainedCoordinate": 222,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 222,
+          "rawColumn": 222,
+          "datumName": "Elkies28.K28R001.datum007",
+          "datumDefinition": "proof/roots/K28R001.lean",
+          "rawDataEntry": "proof/raw/K28C001.lean",
+          "rawLeafListPosition": 22,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum007",
+          "rationalPrime": 1193,
+          "rawRoot": 592,
+          "translatedRoot": 184,
+          "primeProofName": "Elkies28.K28R001.prime_1193",
+          "exponentProofName": "Elkies28.K28R001.exponent_1193"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094195149,
+          "rootCongruenceQuotient": 3603599493,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 24971846159254927666695584335362172845740436505033759041786324164512235520000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 267,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 1579,
+        "rawColumnLabel": "r498",
+        "retainedCoordinate": 267,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 267,
+          "rawColumn": 267,
+          "datumName": "Elkies28.K28R001.datum052",
+          "datumDefinition": "proof/roots/K28R001.lean",
+          "rawDataEntry": "proof/raw/K28C001.lean",
+          "rawLeafListPosition": 67,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum052",
+          "rationalPrime": 1579,
+          "rawRoot": 498,
+          "translatedRoot": 645,
+          "primeProofName": "Elkies28.K28R001.prime_1579",
+          "exponentProofName": "Elkies28.K28R001.exponent_1579"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094194679,
+          "rootCongruenceQuotient": 2722668901,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 18867265654205907983766834776495929198839987809059705216498470378887331840000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 275,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 1621,
+        "rawColumnLabel": "r325",
+        "retainedCoordinate": 275,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 275,
+          "rawColumn": 275,
+          "datumName": "Elkies28.K28R001.datum060",
+          "datumDefinition": "proof/roots/K28R001.lean",
+          "rawDataEntry": "proof/raw/K28C001.lean",
+          "rawLeafListPosition": 75,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum060",
+          "rationalPrime": 1621,
+          "rawRoot": 325,
+          "translatedRoot": 492,
+          "primeProofName": "Elkies28.K28R001.prime_1621",
+          "exponentProofName": "Elkies28.K28R001.exponent_1621"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094193814,
+          "rootCongruenceQuotient": 2652124734,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 18378416081425742570245423881608311045631302128627559862338732096399196160000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 682,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 5233,
+        "rawColumnLabel": "r4449",
+        "retainedCoordinate": 682,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 682,
+          "rawColumn": 682,
+          "datumName": "Elkies28.K28R003.datum067",
+          "datumDefinition": "proof/roots/K28R003.lean",
+          "rawDataEntry": "proof/raw/K28C003.lean",
+          "rawLeafListPosition": 82,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R003.datum067",
+          "rationalPrime": 5233,
+          "rawRoot": 4449,
+          "translatedRoot": 1847,
+          "primeProofName": "Elkies28.K28R003.prime_5233",
+          "exponentProofName": "Elkies28.K28R003.exponent_5233"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094214434,
+          "rootCongruenceQuotient": 821535298,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 5692989197017223142818236596997338468367731846074006217628718656270417920000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 3634,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 34457,
+        "rawColumnLabel": "r31204",
+        "retainedCoordinate": 3634,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 3634,
+          "rawColumn": 3634,
+          "datumName": "Elkies28.K28R018.datum019",
+          "datumDefinition": "proof/roots/K28R018.lean",
+          "rawDataEntry": "proof/raw/K28C018.lean",
+          "rawLeafListPosition": 34,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R018.datum019",
+          "rationalPrime": 34457,
+          "rawRoot": 31204,
+          "translatedRoot": 21522,
+          "primeProofName": "Elkies28.K28R018.prime_34457",
+          "exponentProofName": "Elkies28.K28R018.exponent_34457"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094348209,
+          "rootCongruenceQuotient": 124766937,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 864596815392841184849749894421658072524257502118735657104538547414548480000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 4539,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 44519,
+        "rawColumnLabel": "r34460",
+        "retainedCoordinate": 4539,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 4539,
+          "rawColumn": 4539,
+          "datumName": "Elkies28.K28R022.datum124",
+          "datumDefinition": "proof/roots/K28R022.lean",
+          "rawDataEntry": "proof/raw/K28C022.lean",
+          "rawLeafListPosition": 139,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R022.datum124",
+          "rationalPrime": 44519,
+          "rawRoot": 34460,
+          "translatedRoot": 39421,
+          "primeProofName": "Elkies28.K28R022.prime_44519",
+          "exponentProofName": "Elkies28.K28R022.exponent_44519"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094364489,
+          "rootCongruenceQuotient": 96567631,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 669184223994050376386887219211731445112611261495210461529932943872573440000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 7744,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 78607,
+        "rawColumnLabel": "r44584",
+        "retainedCoordinate": 7744,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 7744,
+          "rawColumn": 7744,
+          "datumName": "Elkies28.K28R038.datum127",
+          "datumDefinition": "proof/roots/K28R038.lean",
+          "rawDataEntry": "proof/raw/K28C038.lean",
+          "rawLeafListPosition": 144,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R038.datum127",
+          "rationalPrime": 78607,
+          "rawRoot": 44584,
+          "translatedRoot": 39528,
+          "primeProofName": "Elkies28.K28R038.prime_78607",
+          "exponentProofName": "Elkies28.K28R038.exponent_78607"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094415109,
+          "rootCongruenceQuotient": 54690987,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 378991851463497254778427266173331537966953843175611262824571408758292480000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 11560,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 122719,
+        "rawColumnLabel": "r78582",
+        "retainedCoordinate": 11560,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 11560,
+          "rawColumn": 11560,
+          "datumName": "Elkies28.K28R057.datum143",
+          "datumDefinition": "proof/roots/K28R057.lean",
+          "rawDataEntry": "proof/raw/K28C057.lean",
+          "rawLeafListPosition": 160,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R057.datum143",
+          "rationalPrime": 122719,
+          "rawRoot": 78582,
+          "translatedRoot": 52306,
+          "primeProofName": "Elkies28.K28R057.prime_122719",
+          "exponentProofName": "Elkies28.K28R057.exponent_122719"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094585099,
+          "rootCongruenceQuotient": 35032021,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 242761206235310984496026141934721373258976529718342510425044897108541440000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 22408,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 254729,
+        "rawColumnLabel": "r102062",
+        "retainedCoordinate": 22408,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 22408,
+          "rawColumn": 22408,
+          "datumName": "Elkies28.K28Q012.datum191",
+          "datumDefinition": "proof/roots/K28Q012.lean",
+          "rawDataEntry": "proof/raw/K28C112.lean",
+          "rawLeafListPosition": 8,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q012.datum191",
+          "rationalPrime": 254729,
+          "rawRoot": 102062,
+          "translatedRoot": 74644,
+          "primeProofName": "Elkies28.K28Q012.prime_254729",
+          "exponentProofName": "Elkies28.K28Q012.exponent_254729"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299094702499,
+          "rootCongruenceQuotient": 16877131,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 116953360112084327683019334712918718343684232068218673715403761363107840000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 32192,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 379277,
+        "rawColumnLabel": "r375888",
+        "retainedCoordinate": 32192,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 32192,
+          "rawColumn": 32192,
+          "datumName": "Elkies28.K28Q036.datum375",
+          "datumDefinition": "proof/roots/K28Q036.lean",
+          "rawDataEntry": "proof/raw/K28C160.lean",
+          "rawLeafListPosition": 192,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q036.datum375",
+          "rationalPrime": 379277,
+          "rawRoot": 375888,
+          "translatedRoot": 270319,
+          "primeProofName": "Elkies28.K28Q036.prime_379277",
+          "exponentProofName": "Elkies28.K28Q036.exponent_379277"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299096071629,
+          "rootCongruenceQuotient": 11334977,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 78547901581142881604652620939543057461877046988099132129950101715271680000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      },
+      {
+        "rawCoordinate": 46029,
+        "signedField": 2,
+        "signedCoefficient": 1,
+        "rationalPrime": 560827,
+        "rawColumnLabel": "r401922",
+        "retainedCoordinate": 46025,
+        "normMultiplicity": 1,
+        "supportClass": "selected",
+        "datum": {
+          "rawCoordinate": 46029,
+          "rawColumn": 46029,
+          "datumName": "Elkies28.K28Q071.datum212",
+          "datumDefinition": "proof/roots/K28Q071.lean",
+          "rawDataEntry": "proof/raw/K28C230.lean",
+          "rawLeafListPosition": 29,
+          "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q071.datum212",
+          "rationalPrime": 560827,
+          "rawRoot": 401922,
+          "translatedRoot": 361467,
+          "primeProofName": "Elkies28.K28Q071.prime_560827",
+          "exponentProofName": "Elkies28.K28Q071.exponent_560827"
+        },
+        "selectedDatumChecks": {
+          "rawColumnBound": true,
+          "notPDividesB": true,
+          "bModP": 5,
+          "rootCongruenceRemainder": 0,
+          "rootCongruenceExactNumerator": 4299096201799,
+          "rootCongruenceQuotient": 7665637,
+          "pDividesAlgebraicNormNatAbs": true,
+          "absoluteNormDivisibilityQuotient": 53120503235384759839251377184206666592315171613537284290612051003719680000000,
+          "pToMultiplicityPlusOneDoesNotDivideAlgebraicNormNatAbs": true,
+          "c1ResidueNonzero": true,
+          "modelChangeRemainder": 0,
+          "translatedMonicRootRemainder": 0,
+          "externalTrialDivisionPrime": true,
+          "certOfDatumFieldsRetained": [
+            "original.rawColumn < 92945",
+            "hp",
+            "hrt",
+            "hc1",
+            "hpExp",
+            "ht"
+          ]
+        },
+        "expectedRawPrincipalExponentFromNormAtom": 1,
+        "decodedCoefficientMatchesNormAtom": true,
+        "coefficientEvidenceDisclaimer": "Exact signed-integer valuation comparison target only; no mod-2 parity argument proves a whole-row relation",
+        "exactTrialDivisionPrimality": true
+      }
+    ],
+    "locallySupportedInjectivityEvidence": {
+      "pairwiseDistinctRationalPrimes": true,
+      "method": "only for this finite family: below_datum(d)=d.rationalPrime; no global rawPrime or ordinaryPrime injectivity assumption"
+    },
+    "unaccountedNonzeroDecodedEntries": [],
+    "obstacles": [],
+    "candidateAcceptedForSmallPilot": true,
+    "selectedResidualK": 2,
+    "sourceOnlyNonScalarOrdinal": 2,
+    "residualTableIndex": 3,
+    "certifiedResidualPosition": 83421,
+    "sourceRow": 89675,
+    "exactSignedNormProduct": {
+      "algebraicNorm": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+      "normSign": 1,
+      "absoluteNorm": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+      "primePowerProduct": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+      "signedReconstructionExact": true,
+      "idealAbsNormTarget": 29791412467991128706367832112087072204968340750505274536851084728263096975360000000,
+      "meaning": "linearNorm of actual scaledRaw a,b; absolute value is the intended ideal-span absNorm literal"
+    },
+    "outsideCancellationExactData": {
+      "remainingCofactor": 1,
+      "factorProductEqualsAbsoluteNorm": true,
+      "everyPrimeFactorExactlyChecked": true,
+      "everyFactorClassified": true,
+      "coverClasses": [
+        "c1",
+        "small_other",
+        "selected"
+      ],
+      "selectedPrimesPairwiseDistinct": true,
+      "smallNineSupportCoordinates": [
+        1,
+        2,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13
+      ]
+    },
+    "localizedFiniteSupportExactData": {
+      "schema": "same literal hypotheses as Amod_mulVec_characterEvaluation_of_finite_bad_support",
+      "nonzeroRawCSREntries": 21,
+      "selectedCount": 13,
+      "smallNineCount": 8,
+      "deletedNonzeroCount": 0,
+      "unaccountedEntries": [],
+      "status": "independently rebuilt exact data; Lean validation is recorded separately"
+    },
+    "acceptedExactData": true
+  },
+  "targetedKeepEvidence": [
+    {
+      "rawCoordinate": 1,
+      "invCode": 1,
+      "deletedSentinel": false,
+      "retainedCoordinate": 1,
+      "keepAtInvCode": 1,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 2,
+      "invCode": 2,
+      "deletedSentinel": false,
+      "retainedCoordinate": 2,
+      "keepAtInvCode": 2,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 6,
+      "invCode": 6,
+      "deletedSentinel": false,
+      "retainedCoordinate": 6,
+      "keepAtInvCode": 6,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 8,
+      "invCode": 8,
+      "deletedSentinel": false,
+      "retainedCoordinate": 8,
+      "keepAtInvCode": 8,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 9,
+      "invCode": 9,
+      "deletedSentinel": false,
+      "retainedCoordinate": 9,
+      "keepAtInvCode": 9,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 10,
+      "invCode": 10,
+      "deletedSentinel": false,
+      "retainedCoordinate": 10,
+      "keepAtInvCode": 10,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 12,
+      "invCode": 12,
+      "deletedSentinel": false,
+      "retainedCoordinate": 12,
+      "keepAtInvCode": 12,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 13,
+      "invCode": 13,
+      "deletedSentinel": false,
+      "retainedCoordinate": 13,
+      "keepAtInvCode": 13,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 23,
+      "invCode": 23,
+      "deletedSentinel": false,
+      "retainedCoordinate": 23,
+      "keepAtInvCode": 23,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 126,
+      "invCode": 126,
+      "deletedSentinel": false,
+      "retainedCoordinate": 126,
+      "keepAtInvCode": 126,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 222,
+      "invCode": 222,
+      "deletedSentinel": false,
+      "retainedCoordinate": 222,
+      "keepAtInvCode": 222,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 267,
+      "invCode": 267,
+      "deletedSentinel": false,
+      "retainedCoordinate": 267,
+      "keepAtInvCode": 267,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 275,
+      "invCode": 275,
+      "deletedSentinel": false,
+      "retainedCoordinate": 275,
+      "keepAtInvCode": 275,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 682,
+      "invCode": 682,
+      "deletedSentinel": false,
+      "retainedCoordinate": 682,
+      "keepAtInvCode": 682,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 3634,
+      "invCode": 3634,
+      "deletedSentinel": false,
+      "retainedCoordinate": 3634,
+      "keepAtInvCode": 3634,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 4539,
+      "invCode": 4539,
+      "deletedSentinel": false,
+      "retainedCoordinate": 4539,
+      "keepAtInvCode": 4539,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 7744,
+      "invCode": 7744,
+      "deletedSentinel": false,
+      "retainedCoordinate": 7744,
+      "keepAtInvCode": 7744,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 11560,
+      "invCode": 11560,
+      "deletedSentinel": false,
+      "retainedCoordinate": 11560,
+      "keepAtInvCode": 11560,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 22408,
+      "invCode": 22408,
+      "deletedSentinel": false,
+      "retainedCoordinate": 22408,
+      "keepAtInvCode": 22408,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 32192,
+      "invCode": 32192,
+      "deletedSentinel": false,
+      "retainedCoordinate": 32192,
+      "keepAtInvCode": 32192,
+      "roundTripExact": true
+    },
+    {
+      "rawCoordinate": 46029,
+      "invCode": 46025,
+      "deletedSentinel": false,
+      "retainedCoordinate": 46025,
+      "keepAtInvCode": 46029,
+      "roundTripExact": true
+    }
+  ],
+  "inputSha256": {
+    "proof/FullData/Payload.lean": "ca0afdb92da271577ec573b8d7c09a1915b90e6d0f1dbfb172ba76b59d6bb1bb",
+    "proof/FullData/Projection.lean": "789b46c3f74f68db79b28efacb107218a1657bd08b6614a5b310b4d3d13086ad",
+    "proof/K28Cubic.lean": "2e14eec5ae95be12efdba7caffc4bdbbdf9e27a99f8aed622173ec1597c27d79",
+    "proof/K28LinearFactorNorm.lean": "9aacf83fc0cb36e2ae7bf525c79c136201e44425487cb7b273bf9510db931b0a",
+    "proof/K28ResidualRow109300.lean": "7b1b962041038e6bb7e72d182bb9c61c4f24f50db03104407a78f8a4c6206ba3",
+    "proof/K28Special.lean": "0c01a77d53253380569203a394eb6e55e326ec0de97b338ad6b833198888c461",
+    "proof/KrylovData/Tables/ResidualRow.lean": "840d0e15792c7712d107d155bc2cb5e4e8c3efbc44f0279ccc26533a1d89c932",
+    "proof/raw/K28C000.lean": "f813f582edb0ac5ce0fade69b2fb7879e0fa46effbec388cd5788d638cd2d014",
+    "proof/raw/K28C001.lean": "e7ab38683ecac8448799c57300b1edcea595a87f7351bc675497f39e8fd953e2",
+    "proof/raw/K28C003.lean": "f43559642964ce0ecca7aae100e5048949864b08f5ca5bfc0bf25f7de6ac6003",
+    "proof/raw/K28C018.lean": "ae4ddab80a58e8b89343f4fae458639c0b4f3108280cb55aa859682c52ad4a53",
+    "proof/raw/K28C022.lean": "a3182fba9196023d777742ba977f699187351b1fd8af64841b6a781e98adf33b",
+    "proof/raw/K28C038.lean": "38cbb69a03c05761bb6f2aedd1b47274019e013b905d18801c0a24715da5c0d0",
+    "proof/raw/K28C057.lean": "9955af8422c1788574928104c42338d06b81ed3bd600cce82c2f334718cf0482",
+    "proof/raw/K28C112.lean": "467cb65328265f7bbd826c7986f2443da812412cac718f5fefec0b4ec2898068",
+    "proof/raw/K28C160.lean": "03cdb8daca0a0f7528c1bad618be07323cbbb4a4a1c564f4df48665389751428",
+    "proof/raw/K28C230.lean": "6fa9de7cc3bc19ebff53c4c3ee5bf5ba042c2fa8024ae36eee4ea0690c3e36fb",
+    "proof/roots/K28Q012.lean": "18cb6177267eee5c8371768e1f6f43a19466445300eea88faba40343308540b3",
+    "proof/roots/K28Q036.lean": "39c1f7006887ade2db5f3217fbd245d18e4653b0b6bb8b6ae52c6db6864d5cab",
+    "proof/roots/K28Q071.lean": "c78b109237206633d27937fc61496b81f0334d92f36d547cbaf1587711c60505",
+    "proof/roots/K28R000.lean": "5bcbde8d9baf1ac54eedab4ffe94f7e1a350e22a7394536b6760bfd8e76b776e",
+    "proof/roots/K28R001.lean": "224ff1d375e3e57c769a136a2606a6183d73796c4a41da15e3a19207f16875c6",
+    "proof/roots/K28R003.lean": "faa8ee792b53f70a6bcdce2dc28f0a39d8c2fa90ab588da71eb452a9275c249c",
+    "proof/roots/K28R018.lean": "1ccfa00e3ba1f772a7b9b8a1da3c7912fcd1f2f671a03549163b7980eb5538b3",
+    "proof/roots/K28R022.lean": "c7f291e06c10eabd657c51b84d867f68382bb566a7ae492a508e4a6f4d5bbd21",
+    "proof/roots/K28R038.lean": "5aa594d270a067747d2fc362bf60d8e82978e4b89f38f951fde4a54d4b14da9f",
+    "proof/roots/K28R057.lean": "3e923836179785efd2b36729157a7a1298dbd40c79d8cc0f8abaa545b1d80c22",
+    "research/elkies28-rank/data/Columns.txt": "e3579c2ac6db3a8a5259958df7ce59e01fb4b805182a79aa69175a52033e32eb",
+    "research/elkies28-rank/data/RelationInput.txt": "a7b522a226bfed89bc7838319e67659ed98627b79948dae868b5e5c432072145",
+    "research/elkies28-rank/generation/residual-relation-batch/worker-a/pilot.json": "05caec77119ca0ea5a2ff87004067f88ce8008154591e7b0d7d5fa7e38d6c42f",
+    "research/elkies28-rank/generation/residual-row-89675/generate.py": "3f31bf01ec8012766abd12bfc71ed2b14a03a166ff5156231ccfaf98da6d5ff0",
+    "research/elkies28-rank/generation/row-cert-data/generate.py": "87a814daf9c47550a35d914ee5ae48c1c999ce09bd924b1af1565eb48a220e94"
+  },
+  "scope": "one finite row only; no generation, family, rank, ordinaryPi surjectivity, hrows, GRH, or global injectivity claim"
+}

@@ -321,6 +321,30 @@ and 31408. This remains a finite subset of the required non-scalar rows; the
 remaining ordinary modulo-square generation or zero localized defect is not
 supplied.
 
+The seventh source-row example is
+[proof/K28ResidualRow89675.lean](../proof/K28ResidualRow89675.lean).
+The actual relation is at source 89675, with literal certified position
+`certifiedRow (83421 : Fin 92618) = 89675` (residual slot 3). Its 21 nonzero
+CSR entries comprise 13 selected datum primes and eight actual SmallNine
+fibres. Each selected coefficient and raw principal valuation equals one;
+the algebraic norm and ideal absolute norm are positive here. The genuine keep
+mapping has `46029 ↦ 46025`; no general raw=retained assumption is used.
+Every other support entry is assigned its actual small rational below-prime.
+
+Lead read the whole source and independently replayed it with return code 0 in
+80205 ms. The source SHA-256 is
+`1ca7dd35f6f379a485fabe7e2435a587f11738d1aa6a318372e34d3f6e9f7a31`.
+The isolated input replay regenerates the complete production source byte for
+byte without modifying the original. The registered build returned 0 in
+94066 ms. All four strict axiom audits pass; the pure literal index uses only
+`propext` and `Quot.sound`. See
+[direct replay](../research/elkies28-rank/generation/residual-row-89675/lead-replay-result.txt),
+[input replay](../research/elkies28-rank/generation/residual-row-89675/lead-input-validation.result.txt),
+and [registered build](../research/elkies28-rank/generation/residual-row-89675/registered-build.result.txt).
+The [seven-position wrapper](../proof/K28PilotSevenRows.lean) records exactly
+the known indices 11730, 57766, 4720, 83418, 83436, 83419 and 83421.
+It does not discharge any other certified row or either final arithmetic input.
+
 The prescribed fresh registered build for the four-row wrapper is also
 recorded in
 [registered-build-verified-result.txt](../research/elkies28-rank/generation/residual-row-zero/registered-build-verified-result.txt):
