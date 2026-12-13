@@ -1,0 +1,18 @@
+axioms ok: Elkies28.K28PilotElevenRows.localizedRows_at_pilotElevenPositions uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28PilotElevenRows.pilotElevenPositions_nonScalar uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28PilotElevenRows.localizedRows_on_pilotElevenRange uses [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28PilotElevenRows.localizedRows_at_pilotElevenPositions : ∀ (χ : Character) (j : Fin 11),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow (pilotElevenPositions j)) = 0
+theorem Elkies28.K28PilotElevenRows.pilotElevenPositions_nonScalar : ∀ (j : Fin 11),
+  ↑(certifiedRow (pilotElevenPositions j)) < 133640
+theorem Elkies28.K28PilotElevenRows.localizedRows_on_pilotElevenRange : ∀ (χ : Character) {k : Fin 92618},
+  k ∈ Set.range pilotElevenPositions → Amod.mulVec (characterEvaluation χ) (certifiedRow k) = 0
+'Elkies28.K28PilotElevenRows.localizedRows_at_pilotElevenPositions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28PilotElevenRows.pilotElevenPositions_nonScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28PilotElevenRows.localizedRows_on_pilotElevenRange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

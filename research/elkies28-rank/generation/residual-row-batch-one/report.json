@@ -1,0 +1,250 @@
+{
+  "schema": "elkies28.localized-residual-row-batch-one.result.v1",
+  "status": "compiled-and-audited",
+  "sourceMatchesLatestSuccessfulReceipt": true,
+  "requestedResults": [
+    {
+      "name": "Source100165.localizedResidualRow100165",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source100165.certifiedRow_83437",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source100165.localizedResidualRow100165_at_certifiedIndex",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source67279.localizedResidualRow67279",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source67279.certifiedRow_83438",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source67279.localizedResidualRow67279_at_certifiedIndex",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source62450.localizedResidualRow62450",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source62450.certifiedRow_83439",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source62450.localizedResidualRow62450_at_certifiedIndex",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source86721.localizedResidualRow86721",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source86721.certifiedRow_83440",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Source86721.localizedResidualRow86721_at_certifiedIndex",
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "compilerAxiomCheckVerified": true,
+      "compilerSignatureFound": true
+    }
+  ],
+  "attempts": [
+    {
+      "schema": "elkies28.localized-residual-row-batch-one.compiler-attempt.v1",
+      "attempt": 1,
+      "command": [
+        "C:\\Users\\centa\\.elan\\bin\\lake.EXE",
+        "env",
+        "lean",
+        "-j1",
+        "-o",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.olean",
+        "-i",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.ilean",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchOne.lean"
+      ],
+      "displayCommand": "lake env lean -j1 -o .lake/build/lib/lean/K28ResidualRowBatchOne.olean -i .lake/build/lib/lean/K28ResidualRowBatchOne.ilean proof/K28ResidualRowBatchOne.lean",
+      "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+      "startedUtc": "2026-12-13T03:21:09.772658+00:00",
+      "endedUtc": "2026-12-13T03:22:42.055958+00:00",
+      "elapsedSeconds": 92.28242380000302,
+      "wallLimitSeconds": 720,
+      "timedOut": false,
+      "returnCode": 1,
+      "source": "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchOne.lean",
+      "sourceSha256Before": "2bee5ec78ee815201212fb3abc779e4c52e8d870abf263438e00f634564f7797",
+      "sourceSha256After": "2bee5ec78ee815201212fb3abc779e4c52e8d870abf263438e00f634564f7797",
+      "sourceUnchangedDuringAttempt": true,
+      "stdout": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-one\\attempt1.stdout.log",
+      "stdoutSha256": "2102ace5f6c4a7920f16a52054e6af4f8e9cdd73f704d8a92df148b79f09e332",
+      "stderr": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-one\\attempt1.stderr.log",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean": "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.olean",
+      "oleanExists": false,
+      "oleanSha256": null,
+      "oleanBytes": null,
+      "ilean": "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.ilean",
+      "ileanExists": false,
+      "ileanSha256": null,
+      "ileanBytes": null,
+      "singleThreadOption": "-j1",
+      "noConcurrentSourceEditByRunner": true
+    },
+    {
+      "schema": "elkies28.localized-residual-row-batch-one.compiler-attempt.v1",
+      "attempt": 2,
+      "command": [
+        "C:\\Users\\centa\\.elan\\bin\\lake.EXE",
+        "env",
+        "lean",
+        "-j1",
+        "-o",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.olean",
+        "-i",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.ilean",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchOne.lean"
+      ],
+      "displayCommand": "lake env lean -j1 -o .lake/build/lib/lean/K28ResidualRowBatchOne.olean -i .lake/build/lib/lean/K28ResidualRowBatchOne.ilean proof/K28ResidualRowBatchOne.lean",
+      "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+      "startedUtc": "2026-12-13T03:24:57.146700+00:00",
+      "endedUtc": "2026-12-13T03:29:44.917550+00:00",
+      "elapsedSeconds": 287.7705824000004,
+      "wallLimitSeconds": 720,
+      "timedOut": false,
+      "returnCode": 0,
+      "source": "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchOne.lean",
+      "sourceSha256Before": "9f69b79d7d6f01a9e939dd5ff657b4c365b43bc1d69ac9514c094495ef996232",
+      "sourceSha256After": "9f69b79d7d6f01a9e939dd5ff657b4c365b43bc1d69ac9514c094495ef996232",
+      "sourceUnchangedDuringAttempt": true,
+      "stdout": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-one\\attempt2.stdout.log",
+      "stdoutSha256": "aac0b23b4529c4da2ea8e4614b1de91e85f7ede74bddd6deb41bd7db54d565a6",
+      "stderr": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-one\\attempt2.stderr.log",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean": "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.olean",
+      "oleanExists": true,
+      "oleanSha256": "b876bb73f3f1f78e6d55be3de60ea25475fc9dacb6cd647cc2908544e0b50f04",
+      "oleanBytes": 11526056,
+      "ilean": "D:\\Spaces\\Lean\\Elkies28-line1\\.lake\\build\\lib\\lean\\K28ResidualRowBatchOne.ilean",
+      "ileanExists": true,
+      "ileanSha256": "387e2ed1d637e84e40597d5e40e857d013d113d22759ea2c98a8cccab9e6ab03",
+      "ileanBytes": 343655,
+      "singleThreadOption": "-j1",
+      "noConcurrentSourceEditByRunner": true
+    }
+  ],
+  "recordsValidation": [
+    {
+      "sourceRow": 100165,
+      "residualIndex": 19,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 12,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 67279,
+      "residualIndex": 20,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 12,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 62450,
+      "residualIndex": 21,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 11,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 86721,
+      "residualIndex": 22,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 12,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    }
+  ],
+  "briefingDataSourceNote": "The briefing names pilot.json, which is absent. The actual existing producer output discovery.json was used as bounded discovery only; Lean imports no external matrix truth.",
+  "hashes": {
+    "proof/K28ResidualRowBatchOne.lean": {
+      "sha256": "9f69b79d7d6f01a9e939dd5ff657b4c365b43bc1d69ac9514c094495ef996232",
+      "bytes": 71066
+    },
+    "research/elkies28-rank/generation/residual-row-batch-one/summarize.py": {
+      "sha256": "5e94f50e12212e1ac901aa39706f8b7bbda7d15da20a325fcf8da00b7cb21c82",
+      "bytes": 6628
+    },
+    "research/elkies28-rank/generation/residual-row-batch-one/run_lean.py": {
+      "sha256": "ce953a62643100b3b5d85fcf184ba6ca8eaccb98069e24d7ebf7d4dc0c46c7e3",
+      "bytes": 4454
+    },
+    "research/elkies28-rank/generation/residual-row-batch-one/targets.json": {
+      "sha256": "9eb28548ea4b8d6e301b3de6ae2f40be00a0cf494ba5ebb845cda12e8a31b348",
+      "bytes": 54682
+    },
+    "research/elkies28-rank/generation/residual-row-batch-one/validation.json": {
+      "sha256": "f924063d692cbd863a9ef3df52021453a7c52558a05e963c1fddcd2c3d83615c",
+      "bytes": 13816
+    },
+    ".lake/build/lib/lean/K28ResidualRowBatchOne.olean": {
+      "sha256": "b876bb73f3f1f78e6d55be3de60ea25475fc9dacb6cd647cc2908544e0b50f04",
+      "bytes": 11526056
+    },
+    ".lake/build/lib/lean/K28ResidualRowBatchOne.ilean": {
+      "sha256": "387e2ed1d637e84e40597d5e40e857d013d113d22759ea2c98a8cccab9e6ab03",
+      "bytes": 343655
+    }
+  },
+  "replayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-one/generate.py --check",
+  "compilerCommand": "lake env lean -j1 -o .lake/build/lib/lean/K28ResidualRowBatchOne.olean -i .lake/build/lib/lean/K28ResidualRowBatchOne.ilean proof/K28ResidualRowBatchOne.lean"
+}

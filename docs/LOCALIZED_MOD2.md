@@ -448,6 +448,42 @@ is not an ideal product identity, and no unresolved cofactor is called prime.
 The external replay of `report.py` returned zero; no new Lean theorem or axiom
 is claimed by this discovery.
 
+## A four-row raw-RootCert batch
+
+[proof/K28ResidualRowBatchOne.lean](../proof/K28ResidualRowBatchOne.lean)
+proves four additional genuine localized relations, using the uniform
+prime-fibre aggregation theorem rather than the retained-coordinate
+presentation:
+
+| residual slot | actual source row | certified position | selected roots | SmallNine entries | norm sign |
+|---:|---:|---:|---:|---:|---:|
+| 19 | 100165 | 83437 | 12 | 9 | −1 |
+| 20 | 67279 | 83438 | 12 | 9 | +1 |
+| 21 | 62450 | 83439 | 11 | 10 | +1 |
+| 22 | 86721 | 83440 | 12 | 9 | +1 |
+
+Each relation has the real form `Amod.mulVec (characterEvaluation χ) source = 0`.
+The code verifies each `rawData.get` literal datum identity, actual raw-prime
+identification, signed norm, root congruence, valuation, fibre-aggregated parity
+and exceptional small-prime exclusion. `finiteExponents` combines integer
+coefficients before reduction to F₂; no global raw-prime injectivity or
+retained-coordinate enumeration is assumed.
+
+The lead independently replayed the whole 1467-line source with return code 0
+in 282410 ms, source SHA-256
+`9f69b79d7d6f01a9e939dd5ff657b4c365b43bc1d69ac9514c094495ef996232`.
+All 12 `assert_axioms_only` checks passed; the four index computations use only
+`[propext, Quot.sound]`. The independently run bounded producer `--check`
+regenerated identical source bytes without changing the production file.
+Receipts are [lean replay](../research/elkies28-rank/generation/residual-row-batch-one/lead-replay-result.txt)
+and [data replay](../research/elkies28-rank/generation/residual-row-batch-one/lead-data-replay-result.txt).
+
+There are now eleven distinct proved certified positions. They are collected
+in [proof/K28PilotElevenRows.lean](../proof/K28PilotElevenRows.lean), whose
+independent replay also returned 0 with all three standard-three-axiom audits.
+This is still just eleven finite cases of the selected non-scalar family, not
+the full relation input or a solution to ordinary mod-square generation.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1
