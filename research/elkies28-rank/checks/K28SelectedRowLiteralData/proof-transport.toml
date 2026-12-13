@@ -1,0 +1,43 @@
+# Exact physical selected-row data: 92638 increasing zero-based row IDs.
+# External selection IDs, existing matrix, lattice and kernel-audit modules are reused; no new external authority is asserted.
+proof-transport-version = 1
+proof-module = "K28SelectedRowLiteralData"
+proof-active = "sourced"
+# Root independently reproduced all pages/blocks; final extra API locks use the same source.
+# Prior source hash (before assertion-only suffix) is documented in README/private archive.
+# Final SHA256 2a7ab0e682db9b098a4b9562ae8be26e24a34afe272505a0ea3505054d3b3594.
+lean-exit = 0
+wall-seconds = 192.0533913
+bare-lake-build-exit = 0
+bare-lake-build-seconds = 209.4643228
+cached-bare-lake-build-seconds = 9.0219793
+audit-task = "build"
+
+[input.v2minor_ids]
+kind = "repository-relative"
+path = ".scratch/k28-odd-primary-index/inputs/v2minor.ids"
+role = "External K28ROWS1 row identifiers, encoded as 64 little-endian 18-bit slots per Lean page; all adjacent inequalities kernel checked."
+format = "K28ROWS1"
+required = true
+
+[full_data_matrix]
+kind = "proof-local"
+path = "FullData.Matrix"
+role = "The literal integer matrix FullData.A; imports the signed CSR matrix and projection keep/inversion definitions."
+proof-module = true
+
+[selected_row_lattice]
+kind = "proof-local"
+path = "K28SelectedRowLattice"
+role = "Selected-square matrix and submodule relations; their nonzero-determinant lemmas remain hypotheses until supplied by another certificate."
+
+[axiom_check]
+kind = "proof-local"
+path = "K28Audit.AxiomCheck"
+role = "Declares the allowed-axiom assertions emitted by this module; no mathematical claim."
+
+[flat_lead]
+kind = "proof-local"
+path = "FlatLead"
+role = "Bounded scan definition and soundness/join lemmas used to check all 92638 selected identifiers in 256-row blocks."
+transitive-import = true
