@@ -776,6 +776,24 @@ Kummer obstruction. It gives neither S-unit membership, finite-place valuation
 support, principality of a correction ideal, nor ordinary modulo-square
 generation. The finite-place support map and its ideal-class term remain open.
 
+The subsequent
+[proof/K28QuadraticSupport.lean](../proof/K28QuadraticSupport.lean) establishes
+the finite-place part of the same Kummer obstruction. For an arbitrary closure
+place over an odd finite place, inertia invariance of the quadratic Kummer
+character implies even logarithmic valuation of its radicand. The proof does
+not assume the desired valuation parity: it normalizes the radicand to a square
+root of a uniformizer and contradicts transitivity of local tame inertia on
+that radical. Consequently `K28Backward.even_valuation_of_classCharacter`
+proves that the ordinary class-character radical has even valuation at every
+finite place outside the dyadic ideals. Both results have independently
+checked standard-three-axiom assertions.
+
+This does not force an S-unit representative: the correction half-ideal and its
+class torsion remain real arithmetic, not a removable denominator or a hidden
+generation hypothesis. Positivity and odd-place parity reduce the obstruction
+to supported Kummer classes, without solving ordinary generation or the final
+rank theorem.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

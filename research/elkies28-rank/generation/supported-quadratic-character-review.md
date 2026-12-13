@@ -119,4 +119,12 @@ ideal-class character. Both have real source-level traces using only
 This addresses only the Archimedean part of the above challenge. It does not
 construct an S-unit or eliminate the correction half-ideal, and it supplies no
 upper bound on the ordinary or localized class quotient. The odd-place support
-and class-torsion obligations in this review remain open.
+and class-torsion obligations in this review remain open at that stage.
+
+The root subsequently also independently established the local converse in
+`proof/K28QuadraticSupport.lean`, using the existing tame-inertia transitivity
+theorem. This yields the odd-place even-valuation condition for every ordinary
+class-character radical. The early review text above therefore predates that
+level: local Archimedean positivity and odd-place parity are now proved, but
+the correction ideal's class and any consequent numerical generation bound
+remain genuinely unresolved.
