@@ -854,6 +854,35 @@ rank equality. The next needed step is the ordinary/localized class-character
 recovery from this supported root and its exact F2 lifting, currently being
 investigated as a separate component.
 
+### Ordinary CFT/Kummer recovery
+
+`proof/K28OrdinaryKummerRecovery.lean` supplies the generic ordinary
+class-field counterpart of the positive/supported Kummer construction.
+`K28Backward.quadraticLift` canonically sends a multiplicative `ZMod 2` class
+character to its `New.QZ`-valued lift, and `quadraticLift_injective` records
+injectivity. `galoisQZOfClassCharacter_injective` recovers an arbitrary ordinary
+class character from the complete reconstructed Galois character, using
+Artin/idele-class surjectivity rather than retained factor-base generation.
+
+For the forward supported root data, the theorem
+`K28Backward.galoisQZOfClassCharacter_ordinaryKummerClassCharacter`
+proves the **whole-group equality**
+`galoisQZOfClassCharacter (ordinaryKummerClassCharacter ...) = New.quadQZChar a`.
+It is the whole equality on the Galois group, not a comparison at selected
+primes. The class-character theorem and the F2 lift injectivity then recover
+the original ordinary class character uniquely from its root. The existing
+ordinary-to-S-integer descent is proved compatible with the corresponding
+localized character by `descendExtended_quadClassCharacter`.
+
+All eleven declarations were read in full and independently rebuilt by the
+lead in the registered `leanArts` target. Source SHA-256 is
+`A13CDFF5F5706B0285CDD3622DF7AF6B222568B5A719D6E001F0CE3FD87CAC00`.
+Every strict assertion uses only `propext`, `Classical.choice`, and
+`Quot.sound`. No ordinaryPiModTwo surjectivity, row relation, class-number,
+regulator, retained-generation, or residue matrix premise is added. This makes
+the *ordinary* Kummer character description precise without claiming
+the remaining full-family or generation facts.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1
