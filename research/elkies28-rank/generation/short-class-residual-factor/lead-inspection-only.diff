@@ -1,0 +1,106 @@
+--- residual-factor.gp (rejected; read-only)
++++ lead-residual-factor.gp (brace and output-path correction only)
+@@ -50,7 +50,7 @@
+ print("DIRECT_LITERAL_R0_IDEALFACTOR_WITHOUT_LIMIT_BEGIN=1");
+ F0=idealfactor(nf,R0);
+ print("DIRECT_LITERAL_R0_IDEALFACTOR_WITHOUT_LIMIT_RETURNED=1");
+-write("research/elkies28-rank/generation/short-class-residual-factor/returned-factors.gp",Str("F0=",F0));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/returned-factors.gp",Str("F0=",F0));
+ print("UNBOUNDED_LITERAL_RESIDUAL_FACTORIZATION=",F0);
+ Fback0=idealfactorback(nf,F0);
+ fb0=(Fback0==R0);
+@@ -59,31 +59,31 @@
+ factorRows0=vector(nF0);
+ structureOK0=1;
+ degreeOneWithin0=1;
+-for(ii=1,nF0,
++for(ii=1,nF0,{
+   P0=F0[ii,1]; e0=F0[ii,2]; p0=P0.p; f0=P0.f; norm0=idealnorm(nf,P0);
+   factorRows0[ii]=[p0,f0,norm0,e0,P0];
+   if(type(e0)!="t_INT" || e0<=0 || !isprime(p0) || norm0!=p0^f0,structureOK0=0);
+   if(f0!=1 || norm0!=p0 || p0>1202629,degreeOneWithin0=0);
+   print("FACTOR_INDEX=",ii,";RATIONAL_PRIME=",p0,";INERTIA_DEGREE=",f0,";ACTUAL_IDEAL_NORM=",norm0,";EXPONENT=",e0,";PRIME_IDEAL=",P0)
+-);
+-write("research/elkies28-rank/generation/short-class-residual-factor/factor-inspection.gp",Str("factorRows0=",factorRows0));
++});
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/factor-inspection.gp",Str("factorRows0=",factorRows0));
+ print("FACTOR_STRUCTURE_OK=",structureOK0);
+ print("ALL_DEGREE_ONE_NORM_P_AT_MOST_1202629=",degreeOneWithin0);
+-if(!fb0,
+-  write("research/elkies28-rank/generation/short-class-residual-factor/status.txt",Str("INCOMPLETE_FACTORBACK=1;factorback=",fb0,";F0=",F0,";factorRows0=",factorRows0));
++if(!fb0,{
++  write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/status.txt",Str("INCOMPLETE_FACTORBACK=1;factorback=",fb0,";F0=",F0,";factorRows0=",factorRows0));
+   print("INCOMPLETE_FACTORBACK_NO_CLASS_MEMBERSHIP_CONCLUSION=1");
+   quit(24)
+-);
+-if(!structureOK0,
+-  write("research/elkies28-rank/generation/short-class-residual-factor/status.txt",Str("COMPLETE_FACTORBACK_BUT_FACTOR_STRUCTURE_REJECTED=1;F0=",F0,";factorRows0=",factorRows0));
++});
++if(!structureOK0,{
++  write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/status.txt",Str("COMPLETE_FACTORBACK_BUT_FACTOR_STRUCTURE_REJECTED=1;F0=",F0,";factorRows0=",factorRows0));
+   print("COMPLETE_FACTORBACK_BUT_FACTOR_STRUCTURE_REJECTED=1");
+   quit(25)
+-);
+-if(!degreeOneWithin0,
+-  write("research/elkies28-rank/generation/short-class-residual-factor/status.txt",Str("COMPLETE_FACTORIZATION_NOT_ALL_RETAINED_DEGREE_ONE_SMALL=1;F0=",F0,";factorRows0=",factorRows0));
++});
++if(!degreeOneWithin0,{
++  write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/status.txt",Str("COMPLETE_FACTORIZATION_NOT_ALL_RETAINED_DEGREE_ONE_SMALL=1;F0=",F0,";factorRows0=",factorRows0));
+   print("COMPLETE_FACTORIZATION_HIGHER_DEGREE_OR_BIG_PRIME_NO_CANDIDATE=1");
+   quit(25)
+-);
++});
+ LabelTexts=readstr("research/elkies28-rank/generation/short-class-residual-factor/retained-label-details.txt");
+ if(#LabelTexts!=92621,failcheck("retained detailed Datum label count"));
+ lookup(P,e) = {
+@@ -96,33 +96,33 @@
+ };
+ labelRows0=vector(nF0);
+ labelsComplete0=1;
+-for(ii=1,nF0,
++for(ii=1,nF0,{
+   labelRows0[ii]=lookup(F0[ii,1],F0[ii,2]);
+   if(labelRows0[ii][4]<=0 || labelRows0[ii][6]=="",labelsComplete0=0);
+   print("RETAINED_LABEL_INDEX=",ii,";[p,translatedRoot,raw,retained,rawRoot,datum,datumSource,rawLeaf,exponent]=",labelRows0[ii])
+-);
+-write("research/elkies28-rank/generation/short-class-residual-factor/retained-label-inspection.gp",Str("labelRows0=",labelRows0));
++});
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/retained-label-inspection.gp",Str("labelRows0=",labelRows0));
+ print("ALL_ACTUAL_RETAINED_LABEL_HNF_IDENTITIES_FOUND=",labelsComplete0);
+-if(!labelsComplete0,
+-  write("research/elkies28-rank/generation/short-class-residual-factor/status.txt",Str("COMPLETE_FACTORIZATION_UNKNOWN_RETAINED_LABEL=1;F0=",F0,";labelRows0=",labelRows0));
++if(!labelsComplete0,{
++  write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/status.txt",Str("COMPLETE_FACTORIZATION_UNKNOWN_RETAINED_LABEL=1;F0=",F0,";labelRows0=",labelRows0));
+   print("COMPLETE_FACTORIZATION_UNKNOWN_RETAINED_LABEL_NO_CANDIDATE=1");
+   quit(25)
+-);
+-for(ii=1,nF0,
++});
++for(ii=1,nF0,{
+   v0=labelRows0[ii];
+   if(v0[1]!=F0[ii,1][1] || v0[9]!=F0[ii,2] || v0[3]<0 || v0[4]<=0,
+     failcheck("serialized retained coordinate or exponent mismatch"));
+   if(idealhnf(nf,F0[ii,1])!=idealhnf(nf,v0[1],x-v0[2]),
+     failcheck("final retained exact ideal spanning identity mismatch"))
+-);
+-if(!(fb0 && Fback0==R0 && structureOK0 && degreeOneWithin0 && labelsComplete0),
+-  failcheck("final candidate guard is incomplete"));
+-write("research/elkies28-rank/generation/short-class-residual-factor/candidate-R0.gp",Str("R0=",idealhnf(nf,R0)));
+-write("research/elkies28-rank/generation/short-class-residual-factor/candidate-I0.gp",Str("I0=",idealhnf(nf,I0)));
+-write("research/elkies28-rank/generation/short-class-residual-factor/candidate-Pall.gp",Str("Pall=",idealhnf(nf,Pall)));
+-write("research/elkies28-rank/generation/short-class-residual-factor/candidate-F0.gp",Str("F0=",F0));
+-write("research/elkies28-rank/generation/short-class-residual-factor/candidate-factorRows0.gp",Str("factorRows0=",factorRows0));
+-write("research/elkies28-rank/generation/short-class-residual-factor/candidate-labelRows0.gp",Str("labelRows0=",labelRows0));
+-write("research/elkies28-rank/generation/short-class-residual-factor/status.txt",Str("CANDIDATE_EXTERNAL_EXACT_UNREPLAYED=1;factorback=",fb0,";F0=",F0,";factorRows0=",factorRows0,";labelRows0=",labelRows0));
++});
++if(!(fb0 && Fback0==R0 && structureOK0 && degreeOneWithin0 && labelsComplete0),{
++  failcheck("final candidate guard is incomplete")});
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/candidate-R0.gp",Str("R0=",idealhnf(nf,R0)));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/candidate-I0.gp",Str("I0=",idealhnf(nf,I0)));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/candidate-Pall.gp",Str("Pall=",idealhnf(nf,Pall)));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/candidate-F0.gp",Str("F0=",F0));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/candidate-factorRows0.gp",Str("factorRows0=",factorRows0));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/candidate-labelRows0.gp",Str("labelRows0=",labelRows0));
++write("research/elkies28-rank/generation/short-class-residual-factor/lead-out/status.txt",Str("CANDIDATE_EXTERNAL_EXACT_UNREPLAYED=1;factorback=",fb0,";F0=",F0,";factorRows0=",factorRows0,";labelRows0=",labelRows0));
+ print("CANDIDATE_EXTERNAL_EXACT_UNREPLAYED=1");
+ quit(23);

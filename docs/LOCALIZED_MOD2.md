@@ -581,6 +581,64 @@ replay returned 0 in 27063 ms with source SHA-256
 All three wrapper assertions passed. This is twenty-three specific positions,
 not completion of the certified family and not a modulo-square generation proof.
 
+## Root-certificate structural transport and a bounded raw lookup
+
+The new module [proof/K28RootDatumAdapter.lean](../proof/K28RootDatumAdapter.lean)
+proceeds from an arbitrary genuine `RootCert`, not a numerical prime label. Its
+`toDatum` preserves the supplied primality, polynomial root,
+conductor/exponent, original-model and translated-root information. It proves
+that `certOfDatum (toDatum c) c.original.isLt = c` and that
+`primeOfCert c = (toDatum c).primeIdeal`, the latter an equality of actual
+maximal-order prime ideals, not just coincident rational labels.
+
+The explicit integer-residue casting uses `ZMod.intCast_zmod_cast`; the two
+polynomial evaluation definitions are also genuinely identified. The proof of
+round-trip equality unfolds the constructor before congruence, rather than
+trying to eliminate a dependent finite root through its own cast. All three
+strict assertions in the independent replay use only
+`[propext, Classical.choice, Quot.sound]`.
+
+The separately replayed
+[RootCertificateLookupProbe.lean](../research/elkies28-rank/generation/root-certificate-lookup/RootCertificateLookupProbe.lean)
+identifies the actual compact certificate at raw 92942 with
+`certOfDatum K28Z045.datum525`. Membership of that exact datum is proved at
+C464 entry 142 and transported through T00N058, T01N007 and T02N000 to the
+full `rawData`. Consequently `rawPrime 92942 = primeOfCert cert92942`; the
+underlying prime is `1202629`. All five strict assertions in that bounded
+probe also use only the three standard axioms.
+
+This is a reusable single-certificate bridge and a concrete raw-list control.
+It does **not** yet prove the complete family-wide map from all 92928 compact
+certificate indices to their rawData/Datum locations, and does not identify
+the 17 special columns as root certificates. It supplies neither all remaining
+localized row relations nor ordinary modulo-square generation.
+
+## Independently replayed complete factorization of the residual ideal
+
+A further external arithmetic experiment was run on the exact residual ideal
+`R0` remaining after the four retained factors were stripped from `shortIdeal 0`.
+The initial inspection loop had an actual GP syntax error and was rejected;
+the correction only braces the existing `for`/`if` bodies and redirects output
+paths. The lead then independently reran the complete corrected script in a
+separate output directory and used the zero-GP reconciler.
+
+The complete factorization has 13 factors. `idealfactorback(nf,F0)=R0` held.
+Each factor's actual ideal norm, exponent and rational-prime vector matched
+raw GP output, serialized data and the reconciled row. The independently
+recomputed exponent-weighted norm product is
+`741934510046105573509821347925098690503754815144901758384085026129920000`,
+equal to the exact previously replayed norm of `R0`.
+
+The detailed table is in the independently generated
+[factor-reconciliation.txt](../research/elkies28-rank/generation/short-class-residual-factor/lead-replay/factor-reconciliation.txt).
+There are inertia-degree-two factors above 7, 11 and 13, and two degree-one
+factors at the much larger rational primes `159846942003696835621259` and
+`61742465429062365078598589`. Hence this particular reduction is not wholly
+supported on retained degree-one primes. The known obstruction stops the
+subsequent retained-label lookup; no labels are invented. This is a complete
+external factorization and an accurate negative result for this candidate,
+not a nonprincipality, nonmembership or ordinary-generation theorem.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

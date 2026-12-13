@@ -6858,6 +6858,7 @@ globs = [
   "K28RealKummerKill",
   "K28RealSignClosure",
   "K28RootDatum",
+  "K28RootDatumAdapter",
   "K28Row16ValuationAtom",
   "K28RowOKJoin",
   "K28RowSixteen",

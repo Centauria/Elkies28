@@ -1,0 +1,61 @@
+proof/K28RootDatumAdapter.lean:32:4: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28RootDatumAdapter.lean:33:4: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28RootDatumAdapter.lean:49:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28RootDatumAdapter.lean:50:2: warning: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proof/K28RootDatumAdapter.lean:55:12: warning: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Int.cast_natCast, ZMod.intCast_zmod_cast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proof/K28RootDatumAdapter.lean:55:35: warning: This simp argument is unused:
+  Int.cast_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.natCast_zmod_val, ZMod.intCast_zmod_cast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proof/K28RootDatumAdapter.lean:55:53: warning: This simp argument is unused:
+  ZMod.intCast_zmod_cast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ZMod.natCast_zmod_val, Int.cast_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+axioms ok: Elkies28.K28RootDatumAdapter.certOfDatum_toDatum uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28RootDatumAdapter.primeOfCert_toDatum uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28RootDatumAdapter.toDatum_rawColumn uses [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28RootDatumAdapter.certOfDatum_toDatum : ∀ (c : RootCert), certOfDatum (toDatum c) ⋯ = c
+theorem Elkies28.K28RootDatumAdapter.primeOfCert_toDatum : ∀ (c : RootCert), primeOfCert c = (toDatum c).primeIdeal
+@[defeq] theorem Elkies28.K28RootDatumAdapter.toDatum_rawColumn : ∀ (c : RootCert), (toDatum c).rawColumn = ↑c.original
+'Elkies28.K28RootDatumAdapter.certOfDatum_toDatum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Elkies28.K28RootDatumAdapter.primeOfCert_toDatum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+theorem Elkies28.K28RootCertificateLookupProbe.cert92942_eq_certOfDatum : Elkies28.K28RootCertificateLookupProbe.cert92942 =
+  Elkies28.K28ValuationAtoms.certOfDatum Elkies28.K28Z045.datum525 ⋯
+theorem Elkies28.K28RootCertificateLookupProbe.datum92942_mem_rawData : Elkies28.K28Column.ofDatum
+    Elkies28.K28Z045.datum525 ∈
+  Elkies28.K28OrdinaryPresentation.rawData
+theorem Elkies28.K28RootCertificateLookupProbe.raw92942_eq_primeOfCert : Elkies28.K28OrdinaryPresentation.rawPrime
+    ⟨92942, ⋯⟩ =
+  Elkies28.K28CompactRoot.primeOfCert Elkies28.K28RootCertificateLookupProbe.cert92942
+theorem Elkies28.K28RootCertificateLookupProbe.cert92942_original_and_p : Elkies28.K28RootCertificateLookupProbe.cert92942.original =
+    ⟨92942, ⋯⟩ ∧
+  Elkies28.K28RootCertificateLookupProbe.cert92942.p = 1202629
+axioms ok: Elkies28.K28RootCertificateLookupProbe.cert92942_eq_certOfDatum uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28RootCertificateLookupProbe.datum92942_mem_C464 uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28RootCertificateLookupProbe.datum92942_mem_rawData uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28RootCertificateLookupProbe.raw92942_eq_primeOfCert uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28RootCertificateLookupProbe.cert92942_original_and_p uses [propext, Classical.choice, Quot.sound]
