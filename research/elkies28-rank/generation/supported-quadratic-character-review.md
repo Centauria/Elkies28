@@ -160,3 +160,20 @@ axioms. This is a concrete field-specific obstruction with local data, not a
 proof that the kernel is bottom. The next mathematical task is recovering the
 actual ordinary and small-localized character from this root, including the F2
 lifting; global generation remains unsolved.
+
+## Full localized Kummer representative
+
+The follow-up `proof/K28LocalizedKummerFunctional.lean` now proves entire
+functional recovery, not just root construction. Given the ordinary
+Galois/Kummer match, it identifies `kummerFunctional ... = χ` throughout the
+real localized square-class quotient. The quotient and normalized-factor
+transport use the proved `ordinaryToSmall` and factor class-group maps, not raw
+labels or a generation claim.
+
+Its retained-coordinate theorem converts kernel membership exactly to local
+squareness at every retained prime. Every nonzero member of the current
+evaluation kernel has a representative by such a nonzero supported Kummer
+functional. All nine production declarations have been read by the lead and
+independently replayed with standard three axioms only. This closes the intended
+CFT/Kummer dictionary for the obstruction; it does not itself supply the global
+triviality of the remaining supported Kummer roots.

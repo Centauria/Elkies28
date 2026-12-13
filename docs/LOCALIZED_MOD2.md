@@ -883,6 +883,40 @@ regulator, retained-generation, or residue matrix premise is added. This makes
 the *ordinary* Kummer character description precise without claiming
 the remaining full-family or generation facts.
 
+### Full localized functional and retained local-square criterion
+
+`proof/K28LocalizedKummerFunctional.lean` connects the ordinary recovery to
+the genuine normalized small class group. Its
+`kummerFunctional_modTwoQuot_ordinaryToSmall` theorem evaluates the existing
+`K28ActualKummerCharacter.kummerFunctional` after genuine localization and
+reduction modulo squares. The factor-class equivalence, S-integer extension and
+ordinary class-group generators are transported explicitly.
+
+For a character χ with a compatible ordinary Kummer root, the newer theorem
+`kummerFunctional_eq_of_galoisQZOfClassCharacter_eq` recovers the **entire**
+localized functional `kummerFunctional ... = χ`, using surjectivity of
+`ordinaryToSmall` and the actual quotient maps. This does not use ordinary
+factor-base generation or any matrix-row hypothesis.
+
+The coordinate criterion is now exact:
+`characterEvaluation_kummerFunctional_eq_zero_iff` proves that a retained
+coordinate is zero precisely when the radicand is locally square at that actual
+ordinary retained prime. Consequently
+`kummerFunctional_mem_ker_characterEvaluation_iff` characterizes kernel
+membership by local squareness at all 92638 retained primes. In the other
+direction, `exists_kummerFunctional_of_mem_ker` realizes every nonzero current
+evaluation-kernel character as such a nonzero supported Kummer functional,
+with full positivity, odd-place parity and all genuine small-place local
+square conditions.
+
+The final source was independently replayed whole by the lead with
+`lake env lean -j1`, returning 0 in 33799.0185 ms. All nine declarations passed
+strict standard-three-axiom checks; source SHA-256 is
+`55AD092D010CF0074EA0BCC58C6D6BA33457F3F6C0D94054E0B99212EF94586A`.
+The next global step is to study triviality of these supported Kummer fields;
+the construction itself neither claims them absent nor supplies ordinary
+generation or zero evaluation kernel.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

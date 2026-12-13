@@ -6402,6 +6402,7 @@ globs = [
   "K28LocalizedFirstNonScalarRow",
   "K28LocalizedFirstNonScalarRowSupport",
   "K28LocalizedObstruction",
+  "K28LocalizedKummerFunctional",
   "K28LocalizedKummerObstruction",
   "K28LocalizedMod2",
   "K28LocalizedMod2Bound",
