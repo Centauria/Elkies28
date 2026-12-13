@@ -1,6 +1,14 @@
-# ShortUnitCertificate result — bounded component
+# ShortUnitCertificate result — bounded arithmetic input
 
-**PARTIAL: the two explicit weighted field units have certified logarithmic rank two; their full-unit index, the true regulator and the ordinary class number remain NOT YET proved.**
+> **Correction (2026-12-13):** this component completes the genuine global-unit,
+> rank-two and subgroup-log-determinant part externally. The later bounded
+> character additions exclude every prime at most 151 from the unknown index.
+> They do **not** prove `I<=151` or `I=1`; `../FullUnitIndex/RESULT.md` explains
+> the necessary index-direction correction. Thus saturation, the true regulator,
+> exact ordinary class number, numerical global Lean presentation, concrete-unit
+> Lean instantiation and hrows/hpi remain **NOT YET**.
+
+## Actual witness produced
 
 ## Actual witness produced
 
@@ -215,11 +223,13 @@ This ran in unoptimized CPython 3.12.14 and produced exactly `151` and
 `158610870`. The previous class-certificate helper script was read first and
 checked to contain no arithmetic caches, BNF calls or new field assumptions;
 it independently recomputes `149155-92638=56517` and the positive bounds.
-This is a new **finite prime target** for a future saturation certificate. If
-all prime indices up to 151 are excluded, then `I=1`, but `I<=151` does not
-prove that and none of the currently covered primes through 29 is enough.
-The arithmetic are exact bounds, not a regulator evaluation, class-number
-certificate or complete generator theorem. The private BNF searches remain
+This is a new **numeric ratio** and a bounded prime-search target, not an
+upper bound on the unit index. Since `R_U=I*R`, the analytic upper bound
+actually constrains `(h/2^20)/I`, not `I` separately. Even after the later
+exclusions through 151 were checked, `I=1` does **not** follow without a
+separately established global index ceiling. These calculations are neither
+a regulator evaluation, class-number certificate nor complete-generator proof.
+The private BNF searches remain
 unreturned and no value from them is used.
 
 ## NOT YET

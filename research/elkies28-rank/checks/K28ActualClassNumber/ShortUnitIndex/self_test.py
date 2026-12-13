@@ -36,7 +36,7 @@ def main() -> int:
     all_primes = [p for p in range(2,152) if verifier.is_prime_exact(p)]
     assert all_primes[:10] == [2,3,5,7,11,13,17,19,23,29]
     assert len(all_primes) == 36 and all_primes[-1] == 151
-    assert prerequisites(151)["unit_index_integer_upper"] == 151
+    assert prerequisites(151)["multiplier_index_ratio_floor"] == 151
     p, q, ex = 5, 1201, 240
     classes = {min((s*a%p, s*b%p) for s in range(1,p)) for a in range(p) for b in range(p) if a or b}
     assert classes == {(1,b) for b in range(p)} | {(0,1)}

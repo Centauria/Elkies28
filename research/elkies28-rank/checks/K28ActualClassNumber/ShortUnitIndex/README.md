@@ -12,7 +12,12 @@ together with the finite-field p-saturation calculation, are covered. They are
 not fundamental units until the corresponding global-unit objects are proved.
 No class number, true ordinary regulator, `hrows`, or kernel/generation
 conclusion is made.** A successful return code is an exact arithmetic receipt,
-not a new Lean theorem or unconditional `I=1` claim.
+not a new Lean theorem or an `I=1` claim.  The companion
+`../FullUnitIndex/RESULT.md` records the correct regulator-index direction.
+The characters exclude every prime through 151 from the unknown unit index,
+but **there is no proved upper index ceiling 151**. Consequently these data
+do not prove magnitude-I saturation, equality of the subgroup and global
+regulator, a class-number corridor, or concrete-unit Lean instantiation.
 
 ## Exact source layout (no guessed parent indices)
 
@@ -150,8 +155,8 @@ python3.12 -B research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitIndex/
 This returns from a successful producer q calculation, initially **0**, but
 must not certify a bound. Verifying that incomplete run required **2**, with
 `REJECTED: only complete character searches present repeated no mathematical
-exclusion or I=1`. Coverage is exactly ten old + 26 new = 36 primes, not merely
-a claimed bound. Primes above the exact current bound are not silently searched
+index exclusion`. Coverage is exactly ten old + 26 new = 36 primes, not merely
+a claimed cutoff. Primes above the search cutoff are not silently searched
 for this certificate.
 
 ### Optional small tests of an actual completed private run
@@ -164,7 +169,7 @@ All three paths are actual, caller-supplied paths. This caller-created new
 `OUTPUT_DIR` holds only a toy negative control. `RUN_DIR` must have been made
 by the current public source; an old source digest is correctly rejected.
 
-## Exact bound and what is actually checked
+## Exact ratio and what is actually checked
 
 The existing exact `K28ActualClassNumber/RESULT.md` upper endpoint `U0` is
 
@@ -180,10 +185,11 @@ L = 1528509226852813063771127 * 2^129
   = 1040249475147937803726336662341884956998890751757720350646861824,
 ```
 
-the code uses `I <= floor(U0 / (2^20 * L)) = 151`. No extra factor of 4 or
-pi appears. The upper log determinant is `1528509226852813063771128*2^129`.
-Its rescaled strict ratio already includes the stipulated analytic estimation
-in the checked existing `U0`.
+the ratio satisfies `(h/2^20)/I < U0/(2^20*L)`, whose floor is 151.
+**This is not `I≤151`**: `R_U=I R` means an upper bound on `h R` creates
+a paired class-multiplier/index bound, not an upper bound on `I` alone.
+The upper log determinant is `1528509226852813063771128*2^129`. Saturation
+at all primes through 151 does not rule out larger prime divisors.
 
 Every q is proved prime by standard exact trial division. Each producer q
 satisfies q = 1 simultaneously modulo 12 and its single new p and obtains a
@@ -193,17 +199,17 @@ hashes every canonical base stream and compares base module outputs. The
 invalid-character negative control must fail at the character comparison, not
 by a missing file or artificially altered return code.
 
-Return code **0** for the *complete verifier* means the exact bound and the 36
-prime cover have both been checked. A terminal receipt line is
+Return code **0** for the *complete verifier* means all 36 index-prime
+exclusions through the chosen cutoff 151 have been checked. A terminal receipt line is
 
 ```text
 BOUNDED_CHARACTER_COVERAGE_COMPLETE old=10 new=26 all=36 bound=151
 ```
 
-The conditional implication `I=1` uses precisely the external genuine-unit and
-global-rank-two interpretation above, **not** an unconditional discovery of
-fundamental units. A successful base-only replay remains explicitly NOT full
-unit saturation, exact true regulator or class number.
+No `I=1` implication is available. A successful base-only replay remains
+explicitly NOT full unit saturation, exact true regulator or class number.
+A separately proved global index ceiling (or another full-unit generator
+certificate) would be needed for that conclusion.
 
 ## Rehearsal status and timing
 

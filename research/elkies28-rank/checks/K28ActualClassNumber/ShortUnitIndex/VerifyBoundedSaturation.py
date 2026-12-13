@@ -7,7 +7,8 @@ The existing exact base character checker is run for primes <=29 and the
 caller supplies its already obtained full certificate. This verifies finite
 arithmetic receipts, not arbitrary unit-lattice generators.
 
-Final I=1 text requires BOTH the exact bound 151 and complete base/new prime
+Coverage through 151 is a bounded character result. R_U=I*R and hR<HR give
+N*s*L<HR*I, NOT I<=151. No I=1 or exact regulator/class number follows.
 coverage; a --public or --short-output path alone cannot print it. Even then
 it is an external implication about genuine short units that have passed the
 external finite valuation checker, not a new global-unit object, class number,
@@ -314,7 +315,7 @@ def run_verifier(run_dir: Path, base_argument: Path, expanded_path: Path | None,
     bounds = parse_bounds(base)
     successes = [r for r in results if r["status"] == "COMPLETE_CHARACTER_RUNNING_PENDING_INDEPENDENT_REPLAY"]
     if successes != results or len({r["p"] for r in successes}) != len(successes) or len(results) != 26:
-        print("REJECTED: only complete character searches present repeated no mathematical exclusion or I=1", flush=True)
+        print("REJECTED: only complete character searches present repeated no complete bounded character exclusion", flush=True)
         return None
     contexts = []
     for index, result in enumerate(successes):
@@ -323,7 +324,7 @@ def run_verifier(run_dir: Path, base_argument: Path, expanded_path: Path | None,
     covered = sorted(OLD_PRIMES + primes)
     all_primes = [p for p in range(2,152) if is_prime_exact(p)]
     assert all_primes[-1] == 151 and len(all_primes) == 36 and len(primes) == 26
-    complete_bound = covered == all_primes and bounds["unit_index_integer_upper"] == 151
+    complete_bound = covered == all_primes
     assert complete_bound
     canonical_raw_weights(base, expanded, contexts)
     new_receipts = [verify_new(ctx, base) for ctx in contexts]
@@ -334,14 +335,16 @@ def run_verifier(run_dir: Path, base_argument: Path, expanded_path: Path | None,
         "START_UTC": datetime.now(timezone.utc).isoformat(),
         "source_sha256": plan["source_sha256"],
         "base_receipts": [f"{name}: {sha(path)}" for name,path in zip(plan["base_receipt_names"], base_receipts, strict=True)],
-        "exact_index_bound": 151, "complete_coverage_through_bound": complete_bound,
+        "index_prime_exclusions_complete_through": 151, "complete_coverage_through_bound": complete_bound,
         "character_replays": new_receipts,
-        "warning": "only genuine short units accepted by external valuation checker plus p saturation; not fundamental until global unit objects prove it; no classNumber, ordinary regulator, hrows or generation conclusion",
-        "external_implication_condition": "If the external checked valuation proof indeed defines genuine units and exact rank-two mod-torsion saturation input is available in the complete global unit lattice, the 151-bound and all p exclusions imply I=1.",
+        "warning": "no upper index bound or I=1 follows from R_U=I*R and hR<HR. Full saturation, exact regulator and class number remain open.",
+        "correct_inequality": "N*s*L<HR*I, not N*s*I*L<HR; the ratio N*s/I is bounded, not each factor individually.",
+        "external_implication_condition": "In the checked global unit lattice, this establishes absence of every index prime <=151. To infer I=1 would require a separately proved global index ceiling <=151 or complete saturation.",
+        "not_exact_index_bound": 151,
         "does_not_construct": ["new global unit object", "fundamental-unit Lean theorem", "class number", "true ordinary regulator"],
     }
     print("BOUNDED_CHARACTER_COVERAGE_COMPLETE old=10 new=26 all=36 bound=151", flush=True)
-    print("EXTERNAL_CONDITIONAL_IMPLICATION unit_index=1 only with the external genuine-unit/global-lattice interpretation", flush=True)
+    print("NO_I_UPPER_BOUND_OR_I_EQUALS_ONE; every index prime <=151 is excluded", flush=True)
     print("NOT_A_NEW_FUNDAMENTAL_UNIT_OR_CLASS_NUMBER_CLAIM", flush=True)
     (output / "verification.json").write_text(json.dumps(conclusion, indent=2)+"\n", encoding="utf-8", newline="\n")
     print("VERIFIED_ARITHMETIC_RECEIPTS_NO_CLASS_NUMBER", flush=True)
@@ -379,7 +382,7 @@ def main() -> int:
                 print(f"VERIFIER_ELAPSED_SECONDS {time.monotonic()-started:.3f}", flush=True)
                 return 0 if result is not None else 2
             except Exception:
-                print("VERIFICATION_FAILED: no unit-index or class-number conclusion", flush=True)
+                print("VERIFICATION_FAILED: no complete bounded-character receipt; no unit-index or class-number conclusion", flush=True)
                 raise
 
 

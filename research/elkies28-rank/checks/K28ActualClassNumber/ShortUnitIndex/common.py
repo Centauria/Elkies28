@@ -1,9 +1,11 @@
 """Shared path and exact-rational input checks for ShortUnitIndex.
 
 This component concerns only genuine short units accepted by the external
-valuation checker, followed by finite-field p-saturation calculations. They
-are not fundamental units until a global unit-lattice object proves that.
-No regulator equality, class number, hrows, or kernel conclusion is asserted.
+valuation checker, followed by finite-field p-saturation calculations. By
+itself it computes the bounded character coverage, not the final unit-index
+argument. `../FullUnitIndex/RESULT.md` corrects the index orientation and
+retains the p exclusions without any `I=1`/regulator interpretation. No class number,
+hrows or kernel conclusion is asserted here.
 """
 from __future__ import annotations
 
@@ -145,12 +147,21 @@ def source_digest() -> str:
 
 
 def prerequisites(bound: int | None = 151) -> dict[str, object]:
-    """Take HR and the short-pair LU enclosure verbatim from their exact public reports."""
+    """Read exact analytic and subgroup endpoints.
+
+`upper` is HU/(N*L), an UPPER bound on the class multiplier divided by unit
+index, not an upper bound on the unit index. The integer `bound` is solely
+the optional finite-field search cutoff, never a proved index ceiling.
+"""
     text = require_source(SHORT.parent / "RESULT.md").read_text(encoding="utf-8")
     ms = re.findall(r"\bU0\s\s*=\s*\n\s*(\d+)/(\d+)", text, flags=re.MULTILINE)
     if len(ms) != 1:
         raise ValueError(f"expected one explicit exact hR upper endpoint, got {len(ms)}")
     hn, hd = int(ms[0][0]), int(ms[0][1])
+    ls = re.findall(r"\bL0\s*=\s*\n\s*(\d+)/200000", text)
+    if len(ls) != 1 or int(ls[0]) != 1671896245366716090544228399203682347263263537061705964124724762752894803:
+        raise ValueError("expected one explicit exact documented hR lower endpoint")
+    ln = int(ls[0])
     short_text = require_source(SHORT / "RESULT.md").read_text(encoding="utf-8")
     ms = re.findall(r"subgroup_regulator` has absolute enclosure\s*\n\s*`\[(\d+),(\d+)\]\*2\^(\d+)", short_text)
     if len(ms) != 1:
@@ -162,8 +173,8 @@ def prerequisites(bound: int | None = 151) -> dict[str, object]:
     hdiv = 1 << 20
     upper = Fraction(hn, hd * hdiv * lo)
     numerical = upper.numerator // upper.denominator
-    if numerical != 151 or (bound is not None and numerical != bound):
-        raise ValueError(f"current exact inputs derive unit-index floor bound {numerical}, not the requested {bound}")
+    if numerical != 151 or (bound is not None and bound != numerical):
+        raise ValueError(f"the ratio floor is {numerical}; the optional search cutoff must be exactly {numerical}, not {bound}")
     theorem = ROOT / "proof/K28ActualTwoTorsionShort.lean"
     theorem_text = theorem.resolve(strict=True).read_text(encoding="utf-8")
     if ("theorem twenty_le_twoRank_and_two_pow_twenty_dvd_classNumber" not in theorem_text
@@ -171,8 +182,9 @@ def prerequisites(bound: int | None = 151) -> dict[str, object]:
         raise ValueError("the existing exact actual-class-number two-power divisor declaration is absent")
     return {"subgroup_log_determinant_L": str(lo), "subgroup_log_determinant_U": str(hi),
             "log_determinant_shift": shift, "hr_upper_num": str(hn), "hr_upper_den": str(hd),
-            "actual_h_divisor": hdiv, "unit_index_strict_upper": str(upper),
-            "unit_index_integer_upper": numerical,
+            "hr_lower_num": str(ln), "hr_lower_den": "200000", "actual_h_divisor": hdiv, "multiplier_index_strict_ratio_upper": str(upper),
+            "multiplier_index_ratio_floor": numerical,
+            "bounded_character_search_target": bound,
             "scope": "external genuine short units plus p saturation; no fundamental-unit, regulator, or class-number claim"}
 
 

@@ -1,6 +1,14 @@
 # Bounded short-unit saturation — measured external arithmetic result
 
-## SUCCESS with a deliberately limited conclusion
+> **Correction (2026-12-13):** independent audit correctly denied the previous
+> draft's `I<=151` and `I=1` inference. With `R_U=I R` and `hR<HR`, the actual
+> inequality is `N*s*L<HR*I`, not `N*s*I*L<HR`. This component still certifies
+> global ring units and all index-prime exclusions through 151, but the unknown
+> index can have larger prime factors. No exact regulator or class corridor is
+> thereby supplied; global saturation remains **NOT YET**. See the companion
+> `../FullUnitIndex/RESULT.md` for the detailed corrective arithmetic.
+
+## Bounded script arithmetic
 
 For the two explicit short-unit rows in the independently replayed base, the
 final public verifier independently established **all finite-field projective
@@ -8,22 +16,23 @@ character exclusions at every prime through 151**: ten base primes
 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 and 26 new odd primes
 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107,
 109, 113, 127, 131, 137, 139, 149, 151. Thus all 36 relevant primes are covered.
-The exact rational derivation under `common.prerequisites(151)` gives the
-strict integer bound `I <= 151` from the existing HR endpoint, exact subgroup
-LU and existing `2^20` class-number divisor. There is no double insert of pi
-or another pre-analytic factor.
+The exact rational derivation under `common.prerequisites(151)` bounds the
+**ratio** of the class multiplier `h/(2^20)` to the unknown index `I`.
+The ratio is below a number whose floor is 151; this is not a bound on `I`.
+No double insertion of pi or another pre-analytic factor occurs, but the
+correct denominator placement is essential.
 
 **Only genuine short units accepted by the external valuation checker, together
 with this p-saturation arithmetic, are considered. They are not fundamental
 units until a global-unit object proves that. No class number, `hrows`, true
 ordinary regulator or global generation conclusion is asserted here.**
 
-Accordingly the report provides only this conditional external implication:
-if the separately checked valuation input indeed defines genuine units and
-the rank-two interpretation in the complete global unit lattice is supplied,
-then bound 151 and the checked p exclusions imply `I=1`. This run itself does
-not construct a fundamental-unit theorem, an exact ordinary regulator, an
-ordinary class-number theorem, an `hrows` conclusion or a new Lean proof.
+Accordingly the result is: in the checked complete global unit lattice,
+the unknown index has no prime factor at most 151. The report does not
+construct a full-unit theorem, an exact ordinary regulator, an ordinary
+class-number theorem, an `hrows` conclusion or a new Lean proof. A future
+global index ceiling of at most 151 would permit `I=1`; no such ceiling is
+assumed or established here.
 
 ## Final actual command and return codes (CPython 3.12.14, `-B`)
 

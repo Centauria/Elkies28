@@ -108,7 +108,7 @@ def main() -> int:
         help="NEW PRIVATE output directory; no --public means no reuse of old short-unit output")
     parser.add_argument("--min-prime", type=int, default=31)
     parser.add_argument("--max-prime", type=int, default=151,
-        help="largest new prime to SEARCH; default 151 completes the exact finite certificate bound")
+        help="largest new prime to SEARCH; default 151 is only a bounded character cutoff")
     parser.add_argument("--total-seconds", type=float, default=600)
     parser.add_argument("--per-q-seconds", type=float, default=90)
     parser.add_argument("--max-q-attempts-per-prime", type=int, default=3)
@@ -118,8 +118,8 @@ def main() -> int:
         parser.error("with --public, name the matching full base directory; do not use a differently cached --expanded")
     if args.min_prime < 31 or args.max_prime < args.min_prime:
         parser.error("prime SEARCH interval must be within new odd prime indices starting at 31")
-    # Exact HR and subgroup LU reproduce the reviewed bound 151. No extra
-    # analytic-degree constant is applied a second time to the hR endpoint.
+    # Exact HR and subgroup LU give a class-multiplier/index ratio bound.
+    # This is specifically NOT an upper index ceiling, so larger primes remain.
     base_argument = args.short_output if args.short_output is not None else args.public
     base, expanded = resolve_base(base_argument, args.expanded if args.short_output is not None else None)
     base_receipts = check_base(base, expanded)
@@ -127,7 +127,7 @@ def main() -> int:
     if not targets or any(p in OLD_PRIMES for p in targets):
         parser.error("SEARCH primes must be new primes not already in the base")
     if any(p > 151 for p in targets):
-        raise ValueError("151 is the current bound from exact HR/LU/h-divisor inputs; larger primes are not part of this bounded certificate")
+        raise ValueError("151 is only the fixed search cutoff of this bounded component; larger primes remain unaddressed")
     out = args.output.resolve()
     out.mkdir(parents=True, exist_ok=False)
     (out / "receipts").mkdir()
@@ -140,9 +140,10 @@ def main() -> int:
         "base_receipts": [f"base-residues-{q}.txt" for q in (1000001137,1003242241,1003806481)],
         "base_source": public_relative(base) if base.is_relative_to(ROOT) and ".scratch" not in base.parts else
                        "caller-supplied private complete base replay; bytes retained only through required checks",
-        "input_archive": ARCHIVE.name, "prerequisites": prerequisites(None),
+        "input_archive": ARCHIVE.name, "prerequisites": prerequisites(args.max_prime),
         "scope": {"characters_are_checked_independently_by_verifier": True,
-                  "exact_bound_151_still_requires_complete_coverage": True,
+                  "character_cutoff_151_still_requires_complete_coverage": True,
+                  "this_is_not_an_index_upper_bound": True,
                   "warning": "only genuine short units with external valuation checker and p saturation; not fundamental until global unit lattice is proved"},
         "limits": {"wall_seconds": args.total_seconds, "per_q_seconds": args.per_q_seconds,
                    "q_attempts_per_prime": args.max_q_attempts_per_prime,
@@ -225,7 +226,7 @@ def main() -> int:
     store_json(out / "plan.json", plan)
     print(f"SOURCE_UNCHANGED {plan['source_unchanged']}", flush=True)
     print("PRODUCER_CHARACTER_SEARCHES_RETURNED pending independent replay", flush=True)
-    print("NOT full saturation, exact index, fundamental units, true regulator, class number or hrows; bound 151 still requires independent complete coverage", flush=True)
+    print("NOT full saturation, exact index, fundamental units, true regulator, class number or hrows; 151 is only a search cutoff", flush=True)
     print(f"OUTPUT {out}", flush=True)
     if not plan["source_unchanged"]:
         raise RuntimeError("public sources changed during q searches; do not combine this run")
