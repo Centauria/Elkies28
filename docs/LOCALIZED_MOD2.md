@@ -812,6 +812,23 @@ an assertion that every finite place is split, nor a reconstruction of the
 ordinary class group from a residue matrix. Dyadic places require a separate
 local argument; no such argument is inferred from the tame Hilbert equivalence.
 
+The unrestricted version is now proved in
+[proof/K28QuadraticSplitting.lean](../proof/K28QuadraticSplitting.lean).
+`K28Backward.isSquare_loc_of_classCharacter_prime_trivial_unrestricted` has no
+odd-prime or tameness premise. Ordinary unramifiedness kills every local unit;
+the ordinary prime condition kills the local Artin value of a uniformizer.
+These two facts kill the complete local Artin symbol, yield complete
+finite-place splitting, and feed the finite-place Kummer/completion theorem.
+Thus the ordinary root is a square in its finite completion, including at
+dyadic places.
+
+Its final source was independently replayed with `lake env lean -j1` and then
+registered and rebuilt, with a strict standard-three-axiom check. The lead's
+fixes make the intended Galois action and the fixed-field unit coercion
+explicit; they do not add local-square data or weakening hypotheses. This is
+the local characterization to use for the actual small and retained primes,
+not a proof of ordinary modulo-square generation or zero evaluation defect.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

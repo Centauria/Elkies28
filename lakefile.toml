@@ -6674,6 +6674,7 @@ globs = [
   "K28QuadraticPositivity",
   "K28QuadraticRepresentation",
   "K28QuadraticReflectedZeroFree",
+  "K28QuadraticSplitting",
   "K28QuadraticSupport",
   "K28QuadraticZeroFree",
   "K28Ramified48463CertificateCore",

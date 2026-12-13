@@ -128,3 +128,19 @@ class-character radical. The early review text above therefore predates that
 level: local Archimedean positivity and odd-place parity are now proved, but
 the correction ideal's class and any consequent numerical generation bound
 remain genuinely unresolved.
+
+## Unrestricted finite-place splitting, subsequently verified
+
+The root also independently checked `proof/K28QuadraticSplitting.lean`.
+`K28Backward.isSquare_loc_of_classCharacter_prime_trivial_unrestricted` proves
+that ordinary class triviality at any finite prime forces the particular root to
+be a square in that finite completion. There is no odd-prime or tameness
+condition; the ordinary prime and root hypotheses are explicit, and no local
+square is assumed.
+
+The proof kills the complete local Artin symbol using local units and a
+uniformizer, deduces complete finite-place splitting, and applies the finite
+Kummer/completion equivalence. Direct replay, registered build, and a strict
+standard-three-axiom assertion passed. This strengthens the earlier local
+characterization but still leaves ordinary generation and its class correction
+open. No numerical generation bound is inferred.
