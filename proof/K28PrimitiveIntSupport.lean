@@ -1,5 +1,8 @@
 import K28SelectedRowLiteralData
 import K28PackedEntryAt
+import K28RetainedColumns.AllEntryChecks
+import K28RetainedColumns.SemanticsCore
+import K28RowOKJoin
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-!
@@ -138,7 +141,9 @@ def rawProject (e : Entry) : Option (Fin 92638) :=
     else none
   else none
 
-private def coverage (r : Nat) : Bool :=
+/-- The physical packed row at literal row number `r` decodes successfully, and
+every decoded raw entry belongs to the retained 92638-column projection. -/
+public def coverage (r : Nat) : Bool :=
   PackedCSR.rowOK 92945 131072 32 (FullData.rowCode r) &&
   (PackedCSR.decode 131072 32 (FullData.rowCode r)).all
     (fun e => (rawProject e).isSome)
@@ -184,12 +189,35 @@ private theorem signed_nonzero {k : Nat} (h : 2 ≤ k) : PackedCSR.signed k ≠ 
   | zero => omega
   | succ n => simp [PackedCSR.signed]; split <;> omega
 
-private def finDefault (a : Fin 92638 → Int) (j : Nat) : Int :=
+def finDefault (a : Fin 92638 → Int) (j : Nat) : Int :=
   if hj : j < 92638 then a ⟨j,hj⟩ else 0
 
 def rowProject (r : Fin 149155) : List Nat :=
   (PackedCSR.decode 131072 32 (FullData.rowCode r.val)).map
     (fun e => FullData.invCode e.1)
+
+/-- Existing all-entry and round-trip audits discharge projection on demand. -/
+private theorem rowCoverage_of_audits (r : Fin 149155)
+    (hrow : PackedCSR.rowOK 92945 131072 32 (FullData.rowCode r.val) = true) :
+    coverage r.val = true := by
+  simp only [coverage, hrow, Bool.true_and]
+  apply List.all_eq_true.mpr
+  intro e he
+  obtain ⟨hi, hk⟩ := K28RetainedColumns.raw_projectable_of_allRows
+    K28RetainedColumns.Checks.all_entries_all r he
+  simp only [rawProject, hi, dif_pos, hk, if_true, Option.isSome_some]
+
+/-- The coverage input is discharged by existing audited rows and projections,
+    without introducing another large Boolean computation. -/
+theorem rowCoverage_all_selected (slot : Fin 92638) :
+    coverage (selectedRow slot.val) = true :=
+  rowCoverage_of_audits (selectedLiteral slot)
+    (K28TwoLocal.allRowOK (selectedLiteral slot))
+
+theorem rowCoverage_rowFour : coverage 4 = true :=
+  rowCoverage_of_audits (⟨4, by decide⟩ : Fin 149155)
+    (K28TwoLocal.allRowOK ⟨4, by decide⟩)
+
 
 private theorem rawProject_repr {e : Entry} (h : (rawProject e).isSome = true) :
     ∃ hi : FullData.invCode e.1 < 92638,
@@ -263,6 +291,13 @@ theorem row_support_card {r : Fin 149155} (h : coverage r.val = true) :
     (rowProject r).length = (rowSupport 92638 (finDefault (FullData.A r))).card := by
   rw [row_support_eq h, List.toFinset_card_of_nodup (row_project_nodup h)]
 
+/-- A public restricted-interface form of the actual row support equality. -/
+theorem row_support_eq_of_coverage (r : Fin 149155)
+    (h : coverage r.val = true) :
+    rowSupport 92638 (fun j => if hj : j < 92638 then FullData.A r ⟨j,hj⟩ else 0) =
+      (rowProject r).toFinset :=
+  row_support_eq h
+
 /-- The row at slots `0..92637` is the committed selected row; the next and all
 out-of-range slots deliberately denote the literal row four. -/
 def sourceRow (slot : Nat) : Fin 149155 :=
@@ -271,6 +306,16 @@ def sourceRow (slot : Nat) : Fin 149155 :=
 /-- Natural-number interface used by the generic support checker. -/
 def actualA (slot column : Nat) : Int :=
   if hc : column < 92638 then FullData.A (sourceRow slot) ⟨column, hc⟩ else 0
+
+/-- The selected matrix is definitionally this natural interface on a finite index. -/
+theorem actualA_selected (slot column : Fin 92638) :
+    actualA slot.val column.val = selectedMatrix slot column := by
+  rw [actualA, dif_pos column.isLt, sourceRow, dif_pos slot.isLt]
+  rfl
+
+theorem actualA_rowFour (column : Fin 92638) :
+    actualA 92638 column.val = FullData.A ⟨4, by decide⟩ column := by
+  rw [actualA, dif_pos column.isLt, sourceRow, dif_neg (Nat.lt_irrefl 92638)]
 
 /-- Slot `92638` is the distinguished row four, never a selected coefficient. -/
 def withRowFour (q : Nat → Int) (det : Int) (slot : Nat) : Int :=
@@ -417,6 +462,43 @@ theorem bounded_matrix_relation {q : Nat → Int} {column : Nat} {ts : List Term
       simp only [actualA, dif_pos hc, sourceRow]
       rfl
 
+/-- One checked nonzero contribution is indeed in the column support. This is
+only one direction of support completeness, not a full-support certificate. -/
+theorem coefficient_column_only {q : Nat → Int} (column slot : Nat) (hslot : slot < 92638) (hcolumn : column < 92638)
+    (hnz : q slot ≠ 0)
+    (hr : selectedRow slot = 149154)
+    (hraw : FullData.keepCode column = 92944) :
+    {slot} ⊆ columnSupport 92638 q (actualA · column) := by
+  have hentry : PackedCSR.entryAt (FullData.rowCode 149154) 2 = (FullData.keepCode column, 2) := by
+    rw [hraw]
+    decide +kernel
+  have cover : PackedCSR.entryAt (FullData.rowCode 149154) 2 ∈
+      PackedCSR.decode 131072 32 (FullData.rowCode 149154) := by
+    decide +kernel
+  have hc : (FullData.keep ⟨column, hcolumn⟩).val = FullData.keepCode column := rfl
+  have hp : FullData.invCode (FullData.keepCode column) = column := by
+    change FullData.invCode ((FullData.keep ⟨column, hcolumn⟩).val) = column
+    rw [FullData.inv_keep]
+  have project : rawProject (FullData.keepCode column, 2) = some ⟨column, hcolumn⟩ := by
+    simp only [rawProject, hp, hcolumn, dif_pos, hc, if_true, Option.some.injEq]
+  have heq : (FullData.rowCode (selectedLiteral ⟨slot, hslot⟩).val) =
+      FullData.rowCode 149154 := by
+    rw [show (selectedLiteral ⟨slot, hslot⟩).val = selectedRow slot from rfl, hr]
+  rw [hentry, ← heq] at cover
+  have hs := rawProject_sound (e := (FullData.keepCode column,2)) (j := ⟨column, by omega⟩)
+    project
+    (PackedCSR.rowOK_unique (K28TwoLocal.allRowOK (selectedLiteral ⟨slot, by omega⟩)))
+    cover
+  intro i hi
+  simp only [Finset.mem_singleton] at hi
+  subst i
+  refine Finset.mem_filter.mpr ⟨Finset.mem_range.mpr hslot, mul_ne_zero hnz ?_⟩
+  show actualA slot column ≠ 0
+  rw [actualA, dif_pos (by omega), sourceRow, dif_pos (by omega)]
+  change FullData.A (selectedLiteral ⟨slot, by omega⟩) ⟨column, by omega⟩ ≠ 0
+  rw [hs]
+  norm_num [PackedCSR.signed]
+
 /-- If finite support has also been completed, the bounded sparse block becomes
 the full integer selected-row combination, equal to `det` times row four. -/
 theorem full_selected_column_relation {q : Nat → Int} {column : Nat} {ts : List Term} {det : Int}
@@ -430,6 +512,18 @@ theorem full_selected_column_relation {q : Nat → Int} {column : Nat} {ts : Lis
     simp only [columnSum, List.map_map]
     rfl]
   exact bounded_matrix_relation h
+
+theorem full_selected_matrix_relation {q : Nat → Int} {column : Fin 92638}
+    {ts : List Term} {det : Int}
+    (h : blockOK q column.val ts det = true)
+    (hfull : (((ts.map sparseTerm).map Prod.fst).toFinset =
+      columnSupport 92638 q (actualA · column.val))) :
+    (∑ slot : Fin 92638, q slot.val * selectedMatrix slot column) =
+      det * FullData.A ⟨4, by decide⟩ column := by
+  rw [← actualA_rowFour column]
+  have hr := full_selected_column_relation h hfull
+  rw [← Finset.sum_congr rfl (fun i _ => congrArg (fun a => q i.val * a) (actualA_selected i column))]
+  exact hr
 
 /-- Row four is definitionally disjoint from every selected literal row. -/
 theorem selectedLiteral_ne_rowFour (slot : Fin 92638) : selectedLiteral slot ≠ ⟨4, by decide⟩ := by
@@ -451,9 +545,17 @@ theorem selectedLiteral_ne_rowFour (slot : Fin 92638) : selectedLiteral slot ≠
 #print sig row_support_eq
 #print sig block_columnOK
 #print sig bounded_matrix_relation
+#print sig actualA_selected
+#print axioms actualA_selected
 #print sig full_selected_column_relation
 #print sig selectedLiteral_ne_rowFour
 #print sig withRowFour_selected
+#print axioms rowCoverage_all_selected
+#print axioms rowCoverage_of_audits
+#print axioms K28RetainedColumns.Checks.all_entries_all
+#print axioms K28RetainedColumns.raw_projectable_of_allRows
+#print sig rowCoverage_all_selected
+#print sig rowCoverage_rowFour
 #print sig withRowFour_rowFour
 
 #print axioms support_complete
@@ -464,12 +566,20 @@ theorem selectedLiteral_ne_rowFour (slot : Fin 92638) : selectedLiteral slot ≠
 #print axioms block_columnOK
 #print axioms bounded_matrix_relation
 #print axioms full_selected_column_relation
+#print sig row_support_eq_of_coverage
+#print axioms row_support_eq_of_coverage
+#print sig coefficient_column_only
+#print axioms coefficient_column_only
+#print sig full_selected_matrix_relation
+#print axioms full_selected_matrix_relation
 #print axioms selectedLiteral_ne_rowFour
 #print axioms withRowFour_selected
 #print axioms withRowFour_rowFour
 
 assert_axioms_only support_complete columnSum_eq_full columnZero_eq_full rawProject_sound
   row_support_eq block_columnOK bounded_matrix_relation full_selected_column_relation
-  selectedLiteral_ne_rowFour withRowFour_selected withRowFour_rowFour
+  full_selected_matrix_relation selectedLiteral_ne_rowFour withRowFour_selected withRowFour_rowFour
+  rowCoverage_all_selected rowCoverage_rowFour coefficient_column_only
+  row_support_eq_of_coverage
 
 end Elkies28.K28PrimitiveIntSupport
