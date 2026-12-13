@@ -639,6 +639,41 @@ subsequent retained-label lookup; no labels are invented. This is a complete
 external factorization and an accurate negative result for this candidate,
 not a nonprincipality, nonmembership or ordinary-generation theorem.
 
+## Bounded negative experiments and a rejected inference
+
+The corrected script in
+`research/elkies28-rank/generation/restricted-coordinate-generation/emit_certificate.py`
+now parses each underscore-separated Lean hexadecimal numeral as one integer.
+Its independent identity-minor regression passes, and the first twenty retained
+coordinates of the real Nmod restriction have rank eight. The incorrect draft
+based on the old decoder was removed; this is external negative discovery, not
+ordinary class independence or ordinary modulo-square generation.
+
+A corrected, single GP experiment on three literal ordinary maximal-order ideals
+associated with the large ramified subjects verified their `(p,θ-r)` forms and
+exact extended-reduction identities. All three exact factorback comparisons
+failed. Two reductions returned the original large-norm ideals and the third had
+only partial factors at 2 and 3. Reproduction and raw output are in
+`research/elkies28-rank/generation/large-ramified-reductions/`. This is not a
+nonmembership, evaluation-kernel, or generation conclusion.
+
+The historical source at
+`845543ff^:research/elkies28-rank/checks/PariQuotientCertification/Report.md`
+was reviewed explicitly. It reports no K28 `bnfcertify(...,1)` result, no K28
+ordinary quotient and no ordinary square-class rank upper bound. As written, a
+flag-1 certificate would still require the unconditional Zimmert prime coverage;
+no such K28 certificate was performed. See
+`research/elkies28-rank/generation/historical-pari-quotient/Report.md` and
+`research/elkies28-rank/generation/pari-quotient-review/FINDINGS.md`.
+
+One attempted new dimension inference was also wrong: an upper bound on the
+ordinary ambient square-class dimension does not give a lower bound on the
+retained ordinaryPiModTwo range. A zero-map countermodel is immediate; even a
+proper19-dimensional range of a20-dimensional ambient space is allowed. The
+unverified draft was removed and is not registered. No spurious implication
+from ambient upper bounds, two-torsion lower bounds, or nullity20 is used.
+See `research/elkies28-rank/generation/rejected-ordinary-dimension-reductions.md`.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1
