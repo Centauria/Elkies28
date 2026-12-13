@@ -829,6 +829,31 @@ explicit; they do not add local-square data or weakening hypotheses. This is
 the local characterization to use for the actual small and retained primes,
 not a proof of ordinary modulo-square generation or zero evaluation defect.
 
+### Localization of a nonzero evaluation-kernel character to a Kummer root
+
+`proof/K28LocalizedKummerObstruction.lean` proves
+`exists_kummer_obstructor_of_mem_ker`. A nonzero character in the true kernel
+of `characterEvaluation` yields an ordinary quadratic class character κ on the
+original K28 field, a field unit `a`, and a quadratic root α in its genuine
+class-quadratic fixed field. The output records κ²=1, κ≠1, α²=a,
+K⟮α⟯=⊤, and the complete equality
+`galoisQZOfClassCharacter κ = New.quadQZChar a`.
+
+The same output supplies total positivity, even valuations at every odd finite
+place, and local squareness at **all genuine smallKPlaces and at every retained
+ordinaryPrime j**. The small and retained labels are transported through the
+established ordinary class-character dictionary; no numeric prime index alone
+is used as an ideal identity. The explicit embedding into `New.Ω` is the
+already-proved `(New.Ω.fieldEmb K28Cubic.K).toAlgebra`, rather than a
+definitional identification of two different field types.
+
+Direct whole-file replay and registered `leanArts` build both succeed with only
+the three standard axioms. Kernel membership remains a real input: this does
+not establish δ=0, an S-unit root, ordinary mod-square generation, or the final
+rank equality. The next needed step is the ordinary/localized class-character
+recovery from this supported root and its exact F2 lifting, currently being
+investigated as a separate component.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

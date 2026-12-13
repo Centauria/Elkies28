@@ -144,3 +144,19 @@ Kummer/completion equivalence. Direct replay, registered build, and a strict
 standard-three-axiom assertion passed. This strengthens the earlier local
 characterization but still leaves ordinary generation and its class correction
 open. No numerical generation bound is inferred.
+
+## Actual evaluation-kernel roots
+
+`proof/K28LocalizedKummerObstruction.lean` now instantiates these results on the
+original K28 field. A nonzero evaluation-kernel character gives a genuine
+ordinary quadratic class character and an associated Kummer root, full
+Galois/Kummer identity, positivity, odd-place parity, and local squareness at
+every genuine small and retained ordinary prime. The explicit
+`New.Ω.fieldEmb K28Cubic.K` embedding is used; different field types are not
+silently identified.
+
+Its full direct replay and registered build passed with only standard three
+axioms. This is a concrete field-specific obstruction with local data, not a
+proof that the kernel is bottom. The next mathematical task is recovering the
+actual ordinary and small-localized character from this root, including the F2
+lifting; global generation remains unsolved.
