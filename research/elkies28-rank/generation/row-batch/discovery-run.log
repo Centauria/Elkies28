@@ -1,0 +1,24 @@
+{"sourceRow": 2, "accepted": true, "rawEntries": 23, "selected": 14, "deleted": 0, "remainingCofactor": 1, "obstacles": [], "occurrences": [{"family": "pivot", "candidateK": 4720, "sourceRow": 2}]}
+{
+  "output": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\row-batch\\discovery.json",
+  "attempted": [
+    2
+  ],
+  "acceptedSourceRow": 2,
+  "unattemptedAfterStop": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "resourceUse": {
+    "pythonProcessCpuSeconds": 0.1875,
+    "wallSeconds": 0.1965902000083588,
+    "peakWorkingSetBytes": 88510464,
+    "pythonProcessesUsedConcurrently": 1
+  },
+  "caveat": "bounded external exact discovery; no Lean row theorem by itself"
+}

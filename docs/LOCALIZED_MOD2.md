@@ -254,6 +254,33 @@ actual selected positions. Their complete lead replays returned zero, with the
 standard (or weaker pure literal) axiom sets. This is an actual two-member
 certificate for the certified family, not a claim for its other members.
 
+The bounded next-row pilot in `research/elkies28-rank/generation/row-batch/`
+then examined actual source row 2: 23 nonzero raw CSR entries, of which nine
+are actual SmallNine fibres and fourteen are selected datums. Its selected
+coefficients and valuations are all one; raw/retained offsets include
+56406→56388, 63083→63043 and 70561→70476. Exact data/script validation and a
+source-renderer byte check passed independently. The lead's full replay of
+`proof/K28LocalizedNextRow.lean` returns `THIRD_ROW_LEAD_RC=0`; four strict
+assertions pass, with only the standard three axioms (pure literal index
+assertions use fewer). It proves `localizedNextRow` for source row 2,
+`certifiedRow (4720 : Fin 92618) = 2`, and `localizedNextRow_at_certifiedIndex`.
+Rows 3–9 were not attempted; only the three concrete indices are collected by
+the new `proof/K28PilotThreeRows.lean`, with no universal-family claim.
+
+The first short-ideal representative search has also been retained as an honest
+bounded B5 artifact in `research/elkies28-rank/generation/short-class-representation/`.
+For `shortIdeal 0` it proves externally the ideal identity
+`I = R P(137,130) P(263,37) P(643,274) P(33647,10680)`, where the four ideals
+are actual ordinary retained primes 38,58,127,3550 (with translated roots).
+The checked colon equals a product only after verifying *both* inclusions and
+an exact norm drop; the strengthened replay additionally checks closure under
+all maximal-order multiplications. The actual identity distinguishes ordinary
+K28 arithmetic from any normalized-FactorField class-group comparison. Its
+remaining principal candidate is only unresolved: 26 nonzero `[-1,1]^3`
+lattice vectors do not suffice. No PARI executable actually ran, and the
+prepared GP script is unexecuted. This artifact supplies neither a full
+representative nor an upper bound for ordinary square-class generation.
+
 The bounded computation in
 `research/elkies28-rank/generation/short-class-discovery/` checked exact norms
 from the actual `(1,theta,eta)` basis for all 22 ordinary square-root ideals and

@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "schema": "elkies28.localized-row-batch.exact-discovery.v1",
+  "attemptedSourceRows": [
+    2
+  ],
+  "unattemptedAfterStop": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "records": [
+    {
+      "sourceRow": 2,
+      "rawEntries": 23,
+      "selected": 14,
+      "small": 9,
+      "deleted": 0,
+      "remainingCofactor": 1,
+      "accepted": true,
+      "occurrences": [
+        {
+          "family": "pivot",
+          "candidateK": 4720,
+          "sourceRow": 2
+        }
+      ]
+    }
+  ],
+  "literalFullDataDecodeKeepInvAndDatumChecks": true,
+  "completeSupportPrimeDivisionAndResidualCheck": true,
+  "independentInputSha256Replay": true,
+  "semanticStatus": "external exact replay, not itself a Lean theorem"
+}

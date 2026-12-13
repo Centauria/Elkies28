@@ -1,0 +1,33 @@
+proof/K28LocalizedNextRow.lean:209:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [hp.dvd_mul, prime_dvd_pow_eq hp (q := 2) (n := 10) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 5) (n := 3) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 7) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 11) (n := 1) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 13) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 17) (n := 2) (by norm_num) (by decide),
+    prime_dvd_pow_eq hp (q := 19) (n := 1) (by norm_num) (by decide), or_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+axioms ok: Elkies28.K28LocalizedNextRow.nextRowOrdinaryPrime_eq uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedNextRow.localizedNextRow uses [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.K28LocalizedNextRow.certifiedRow_4720 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28LocalizedNextRow.localizedNextRow_at_certifiedIndex uses [propext, Classical.choice, Quot.sound]
+theorem Elkies28.K28LocalizedNextRow.nextRowOrdinaryPrime_eq : ∀ (i : Fin 14),
+  ordinaryPrime (nextRowRetained i) = (nextRowDatum i).primeIdeal :=
+fun i =>
+  Eq.mpr (id (congrArg (fun _a => _a = (nextRowDatum i).primeIdeal) (ordinaryPrime.eq_1 (nextRowRetained i))))
+    (Eq.mpr (id (congrArg (fun _a => rawPrime _a = (nextRowDatum i).primeIdeal) (keep_eq i))) (rawPrime_eq i))
+theorem Elkies28.K28LocalizedNextRow.localizedNextRow : ∀ (χ : Character), Amod.mulVec (characterEvaluation χ) 2 = 0 :=
+fun χ =>
+  K28LocalizedFiniteSparseSupport.Amod_mulVec_characterEvaluation_of_finite_bad_support a2 b2 hab2 nextRowNormNat
+    absNorm_scaled nextRowDatum nextRowRetained nextRowOrdinaryPrime_eq ordinary_injective datum_mem cert_hb
+    (fun {p} => smallNine_cover) 2 nextRowEntries nextRow_decode selected_coeff nextRowBad nextRowBadPrime
+    nextRowBad_certified nextRowEntries_bound nextRowEntries_support χ
+theorem Elkies28.K28LocalizedNextRow.certifiedRow_4720 : certifiedRow 4720 = 2 :=
+Fin.ext (id certifiedRow_4720._proof_1)
+theorem Elkies28.K28LocalizedNextRow.localizedNextRow_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 4720) = 0 :=
+fun χ =>
+  Eq.mpr (id (congrArg (fun _a => Amod.mulVec (characterEvaluation χ) _a = 0) certifiedRow_4720)) (localizedNextRow χ)
