@@ -1,4 +1,5 @@
 import K28RowCyclicSaturation
+import K28PrimitiveRowIndex
 import K28RowCyclicIndexGeneric
 import K28MinorExponentIndex
 import Mathlib.GroupTheory.SpecificGroups.Cyclic
@@ -71,7 +72,62 @@ theorem selected_relIndex_sup_zmultiples {n : Type*} [Fintype n] [DecidableEq n]
     exact Submodule.subset_span ⟨j, rfl⟩
 
 #print sig relIndex_sup_zmultiples_eq_natAbs
-#print sig selected_relIndex_sup_zmultiples
+/-- A primitive integral row relation, combined with a certified lower and
+upper bound, forces the entire selected superlattice and thus the full literal
+quotient to have the given cardinal. The determinant and concrete matrix are
+specifically those in `K28SelectedRowLattice` and `K28PrimitiveRowIndex`. -/
+theorem natCard_fullMatrixRelations_eq_of_primitive_row_dvd_coefficient
+    (s : Fin 92638 → Fin 149155) (r : Fin 149155)
+    (c : Fin 92638 → ℤ) {d : ℤ} (hd : 0 < d)
+    (hB : (K28SelectedRowLattice.selectedMatrix s).det ≠ 0)
+    (hrel : ∑ i, c i • K28SelectedRowLattice.selectedMatrix s i = d • FullData.A r)
+    (k : Fin 92638) (hcoprime : IsCoprime d (c k))
+    (n : ℕ) (hn : n ∣ Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+      K28IntegralKernelObstruction.fullMatrixRelations))
+    (hbound : (K28SelectedRowLattice.selectedMatrix s).det.natAbs ≤ d.natAbs * n) :
+    Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+      K28IntegralKernelObstruction.fullMatrixRelations) = n := by
+  let a := FullData.A r
+  let B := K28SelectedRowLattice.selectedMatrix s
+  have hrel' : c ᵥ* B = d • a := by
+    ext j
+    simpa only [Matrix.vecMul, dotProduct, Pi.smul_apply, smul_eq_mul,
+      Finset.sum_apply] using congrFun hrel j
+  have hprimitive : ∃ u : ℤ, ∃ v : Fin 92638 → ℤ, u * d + ∑ j, v j * c j = 1 := by
+    obtain ⟨v, w, hvw⟩ := hcoprime
+    let f : Fin 92638 → ℤ := fun j => if j = k then w else 0
+    have hf : ∑ j, f j * c j = w * c k := by
+      rw [Finset.sum_eq_single k (fun j _ h => by simp [f, h]) (by simp)]
+      simp [f]
+    exact ⟨v, f, by rw [hf]; exact hvw⟩
+  have hmul := K28PrimitiveRowIndex.natCard_fullMatrixRelations_mul_natAbs_dvd_selected_det
+    s r c hB hrel' hprimitive hd
+  have hpos : 0 < Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+      K28IntegralKernelObstruction.fullMatrixRelations) := by
+    have hnpos : 0 < d.natAbs * Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+        K28IntegralKernelObstruction.fullMatrixRelations) := by
+      exact Nat.pos_of_dvd_of_pos (by simpa [Nat.mul_comm] using hmul)
+        (Nat.pos_of_ne_zero (Int.natAbs_ne_zero.mpr hB))
+    have hne : Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+        K28IntegralKernelObstruction.fullMatrixRelations) ≠ 0 := by
+      intro hz
+      rw [hz, Nat.mul_zero] at hnpos
+      exact (lt_irrefl 0 hnpos)
+    exact Nat.pos_of_ne_zero hne
+  have hdpos : 0 < d.natAbs := Int.natAbs_pos.mpr (ne_of_gt hd)
+  apply Nat.le_antisymm
+  · have hup : Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+        K28IntegralKernelObstruction.fullMatrixRelations) * d.natAbs ≤ d.natAbs * n :=
+      (Nat.le_of_dvd (by positivity) hmul).trans hbound
+    have hup' : Nat.card (K28IntegralKernelObstruction.OrdinaryCoordinates ⧸
+        K28IntegralKernelObstruction.fullMatrixRelations) * d.natAbs ≤ n * d.natAbs := by
+      simpa only [Nat.mul_comm] using hup
+    exact Nat.le_of_mul_le_mul_right hup' hdpos
+  · exact Nat.le_of_dvd hpos hn
+
+
+#print sig natCard_fullMatrixRelations_eq_of_primitive_row_dvd_coefficient
+#print axioms natCard_fullMatrixRelations_eq_of_primitive_row_dvd_coefficient
 #print sig GenericCyclicIndex.addOrderOf_mk_of_cofactorKernelCertificate
 #print axioms relIndex_sup_zmultiples_eq_natAbs
 #print axioms selected_relIndex_sup_zmultiples
@@ -81,5 +137,6 @@ assert_axioms_only relIndex_sup_zmultiples_eq_natAbs
   GenericCyclicIndex.addOrderOf_mk_of_cofactorKernelCertificate
   GenericCyclicIndex.addOrderOf_mk_of_row_eq_smul_of_primitiveAlong
   GenericCyclicIndex.addOrderOf_mk_eq_natAbs_of_hasExactIntegerKernel
+  natCard_fullMatrixRelations_eq_of_primitive_row_dvd_coefficient
 
 end Elkies28.K28CyclicIndex

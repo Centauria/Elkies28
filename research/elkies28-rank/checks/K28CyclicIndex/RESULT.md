@@ -37,6 +37,34 @@ index. The primitive cofactor identity does **not** prove the output order for
 an arbitrary vector without the certificate. In particular a single modular
 residue of the determinant, or a `det ≠ 0` remainder bound, is not enough.
 
+## Exact actual-matrix conclusion once concrete row data are supplied
+
+Root subsequently added and compiled
+`K28CyclicIndex.natCard_fullMatrixRelations_eq_of_primitive_row_dvd_coefficient`:
+for actual `FullData.A`, a square selection `s`, positive integral denominator
+`d`, nonzero actual selected determinant, a full primitive row relation, and a
+coefficient coprime to `d`, if `n` divides the actual quotient cardinal and
+`|det selectedMatrix| ≤ d.natAbs*n`, then
+`Nat.card (Fin 92638 → ℤ ⧸ fullMatrixRelations) = n`.  This uses the real
+`K28PrimitiveRowIndex.natCard_fullMatrixRelations_mul_natAbs_dvd_selected_det`,
+not any class number, `hrows`, ordinary surjection, or external-index premise.
+The coefficient-coprime condition permits a small explicit Bezout certificate
+rather than an enormous dense unimodular matrix. It determines a global
+integer index from bounded arithmetic inputs, not merely mod-p obstruction
+information. All the scalar/determinant/literal-row hypotheses remain visible;
+this declaration does not instantiate them.
+
+The revised source was built with `lake build K28CyclicIndex` (exit 0,
+`2026-12-13T01:17:00Z`–`01:17:26Z`, Lake fresh-run timestamps). `#print sig`
+and raw `#print axioms` for the new theorem recorded
+`[propext, Classical.choice, Quot.sound]`; `assert_axioms_only` accepts it.
+Main proof rebuilt at 13s; cached packages/literal-matrix modules were accepted,
+so this is not a cold full-project compilation.  The one-command public driver
+is `python -B .../K28CyclicIndex/replay.py`.  Several rejected early drafts
+(including an invalid Basis call and an overparenthesized scalar-bound line)
+were corrected before this build and are not valid receipts. No plan or RESULT
+asserts the numerical index `2^20`.
+
 ## Independent root build
 
 The producer (`lean-saturation`) initially drafted only the disjoint helper
