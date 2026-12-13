@@ -1,6 +1,11 @@
 # Actual K28 short two-torsion lower bound
 
 **Bounded component: PASS. Public replay completed with exit code 0 on 2026-12-12.**
+The root independently repeated this entry point as `pwsh-8ce58ca1dcb745af`,
+UTC 2026-12-13T03:37:04.9824720Z–03:37:34.9297445Z, exit 0. It checked all 43
+public declarations and the raw terminal axiom list again. New public theorem
+and helper proof objects were built in the earlier receipt below; this repeat
+correctly does not relabel their cache acceptance as another cold build.
 
 This is a proof of the displayed lower bound only, not of the exact ordinary
 class number or the requested global Lean presentation.

@@ -73,6 +73,12 @@ make the mathematical `I=1` labels in rejected draft wrappers true.
 retained bounded conclusions. The corrected fresh driver was independently run through this exact command:
 `.venv/Scripts/python.exe -B research/elkies28-rank/checks/K28ActualClassNumber/FullUnitIndex/replay.py --short-output .scratch/k28-bounded-units-root-14/base --gp "$env:TEMP/k28-native-pari2-88c4bcad346a/gp64-readline-2-18-1.exe" --output .scratch/k28-bounded-units-root-14/verify`.
 It returned **RC0**, UTC **2026-12-13T02:52:56.0440654Z–02:57:26.1763661Z**.
+The root independently repeated fresh base/search production as
+`pwsh-7ab95c20a918409b`, UTC **2026-12-13T03:37:27.4152283Z–03:42:01.8890125Z**,
+RC **0**, output `.scratch/k28-bounded-units-root-review-15/verify`.
+The independently audited portion needed 39.578 seconds after base production;
+all 36 projective covers and the wrong-character negative control passed again.
+Neither repeat treats the fixed-number 2^k log proof as a proof about `I`.
 Its verifier independently needed 40.625 s after fresh base/search replay;
 this is not a frozen cached-output acceptance. Its receipt explicitly states
 `GENUINE_UNIT_INDEX_PRIME_EXCLUSIONS_COMPLETE_ALL_P_LE_151`,
