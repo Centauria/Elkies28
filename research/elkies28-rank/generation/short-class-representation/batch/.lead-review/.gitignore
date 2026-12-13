@@ -1,0 +1,3 @@
+# Only temporary provenance snapshots; not reproducible evidence files.
+*
+!.gitignore

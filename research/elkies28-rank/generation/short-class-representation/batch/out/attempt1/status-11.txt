@@ -1,0 +1,1 @@
+index=11; square_and_norm_verified=1; extended_idealred_identity=1; factorback_equals_J=0; J_norm=1238510439724666239694228355007491543554736430628374374936128957486

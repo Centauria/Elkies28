@@ -1,0 +1,6 @@
+{
+  "onlyGPOutputPathsChanged": true,
+  "all22LiteralInputsMatchIndependentReplay": true,
+  "canonicalPortable": true
+}
+SOURCE_AUDIT_RC=0

@@ -276,9 +276,22 @@ The checked colon equals a product only after verifying *both* inclusions and
 an exact norm drop; the strengthened replay additionally checks closure under
 all maximal-order multiplications. The actual identity distinguishes ordinary
 K28 arithmetic from any normalized-FactorField class-group comparison. Its
-remaining principal candidate is only unresolved: 26 nonzero `[-1,1]^3`
-lattice vectors do not suffice. No PARI executable actually ran, and the
-prepared GP script is unexecuted. This artifact supplies neither a full
+initial principal-candidate search was negative for the 26 nonzero `[-1,1]^3`
+lattice vectors. This was never a nonprincipality proof. A later repository-local
+GP 2.17.3 runtime, with no system installation, reached exact literal ideal
+checks and reduction identities. The guarded first-index replay is recorded in
+`research/elkies28-rank/generation/short-class-representation/GP_REPLAY.md`,
+including the tested fatal guard; it leaves the reduced ideal incompletely
+factored at the retained bound and supplies no representative.
+
+The bounded GP all-22 batch was independently regenerated and replayed by the
+lead in a separate output slot. Its actual 3656 ms replay gave completion
+marker 23, successful literal square, ideal norm and extended-reduction
+checks for all 22, and **0/22** fully cleared reduced ideals. Inputs were
+checked by exact multiplication-tensor and resultant norm calculations. The
+canonical GP output paths are repository-relative; no runtime binary is
+committed. These are external arithmetic results, not Lean proof or a claim of
+nonmembership. In particular, this provides neither a retained
 representative nor an upper bound for ordinary square-class generation.
 
 The bounded computation in

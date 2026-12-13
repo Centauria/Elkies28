@@ -1,0 +1,10 @@
+{
+  "attempt": 1,
+  "gp_exit_marker": 23,
+  "elapsed_ms": 1781,
+  "outcome": "0/22 reduced ideals cleared",
+  "all22SquareNormAndExtendedIdentityStatusesPresent": true,
+  "all22FactorbackEqualityFalse": true,
+  "candidateFilesPresent": false
+}
+D:\Spaces\Lean\Elkies28-line1\research\elkies28-rank\generation\short-class-representation\batch\out\attempt1\verification.json

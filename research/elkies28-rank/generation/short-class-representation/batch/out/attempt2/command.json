@@ -1,0 +1,29 @@
+{
+  "argv": [
+    "wsl.exe",
+    "--",
+    "prlimit",
+    "--as=2147483648",
+    "--",
+    "/usr/bin/timeout",
+    "--signal=TERM",
+    "--kill-after=10",
+    "240",
+    "/mnt/d/Spaces/Lean/Elkies28-line1/research/elkies28-rank/tools/pari-wsl/root/usr/bin/gp-2.17",
+    "-f",
+    "-q",
+    "/mnt/d/Spaces/Lean/Elkies28-line1/research/elkies28-rank/generation/short-class-representation/batch/attempt2.gp"
+  ],
+  "working_directory": "D:\\Spaces\\Lean\\Elkies28-line1",
+  "external_wall_timeout_seconds": 240,
+  "external_kill_after_seconds": 10,
+  "address_space_limit_bytes": 2147483648,
+  "gp_nbthreads": 1,
+  "gp_initial_stack_bytes": 268435456,
+  "gp_maximum_stack_bytes": 805306368,
+  "runtime_expected_version": [
+    2,
+    17,
+    3
+  ]
+}
