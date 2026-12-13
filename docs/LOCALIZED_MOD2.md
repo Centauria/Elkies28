@@ -674,6 +674,33 @@ unverified draft was removed and is not registered. No spurious implication
 from ambient upper bounds, two-torsion lower bounds, or nullity20 is used.
 See `research/elkies28-rank/generation/rejected-ordinary-dimension-reductions.md`.
 
+## Real-place theorem audit and exact zero-column semantics
+
+The registered `lake build K28QuadraticInfinity:leanArts` returned zero and
+ended `Build completed successfully (29473 jobs)`; the count includes the
+registered dependency graph. Its target
+[proof/K28QuadraticInfinity.lean](../proof/K28QuadraticInfinity.lean) proves
+`K28Backward.galoisQZOfClassCharacter_complexConj`: for any ordinary ideal-class
+character into `Multiplicative New.QZ`, its induced Galois character kills every
+complex conjugation. The proof uses a prescribed real sign and the complete
+principal-idele sign law, so it already supplies this real-place restriction.
+The subsequent small
+[infinity-character audit](../research/elkies28-rank/generation/infinity-character-audit.stdout.log)
+returned zero in 13713 ms, printing the exact generic signature and
+`[propext, Classical.choice, Quot.sound]` only. This validates a condition already
+present in the obstruction dictionary; it does **not** establish kernel vanishing,
+ordinary square generation, or the final rank.
+
+The existing [proof/K28RetainedColumns.lean](../proof/K28RetainedColumns.lean)
+is exactly about actual signed-integer CSR rows. It proves that 307 original
+columns vanish on all 149155 such rows, and conversely enumerates every such
+zero column; every real raw row is the zero extension of the retained matrix.
+This is an integral zero-column statement, stronger than a mod-two support
+statement. It still says nothing by itself about the ideal classes attached to
+those original columns. No class-zero assumption or global raw-equals-retained
+index identity is inferred. In particular, the genuine ordinary modulo-square
+generation input and the remaining certified localized relations stay open.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

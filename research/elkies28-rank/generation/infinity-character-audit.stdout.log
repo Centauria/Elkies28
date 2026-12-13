@@ -1,0 +1,4 @@
+theorem K28Backward.galoisQZOfClassCharacter_complexConj : ∀ {K : Type} [inst : Field K]
+  [inst_1 : New.EmbeddedNumberField K] (κ : ClassGroup (NumberField.RingOfIntegers K) →* Multiplicative New.QZ)
+  {c : Gal(New.Ω/K)}, New.IsComplexConj c → ↑(K28Backward.galoisQZOfClassCharacter κ) c = 0
+axioms ok: K28Backward.galoisQZOfClassCharacter_complexConj uses [propext, Classical.choice, Quot.sound]

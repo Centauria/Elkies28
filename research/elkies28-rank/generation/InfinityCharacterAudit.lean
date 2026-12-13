@@ -1,0 +1,5 @@
+import K28QuadraticInfinity
+import K28Audit.AxiomCheck
+
+#print sig K28Backward.galoisQZOfClassCharacter_complexConj
+assert_axioms_only K28Backward.galoisQZOfClassCharacter_complexConj
