@@ -6645,6 +6645,7 @@ globs = [
   "K28RowCyclicIndexGeneric",
   "K28CyclicIndex",
   "K28PrimitiveRowIndex",
+  "K28PrimitiveIntSupport",
   "K28FiniteTwoIndex",
   "K28ActualArithmetic",
   "K28ActualClassDivisibility",
