@@ -794,6 +794,24 @@ generation hypothesis. Positivity and odd-place parity reduce the obstruction
 to supported Kummer classes, without solving ordinary generation or the final
 rank theorem.
 
+### Ordinary prime triviality implies local squareness
+
+[proof/K28QuadraticLocalSquare.lean](../proof/K28QuadraticLocalSquare.lean)
+proves `K28Backward.isSquare_loc_of_classCharacter_prime_trivial`. At an odd
+finite place, triviality of the ordinary quadratic class character at the
+prime's class implies squareness of the radical in the corresponding
+completion. The proof evaluates the local Artin map on a uniformizer via
+inverse Frobenius, removes the inverse using quadraticity, rewrites through the
+full ordinary Galois--Kummer identity, and applies the odd-place
+Hilbert-symbol criterion together with the valuation-parity theorem.
+
+The lead independently registered the module; its build completed successfully
+and the strict axiom assertion uses only `propext`, `Classical.choice`, and
+`Quot.sound`. This is a completed forward Kummer/local-splitting bridge, not
+an assertion that every finite place is split, nor a reconstruction of the
+ordinary class group from a residue matrix. Dyadic places require a separate
+local argument; no such argument is inferred from the tame Hilbert equivalence.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1
