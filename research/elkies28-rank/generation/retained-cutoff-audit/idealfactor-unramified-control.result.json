@@ -1,0 +1,7 @@
+{
+  "exitCode": 1,
+  "elapsedMs": 3681,
+  "addressLimitBytes": 2147483648,
+  "timeoutSeconds": 30,
+  "command": "wsl.exe -- prlimit --as=2147483648 -- /usr/bin/timeout --signal=TERM --kill-after=5 30 /mnt/d/Spaces/Lean/Elkies28-line1/research/elkies28-rank/tools/pari-wsl/root/usr/bin/gp -f -q /mnt/d/Spaces/Lean/Elkies28-line1/research/elkies28-rank/generation/retained-cutoff-audit/idealfactor-unramified-control.gp"
+}

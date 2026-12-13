@@ -7,7 +7,7 @@ flowchart TD
   SmallEnd["已证：g_S0 ≤ 15 → 原始 rank = 28"]:::conditional
   Phi["真实Phi：小局部化mod2特征在保留素理想上取值"]:::done
   A["矩阵已证：ker A_mod2 = im N，dim im N = 20"]:::done
-  Rows["未证：cer认证行上的真实localized非scalar关系；全部scalar真普通关系已有"]:::todo
+  Rows["未证：全部真实certified选行上的localized非scalar关系；scalar尾真普通关系已有"]:::todo
   Raw["已证：五坐标保留/raw标识与真实raw素理想"]:::done
   Places["已证：五个真实transported ordinary primes属于smallPlaces"]:::done
   Minor["已证：实际五坐标Nmod限制秩至少5"]:::done
@@ -43,6 +43,12 @@ flowchart TD
   PilotCases["已证：七个真certified选行局部化关系（仅七个）"]:::done
   BatchOne["已证：另四源行100165、67279、62450、86721；对应选位83437–83440"]:::done
   ElevenCases["已证：十一个真certified选行局部化关系（仅十一有限例）"]:::done
+  BatchTwo["已证：源行38399、39369、73163、110028；对应选位83441–83444"]:::done
+  BatchThree["已证：源行84352、105124、99399、32615；对应选位83445–83448"]:::done
+  FifteenCases["已证：十五个真certified选行局部化关系（仅有限例）"]:::done
+  NineteenCases["已证：十九个真certified选行局部化关系（仅有限例）"]:::done
+  BatchFour["已证：源行70298、56179、38939、124919；对应选位83449、83452、83453、83454"]:::done
+  TwentyThreeCases["已证：二十三个真certified选行局部化关系（仅有限例）"]:::done
   OrdGen["未证：真实ordinaryPiModTwo ordinaryPrime满射"]:::todo
   GenTransport["已证：ordinary mod2满射 ⇒ localized evaluation kernel=底"]:::conditional
   OrdGen --> GenTransport --> Delta
@@ -50,7 +56,13 @@ flowchart TD
   PilotIdx --> PilotCases
   PilotCases --> ElevenCases
   BatchOne --> ElevenCases
-  ElevenCases -. "仅十一有限例，不是所需family" .-> Rows
+  ElevenCases --> FifteenCases
+  BatchTwo --> FifteenCases
+  FifteenCases --> NineteenCases
+  BatchThree --> NineteenCases
+  NineteenCases --> TwentyThreeCases
+  BatchFour --> TwentyThreeCases
+  TwentyThreeCases -. "仅二十三有限例，不是所需family" .-> Rows
   Lower --> Target
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;

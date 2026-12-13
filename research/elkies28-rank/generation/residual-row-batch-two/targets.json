@@ -1,0 +1,1663 @@
+{
+  "schema": "elkies28.localized-residual-row-batch-two.targets.v1",
+  "discoveryStatus": "external replay data only; the Lean file is separately compiled",
+  "actualProducerOutput": "research/elkies28-rank/generation/residual-relation-batch/worker-b/discovery.json",
+  "targetTriples": [
+    {
+      "residualSlot": 23,
+      "sourceRow": 38399,
+      "certifiedRow": 83441
+    },
+    {
+      "residualSlot": 24,
+      "sourceRow": 39369,
+      "certifiedRow": 83442
+    },
+    {
+      "residualSlot": 25,
+      "sourceRow": 73163,
+      "certifiedRow": 83443
+    },
+    {
+      "residualSlot": 26,
+      "sourceRow": 110028,
+      "certifiedRow": 83444
+    }
+  ],
+  "records": [
+    {
+      "sourceRowTested": 38399,
+      "residualIndex": 23,
+      "certifiedPosition": 83441,
+      "relationInputLine": 38400,
+      "producerMetadata": [
+        -5465607193810,
+        3,
+        559804054140056412922978055203738861926368516355500209,
+        32011563584000
+      ],
+      "a": -5465607193810,
+      "b": 3,
+      "scaledNumeratorS": -10659478790407473764920867747,
+      "algebraicNorm": 4589229761051777895702328311733513226277713812564638117419321752645338693632000000,
+      "normSign": 1,
+      "absoluteNorm": 4589229761051777895702328311733513226277713812564638117419321752645338693632000000,
+      "remainingCofactor": 1,
+      "absoluteNormFactorization": [
+        {
+          "rationalPrime": 2,
+          "multiplicity": 21
+        },
+        {
+          "rationalPrime": 5,
+          "multiplicity": 6
+        },
+        {
+          "rationalPrime": 7,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 11,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 13,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 17,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 19,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 47,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 67,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 359,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 1019,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 5189,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 99079,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 102407,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 110023,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 114809,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 116461,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 120943,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 174583,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 297151,
+          "multiplicity": 1
+        }
+      ],
+      "entries": [
+        {
+          "rawCoordinate": 0,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column000",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 1,
+          "signedField": 21,
+          "signedCoefficient": -10,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column001",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 6,
+          "signedField": 7,
+          "signedCoefficient": -3,
+          "rationalPrime": 5,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column006",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 8,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 7,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column008",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 9,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 11,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column009",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 10,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 13,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column010",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 12,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 17,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column012",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 13,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 19,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column013",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 21,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 47,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum006",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 21,
+            "rationalPrime": 47,
+            "rawRoot": 30,
+            "translatedRoot": 26,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum006"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 25,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 67,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum010",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 25,
+            "rationalPrime": 67,
+            "rawRoot": 51,
+            "translatedRoot": 34,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum010"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 78,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 359,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum063",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 78,
+            "rationalPrime": 359,
+            "rawRoot": 154,
+            "translatedRoot": 0,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum063"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 194,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1019,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum179",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 194,
+            "rationalPrime": 1019,
+            "rawRoot": 247,
+            "translatedRoot": 712,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum179"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 677,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 5189,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R003.datum062",
+            "datumDefinition": "proof/roots/K28R003.lean",
+            "rawCoordinate": 677,
+            "rationalPrime": 5189,
+            "rawRoot": 4794,
+            "translatedRoot": 4423,
+            "rawDataEntry": "proof/raw/K28C003.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R003.datum062"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 9507,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 99079,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R047.datum090",
+            "datumDefinition": "proof/roots/K28R047.lean",
+            "rawCoordinate": 9507,
+            "rationalPrime": 99079,
+            "rawRoot": 20101,
+            "translatedRoot": 94747,
+            "rawDataEntry": "proof/raw/K28C047.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R047.datum090"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 9786,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 102407,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R048.datum169",
+            "datumDefinition": "proof/roots/K28R048.lean",
+            "rawCoordinate": 9786,
+            "rationalPrime": 102407,
+            "rawRoot": 27821,
+            "translatedRoot": 92742,
+            "rawDataEntry": "proof/raw/K28C048.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R048.datum169"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 10421,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 110023,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R052.datum004",
+            "datumDefinition": "proof/roots/K28R052.lean",
+            "rawCoordinate": 10421,
+            "rationalPrime": 110023,
+            "rawRoot": 41320,
+            "translatedRoot": 103760,
+            "rawDataEntry": "proof/raw/K28C052.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R052.datum004"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 10828,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 114809,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R054.datum011",
+            "datumDefinition": "proof/roots/K28R054.lean",
+            "rawCoordinate": 10828,
+            "rationalPrime": 114809,
+            "rawRoot": 98618,
+            "translatedRoot": 93140,
+            "rawDataEntry": "proof/raw/K28C054.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R054.datum011"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 10984,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 116461,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R054.datum167",
+            "datumDefinition": "proof/roots/K28R054.lean",
+            "rawCoordinate": 10984,
+            "rationalPrime": 116461,
+            "rawRoot": 75566,
+            "translatedRoot": 57333,
+            "rawDataEntry": "proof/raw/K28C054.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R054.datum167"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 11407,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 120943,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R056.datum190",
+            "datumDefinition": "proof/roots/K28R056.lean",
+            "rawCoordinate": 11407,
+            "rationalPrime": 120943,
+            "rawRoot": 120537,
+            "translatedRoot": 49738,
+            "rawDataEntry": "proof/raw/K28C057.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R056.datum190"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 15988,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 174583,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R079.datum171",
+            "datumDefinition": "proof/roots/K28R079.lean",
+            "rawCoordinate": 15988,
+            "rationalPrime": 174583,
+            "rawRoot": 79091,
+            "translatedRoot": 55103,
+            "rawDataEntry": "proof/raw/K28C079.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R079.datum171"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 25796,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 297151,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q020.datum379",
+            "datumDefinition": "proof/roots/K28Q020.lean",
+            "rawCoordinate": 25796,
+            "rationalPrime": 297151,
+            "rawRoot": 229282,
+            "translatedRoot": 226701,
+            "rawDataEntry": "proof/raw/K28C128.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q020.datum379"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        }
+      ]
+    },
+    {
+      "sourceRowTested": 39369,
+      "residualIndex": 24,
+      "certifiedPosition": 83442,
+      "relationInputLine": 39370,
+      "producerMetadata": [
+        -5270169173569,
+        2,
+        25816714802323044312583462207323005152464333421496133,
+        32011563584000
+      ],
+      "a": -5270169173569,
+      "b": 2,
+      "scaledNumeratorS": -7210448395188175226416450498,
+      "algebraicNorm": 211643404557704160535933775154263416734988401731699783848006799668550467584000000,
+      "normSign": 1,
+      "absoluteNorm": 211643404557704160535933775154263416734988401731699783848006799668550467584000000,
+      "remainingCofactor": 1,
+      "absoluteNormFactorization": [
+        {
+          "rationalPrime": 2,
+          "multiplicity": 21
+        },
+        {
+          "rationalPrime": 3,
+          "multiplicity": 3
+        },
+        {
+          "rationalPrime": 5,
+          "multiplicity": 6
+        },
+        {
+          "rationalPrime": 7,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 11,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 13,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 17,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 19,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 83,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 461,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 569,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 821,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 4679,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 68351,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 75161,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 173491,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 186187,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 188437,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 556069,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 657493,
+          "multiplicity": 1
+        }
+      ],
+      "entries": [
+        {
+          "rawCoordinate": 1,
+          "signedField": 19,
+          "signedCoefficient": -9,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column001",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 3,
+          "signedField": 6,
+          "signedCoefficient": 3,
+          "rationalPrime": 3,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column003",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 6,
+          "signedField": 7,
+          "signedCoefficient": -3,
+          "rationalPrime": 5,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column006",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 8,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 7,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column008",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 9,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 11,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column009",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 10,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 13,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column010",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 12,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 17,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column012",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 13,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 19,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column013",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 27,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 83,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum012",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 27,
+            "rationalPrime": 83,
+            "rawRoot": 16,
+            "translatedRoot": 43,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum012"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 95,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 461,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum080",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 95,
+            "rationalPrime": 461,
+            "rawRoot": 429,
+            "translatedRoot": 234,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum080"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 112,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 569,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum097",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 112,
+            "rationalPrime": 569,
+            "rawRoot": 496,
+            "translatedRoot": 117,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum097"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 158,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 821,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum143",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 158,
+            "rationalPrime": 821,
+            "rawRoot": 397,
+            "translatedRoot": 516,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum143"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 626,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 4679,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R003.datum011",
+            "datumDefinition": "proof/roots/K28R003.lean",
+            "rawCoordinate": 626,
+            "rationalPrime": 4679,
+            "rawRoot": 3082,
+            "translatedRoot": 3300,
+            "rawDataEntry": "proof/raw/K28C003.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R003.datum011"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 6760,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 68351,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R033.datum143",
+            "datumDefinition": "proof/roots/K28R033.lean",
+            "rawCoordinate": 6760,
+            "rationalPrime": 68351,
+            "rawRoot": 54614,
+            "translatedRoot": 5965,
+            "rawDataEntry": "proof/raw/K28C033.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R033.datum143"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 7407,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 75161,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R036.datum190",
+            "datumDefinition": "proof/roots/K28R036.lean",
+            "rawCoordinate": 7407,
+            "rationalPrime": 75161,
+            "rawRoot": 18004,
+            "translatedRoot": 47462,
+            "rawDataEntry": "proof/raw/K28C037.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R036.datum190"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 15898,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 173491,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R079.datum081",
+            "datumDefinition": "proof/roots/K28R079.lean",
+            "rawCoordinate": 15898,
+            "rationalPrime": 173491,
+            "rawRoot": 138385,
+            "translatedRoot": 102197,
+            "rawDataEntry": "proof/raw/K28C079.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R079.datum081"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 16926,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 186187,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R084.datum109",
+            "datumDefinition": "proof/roots/K28R084.lean",
+            "rawCoordinate": 16926,
+            "rationalPrime": 186187,
+            "rawRoot": 177074,
+            "translatedRoot": 78161,
+            "rawDataEntry": "proof/raw/K28C084.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R084.datum109"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 17107,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 188437,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R085.datum090",
+            "datumDefinition": "proof/roots/K28R085.lean",
+            "rawCoordinate": 17107,
+            "rationalPrime": 188437,
+            "rawRoot": 139829,
+            "translatedRoot": 128208,
+            "rawDataEntry": "proof/raw/K28C085.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R085.datum090"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 45659,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 556069,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q070.datum242",
+            "datumDefinition": "proof/roots/K28Q070.lean",
+            "rawCoordinate": 45659,
+            "rationalPrime": 556069,
+            "rawRoot": 101482,
+            "translatedRoot": 514282,
+            "rawDataEntry": "proof/raw/K28C228.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q070.datum242"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 53220,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 657493,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Z005.datum803",
+            "datumDefinition": "proof/roots/K28Z005.lean",
+            "rawCoordinate": 53220,
+            "rationalPrime": 657493,
+            "rawRoot": 249963,
+            "translatedRoot": 105371,
+            "rawDataEntry": "proof/raw/K28C266.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Z005.datum803"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        }
+      ]
+    },
+    {
+      "sourceRowTested": 73163,
+      "residualIndex": 25,
+      "certifiedPosition": 83443,
+      "relationInputLine": 73164,
+      "producerMetadata": [
+        1355323288088,
+        1,
+        22517514374297309359455020938148055480027487439088201,
+        32011563584000
+      ],
+      "a": 1355323288088,
+      "b": 1,
+      "scaledNumeratorS": -3349745806768936913922145249,
+      "algebraicNorm": 184596818024441185836578276329641113943334257326870921867155726019590914048000000,
+      "normSign": 1,
+      "absoluteNorm": 184596818024441185836578276329641113943334257326870921867155726019590914048000000,
+      "remainingCofactor": 1,
+      "absoluteNormFactorization": [
+        {
+          "rationalPrime": 2,
+          "multiplicity": 21
+        },
+        {
+          "rationalPrime": 3,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 5,
+          "multiplicity": 6
+        },
+        {
+          "rationalPrime": 7,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 11,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 13,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 17,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 19,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 827,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 863,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 9467,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 23869,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 73681,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 105143,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 201923,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 231367,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 309437,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 375407,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 1106977,
+          "multiplicity": 1
+        }
+      ],
+      "entries": [
+        {
+          "rawCoordinate": 0,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column000",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 1,
+          "signedField": 21,
+          "signedCoefficient": -10,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column001",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 2,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 3,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column002",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 6,
+          "signedField": 7,
+          "signedCoefficient": -3,
+          "rationalPrime": 5,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column006",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 8,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 7,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column008",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 9,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 11,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column009",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 10,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 13,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column010",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 12,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 17,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column012",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 13,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 19,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column013",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 161,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 827,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum146",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 161,
+            "rationalPrime": 827,
+            "rawRoot": 270,
+            "translatedRoot": 266,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum146"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 165,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 863,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum150",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 165,
+            "rationalPrime": 863,
+            "rawRoot": 23,
+            "translatedRoot": 756,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum150"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 1169,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 9467,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R005.datum154",
+            "datumDefinition": "proof/roots/K28R005.lean",
+            "rawCoordinate": 1169,
+            "rationalPrime": 9467,
+            "rawRoot": 9283,
+            "translatedRoot": 8939,
+            "rawDataEntry": "proof/raw/K28C005.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R005.datum154"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 2658,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 23869,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R013.datum043",
+            "datumDefinition": "proof/roots/K28R013.lean",
+            "rawCoordinate": 2658,
+            "rationalPrime": 23869,
+            "rawRoot": 16234,
+            "translatedRoot": 11841,
+            "rawDataEntry": "proof/raw/K28C013.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R013.datum043"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 7266,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 73681,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R036.datum049",
+            "datumDefinition": "proof/roots/K28R036.lean",
+            "rawCoordinate": 7266,
+            "rationalPrime": 73681,
+            "rawRoot": 24387,
+            "translatedRoot": 35478,
+            "rawDataEntry": "proof/raw/K28C036.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R036.datum049"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 10010,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 105143,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R049.datum193",
+            "datumDefinition": "proof/roots/K28R049.lean",
+            "rawCoordinate": 10010,
+            "rationalPrime": 105143,
+            "rawRoot": 52810,
+            "translatedRoot": 50467,
+            "rawDataEntry": "proof/raw/K28C050.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R049.datum193"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 18168,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 201923,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q001.datum351",
+            "datumDefinition": "proof/roots/K28Q001.lean",
+            "rawCoordinate": 18168,
+            "rationalPrime": 201923,
+            "rawRoot": 41752,
+            "translatedRoot": 65317,
+            "rawDataEntry": "proof/raw/K28C090.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q001.datum351"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 20539,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 231367,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q007.datum322",
+            "datumDefinition": "proof/roots/K28Q007.lean",
+            "rawCoordinate": 20539,
+            "rationalPrime": 231367,
+            "rawRoot": 73010,
+            "translatedRoot": 200996,
+            "rawDataEntry": "proof/raw/K28C102.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q007.datum322"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 26753,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 309437,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q023.datum136",
+            "datumDefinition": "proof/roots/K28Q023.lean",
+            "rawCoordinate": 26753,
+            "rationalPrime": 309437,
+            "rawRoot": 251054,
+            "translatedRoot": 201050,
+            "rawDataEntry": "proof/raw/K28C133.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q023.datum136"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 31902,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 375407,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q036.datum085",
+            "datumDefinition": "proof/roots/K28Q036.lean",
+            "rawCoordinate": 31902,
+            "rationalPrime": 375407,
+            "rawRoot": 345058,
+            "translatedRoot": 210330,
+            "rawDataEntry": "proof/raw/K28C159.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q036.datum085"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 86181,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1106977,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Z038.datum764",
+            "datumDefinition": "proof/roots/K28Z038.lean",
+            "rawCoordinate": 86181,
+            "rationalPrime": 1106977,
+            "rawRoot": 680931,
+            "translatedRoot": 639251,
+            "rawDataEntry": "proof/raw/K28C430.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Z038.datum764"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        }
+      ]
+    },
+    {
+      "sourceRowTested": 110028,
+      "residualIndex": 26,
+      "certifiedPosition": 83444,
+      "relationInputLine": 110029,
+      "producerMetadata": [
+        8695625795832,
+        5,
+        393589569088114702367335735487245980631888379509471521,
+        6402312716800
+      ],
+      "a": 8695625795832,
+      "b": 5,
+      "scaledNumeratorS": -16625868053847840847120870245,
+      "algebraicNorm": 16133082198497374035817397740564234721009163119785919690846177117865653207040000000,
+      "normSign": 1,
+      "absoluteNorm": 16133082198497374035817397740564234721009163119785919690846177117865653207040000000,
+      "remainingCofactor": 1,
+      "absoluteNormFactorization": [
+        {
+          "rationalPrime": 2,
+          "multiplicity": 21
+        },
+        {
+          "rationalPrime": 3,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 5,
+          "multiplicity": 7
+        },
+        {
+          "rationalPrime": 7,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 11,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 13,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 17,
+          "multiplicity": 4
+        },
+        {
+          "rationalPrime": 19,
+          "multiplicity": 2
+        },
+        {
+          "rationalPrime": 41,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 101,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 337,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 1181,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 1847,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 8629,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 16811,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 59107,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 111373,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 215863,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 344567,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 577327,
+          "multiplicity": 1
+        },
+        {
+          "rationalPrime": 1051051,
+          "multiplicity": 1
+        }
+      ],
+      "entries": [
+        {
+          "rawCoordinate": 0,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column000",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 1,
+          "signedField": 21,
+          "signedCoefficient": -10,
+          "rationalPrime": 2,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column001",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 4,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 3,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column004",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 6,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 5,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column006",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 8,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 7,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column008",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 9,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 11,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column009",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 10,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 13,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column010",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 12,
+          "signedField": 5,
+          "signedCoefficient": -2,
+          "rationalPrime": 17,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column012",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 13,
+          "signedField": 3,
+          "signedCoefficient": -1,
+          "rationalPrime": 19,
+          "supportClass": "small_rational",
+          "rawDataEntry": "proof/raw/K28C000.lean",
+          "rawDataEntryText": "Elkies28.K28Special.column013",
+          "rawColumnDefinition": "proof/K28Special.lean"
+        },
+        {
+          "rawCoordinate": 18,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 41,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum003",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 18,
+            "rationalPrime": 41,
+            "rawRoot": 19,
+            "translatedRoot": 0,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum003"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 29,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 101,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum014",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 29,
+            "rationalPrime": 101,
+            "rawRoot": 56,
+            "translatedRoot": 72,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum014"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 71,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 337,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R000.datum056",
+            "datumDefinition": "proof/roots/K28R000.lean",
+            "rawCoordinate": 71,
+            "rationalPrime": 337,
+            "rawRoot": 98,
+            "translatedRoot": 125,
+            "rawDataEntry": "proof/raw/K28C000.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R000.datum056"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 220,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1181,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R001.datum005",
+            "datumDefinition": "proof/roots/K28R001.lean",
+            "rawCoordinate": 220,
+            "rationalPrime": 1181,
+            "rawRoot": 912,
+            "translatedRoot": 165,
+            "rawDataEntry": "proof/raw/K28C001.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum005"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 298,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1847,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R001.datum083",
+            "datumDefinition": "proof/roots/K28R001.lean",
+            "rawCoordinate": 298,
+            "rationalPrime": 1847,
+            "rawRoot": 911,
+            "translatedRoot": 174,
+            "rawDataEntry": "proof/raw/K28C001.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R001.datum083"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 1080,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 8629,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R005.datum065",
+            "datumDefinition": "proof/roots/K28R005.lean",
+            "rawCoordinate": 1080,
+            "rationalPrime": 8629,
+            "rawRoot": 6681,
+            "translatedRoot": 4348,
+            "rawDataEntry": "proof/raw/K28C005.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R005.datum065"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 1941,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 16811,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R009.datum126",
+            "datumDefinition": "proof/roots/K28R009.lean",
+            "rawCoordinate": 1941,
+            "rationalPrime": 16811,
+            "rawRoot": 14567,
+            "translatedRoot": 4667,
+            "rawDataEntry": "proof/raw/K28C009.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R009.datum126"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 5916,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 59107,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R029.datum099",
+            "datumDefinition": "proof/roots/K28R029.lean",
+            "rawCoordinate": 5916,
+            "rationalPrime": 59107,
+            "rawRoot": 32714,
+            "translatedRoot": 16810,
+            "rawDataEntry": "proof/raw/K28C029.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R029.datum099"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 10534,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 111373,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28R052.datum117",
+            "datumDefinition": "proof/roots/K28R052.lean",
+            "rawCoordinate": 10534,
+            "rationalPrime": 111373,
+            "rawRoot": 75665,
+            "translatedRoot": 18820,
+            "rawDataEntry": "proof/raw/K28C052.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28R052.datum117"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 19281,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 215863,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q004.datum264",
+            "datumDefinition": "proof/roots/K28Q004.lean",
+            "rawCoordinate": 19281,
+            "rationalPrime": 215863,
+            "rawRoot": 97269,
+            "translatedRoot": 15820,
+            "rawDataEntry": "proof/raw/K28C096.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q004.datum264"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 29529,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 344567,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q030.datum112",
+            "datumDefinition": "proof/roots/K28Q030.lean",
+            "rawCoordinate": 29529,
+            "rationalPrime": 344567,
+            "rawRoot": 3806,
+            "translatedRoot": 149336,
+            "rawDataEntry": "proof/raw/K28C147.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q030.datum112"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 47342,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 577327,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Q074.datum325",
+            "datumDefinition": "proof/roots/K28Q074.lean",
+            "rawCoordinate": 47342,
+            "rationalPrime": 577327,
+            "rawRoot": 377924,
+            "translatedRoot": 308464,
+            "rawDataEntry": "proof/raw/K28C236.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Q074.datum325"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        },
+        {
+          "rawCoordinate": 82110,
+          "signedField": 2,
+          "signedCoefficient": 1,
+          "rationalPrime": 1051051,
+          "supportClass": "selected",
+          "datum": {
+            "datumName": "Elkies28.K28Z034.datum693",
+            "datumDefinition": "proof/roots/K28Z034.lean",
+            "rawCoordinate": 82110,
+            "rationalPrime": 1051051,
+            "rawRoot": 1002608,
+            "translatedRoot": 53071,
+            "rawDataEntry": "proof/raw/K28C410.lean",
+            "rawDataEntryText": "Elkies28.K28Column.ofDatum Elkies28.K28Z034.datum693"
+          },
+          "expectedRawPrincipalExponentFromNormAtom": 1
+        }
+      ]
+    }
+  ]
+}

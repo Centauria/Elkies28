@@ -1,0 +1,76 @@
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source84352.localizedResidualRow84352 uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source84352.certifiedRow_83445 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source84352.localizedResidualRow84352_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28ResidualRowBatchThree.Source84352.localizedResidualRow84352 : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) 84352 = 0
+theorem Elkies28.K28ResidualRowBatchThree.Source84352.certifiedRow_83445 : certifiedRow 83445 = 84352
+theorem Elkies28.K28ResidualRowBatchThree.Source84352.localizedResidualRow84352_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 83445) = 0
+'Elkies28.K28ResidualRowBatchThree.Source84352.localizedResidualRow84352' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source84352.certifiedRow_83445' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source84352.localizedResidualRow84352_at_certifiedIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source105124.localizedResidualRow105124 uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source105124.certifiedRow_83446 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source105124.localizedResidualRow105124_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28ResidualRowBatchThree.Source105124.localizedResidualRow105124 : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) 105124 = 0
+theorem Elkies28.K28ResidualRowBatchThree.Source105124.certifiedRow_83446 : certifiedRow 83446 = 105124
+theorem Elkies28.K28ResidualRowBatchThree.Source105124.localizedResidualRow105124_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 83446) = 0
+'Elkies28.K28ResidualRowBatchThree.Source105124.localizedResidualRow105124' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source105124.certifiedRow_83446' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source105124.localizedResidualRow105124_at_certifiedIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source99399.localizedResidualRow99399 uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source99399.certifiedRow_83447 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source99399.localizedResidualRow99399_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28ResidualRowBatchThree.Source99399.localizedResidualRow99399 : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) 99399 = 0
+theorem Elkies28.K28ResidualRowBatchThree.Source99399.certifiedRow_83447 : certifiedRow 83447 = 99399
+theorem Elkies28.K28ResidualRowBatchThree.Source99399.localizedResidualRow99399_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 83447) = 0
+'Elkies28.K28ResidualRowBatchThree.Source99399.localizedResidualRow99399' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source99399.certifiedRow_83447' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source99399.localizedResidualRow99399_at_certifiedIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source32615.localizedResidualRow32615 uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source32615.certifiedRow_83448 uses [propext, Quot.sound]
+axioms ok: Elkies28.K28ResidualRowBatchThree.Source32615.localizedResidualRow32615_at_certifiedIndex uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28ResidualRowBatchThree.Source32615.localizedResidualRow32615 : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) 32615 = 0
+theorem Elkies28.K28ResidualRowBatchThree.Source32615.certifiedRow_83448 : certifiedRow 83448 = 32615
+theorem Elkies28.K28ResidualRowBatchThree.Source32615.localizedResidualRow32615_at_certifiedIndex : ∀ (χ : Character),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow 83448) = 0
+'Elkies28.K28ResidualRowBatchThree.Source32615.localizedResidualRow32615' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source32615.certifiedRow_83448' depends on axioms: [propext, Quot.sound]
+'Elkies28.K28ResidualRowBatchThree.Source32615.localizedResidualRow32615_at_certifiedIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,1644 @@
+{
+  "schema": "elkies28.localized-residual-row-batch-four.result.v1",
+  "status": "compiled-and-audited",
+  "scope": "four nonscalar local-relation components only; not an Elkies28 rank or generation theorem",
+  "sourceMatchesLatestSuccessfulReceipt": true,
+  "all twelve results exactly axiom-audited": true,
+  "requestedResults": [
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source70298.localizedResidualRow70298",
+      "residualSlot": 31,
+      "sourceRow": 70298,
+      "certifiedPosition": 83449,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source70298.certifiedRow_83449",
+      "residualSlot": 31,
+      "sourceRow": 70298,
+      "certifiedPosition": 83449,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source70298.localizedResidualRow70298_at_certifiedIndex",
+      "residualSlot": 31,
+      "sourceRow": 70298,
+      "certifiedPosition": 83449,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source56179.localizedResidualRow56179",
+      "residualSlot": 34,
+      "sourceRow": 56179,
+      "certifiedPosition": 83452,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source56179.certifiedRow_83452",
+      "residualSlot": 34,
+      "sourceRow": 56179,
+      "certifiedPosition": 83452,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source56179.localizedResidualRow56179_at_certifiedIndex",
+      "residualSlot": 34,
+      "sourceRow": 56179,
+      "certifiedPosition": 83452,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source38939.localizedResidualRow38939",
+      "residualSlot": 35,
+      "sourceRow": 38939,
+      "certifiedPosition": 83453,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source38939.certifiedRow_83453",
+      "residualSlot": 35,
+      "sourceRow": 38939,
+      "certifiedPosition": 83453,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source38939.localizedResidualRow38939_at_certifiedIndex",
+      "residualSlot": 35,
+      "sourceRow": 38939,
+      "certifiedPosition": 83453,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source124919.localizedResidualRow124919",
+      "residualSlot": 36,
+      "sourceRow": 124919,
+      "certifiedPosition": 83454,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source124919.certifiedRow_83454",
+      "residualSlot": 36,
+      "sourceRow": 124919,
+      "certifiedPosition": 83454,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFour.Source124919.localizedResidualRow124919_at_certifiedIndex",
+      "residualSlot": 36,
+      "sourceRow": 124919,
+      "certifiedPosition": 83454,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    }
+  ],
+  "attempts": [
+    {
+      "schema": "elkies28.localized-residual-row-batch-four.compiler-attempt.v1",
+      "attempt": 1,
+      "command": [
+        "C:\\Users\\centa\\.elan\\bin\\lake.EXE",
+        "env",
+        "lean",
+        "-j1",
+        "-o",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\K28ResidualRowBatchFour.olean",
+        "-i",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\K28ResidualRowBatchFour.ilean",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchFour.lean"
+      ],
+      "displayCommand": "lake env lean -j1 -o research/elkies28-rank/generation/residual-row-batch-four/K28ResidualRowBatchFour.olean -i research/elkies28-rank/generation/residual-row-batch-four/K28ResidualRowBatchFour.ilean proof/K28ResidualRowBatchFour.lean",
+      "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+      "startedUtc": "2026-12-13T04:40:48.824089+00:00",
+      "endedUtc": "2026-12-13T04:48:26.749548+00:00",
+      "elapsedSeconds": 457.9245228000218,
+      "wallLimitSeconds": 720,
+      "timedOut": false,
+      "returnCode": 0,
+      "source": "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchFour.lean",
+      "sourceSha256Before": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+      "sourceSha256After": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+      "sourceUnchangedDuringAttempt": true,
+      "stdout": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\attempt1.stdout.log",
+      "stdoutSha256": "45e37d14460be9a196d2dbb76e26d1ec05b05955849dda1dea056340a53c8318",
+      "stderr": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\attempt1.stderr.log",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\K28ResidualRowBatchFour.olean",
+      "oleanExists": true,
+      "oleanSha256": "337d9f48fec300b809304b9bf0720df9ec290294098fe937babc416456763a0d",
+      "oleanBytes": 13042624,
+      "ilean": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\K28ResidualRowBatchFour.ilean",
+      "ileanExists": true,
+      "ileanSha256": "8123109dcfef1b34cc976f9005edf5d5ddb46f594038915149b412e61b468a7a",
+      "ileanBytes": 349877,
+      "singleThreadOption": "-j1",
+      "wholeFileAttemptLimit": 2,
+      "noConcurrentSourceEditByRunner": true
+    }
+  ],
+  "wholeFileAttemptLimit": 2,
+  "wholeFileAttemptsConsumed": 1,
+  "recordsValidation": [
+    {
+      "sourceRow": 70298,
+      "residualIndex": 31,
+      "accepted": true,
+      "rawEntries": 19,
+      "selectedDatumArithmeticChecks": 11,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 56179,
+      "residualIndex": 34,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 12,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 38939,
+      "residualIndex": 35,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 12,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 124919,
+      "residualIndex": 36,
+      "accepted": true,
+      "rawEntries": 24,
+      "selectedDatumArithmeticChecks": 13,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    }
+  ],
+  "allAlgebraicNormSigns": {
+    "70298": 1,
+    "56179": 1,
+    "38939": 1,
+    "124919": -1
+  },
+  "externalDataSource": "research/elkies28-rank/generation/residual-row-batch-four/accepted.json",
+  "externalDataDistinctFromLeanProof": true,
+  "boundedDiscovery": {
+    "literalSlotRange": [
+      31,
+      63
+    ],
+    "literalSlotCount": 33,
+    "candidateOutcomes": [
+      {
+        "residualIndex": 31,
+        "sourceRowTested": 70298,
+        "certifiedPosition": 83449,
+        "independentRecordCheck": {
+          "sourceRow": 70298,
+          "residualIndex": 31,
+          "accepted": true,
+          "rawEntries": 19,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 19,
+        "normSign": 1,
+        "selected": 11,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          467,
+          2663,
+          24181,
+          44963,
+          62299,
+          158617,
+          159721,
+          176933,
+          403877,
+          756727,
+          829657
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 32,
+        "sourceRowTested": 148020,
+        "certifiedPosition": 83450,
+        "status": "skipped-scalar-tail",
+        "externalCriterion": "source >= 133640"
+      },
+      {
+        "residualIndex": 33,
+        "sourceRowTested": 143613,
+        "certifiedPosition": 83451,
+        "status": "skipped-scalar-tail",
+        "externalCriterion": "source >= 133640"
+      },
+      {
+        "residualIndex": 34,
+        "sourceRowTested": 56179,
+        "certifiedPosition": 83452,
+        "independentRecordCheck": {
+          "sourceRow": 56179,
+          "residualIndex": 34,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          31,
+          101,
+          1321,
+          6053,
+          7643,
+          10427,
+          12619,
+          203549,
+          377749,
+          415201,
+          816919,
+          977521
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 35,
+        "sourceRowTested": 38939,
+        "certifiedPosition": 83453,
+        "independentRecordCheck": {
+          "sourceRow": 38939,
+          "residualIndex": 35,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          31,
+          211,
+          271,
+          5279,
+          11939,
+          30553,
+          51413,
+          125003,
+          226451,
+          239947,
+          855901,
+          1073399
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 36,
+        "sourceRowTested": 124919,
+        "certifiedPosition": 83454,
+        "independentRecordCheck": {
+          "sourceRow": 124919,
+          "residualIndex": 36,
+          "accepted": true,
+          "rawEntries": 24,
+          "selectedDatumArithmeticChecks": 13,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 24,
+        "normSign": -1,
+        "selected": 13,
+        "smallRational": 11,
+        "selectedRationalPrimes": [
+          83,
+          131,
+          509,
+          751,
+          3539,
+          5347,
+          5779,
+          18457,
+          18521,
+          27697,
+          354251,
+          401519,
+          810401
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 37,
+        "sourceRowTested": 125816,
+        "certifiedPosition": 83455,
+        "independentRecordCheck": {
+          "sourceRow": 125816,
+          "residualIndex": 37,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": -1,
+        "selected": 11,
+        "smallRational": 10,
+        "selectedRationalPrimes": [
+          251,
+          2083,
+          24337,
+          33037,
+          65699,
+          81707,
+          177893,
+          380837,
+          430453,
+          433117,
+          676967
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 38,
+        "sourceRowTested": 31132,
+        "certifiedPosition": 83456,
+        "independentRecordCheck": {
+          "sourceRow": 31132,
+          "residualIndex": 38,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          31,
+          2029,
+          3631,
+          19081,
+          19259,
+          34217,
+          47093,
+          65141,
+          276707,
+          312253,
+          338851,
+          899693
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 39,
+        "sourceRowTested": 94637,
+        "certifiedPosition": 83457,
+        "independentRecordCheck": {
+          "sourceRow": 94637,
+          "residualIndex": 39,
+          "accepted": true,
+          "rawEntries": 23,
+          "selectedDatumArithmeticChecks": 14,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 23,
+        "normSign": -1,
+        "selected": 14,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          59,
+          157,
+          173,
+          269,
+          641,
+          1901,
+          4567,
+          20123,
+          21961,
+          55127,
+          57269,
+          73897,
+          300719,
+          505559
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 40,
+        "sourceRowTested": 111209,
+        "certifiedPosition": 83458,
+        "independentRecordCheck": {
+          "sourceRow": 111209,
+          "residualIndex": 40,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": -1,
+        "selected": 11,
+        "smallRational": 10,
+        "selectedRationalPrimes": [
+          59,
+          1051,
+          1301,
+          29303,
+          30269,
+          80933,
+          219577,
+          326087,
+          718871,
+          933217,
+          1179589
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 41,
+        "sourceRowTested": 47998,
+        "certifiedPosition": 83459,
+        "independentRecordCheck": {
+          "sourceRow": 47998,
+          "residualIndex": 41,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          131,
+          359,
+          1213,
+          11959,
+          13007,
+          48989,
+          62533,
+          64997,
+          147703,
+          307189,
+          594721,
+          648341
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 42,
+        "sourceRowTested": 32431,
+        "certifiedPosition": 83460,
+        "independentRecordCheck": {
+          "sourceRow": 32431,
+          "residualIndex": 42,
+          "accepted": true,
+          "rawEntries": 22,
+          "selectedDatumArithmeticChecks": 13,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 22,
+        "normSign": -1,
+        "selected": 13,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          41,
+          229,
+          251,
+          1163,
+          1847,
+          5657,
+          6299,
+          41903,
+          45233,
+          146221,
+          332069,
+          587623,
+          893117
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 43,
+        "sourceRowTested": 138691,
+        "certifiedPosition": 83461,
+        "status": "skipped-scalar-tail",
+        "externalCriterion": "source >= 133640"
+      },
+      {
+        "residualIndex": 44,
+        "sourceRowTested": 70985,
+        "certifiedPosition": 83462,
+        "independentRecordCheck": {
+          "sourceRow": 70985,
+          "residualIndex": 44,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          89,
+          541,
+          2357,
+          2767,
+          6577,
+          21757,
+          154523,
+          206651,
+          302191,
+          306511,
+          320267,
+          446717
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 45,
+        "sourceRowTested": 79459,
+        "certifiedPosition": 83463,
+        "independentRecordCheck": {
+          "sourceRow": 79459,
+          "residualIndex": 45,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          103,
+          211,
+          337,
+          18443,
+          27883,
+          34267,
+          36761,
+          222793,
+          525871,
+          636023,
+          655301,
+          1164899
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 46,
+        "sourceRowTested": 103500,
+        "certifiedPosition": 83464,
+        "independentRecordCheck": {
+          "sourceRow": 103500,
+          "residualIndex": 46,
+          "accepted": true,
+          "rawEntries": 22,
+          "selectedDatumArithmeticChecks": 13,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 22,
+        "normSign": 1,
+        "selected": 13,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          193,
+          337,
+          547,
+          641,
+          1019,
+          2357,
+          23929,
+          36761,
+          40357,
+          58129,
+          458189,
+          645737,
+          920167
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 47,
+        "sourceRowTested": 27938,
+        "certifiedPosition": 83465,
+        "independentRecordCheck": {
+          "sourceRow": 27938,
+          "residualIndex": 47,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 11,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          373,
+          479,
+          15319,
+          25609,
+          143503,
+          242147,
+          429367,
+          537769,
+          574907,
+          724769,
+          884789
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 48,
+        "sourceRowTested": 101159,
+        "certifiedPosition": 83466,
+        "independentRecordCheck": {
+          "sourceRow": 101159,
+          "residualIndex": 48,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": -1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          29,
+          59,
+          3257,
+          3533,
+          3739,
+          24571,
+          47701,
+          232439,
+          504631,
+          616841,
+          797701,
+          1014229
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 49,
+        "sourceRowTested": 128527,
+        "certifiedPosition": 83467,
+        "independentRecordCheck": {
+          "sourceRow": 128527,
+          "residualIndex": 49,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": -1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          29,
+          211,
+          257,
+          6553,
+          10657,
+          37057,
+          98459,
+          165047,
+          203921,
+          231823,
+          603761,
+          947183
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 50,
+        "sourceRowTested": 133139,
+        "certifiedPosition": 83468,
+        "independentRecordCheck": {
+          "sourceRow": 133139,
+          "residualIndex": 50,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": -1,
+        "selected": 11,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          67,
+          919,
+          34679,
+          82067,
+          127979,
+          196181,
+          372353,
+          384203,
+          401537,
+          528881,
+          636473
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 51,
+        "sourceRowTested": 118083,
+        "certifiedPosition": 83469,
+        "independentRecordCheck": {
+          "sourceRow": 118083,
+          "residualIndex": 51,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": -1,
+        "selected": 12,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          269,
+          503,
+          821,
+          4931,
+          5039,
+          13933,
+          20117,
+          70001,
+          174007,
+          220973,
+          361001,
+          950149
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 52,
+        "sourceRowTested": 37248,
+        "certifiedPosition": 83470,
+        "independentRecordCheck": {
+          "sourceRow": 37248,
+          "residualIndex": 52,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": -1,
+        "selected": 12,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          29,
+          157,
+          227,
+          8387,
+          9803,
+          58481,
+          65147,
+          66653,
+          361033,
+          734743,
+          832627,
+          1174273
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 53,
+        "sourceRowTested": 148672,
+        "certifiedPosition": 83471,
+        "status": "skipped-scalar-tail",
+        "externalCriterion": "source >= 133640"
+      },
+      {
+        "residualIndex": 54,
+        "sourceRowTested": 54191,
+        "certifiedPosition": 83472,
+        "independentRecordCheck": {
+          "sourceRow": 54191,
+          "residualIndex": 54,
+          "accepted": true,
+          "rawEntries": 22,
+          "selectedDatumArithmeticChecks": 10,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 22,
+        "normSign": 1,
+        "selected": 10,
+        "smallRational": 12,
+        "selectedRationalPrimes": [
+          907,
+          2791,
+          7699,
+          9319,
+          86923,
+          87433,
+          234799,
+          779659,
+          910003,
+          1195589
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 55,
+        "sourceRowTested": 119925,
+        "certifiedPosition": 83473,
+        "independentRecordCheck": {
+          "sourceRow": 119925,
+          "residualIndex": 55,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          59,
+          107,
+          947,
+          1013,
+          32237,
+          96667,
+          184273,
+          231479,
+          352931,
+          475549,
+          568207,
+          1126387
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 56,
+        "sourceRowTested": 132928,
+        "certifiedPosition": 83474,
+        "independentRecordCheck": {
+          "sourceRow": 132928,
+          "residualIndex": 56,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": -1,
+        "selected": 12,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          139,
+          809,
+          1013,
+          2423,
+          6659,
+          11987,
+          63607,
+          290201,
+          489283,
+          764521,
+          810941,
+          1133467
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 57,
+        "sourceRowTested": 112181,
+        "certifiedPosition": 83475,
+        "independentRecordCheck": {
+          "sourceRow": 112181,
+          "residualIndex": 57,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 11,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          239,
+          373,
+          2083,
+          7237,
+          10247,
+          38273,
+          46919,
+          75193,
+          133981,
+          412487,
+          1105033
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 58,
+        "sourceRowTested": 139815,
+        "certifiedPosition": 83476,
+        "status": "skipped-scalar-tail",
+        "externalCriterion": "source >= 133640"
+      },
+      {
+        "residualIndex": 59,
+        "sourceRowTested": 92106,
+        "certifiedPosition": 83477,
+        "independentRecordCheck": {
+          "sourceRow": 92106,
+          "residualIndex": 59,
+          "accepted": true,
+          "rawEntries": 22,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 22,
+        "normSign": -1,
+        "selected": 12,
+        "smallRational": 10,
+        "selectedRationalPrimes": [
+          211,
+          421,
+          457,
+          1237,
+          12433,
+          13267,
+          35801,
+          261509,
+          285977,
+          554639,
+          560393,
+          859049
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 60,
+        "sourceRowTested": 141486,
+        "certifiedPosition": 83478,
+        "status": "skipped-scalar-tail",
+        "externalCriterion": "source >= 133640"
+      },
+      {
+        "residualIndex": 61,
+        "sourceRowTested": 58186,
+        "certifiedPosition": 83479,
+        "independentRecordCheck": {
+          "sourceRow": 58186,
+          "residualIndex": 61,
+          "accepted": true,
+          "rawEntries": 21,
+          "selectedDatumArithmeticChecks": 13,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 21,
+        "normSign": 1,
+        "selected": 13,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          59,
+          353,
+          409,
+          601,
+          7867,
+          15787,
+          15907,
+          16843,
+          24379,
+          75989,
+          117773,
+          818171,
+          942727
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 62,
+        "sourceRowTested": 46594,
+        "certifiedPosition": 83480,
+        "independentRecordCheck": {
+          "sourceRow": 46594,
+          "residualIndex": 62,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 12,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 12,
+        "smallRational": 8,
+        "selectedRationalPrimes": [
+          421,
+          1153,
+          2357,
+          3739,
+          11551,
+          35141,
+          63439,
+          139201,
+          175853,
+          195581,
+          966971,
+          1081097
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      },
+      {
+        "residualIndex": 63,
+        "sourceRowTested": 65313,
+        "certifiedPosition": 83481,
+        "independentRecordCheck": {
+          "sourceRow": 65313,
+          "residualIndex": 63,
+          "accepted": true,
+          "rawEntries": 20,
+          "selectedDatumArithmeticChecks": 11,
+          "allNormFactorsPrime": true,
+          "signedNormEqualsSignTimesProductTimesCofactor": true,
+          "rawCsrDatumAndSmallLiteralReplay": true
+        },
+        "status": "accepted-exact-external-record",
+        "rawEntries": 20,
+        "normSign": 1,
+        "selected": 11,
+        "smallRational": 9,
+        "selectedRationalPrimes": [
+          593,
+          2917,
+          3191,
+          4027,
+          10487,
+          52453,
+          457087,
+          481651,
+          734233,
+          808439,
+          964027
+        ],
+        "remainingCofactor": 1,
+        "unaccountedEntries": [],
+        "obstacles": []
+      }
+    ],
+    "retainedTriples": [
+      [
+        31,
+        70298,
+        83449
+      ],
+      [
+        34,
+        56179,
+        83452
+      ],
+      [
+        35,
+        38939,
+        83453
+      ],
+      [
+        36,
+        124919,
+        83454
+      ]
+    ],
+    "extraViableButNotInProof": [
+      [
+        37,
+        125816,
+        83455
+      ],
+      [
+        38,
+        31132,
+        83456
+      ],
+      [
+        39,
+        94637,
+        83457
+      ],
+      [
+        40,
+        111209,
+        83458
+      ],
+      [
+        41,
+        47998,
+        83459
+      ],
+      [
+        42,
+        32431,
+        83460
+      ],
+      [
+        44,
+        70985,
+        83462
+      ],
+      [
+        45,
+        79459,
+        83463
+      ],
+      [
+        46,
+        103500,
+        83464
+      ],
+      [
+        47,
+        27938,
+        83465
+      ],
+      [
+        48,
+        101159,
+        83466
+      ],
+      [
+        49,
+        128527,
+        83467
+      ],
+      [
+        50,
+        133139,
+        83468
+      ],
+      [
+        51,
+        118083,
+        83469
+      ],
+      [
+        52,
+        37248,
+        83470
+      ],
+      [
+        54,
+        54191,
+        83472
+      ],
+      [
+        55,
+        119925,
+        83473
+      ],
+      [
+        56,
+        132928,
+        83474
+      ],
+      [
+        57,
+        112181,
+        83475
+      ],
+      [
+        59,
+        92106,
+        83477
+      ],
+      [
+        61,
+        58186,
+        83479
+      ],
+      [
+        62,
+        46594,
+        83480
+      ],
+      [
+        63,
+        65313,
+        83481
+      ]
+    ]
+  },
+  "discoveryReplay": {
+    "schema": "elkies28.localized-residual-row-batch-four.discovery-replay.v1",
+    "command": [
+      "C:\\Users\\centa\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+      "-B",
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discover.py",
+      "--check"
+    ],
+    "displayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-four/discover.py --check",
+    "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+    "startedUtc": "2026-12-13T05:05:01.067634+00:00",
+    "endedUtc": "2026-12-13T05:05:01.967764+00:00",
+    "elapsedSeconds": 0.9000321000057738,
+    "wallLimitSeconds": 120,
+    "returnCode": 0,
+    "timedOut": false,
+    "beforeSha256": {
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery.json": "5be5d214980a0c3b06da74a384e1fdc468b9910f92d8ece66a77b0d6185e7a43",
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\accepted.json": "e599e18996fd331b165ee0d63b7ad5f16cef00533d4930b93349556bd1d503e9"
+    },
+    "afterSha256": {
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery.json": "5be5d214980a0c3b06da74a384e1fdc468b9910f92d8ece66a77b0d6185e7a43",
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\accepted.json": "e599e18996fd331b165ee0d63b7ad5f16cef00533d4930b93349556bd1d503e9"
+    },
+    "artifactsUnchanged": true,
+    "stdout": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery-replay.stdout.log",
+    "stdoutSha256": "ccd95248dc9e506647bc64acbe796095beccc13dbf40c2e4df0f4d1f2ee44ebd",
+    "stderr": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery-replay.stderr.log",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "literalInspectedSlotRange": [
+      31,
+      63
+    ],
+    "literalInspectedSlotCount": 33,
+    "retainedTriples": [
+      [
+        31,
+        70298,
+        83449
+      ],
+      [
+        34,
+        56179,
+        83452
+      ],
+      [
+        35,
+        38939,
+        83453
+      ],
+      [
+        36,
+        124919,
+        83454
+      ]
+    ],
+    "externalDataNotLeanProof": true
+  },
+  "replay": {
+    "schema": "elkies28.localized-residual-row-batch-four.replay-receipt.v1",
+    "command": [
+      "C:\\Users\\centa\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+      "-B",
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\generate.py",
+      "--check"
+    ],
+    "displayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-four/generate.py --check",
+    "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+    "startedUtc": "2026-12-13T05:28:11.310933+00:00",
+    "endedUtc": "2026-12-13T05:28:11.902787+00:00",
+    "elapsedSeconds": 0.5919164000079036,
+    "wallLimitSeconds": 120,
+    "timedOut": false,
+    "returnCode": 0,
+    "sourceSha256Before": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+    "sourceSha256After": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+    "sourceUnchangedDuringReplay": true,
+    "stdoutSha256": "00cda1c4e0eda905e5bbb9c80881eb44621743cd27f46663b86e2d18e2b76cd4",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hashes": {
+    "proof/K28ResidualRowBatchFour.lean": {
+      "sha256": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+      "bytes": 71404
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/summarize.py": {
+      "sha256": "16bcc40fd474e1e64b66ef22ba77290c32128e2870c787319a766a6470dab4df",
+      "bytes": 12722
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/run_lean.py": {
+      "sha256": "0e70adcebe0ab05f6c1d3ed11c0969a62eeaa28a387d6777cc2909127dd1b295",
+      "bytes": 4361
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/targets.json": {
+      "sha256": "69119da56a4a8715bb61d54fefd95ea83af077bf0b07518ed8ea12d8b10ec70d",
+      "bytes": 55443
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/validation.json": {
+      "sha256": "b467040268e17e5a959dc141924231bbd56b33d66b60987380834df5798c96d5",
+      "bytes": 13957
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/K28ResidualRowBatchFour.olean": {
+      "sha256": "337d9f48fec300b809304b9bf0720df9ec290294098fe937babc416456763a0d",
+      "bytes": 13042624
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/K28ResidualRowBatchFour.ilean": {
+      "sha256": "8123109dcfef1b34cc976f9005edf5d5ddb46f594038915149b412e61b468a7a",
+      "bytes": 349877
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/replay.stdout.log": {
+      "sha256": "00cda1c4e0eda905e5bbb9c80881eb44621743cd27f46663b86e2d18e2b76cd4",
+      "bytes": 833
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/replay.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/replay.result.json": {
+      "sha256": "e2ad4ac88d89639bf43bea946a8edcb82c04f2b8fe27f49dfc179e9cc022035a",
+      "bytes": 1131
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/discover.py": {
+      "sha256": "4891a019418b2b69bd9f55b9780f257204a74f4f63a2bbbb3372735e30d9343f",
+      "bytes": 9331
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/discovery.json": {
+      "sha256": "5be5d214980a0c3b06da74a384e1fdc468b9910f92d8ece66a77b0d6185e7a43",
+      "bytes": 28640
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/accepted.json": {
+      "sha256": "e599e18996fd331b165ee0d63b7ad5f16cef00533d4930b93349556bd1d503e9",
+      "bytes": 316731
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/replay_discovery.py": {
+      "sha256": "008228d825b5ca9917f605b0a0921e270f9dd1367be9ad22839ca1376851e6d6",
+      "bytes": 2964
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/discovery-replay.result.json": {
+      "sha256": "63d5044652158ff122b493cee6f283d9b0c6913cfa85c823f99bc2a28e1ab908",
+      "bytes": 2388
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/discovery-replay.stdout.log": {
+      "sha256": "ccd95248dc9e506647bc64acbe796095beccc13dbf40c2e4df0f4d1f2ee44ebd",
+      "bytes": 5557
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/discovery-replay.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/attempt1.result.json": {
+      "sha256": "a2d56a04ec2905d9d9b1fec40e51381820c4d1995fca9230a717299413a205b9",
+      "bytes": 2516
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/attempt1.stdout.log": {
+      "sha256": "45e37d14460be9a196d2dbb76e26d1ec05b05955849dda1dea056340a53c8318",
+      "bytes": 4853
+    },
+    "research/elkies28-rank/generation/residual-row-batch-four/attempt1.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  },
+  "replayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-four/generate.py --check",
+  "compilerCommand": "lake env lean -j1 -o research/elkies28-rank/generation/residual-row-batch-four/K28ResidualRowBatchFour.olean -i research/elkies28-rank/generation/residual-row-batch-four/K28ResidualRowBatchFour.ilean proof/K28ResidualRowBatchFour.lean",
+  "remainingMathematicalFailure": null
+}

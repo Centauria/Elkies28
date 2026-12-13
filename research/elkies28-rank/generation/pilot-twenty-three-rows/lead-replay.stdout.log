@@ -1,0 +1,24 @@
+axioms ok: Elkies28.K28PilotTwentyThreeRows.localizedRows_at_pilotTwentyThreePositions uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28PilotTwentyThreeRows.pilotTwentyThreePositions_nonScalar uses [propext,
+ Classical.choice,
+ Quot.sound]
+axioms ok: Elkies28.K28PilotTwentyThreeRows.localizedRows_on_pilotTwentyThreeRange uses [propext,
+ Classical.choice,
+ Quot.sound]
+theorem Elkies28.K28PilotTwentyThreeRows.localizedRows_at_pilotTwentyThreePositions : ∀ (χ : Character) (j : Fin 23),
+  Amod.mulVec (characterEvaluation χ) (certifiedRow (pilotTwentyThreePositions j)) = 0
+theorem Elkies28.K28PilotTwentyThreeRows.pilotTwentyThreePositions_nonScalar : ∀ (j : Fin 23),
+  ↑(certifiedRow (pilotTwentyThreePositions j)) < 133640
+theorem Elkies28.K28PilotTwentyThreeRows.localizedRows_on_pilotTwentyThreeRange : ∀ (χ : Character) {k : Fin 92618},
+  k ∈ Set.range pilotTwentyThreePositions → Amod.mulVec (characterEvaluation χ) (certifiedRow k) = 0
+'Elkies28.K28PilotTwentyThreeRows.localizedRows_at_pilotTwentyThreePositions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28PilotTwentyThreeRows.pilotTwentyThreePositions_nonScalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Elkies28.K28PilotTwentyThreeRows.localizedRows_on_pilotTwentyThreeRange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

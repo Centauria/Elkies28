@@ -1,0 +1,13 @@
+{
+  "status": "LEAD_INDEPENDENT_GP_REPLAY_PASS_NOT_LEAN_PROOF",
+  "statusCount": 231,
+  "factorbackCompleteCount": 0,
+  "candidateCount": 0,
+  "cutoffExclusive": 1202630,
+  "actualElapsedMs": 7344,
+  "producerSourceUnchanged": true,
+  "auditSourceUnchanged": true,
+  "boundedOneProcessReplay": true,
+  "inputFormQualification": "The supplied lim=1202630 is not a verified strict-filter guarantee for HNF input: two small HNF controls returned p=3 at lim=3. Read idealfactor-semantics.md. Exact factorback and explicit p<1202630/degree-one/Datum-label guards make this a bounded reduction outcome, not nonmembership.",
+  "scope": "231 exact literal single reductions, no representative, no nonmembership, no generation, no rank claim"
+}

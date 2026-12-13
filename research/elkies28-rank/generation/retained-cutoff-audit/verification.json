@@ -1,0 +1,14 @@
+{
+  "status": "ARTIFACT_GUARDS_PASS_NOT_LEAN_PROOF",
+  "gpExecutedByVerifier": false,
+  "rawSourceFilesRehashed": 678,
+  "retainedBelowMaximum": 1202629,
+  "retainedDatumDegreeOneAbsNormMaximum": 1202629,
+  "retainedSpecialBelowMaximum": 48463,
+  "pairOutcomes": 231,
+  "degreeOneAndPrimeBoundGuardPasses": 223,
+  "nonDegreeOneOrBoundGuardRejections": 8,
+  "candidates": 0,
+  "hNFIdealfactorLimitDiscrepancyReported": true,
+  "pythonCompileWarnings": []
+}

@@ -1,0 +1,12 @@
+{
+  "status": "compiled-and-audited",
+  "attemptReturnCodes": [
+    0
+  ],
+  "sourceSha256": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+  "oleanSha256": "337d9f48fec300b809304b9bf0720df9ec290294098fe937babc416456763a0d",
+  "ileanSha256": "8123109dcfef1b34cc976f9005edf5d5ddb46f594038915149b412e61b468a7a",
+  "replayReturnCode": 0,
+  "resultsExactlyAudited": true,
+  "resultsAudited": 12
+}

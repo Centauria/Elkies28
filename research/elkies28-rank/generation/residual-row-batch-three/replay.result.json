@@ -1,0 +1,22 @@
+{
+  "schema": "elkies28.localized-residual-row-batch-three.replay-receipt.v1",
+  "command": [
+    "C:\\Users\\centa\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-three\\generate.py",
+    "--check"
+  ],
+  "displayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-three/generate.py --check",
+  "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+  "startedUtc": "2026-12-13T04:08:43.179954+00:00",
+  "endedUtc": "2026-12-13T04:08:43.536396+00:00",
+  "elapsedSeconds": 0.35635429999092594,
+  "wallLimitSeconds": 120,
+  "timedOut": false,
+  "returnCode": 0,
+  "sourceSha256Before": "c96379a4e87729d9a879e650465a7f46993ca4fe459b1993bf75dc46f1384e73",
+  "sourceSha256After": "c96379a4e87729d9a879e650465a7f46993ca4fe459b1993bf75dc46f1384e73",
+  "sourceUnchangedDuringReplay": true,
+  "stdoutSha256": "3a8a67547add1297ad3c117aac1d1877d1e46e5e69e08758d81420857ebd6a04",
+  "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

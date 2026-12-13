@@ -1,0 +1,42 @@
+{
+  "status": "check-pass",
+  "source": "proof/K28ResidualRowBatchFour.lean",
+  "sourceSha256": "8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058",
+  "lineCount": 1473,
+  "targets": [
+    {
+      "slot": 31,
+      "source": 70298,
+      "certified": 83449,
+      "entries": 19,
+      "selected": 11,
+      "sign": 1
+    },
+    {
+      "slot": 34,
+      "source": 56179,
+      "certified": 83452,
+      "entries": 21,
+      "selected": 12,
+      "sign": 1
+    },
+    {
+      "slot": 35,
+      "source": 38939,
+      "certified": 83453,
+      "entries": 21,
+      "selected": 12,
+      "sign": 1
+    },
+    {
+      "slot": 36,
+      "source": 124919,
+      "certified": 83454,
+      "entries": 24,
+      "selected": 13,
+      "sign": -1
+    }
+  ],
+  "processCpuSeconds": 0.28125,
+  "wallSeconds": 0.28193450000253506
+}

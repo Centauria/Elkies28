@@ -1,0 +1,27 @@
+{
+  "status": "PREPARED_NO_GP_EXECUTED",
+  "cutoffExclusive": 1202630,
+  "pairReplays": 231,
+  "gpScriptSha256": "94f6a78fefb2479420f5c4e8a7aa165798e8008da918de5f8cd6bb2cb4e328d6"
+}
+{
+  "status": "VERIFIED_BOUNDED_PAIR_COMPLETION",
+  "returnCode": 23,
+  "elapsedMs": 7344,
+  "statusCount": 231,
+  "candidateCount": 0,
+  "actualSummary": "RETAINED_CUTOFF_PAIR_COMPLETE attempted=231 cleared=0 labelsChecked=0 cutoff=1202630 FINAL_SUCCESS_MARKER=23"
+}
+{
+  "status": "LEAD_INDEPENDENT_GP_REPLAY_PASS_NOT_LEAN_PROOF",
+  "statusCount": 231,
+  "factorbackCompleteCount": 0,
+  "candidateCount": 0,
+  "cutoffExclusive": 1202630,
+  "actualElapsedMs": 7344,
+  "producerSourceUnchanged": true,
+  "auditSourceUnchanged": true,
+  "boundedOneProcessReplay": true,
+  "inputFormQualification": "The supplied lim=1202630 is not a verified strict-filter guarantee for HNF input: two small HNF controls returned p=3 at lim=3. Read idealfactor-semantics.md. Exact factorback and explicit p<1202630/degree-one/Datum-label guards make this a bounded reduction outcome, not nonmembership.",
+  "scope": "231 exact literal single reductions, no representative, no nonmembership, no generation, no rank claim"
+}

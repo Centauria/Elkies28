@@ -1,0 +1,58 @@
+{
+  "schema": "elkies28.localized-residual-row-batch-four.discovery-replay.v1",
+  "command": [
+    "C:\\Users\\centa\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discover.py",
+    "--check"
+  ],
+  "displayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-four/discover.py --check",
+  "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+  "startedUtc": "2026-12-13T05:05:01.067634+00:00",
+  "endedUtc": "2026-12-13T05:05:01.967764+00:00",
+  "elapsedSeconds": 0.9000321000057738,
+  "wallLimitSeconds": 120,
+  "returnCode": 0,
+  "timedOut": false,
+  "beforeSha256": {
+    "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery.json": "5be5d214980a0c3b06da74a384e1fdc468b9910f92d8ece66a77b0d6185e7a43",
+    "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\accepted.json": "e599e18996fd331b165ee0d63b7ad5f16cef00533d4930b93349556bd1d503e9"
+  },
+  "afterSha256": {
+    "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery.json": "5be5d214980a0c3b06da74a384e1fdc468b9910f92d8ece66a77b0d6185e7a43",
+    "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\accepted.json": "e599e18996fd331b165ee0d63b7ad5f16cef00533d4930b93349556bd1d503e9"
+  },
+  "artifactsUnchanged": true,
+  "stdout": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery-replay.stdout.log",
+  "stdoutSha256": "ccd95248dc9e506647bc64acbe796095beccc13dbf40c2e4df0f4d1f2ee44ebd",
+  "stderr": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-four\\discovery-replay.stderr.log",
+  "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "literalInspectedSlotRange": [
+    31,
+    63
+  ],
+  "literalInspectedSlotCount": 33,
+  "retainedTriples": [
+    [
+      31,
+      70298,
+      83449
+    ],
+    [
+      34,
+      56179,
+      83452
+    ],
+    [
+      35,
+      38939,
+      83453
+    ],
+    [
+      36,
+      124919,
+      83454
+    ]
+  ],
+  "externalDataNotLeanProof": true
+}

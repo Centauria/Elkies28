@@ -393,9 +393,9 @@ The subsequent exact bounded pair computation is independently replayed in
 [batch-pairs-flat/VERIFICATION.md](../research/elkies28-rank/generation/short-class-representation/batch-pairs-flat/VERIFICATION.md).
 It covers all 231 unordered pairs of the 22 short ideals. Every literal
 left/right square and norm, exact product/reduction identity and factor-back
-guard was checked; none of the 231 reduced ideals was completely factored
-within the retained bound 200440. Lead ran an additional independent audit of
-all 231 status files and simple external checks. This is neither proof of
+guard was checked; none of the 231 reduced ideals returned a complete
+factor-back identity with the experiment's explicit `200441` cutoff parameter.
+Lead ran an additional independent audit of all 231 status files and simple external checks. This is neither proof of
 nonmembership nor a positive retained representative. Invalid earlier GP
 probes, which had missing literal ideal inputs or parser failures, were not
 used as arithmetic evidence and are not committed as accepted candidates.
@@ -425,7 +425,25 @@ GP 2.17.3 runtime, with no system installation, reached exact literal ideal
 checks and reduction identities. The guarded first-index replay is recorded in
 `research/elkies28-rank/generation/short-class-representation/GP_REPLAY.md`,
 including the tested fatal guard; it leaves the reduced ideal incompletely
-factored at the retained bound and supplies no representative.
+factored with its chosen cutoff parameter and supplies no representative.
+
+**Interpretation correction.** The literal `200440` in the BDF work is not the
+maximum underlying rational prime of the retained family. Already the
+independently verified row `109300` contains a retained root over `573863`,
+row `89675` contains one over `560827`, and row `31408` contains one over
+`1110349`. Thus older bounded GP
+runs were not tests of all possible retained representatives. The present
+external cutoff audit reconstructs a larger actual maximum (`1202629`) and
+covers all 92,945 raw rows, the keep/inverse bijection, all 307 deleted rows
+and the 17 retained special columns. The isolated lead replay returned 0 in
+29.656 seconds, comparing byte-identical semantics controls, source hashes and
+all 92,621 retained-Datum labels; the producer source was unchanged. For
+root-labelled rows, the genuine `Datum.primeIdeal_absNorm` result gives the
+degree-one absolute norm `p`; the 17 special columns have lower below-prime
+bound 48463 and are not assigned unsupported norms. This is independently
+replayed **external source-data arithmetic**, not a new Lean universal bound.
+See [the cutoff report and its limitations](../research/elkies28-rank/generation/retained-cutoff-audit/README.md).
+No earlier GP negative was used in a Lean proof.
 
 The bounded GP all-22 batch was independently regenerated and replayed by the
 lead in a separate output slot. Its actual 3656 ms replay gave completion
@@ -436,6 +454,19 @@ canonical GP output paths are repository-relative; no runtime binary is
 committed. These are external arithmetic results, not Lean proof or a claim of
 nonmembership. In particular, this provides neither a retained
 representative nor an upper bound for ordinary square-class generation.
+
+At the audited cutoff, one bounded GP run of the 231 short-ideal pairs was
+independently regenerated and replayed by the lead, with 2 GiB address limit,
+240-second process limit and all literal square/norm/reduction guards. It used
+`1202630` as the `idealfactor` argument, but small HNF-input controls exposed
+an input-form discrepancy with the strict-only reading of the PARI manual.
+Therefore validity comes from exact factorback, explicit prime-degree/norm
+and bound guards, and exact retained-Datum labels—not from `lim` alone.
+All 231 pairs had `factorback=0`; **0 representatives** resulted. This bounded
+single-reduction outcome is not nonmembership, not a class-generation bound,
+and not a Lean theorem. See also
+[the GP input-semantic controls](../research/elkies28-rank/generation/retained-cutoff-audit/idealfactor-semantics.md)
+and [the independent GP lead receipt](../research/elkies28-rank/generation/retained-cutoff-audit/lead-gp-replay-result.json).
 
 The bounded computation in
 `research/elkies28-rank/generation/short-class-discovery/` checked exact norms
@@ -483,6 +514,72 @@ in [proof/K28PilotElevenRows.lean](../proof/K28PilotElevenRows.lean), whose
 independent replay also returned 0 with all three standard-three-axiom audits.
 This is still just eleven finite cases of the selected non-scalar family, not
 the full relation input or a solution to ordinary mod-square generation.
+
+## Further verified residual batches and nineteen explicit positions
+
+[proof/K28ResidualRowBatchTwo.lean](../proof/K28ResidualRowBatchTwo.lean) proves
+localized relations for sources 38399, 39369, 73163 and 110028 at literal
+positions 83441--83444 (residual slots 23--26). Their CSR-entry counts and
+selected-root counts are 21/13, 20/12, 20/11 and 22/13 respectively; all four
+algebraic norms are positive. The lead independently replayed the full source
+with return code 0 in 318915 ms, and independently regenerated its byte-identical
+source with the bounded producer. Its source SHA-256 is
+`877f1607ce9ee00171457c9308605faf1265753a2dc41537c0190bbe6b169c23`.
+All 12 strict axiom assertions passed; the pure literal-index computations use
+only `propext` and `Quot.sound`.
+
+[proof/K28ResidualRowBatchThree.lean](../proof/K28ResidualRowBatchThree.lean)
+proves the corresponding four relations at slots 27--30:
+
+| actual source | literal certified position | CSR entries | selected roots | norm sign |
+|---:|---:|---:|---:|---:|
+| 84352 | 83445 | 20 | 11 | +1 |
+| 105124 | 83446 | 22 | 13 | −1 |
+| 99399 | 83447 | 21 | 13 | +1 |
+| 32615 | 83448 | 21 | 13 | −1 |
+
+Its lead replay returned 0 in 416532 ms on source SHA-256
+`c96379a4e87729d9a879e650465a7f46993ca4fe459b1993bf75dc46f1384e73`, with all
+12 strict axiom assertions. Actual raw-data identifications, valuations, prime
+fibre aggregation, signed norm, root nondivisibility and SmallNine fibres are
+all proved in Lean. The bounded source reconstruction returned `check-pass`.
+
+[proof/K28PilotFifteenRows.lean](../proof/K28PilotFifteenRows.lean) and
+[proof/K28PilotNineteenRows.lean](../proof/K28PilotNineteenRows.lean) collect
+exactly those 15 and 19 literal positions. The respective direct replays both
+returned 0 (20057 ms and 21242 ms) and all three axiom assertions in each file
+passed. The registered batch-two/fifteen build returned 0 in 354007 ms; the
+registered batch-three/nineteen build also returned 0. The latter wrapper has
+source SHA-256 `9E796BB97B6ED1E88AEF7D2D984E482FC070819E4D0460530FDFA38447974BF3`.
+These are only nineteen finite cases, not a proof for any other certified
+non-scalar source and not ordinary modulo-square generation.
+
+## Batch four: parity cases and twenty-three positions
+
+Four further genuine localized relations are proved in
+[proof/K28ResidualRowBatchFour.lean](../proof/K28ResidualRowBatchFour.lean):
+source 70298 at position 83449, 56179 at 83452, 38939 at 83453, and 124919 at
+83454, from literal residual slots 31, 34, 35, 36. CSR-entry / selected-root
+counts are 19/11, 21/12, 21/12 and 24/13. Algebraic norm signs are +1, +1, +1
+and −1. In particular, source 56179 has signed coefficient −1 at the second
+selected root with raw valuation two, while source 124919 has a negative
+algebraic norm and nonnegative selected coefficients. These distinctions are
+proved by the exact rational root/valuation certificates, not inferred from
+an all-one template.
+
+The independent data replay regenerated identical source bytes. Separate
+`discover.py --check` passed reproducibly for the bounded literal slots
+31--63 (33 inspected slots including slot 31), without renaming those slots
+as universal certified relations. The full-file lead Lean replay returned 0
+in 475098 ms, with unchanged source SHA-256
+`8765e92fc1bc72de95dcaf9c323f2d2a1b101da4cd48e0f4ce069e4015312058`.
+All 12 strict axiom audits passed. The wrapper
+[proof/K28PilotTwentyThreeRows.lean](../proof/K28PilotTwentyThreeRows.lean)
+contains exactly the 19 earlier positions followed by these four; its direct
+replay returned 0 in 27063 ms with source SHA-256
+`54018E40B34E15CD673975970F2001488714F403905E9BCFEC8D3EECAD61F565`.
+All three wrapper assertions passed. This is twenty-three specific positions,
+not completion of the certified family and not a modulo-square generation proof.
 
 ## Remaining arithmetic inputs
 

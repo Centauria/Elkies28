@@ -1,0 +1,76 @@
+{
+  "status": "LITERAL_RETAINED_MAX_OBTAINED",
+  "retainedCount": 92638,
+  "retainedBelowMaximum": 1202629,
+  "retainedDatumDegreeOneAbsNormMaximum": 1202629,
+  "strictIdealFactorLimitForAllRetainedPrimes": 1202630,
+  "retainedRowsWithBelowGreaterThan200440": 74575,
+  "deletedMinimumBelow": 504817,
+  "semanticControlCount": 90,
+  "tracemallocPeakBytes": 13112664,
+  "wallSeconds": 29.65600000001723
+}
+{
+  "status": "ISOLATED_LITERAL_REPLAY_PASS_NOT_A_LEAN_THEOREM",
+  "auditSourceUnchanged": true,
+  "auditScriptSha256": "c1ed8357b8b4405604d0b5a6fae1c3bf5dee32a69338a167ec47cbd683223253",
+  "retainedMaximum": 1202629,
+  "strictExclusiveLimit": 1202630,
+  "retainedCount": 92638,
+  "rawCount": 92945,
+  "deletedCount": 307,
+  "retainedSpecialRows": 17,
+  "retainedDatumRows": 92621,
+  "maximumTriples": [
+    [
+      92942,
+      92635,
+      1202629
+    ],
+    [
+      92943,
+      92636,
+      1202629
+    ],
+    [
+      92944,
+      92637,
+      1202629
+    ]
+  ],
+  "exactComparedKeys": [
+    "status",
+    "scope",
+    "retainedCount",
+    "rawCount",
+    "deletedCount",
+    "keep_inv_bijection_verified",
+    "rawDataRowsJoined",
+    "degreeOneDatumRowsJoined",
+    "retainedDatumRows",
+    "retainedSpecialRows",
+    "retainedSpecialBelowMaximum",
+    "deletedDatumRows",
+    "deletedSpecialRows",
+    "retainedBelowMaximum",
+    "allMaximumRecords",
+    "maximumRawCoordinateCount",
+    "strictIdealFactorLimitForAllRetainedPrimes",
+    "legacyThreshold200440IsNotRetainedMaximum",
+    "retainedRowsWithBelowGreaterThan200440",
+    "deletedMinimumBelow",
+    "deletedMinimumRecord",
+    "historicalDeletedCount307AndMinimum504817Match",
+    "rootAndModelArithmeticCheckedForEveryDatumRow",
+    "semanticControlCount",
+    "retainedDatumLabelsSha256",
+    "rootModulesRead",
+    "rootModuleDeclarationsReadOncePerContiguousModule",
+    "auditScriptSha256"
+  ],
+  "allSemanticControlsAndSourceHashesByteEqual": true,
+  "allRetainedDatumLabelsByteEqual": true,
+  "replayPeakBytes": 13112664,
+  "replayWallSeconds": 29.65600000001723,
+  "scope": "external literal audit only; no class generation, rank theorem, or universal Lean bound claimed"
+}
