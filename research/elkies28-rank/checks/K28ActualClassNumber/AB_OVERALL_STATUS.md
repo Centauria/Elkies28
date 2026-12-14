@@ -1,7 +1,9 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `0273321d` (latest code commits include AB14
-`b09ebcf1`, AB15 `a88749a2` and `0273321d`, AB16 `0a375812`).
+HEAD during this record: `ae3f9f41` (latest code commits include AB14
+`b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, and AB17
+`ae3f9f41`; documentation commits `44e644a3` and `72156973` are also
+present).
 
 ## Completed Lean components
 
@@ -147,8 +149,15 @@ not produce a practical small certificate; do not claim A6.
   `twoPrimaryToOrdinary`, `ordinaryPiModTwo`, and then actual
   `ordinaryPi`; thus `hgen` is a consequence of the class-number upper
   bound rather than an extra assumption.
+- `proof/K28AB17UpperBoundEndpoint.lean` packages the unified conditional
+  endpoint under `hrows` and `classNumber < 2^21`: class number `2^20`,
+  actual mod-two and ordinary generation, `OrdinaryClassGroup28 ≃+
+  (Fin 20 → ZMod 2)`, two-rank twenty, `hiddenDim = 0`, and the actual
+  two-primary surjectivity/exponent-two/cardinality/equivalence results.
+  Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
+  only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB16 are in their respective research directories.
+Audit files for AB10–AB17 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
