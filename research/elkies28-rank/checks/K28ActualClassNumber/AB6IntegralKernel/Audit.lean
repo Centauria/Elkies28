@@ -1,0 +1,13 @@
+import K28AB6IntegralKernel
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB6IntegralKernel
+
+#print sig fullMatrixRelations_eq_ker_of_raw_relations_and_presented_card
+#print sig exists_odd_nsmul_mem_fullMatrixRelations_of_mem_ker
+
+#print axioms fullMatrixRelations_eq_ker_of_raw_relations_and_presented_card
+#print axioms exists_odd_nsmul_mem_fullMatrixRelations_of_mem_ker
+
+assert_axioms_only fullMatrixRelations_eq_ker_of_raw_relations_and_presented_card
+  exists_odd_nsmul_mem_fullMatrixRelations_of_mem_ker
