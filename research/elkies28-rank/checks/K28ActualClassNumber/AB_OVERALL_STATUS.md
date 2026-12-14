@@ -1,9 +1,10 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `0aa3f7c6` (latest code commits include AB14
+HEAD during this record: `e8680a67` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
-`ae3f9f41`, AB18 `bd170189`, and AB19 `7c253b88`; documentation commits `44e644a3`,
-`72156973`, `0b1576ff`, `3d606ea4`, `e988f98b`, and `0aa3f7c6` are also present).
+`ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, and AB20 `e8680a67`;
+documentation commits `44e644a3`, `72156973`, `0b1576ff`, `3d606ea4`,
+`e988f98b`, `0aa3f7c6`, and `b4a53040` are also present).
 
 ## Completed Lean components
 
@@ -128,6 +129,14 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   `Nat.card Presented = 2^20`, that `Presented ≃+ OrdinaryClassGroup28` when
   the presented cardinality is `2^20`, and that the actual two-primary
   retraction has trivial kernel.
+- `proof/K28AB20OddCokernel.lean` proves, under `hrows` and `hgen`, that the
+  quotient of `OrdinaryClassGroup28` by the range of the actual presented map
+  has odd cardinality; under `hrows` alone it proves the exact identity
+  `Nat.card Presented * Nat.card (C ⧸ range f) =
+    Nat.card C * Nat.card (ker f)`; combining with AB18 gives that both the
+  kernel and range quotient have odd cardinality under `hrows + hgen`.
+  Audit: `AB20OddCokernel/Audit.lean`; all three public declarations use only
+  `propext`, `Classical.choice`, `Quot.sound`.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -171,18 +180,18 @@ not produce a practical small certificate; do not claim A6.
   Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
   only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB19 are in their respective research directories.
+Audit files for AB10–AB20 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
 
 ## Coordination update (2026-12-15)
 
-- B (read-only) is at HEAD `52319183`; at the latest check its
-  `.lake` had 570 `NonScalar/GeneratedShards` oleans, no
-  `NonScalar/GeneratedAggregates` olean, and active B shard-build processes,
-  so the A5 terminal AB9 still cannot be elaborated.  Do not duplicate B's
-  shard closure or compete for memory.
+- B (read-only) is at HEAD `52319183`; its
+  `NonScalar/GeneratedShards` olean count was observed fluctuating
+  (0–578 across checks while shard-build processes run), and there is still no
+  `NonScalar/GeneratedAggregates` olean, so the A5 terminal AB9 still cannot
+  be elaborated.  Do not duplicate B's shard closure or compete for memory.
 - E (read-only) is at HEAD `94d1bd37` and reports an unconditional mod-two
   generation theorem `Elkies28.RouteE.OAIERH.hgen_routeE_unconditional`
   (all six declarations reported standard-axiom audited in E's tree).  This
