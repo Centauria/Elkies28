@@ -6620,6 +6620,8 @@ globs = [
   "K28AB4TwoPrimarySplit",
   "K28AB5ModTwoGeneration",
   "K28AB6IntegralKernel",
+  "K28AB7AggregateRows",
+  "K28AB8AggregateConsumer",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",

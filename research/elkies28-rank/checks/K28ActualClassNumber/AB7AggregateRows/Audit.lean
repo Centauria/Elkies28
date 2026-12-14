@@ -1,0 +1,14 @@
+import K28AB7AggregateRows
+import K28Audit.AxiomCheck
+
+set_option maxRecDepth 1000000
+
+#print sig Elkies28.K28AB7AggregateRows.ordinaryRows_row_of_aggregate
+#print sig Elkies28.K28AB7AggregateRows.ordinaryRows_of_aggregate
+#print sig Elkies28.K28AB7AggregateRows.ordinaryRows_all_of_aggregate
+#print axioms Elkies28.K28AB7AggregateRows.ordinaryRows_row_of_aggregate
+#print axioms Elkies28.K28AB7AggregateRows.ordinaryRows_of_aggregate
+#print axioms Elkies28.K28AB7AggregateRows.ordinaryRows_all_of_aggregate
+assert_axioms_only Elkies28.K28AB7AggregateRows.ordinaryRows_row_of_aggregate
+assert_axioms_only Elkies28.K28AB7AggregateRows.ordinaryRows_of_aggregate
+assert_axioms_only Elkies28.K28AB7AggregateRows.ordinaryRows_all_of_aggregate
