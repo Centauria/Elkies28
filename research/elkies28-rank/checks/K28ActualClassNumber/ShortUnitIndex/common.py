@@ -17,7 +17,9 @@ import re
 import sys
 from zipfile import ZipFile
 
-# Exact indices: HERE=.../K28ActualClassNumber/ShortUnitIndex, BASE=HERE.parents[0],
+# Exact indices: HERE=.../K28ActualClassNumber/ShortUnitIndex.  This differs
+# from a file Path: Path(__file__).absolute().parent is the HERE directory.
+# BASE=HERE.parents[0],
 # RESEARCH=HERE.parents[3], and ROOT=HERE.parents[4].
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parents[0]
