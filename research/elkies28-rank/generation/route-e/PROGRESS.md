@@ -592,10 +592,15 @@ unproved conclusion is accepted as a deliverable.
     `F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K))) (Additive.ofMul '' BDFExact.smallPrimeClasses K28Cubic.K 501264) = ⊤`;
   - `hgen_routeE_unconditional`:
     `Function.Surjective (K28OrdinarySemanticCompat.ordinaryPiModTwo K28OrdinaryPresentation.ordinaryPrime)`.
-  A native root `lake build OAI.NumberTheory.ExtendedRiemannHypothesis.Main`
-  is running to make in-root reproducibility explicit
-  (`erh-port/root_oai_build.log`); the temporary scratch oleans let OAIERH
-  compile before that rebuild finishes.
+  In-root reproducibility was checked natively: `lake build
+  OAI.NumberTheory.ExtendedRiemannHypothesis.Main` in the root repository
+  completed successfully (exit 0, 20409 jobs, log
+  `erh-port/root_oai_build.log`), rebuilding all 1080 closure modules against
+  the root Mathlib; `OAIERH` was then recompiled against those root-native
+  oleans (exit 0, 26.4 s, six three-axiom audits) and a root-native
+  `#print axioms`/`#print` check again gave
+  `[propext, Classical.choice, Quot.sound]` and proof term
+  `critical_line_of_comparison …`.
 - **E2 audit.**  `E2_FINAL_AUDIT.md` (independent review, 138 lines): the
   analytic chain is closed as claimed; no factor-of-2/logD/sign, cutoff or
   hypothesis mismatch; only three residual items: E0 witness (now landed),
@@ -606,3 +611,54 @@ unproved conclusion is accepted as a deliverable.
   `RouteE.GenerationWiring` and `RouteE.FinalRank`; line1 non-scalar aggregate
   (batch `R0129–R0137` at 03:05, ~hours); `hrows` integration for the rank 28
   endpoint remains separate from `hgen`.
+
+### Round 5 (2026-12-15 06:17): root K28 build, scalar tail, E4 rank endpoints
+
+- **Root K28 build completed.** `lake build K28OrdinaryRankGeneration` finished
+  `Build completed successfully (24677 jobs)` (log `k28rank-resume5.log`),
+  producing `K28OrdinaryRankGeneration.olean` and all 24677 closure jobs,
+  including `EvenShards`, `FullData.ExactChecks`, `RowOKShards`,
+  `SupportShards`, `ScalarRows` prerequisites, `K28NormCertTree101/110`
+  (169 modules), the `P3/P5/P7/P11/P17` full certificate modules, and the
+  localized chain up to `K28LocalizedFiveEndpoint`.
+- **Scalar tail compiled.** `lake build K28ScalarAllIntervals` finished
+  `Build completed successfully (21487 jobs)` (log `lake_scalar_all.log`),
+  compiling `K28RetainedColumns.Checks.G0000..G0162`, 156 `ScalarRows.H*`,
+  16 `ScalarGroups.G*` and `K28ScalarAllIntervals` itself, so
+  `Elkies28.K28ScalarFactorization.ordinaryPi_A_allScalarRows : ∀ i, 133640 ≤ i →
+    ordinaryPi (FullData.A.row i) = 0` is now backed by Lake oleans.
+- **E0/E2/E3 official Lake builds.** `lake build RouteE.OAIERH` completed
+  `Build completed successfully (36707 jobs)` (log `lake_build_routee_oai2.log`)
+  from a clean RouteE trace state (511 cert modules + coverage + E2 chain +
+  OAIERH), with every OAIERH overlap axiom audit three-axiom clean.  Root
+  `lake build OAI.NumberTheory.ExtendedRiemannHypothesis.Main` also completed
+  (20409 jobs, log `erh-port/root_oai_build.log`).
+- **E4 rank endpoints compiled.** `lake build RouteE.FinalRank` completed
+  `Build completed successfully (39993 jobs)` (log `lake_build_finalrank.log`,
+  exit 0, 44 s).  Compiled and three-axiom audited:
+  - `Elkies28.RouteE.rank_elkies28_of_routeE_input`
+    (`hrows : ∀ i, ordinaryPi (FullData.A.row i) = 0`, `hcover`, `hanalytic`);
+  - `Elkies28.RouteE.rank_elkies28_of_routeE_analytic` (`hrows`, `hcore`);
+  - `Elkies28.RouteE.rank_elkies28_of_routeE_ERH` (`hrows`, `hK`, `hQ`, `hH`);
+  - `Elkies28.RouteE.ordinaryRows_of_prefix`;
+  - `Elkies28.RouteE.rank_elkies28_of_routeE_unconditional` (`hrows` only;
+    `hgen` discharged by `OAIERH.hgen_routeE_unconditional`);
+  - `Elkies28.RouteE.rank_elkies28_of_prefix` (`hprefix : i.val < 133640 →
+    ordinaryPi (FullData.A.row i) = 0` only).
+- **Remaining single input for the unconditional rank theorem.** The
+  non-scalar prefix `OrdinaryPiOn 0 133640` is being built by the separate
+  line1 session (`proof/NonScalar`, 1336 batches, ~10 h; at 06:00 batches
+  `R043x–R044x` in flight).  Once its `R000000R133640` olean tree exists,
+  `proof/RouteE/FinalAssembly.lean` (to be added) instantiates
+  `rank_elkies28_of_prefix` with
+  `NonScalar.GeneratedAggregates.R000000R133640.ordinaryPiOn_0_133640`.
+  The row hypothesis remains disjoint from the proof of `hgen`.
+- **P4 status.** The 708 / `501264` analytic bound is specific to quadratic
+  class-field extensions (degree 2).  For a degree-`d` abelian extension of
+  `K28Cubic.K` with `log |D_K| < 317`, the same three-point/Phragmen–Lindelöf
+  chain gives `sqrt(T)` growing roughly as `(175 + 78 d + 5)^2 · (1/175 +
+  2/175^2)`, i.e. about `993` (T ~ 986k) for `d = 3`, already beyond the
+  retained coverage cutoff `501264` (first deleted underlying prime 504817).
+  Full integer class-group generation therefore requires a different analytic
+  bound (or larger retained coverage) and remains deferred; it is not needed
+  for the mod-two generation used in the rank 28 endpoint.

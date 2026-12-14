@@ -8,11 +8,14 @@ rank endpoint. It proves neither the analytic input nor the coverage or row-rela
 inputs. It also does not assert integral surjectivity or exactness of the ordinary
 row kernel.
 
-`proof/RouteE/FinalGeneration.lean` then discharges the coverage input with the
-proved theorem `RouteE.Coverage.allSmallPrimeCover`. Its analytic-core endpoints
-still require the scalar input for every quadratic obstruction. Its ERH endpoints
-instead require completed-xi ERH for the base field, the rational field, and every
-selected quadratic field. Neither version proves those analytic hypotheses.
+`proof/RouteE/FinalGeneration.lean` discharges the coverage input with the
+proved theorem `RouteE.Coverage.allSmallPrimeCover`. Its unconditional
+surjectivity endpoint is in `proof/RouteE/OAIERH.lean`
+(`hgen_routeE_unconditional`, `twoSpan_smallPrimeClasses_501264_unconditional`),
+obtained by discharging the completed-xi ERH hypotheses with the ported OpenAI
+theorem `OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine`.
+`FinalGeneration` still exposes the parameterized versions taking `hcore` or
+`hK`, `hQ`, `hH`; those are intermediate endpoints, not the milestone.
 
 The new field `QuadraticObstruction.prime_eq_class` identifies every finite-prime
 value with the embedded quadratic class character. The theorem
@@ -117,19 +120,52 @@ The final theorem has three independent hypotheses:
    theorems. The analytic-core version retains `hcore`; the ERH version retains
    exactly `hrows`, `hK`, `hQ`, and `hH`.
 
-## Verification
+## Final assembly (unconditional rank 28)
 
-The intended single-module check is
+The only remaining external input for the unconditional rank theorem is the
+non-scalar ordinary prefix `OrdinaryPiOn 0 133640` (built by the separate
+line1 session in `NonScalar.GeneratedAggregates.R000000R133640`).  The planned
+terminal module `proof/RouteE/FinalAssembly.lean` imports
+`NonScalar.OrdinaryPiOn` and `NonScalar.GeneratedAggregates.R000000R133640`,
+instantiates `ordinaryPiOn_0_133640`, and feeds it to
+`Elkies28.RouteE.rank_elkies28_of_prefix`:
 
-```powershell
-$env:LEAN_NUM_THREADS = '2'
-lake env lean proof/RouteE/GenerationWiring.lean
+```lean
+theorem rank_elkies28 :
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+  rank_elkies28_of_prefix
+    (fun i hi => ordinaryPiOn_0_133640 i (Nat.zero_le i.val) hi)
 ```
+
+The scalar tail is supplied inside `ordinaryRows_of_prefix` by
+`Elkies28.K28ScalarFactorization.ordinaryPi_A_allScalarRows`.  The non-scalar
+aggregate `R000000R133640` is kernel-built by the line1 Lake build (1336
+batches plus generated aggregates); importing its `.olean`s into this branch
+requires no merge of the 5 GB source tree, and no part of `hgen` depends on
+`hrows`.
+
+## Verification
 
 Every new theorem has an `assert_axioms_only` assertion in its Lean module.
 `RouteE.GenerationSurjectivity`, `RouteE.FinalGeneration`, `RouteE.FinalRank`,
 `RouteE.OAIERH` and `OAI.+` are registered in `K28Proof.globs` in
-`lakefile.toml`.  `GenerationSurjectivity`, `FinalGeneration` and `OAIERH`
-already have compiled `.olean`s (all declarations three-axiom clean);
-`GenerationWiring` and `FinalRank` wait only for the root
-`K28OrdinaryRankGeneration.olean`.
+`lakefile.toml`.
+
+Official Lake builds completed from clean route-trace state:
+
+- `lake build OAI.NumberTheory.ExtendedRiemannHypothesis.Main` — exit 0,
+  20409 jobs;
+- `lake build RouteE.OAIERH` — exit 0, 36707 jobs, all six OAIERH theorems
+  three-axiom clean (`hgen_routeE_unconditional`,
+  `twoSpan_smallPrimeClasses_501264_unconditional`, `entireERHWitness_of_oai`,
+  and the three `completedXiERH_*_of_oai` specializations);
+- `lake build K28OrdinaryRankGeneration` — exit 0, 24677 jobs;
+- `lake build K28ScalarAllIntervals` — exit 0, 21487 jobs;
+- `lake build RouteE.FinalRank` — exit 0, 39993 jobs, 44 s; the five
+  `FinalRank` declarations and `rank_elkies28_of_routeE_input` are all
+  three-axiom clean.
+
+The row input in `GenerationWiring`/`FinalRank` is spelled
+`FullData.A.row i`, definitionally the same matrix row as `FullData.A i`; using
+the same spelling as `K28OrdinaryRankGeneration` avoids expensive matrix-row
+unification inside the rank endpoint.

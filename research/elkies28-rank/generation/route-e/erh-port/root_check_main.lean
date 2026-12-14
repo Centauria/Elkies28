@@ -1,0 +1,3 @@
+import OAI.NumberTheory.ExtendedRiemannHypothesis.Main
+#print axioms OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine
+#print OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine
