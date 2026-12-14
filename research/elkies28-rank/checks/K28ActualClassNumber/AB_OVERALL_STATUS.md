@@ -1,9 +1,9 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `ae3f9f41` (latest code commits include AB14
-`b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, and AB17
-`ae3f9f41`; documentation commits `44e644a3` and `72156973` are also
-present).
+HEAD during this record: `bd170189` (latest code commits include AB14
+`b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
+`ae3f9f41`, and AB18 `bd170189`; documentation commits `44e644a3`,
+`72156973`, `0b1576ff`, and `3d606ea4` are also present).
 
 ## Completed Lean components
 
@@ -114,6 +114,14 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   `K28GlobalIndex/ImplicitCore/STATUS.md`; it is not a Lean proof and the
   dense 64-bit replay overflowed.  The older 15,746 core, exact CRT receipts,
   and strict-bound receipts remain external.
+- `proof/K28AB18KernelAndEquiv.lean` proves, from `hrows` alone, that the
+  kernel of the actual presented map `Presented →+ OrdinaryClassGroup28` has
+  odd cardinality.  Under `hrows` and `classNumber < 2^21`, it further proves
+  surjectivity of the actual presented map, identifies the actual presented
+  two-primary component with the whole ordinary class group, and gives the
+  conditional cardinality decomposition
+  `Nat.card Presented = 2^20 * Nat.card (ker presentedToOrdinary)`.
+  It does not prove that the odd kernel is trivial.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -157,16 +165,16 @@ not produce a practical small certificate; do not claim A6.
   Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
   only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB17 are in their respective research directories.
+Audit files for AB10–AB18 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
 
 ## Coordination update (2026-12-15)
 
-- B (read-only) is at HEAD `52319183`; at the latest checks its
-  `.lake` had no `NonScalar/GeneratedAggregates` olean and the
-  `NonScalar/GeneratedShards` count fluctuated (zero at the latest check),
+- B (read-only) is at HEAD `52319183`; at the latest check its
+  `.lake` had no `NonScalar/GeneratedShards` olean, no
+  `NonScalar/GeneratedAggregates` olean, and no active B shard-build process,
   so the A5 terminal AB9 still cannot be elaborated.  Do not duplicate B's
   shard closure or compete for memory.
 - E (read-only) is at HEAD `94d1bd37` and reports an unconditional mod-two
