@@ -1,0 +1,8 @@
+import K28AB13ClassNumberGeneration
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB13ClassNumberGeneration
+
+#print sig ordinaryPi_surjective_of_raw_relations_and_modTwo_surjective_classNumber
+#print axioms ordinaryPi_surjective_of_raw_relations_and_modTwo_surjective_classNumber
+assert_axioms_only ordinaryPi_surjective_of_raw_relations_and_modTwo_surjective_classNumber
