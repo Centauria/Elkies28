@@ -11,7 +11,8 @@ namespace K28Backward
 
 set_option maxHeartbeats 1000000
 
-/-- The quadratic Kummer character detects odd valuations away from two.
+/-- The quadratic Kummer character forces even valuations whenever inertia
+acts trivially, at an arbitrary finite place.
 
 If the extension above an odd finite place were ramified, normalizing the
 radicand by an even power of a uniformizer produces a square root `β` of a
@@ -21,7 +22,7 @@ theorem even_valuation_of_quadQZChar_inertia_le
     {K : Type} [Field K] [EmbeddedNumberField K]
     {A : New.ClosurePlace} {v : New.FinPlace K}
     (hA : New.IsPlaceOver A v)
-    (h2 : (2 : 𝓞 K) ∉ v.asIdeal) {a : Kˣ}
+    {a : Kˣ}
     (hinertia : New.inertiaGroup Gal(New.Ω/K) A ≤
       New.QZChar.ker (New.quadQZChar a)) :
     Even ((v.valuation K a.val).log) := by
@@ -87,13 +88,29 @@ theorem even_valuation_of_classCharacter
     (hαtop : K⟮α⟯ = ⊤)
     {v : FinPlace K} (h2 : (2 : 𝓞 K) ∉ v.asIdeal) :
     Even ((v.valuation K a.val).log) := by
-  apply even_valuation_of_quadQZChar_inertia_le v.isPlaceOver_placeOver h2
+  apply even_valuation_of_quadQZChar_inertia_le v.isPlaceOver_placeOver
+  rw [← galoisQZOfClassCharacter_eq_quadQZChar hκ2 hα hαtop]
+  exact galoisQZOfClassCharacter_inertia κ v
+
+/-- An ordinary quadratic class character has no ramification at any finite
+place, including the dyadic places.  The ideal after taking half of its
+Kummer radical's divisor need not be principal. -/
+theorem even_valuation_of_classCharacter_all_places
+    {K : Type} [Field K] [EmbeddedNumberField K]
+    {κ : ClassGroup (𝓞 K) →* Multiplicative New.QZ} (hκ2 : κ ^ (2 : ℕ) = 1)
+    {α : classQuadraticH κ} {a : Kˣ}
+    (hα : α ^ (2 : ℕ) = algebraMap K (classQuadraticH κ) a.val)
+    (hαtop : K⟮α⟯ = ⊤) (v : FinPlace K) :
+    Even ((v.valuation K a.val).log) := by
+  apply even_valuation_of_quadQZChar_inertia_le v.isPlaceOver_placeOver
   rw [← galoisQZOfClassCharacter_eq_quadQZChar hκ2 hα hαtop]
   exact galoisQZOfClassCharacter_inertia κ v
 
 #print sig even_valuation_of_quadQZChar_inertia_le
 #print sig even_valuation_of_classCharacter
+#print sig even_valuation_of_classCharacter_all_places
 assert_axioms_only even_valuation_of_quadQZChar_inertia_le
 assert_axioms_only even_valuation_of_classCharacter
+assert_axioms_only even_valuation_of_classCharacter_all_places
 
 end K28Backward

@@ -1,4 +1,4 @@
-# Quadratic support: local odd-place converse
+# Quadratic support: local converse and all-place parity
 
 ## Scope and status
 
@@ -44,3 +44,27 @@ The final build transcript is `lead-registered.stdout.log`.
 The result says nothing beyond its precise local support conclusion. In
 particular it does not assert S-unit membership, principality of the correction
 ideal, ordinary class generation, or rank=28.
+
+## Lead strengthening to all finite places
+
+The old auxiliary `h2` assumption is not used by the inertia-transitivity proof.
+It has therefore been removed from that helper, rather than supplying any
+fictitious non-divisibility witness at dyadic places. The genuine full
+`galoisQZOfClassCharacter_eq_quadQZChar` identity is used explicitly before
+applying `galoisQZOfClassCharacter_inertia`.
+
+The new exported theorem is
+`K28Backward.even_valuation_of_classCharacter_all_places`: the radicand has even
+logarithmic valuation at every finite place. The old odd-place corollary is kept
+for API compatibility. This does not construct the half-ideal or assert that it
+is principal; the class correction remains genuine.
+
+The lead direct repair returned `EVERYWHERE_SUPPORT_REPAIR_RC=0` in 14039.7388 ms,
+with three standard-three-only axiom assertions. The registered build of both
+`K28QuadraticSupport:leanArts` and the actual `K28LocalizedKummerTriviality`
+consumer returned `EVERYWHERE_AND_CONSUMER_RC=0` in 84142.4253 ms, source SHA256
+`420A771A7492B330200E10FD0DC187A9933E404D690154618C866BD0A73BE6AB`.
+The first strengthening attempt forgot to rewrite the inertia proof through the
+full character identity and correctly failed its last axiom assertion; that
+failure was fixed before acceptance. No replay `.txt`, large dependency
+transcript, or compiled artifact is proposed for this documentation commit.

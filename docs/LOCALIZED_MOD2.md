@@ -831,10 +831,20 @@ proves that the ordinary class-character radical has even valuation at every
 finite place outside the dyadic ideals. Both results have independently
 checked standard-three-axiom assertions.
 
+The same inertia argument in fact does not use its stated `h2` hypothesis.
+After independently rechecking the complete Galois--Kummer identity, the generic
+`even_valuation_of_quadQZChar_inertia_le` now accepts an arbitrary finite place;
+`K28Backward.even_valuation_of_classCharacter_all_places` proves even valuation
+of an ordinary quadratic character's radical at **every** finite place, dyadic
+or not. Direct compilation and the named builds of both `K28QuadraticSupport`
+and the actual `K28LocalizedKummerTriviality` consumer succeeded. All three
+strict assertions in the strengthened module use only the standard three
+axioms. The original odd-place corollary remains for API compatibility.
+
 This does not force an S-unit representative: the correction half-ideal and its
 class torsion remain real arithmetic, not a removable denominator or a hidden
-generation hypothesis. Positivity and odd-place parity reduce the obstruction
-to supported Kummer classes, without solving ordinary generation or the final
+generation hypothesis. Positivity and all-place parity do not themselves
+construct a principal correction, solve ordinary generation, or prove the final
 rank theorem.
 
 ### Ordinary prime triviality implies local squareness
