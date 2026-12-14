@@ -1,0 +1,8 @@
+import K28AB21ModTwoGenerationIff
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB21ModTwoGenerationIff
+
+#print sig ordinaryPiModTwo_surjective_iff_range_quotient_odd
+#print axioms ordinaryPiModTwo_surjective_iff_range_quotient_odd
+assert_axioms_only ordinaryPiModTwo_surjective_iff_range_quotient_odd
