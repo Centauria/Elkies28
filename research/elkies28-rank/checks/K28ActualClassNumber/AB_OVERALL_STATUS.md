@@ -1,0 +1,156 @@
+# Direction A status (local/k28-odd-primary-index)
+
+HEAD during this record: `0a375812`.
+
+## Completed Lean components
+
+### A1 / AB3: actual mod-two relation kernel
+
+`proof/K28AB3ModTwoExact.lean` proves, from the actual all-row relation
+`hrows` alone:
+
+- `fullDataModTwoRelations_le_ker_of_raw_relations`
+- `ordinary_modTwo_range_finrank_eq_twenty_of_raw_relations`
+- `ordinary_modTwo_kernel_finrank_eq_92618_of_raw_relations`
+- `fullDataModTwoRelations_eq_ker_of_raw_relations`
+- `modTwoQuotientEquivRange_of_raw_relations`
+
+The proof combines `hrows`, the actual mod-two rank lower bound
+`Elkies28.FinalProof.rank_ge_92618`, AB1's range dimension `20`, and
+rank-nullity.  No `hpi`, `hgen`, integral kernel exactness, class number, or
+global-index input is used.  Audit: `AB3ModTwoExact/Audit.lean`.
+
+### A2 / AB4: actual two-primary splitting
+
+`proof/K28AB4TwoPrimarySplit.lean` proves, from `hrows` alone:
+
+- `range_twoPrimaryModTwo_eq_range_ordinaryPiModTwo_of_raw_relations`
+- `twoPrimaryModTwo_injective`
+- `twoPrimaryToOrdinary_injective`
+- `ordinaryTwoPrimaryMap_injective`
+- `exists_leftInverse_twoPrimaryToOrdinary`
+- `twoPrimaryRetraction` and `twoPrimaryRetraction_leftInverse`
+- `twoPrimarySplit : OrdinaryClassGroup28 ≃+ P_(2) × ker(retraction)`
+- `ordinaryTwoPrimarySplit : OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2) × ker(retraction)`
+
+Audit: `AB4TwoPrimarySplit/Audit.lean`.
+
+### A3 / AB5: ordinary two-primary structure under mod-two generation
+
+`proof/K28AB5ModTwoGeneration.lean` proves, from `hrows` and
+`hgen : Surjective (ordinaryPiModTwo ordinaryPrime)`:
+
+- `ordinary_twoRank_eq_twenty_of_raw_relations_and_modTwo_surjective`
+- `hiddenDim_eq_zero_of_raw_relations_and_modTwo_surjective`
+- `ordinaryTwoPrimaryMap_surjective_of_raw_relations_and_modTwo_surjective`
+- `ordinary_twoPrimary_exp_two_of_raw_relations_and_modTwo_surjective`
+- `ordinary_twoPrimary_card_of_raw_relations_and_modTwo_surjective`
+- `ordinary_twoPrimary_equiv_of_raw_relations_and_modTwo_surjective`
+- `ordinary_classNumber_factorization_two_of_raw_relations_and_modTwo_surjective`
+- `ordinary_classNumber_two_pow_dvd_of_raw_relations_and_modTwo_surjective`
+- `ordinary_classNumber_not_two_pow_succ_dvd_of_raw_relations_and_modTwo_surjective`
+
+No `hpi` is used.  Audit: `AB5ModTwoGeneration/Audit.lean`.
+
+### A4 / AB6: integral kernel from the presented cardinality
+
+`proof/K28AB6IntegralKernel.lean` proves, from `hrows` and
+`hcard : Nat.card Presented = 2 ^ 20`:
+
+- `fullMatrixRelations_eq_ker_of_raw_relations_and_presented_card`
+- `exists_odd_nsmul_mem_fullMatrixRelations_of_mem_ker` (with
+  `d = ordCompl[2] (Nat.card Presented)`)
+
+No `hpi`, `hgen`, or class-number equality is used.  Audit:
+`AB6IntegralKernel/Audit.lean`.
+
+### A5 / AB7–AB9: bridge to the accepted non-scalar aggregate
+
+- `proof/K28AB7AggregateRows.lean` is verified: it imports
+  `NonScalar.OrdinaryPiOn` and `K28ScalarAllIntervals` and proves
+  `ordinaryRows_all_of_aggregate (hfull) : ∀ i, ordinaryPi (FullData.A i) = 0`.
+  This source was elaborated fresh and independently audited.
+- `proof/K28AB8AggregateConsumer.lean` is verified as a parameterized
+  consumer: every public theorem takes
+  `(hfull : Elkies28.NonScalar.OrdinaryPiOn 0 133640)` explicitly; 22 raw
+  axiom checks are all standard.
+- `proof/K28AB9AggregateTerminal.lean` is written as the minimal terminal
+  consumer importing
+  `NonScalar.GeneratedAggregates.R000000R133640` and aliasing the
+  unconditional versions of AB3–AB6 and AB5.  It is **not yet verified**
+  because no `NonScalar.GeneratedAggregates.R000000R133640.olean` exists
+  under `D:\Spaces\Lean`; B was still building shard oleans (322 at the last
+  check).  The terminal file must be elaborated and raw-audited only after
+  that real olean exists.  No hrows or aggregate theorem is postulated.
+
+### A6: global index and odd-primary interfaces
+
+- `proof/K28PresentedIntegerCard.lean` (committed `99df8398`) proves the
+  generic kernel bridge from an actual `IntegerColumnEvidence` and supplies
+  sharded sparse-column/`SumPage` checking lemmas.
+- `proof/K28SelectedMinorCard.lean` (committed `240e8eeb`) proves
+  `presented_card_of_selected_minor_lt_two_pow_21` and the exact-cardinality
+  variant; caveat: full unit-pivot reduction produces unimodular row
+  combinations, not necessarily an original selected minor.
+- `proof/K28AB11ExponentTwo.lean` characterizes
+  `Nat.card Presented = 2^20` by every double lying in `fullMatrixRelations`,
+  and gives a right-inverse interface.
+- `proof/K28AB12PowerAnnihilator.lean` proves
+  `Nat.card Presented = 2^20 * m` with `m` odd, power-of-two right-inverse
+  equivalences, and the `hrows + hcard` equivalence between class number
+  `2^20` and integral ordinary generation.
+- `proof/K28AB16PresentationValuation.lean` proves unconditionally
+  `(Nat.card Presented).factorization 2 = 20`,
+  `2^20 ∣ Nat.card Presented`,
+  `¬ 2^21 ∣ Nat.card Presented`, and
+  `Nat.card Presented < 2^21 ↔ Nat.card Presented = 2^20`.
+
+Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
+equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
+a strict selected-minor determinant bound).  External arithmetic reports
+contain the numerical evidence (840 MB primitive q table, selected 92,638
+square minor with 76,892 unit pivots, 15,746 core, external strict bound
+`0 < |det B|/d < 2^21`, modular determinant receipts), but none of these is
+formalized in Lean.  Full unit-pivot probes on the full/augmented matrix did
+not produce a practical small certificate; do not claim A6.
+
+### A7: conditional ordinary class number and generation
+
+- `proof/K28AB10ClassNumber.lean`:
+  - under `hrows + hcard + hpi`: `Presented ≃+ (Fin 20 → ZMod 2)`,
+    `OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2)`,
+    `Nat.card OrdinaryClassGroup28 = 2^20`, and
+    `NumberField.classNumber K28Cubic.K = 2^20`;
+  - under `hrows + hgen`: the actual retraction kernel has odd order and
+    `classNumber = 2^20 * m` with `m` odd.
+- `proof/K28AB13ClassNumberGeneration.lean`:
+  `hrows + hgen + classNumber = 2^20` implies actual integral generation
+  `Function.Surjective ordinaryPi`.
+- `proof/K28AB14ClassNumberUpper.lean`:
+  `classNumber < 2^21` implies `classNumber = 2^20` (unconditional lower bound
+  `2^20 ∣ classNumber`), and under `hrows + hgen` implies integral
+  generation.
+- `proof/K28AB15ClassGroupStructure.lean`:
+  `hrows + classNumber = 2^20` already yields
+  `OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2)`; combined with AB14 this also
+  holds under `hrows + hgen + classNumber < 2^21`.
+
+Audit files for AB10–AB16 are in their respective research directories.
+Every listed terminal declaration was checked with `#print sig`,
+`#print axioms`, and `assert_axioms_only`; all show only
+`propext`, `Classical.choice`, `Quot.sound`.
+
+## Remaining global gaps
+
+1. A5 terminal: verify AB9 after the accepted aggregate olean and its closure
+   exist; do not fake the aggregate theorem.
+2. A6: produce a kernel-checkable global-index certificate (or equivalent
+   right-inverse/selected-minor bound) proving
+   `Nat.card Presented = 2^20`.
+3. A7: obtain `hgen` (or `hpi` and `hcard`) and the class-number upper bound
+   `classNumber < 2^21` from the parallel analytic/generation work; only then
+   do AB14/AB15 turn them into unconditional ordinary class number and
+   structure.
+
+All source updates from this work are local commits on
+`local/k28-odd-primary-index`; no remote push was made.
