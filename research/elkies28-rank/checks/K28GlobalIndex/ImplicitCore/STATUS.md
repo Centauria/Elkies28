@@ -54,6 +54,14 @@ hypotheses of `K28SelectedMinorCard` cannot be applied directly to the
   `value -4564955021864020235 factor 1 src 5073478522214723200`), exit 3,
   peak 7,402,377,216 bytes, 10.719 s.  A wider-integer or sparse-bigint
   replay is needed to complete this experiment.
+- `.scratch/k28-inact-i128-01/replay_i128.cpp` replayed the same tape with
+  128-bit entries.  It completed in 11.309 s with peak 14,793,797,632 bytes,
+  recording `pivots=82684 hides=9954 adds=477735 hidden_cols=9954
+  residual_rows=9954`.  The residual 9,954 x 9,954 hidden block has
+  98,953,980 nonzeros, 25,054 entries equal to ±1, 49,473,255 even entries,
+  no all-even row, minimum row nnz 2, maximum row nnz 9,954, average row
+  nnz 9,941.13, and maximum absolute bit length 81.  It is nearly dense;
+  no further elimination has been run.
 - The earlier external `K28CRT` reports use the same 9,954 x 9,954 literal
   core (`ExactBlockedDet.cpp:literal_minor`, `FLINT_REPLAY.md`): core bytes
   `396,328,488 = 24 + 4*9954^2`, rank 9,954, 1,381 20-bit odd primes.  The
@@ -65,8 +73,9 @@ hypotheses of `K28SelectedMinorCard` cannot be applied directly to the
 
 ## Next steps
 
-1. Complete an int128 or sparse-bigint replay of the implicit core to
-   determine coefficient growth and the exact pivot/seed ordering.
+1. The int128 replay of the implicit core is complete; coefficient growth and
+   pivot/seed ordering are recorded above.  A sparse-bigint replay would only
+   be needed if further elimination of the dense 9,954-square block is tried.
 2. Only if the resulting certificate size is manageable, design a compact
    Lean checker; do not start a monolithic 840 MB `Metadata.lean` build.
 3. Keep the existing verified bridges and avoid claiming A6 from these
