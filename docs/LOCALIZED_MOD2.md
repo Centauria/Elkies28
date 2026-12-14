@@ -1293,3 +1293,36 @@ ordinary quadratic character associated to a short unit. Nor does
 `shortUnit : Kˣ` automatically supply algebraic-ring unit positivity, support,
 principal half-ideal, ordinary generation, or δ=0. The remaining 19 rows and
 those class-character inputs remain open alongside the original rank goal.
+
+### Exact positivity classification of the 22 short candidates
+
+`proof/K28ShortUnitPositivity.lean` now proves the sign of each displayed short
+field unit at every real embedding of the actual K28 cubic field. The complete
+classifier is
+
+```text
+New.IsTotallyPositive (shortUnit i : K28Cubic.K) ↔ i ∈ positiveShortIndices
+```
+
+where `positiveShortIndices = [0,1,2,3,5,6,7,8,12,13,14,15,17,18]`. The other
+eight indices, `[4,9,10,11,16,19,20,21]`, are proved not to be totally positive.
+Thus these negative cases are genuine exclusions for the displayed positive
+representatives, not just a missing numerical sign certificate. This does not
+exclude a different radical representative for an unrelated character.
+
+The proof uses the exact three-real-root classification and frozen integer
+brackets already proved in `K28KummerTotalPositivity.lean`, not a floating-point
+oracle. It evaluates the actual second integral generator
+`(theta^2-k*theta-2*xiD)/c1` and every short-element value, then controls the
+quadratic numerator on each interval by an exact Taylor estimate. The literals
+are discharged inside Lean. The complete eight exported/sign lemma assertions
+use only `propext`, `Classical.choice`, and `Quot.sound`; the direct `-j1` and
+registered `K28ShortUnitPositivity:leanArts` builds returned zero before this
+component was packaged. The detailed proof and boundary record is at
+`research/elkies28-rank/generation/short-unit-real-signs/README.md`.
+
+The previous numerically discovered rank 14 for the positive-column restriction
+of the literal residue detection matrix is still external discovery, not a
+Lean class-group theorem. Positivity does not supply finite-place support, a
+principal correction ideal, all twenty retained local-square rows, or the
+ordinary mod-two generation needed by the original rank=28 target.
