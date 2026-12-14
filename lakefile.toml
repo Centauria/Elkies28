@@ -6657,6 +6657,8 @@ globs = [
   "K28ClassTwoTorsionCharacters",
   "K28ModularFieldEmbedding",
   "K28ModularUnitStep",
+  "K28PrimitiveModularSupport",
+  "K28PrimitiveModP1000000007",
   "K28LocalResidueCharacter",
   "K28DatumRawResidue",
   "K28RawPrincipalUnit",
