@@ -1,0 +1,16 @@
+import K28AB20OddCokernel
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB20OddCokernel
+
+#print sig presentedToOrdinary_range_quotient_odd
+#print sig presented_card_mul_range_quotient_card_eq_class_card_mul_ker_card
+#print sig presentedToOrdinary_ker_and_range_quotient_odd
+
+#print axioms presentedToOrdinary_range_quotient_odd
+#print axioms presented_card_mul_range_quotient_card_eq_class_card_mul_ker_card
+#print axioms presentedToOrdinary_ker_and_range_quotient_odd
+
+assert_axioms_only presentedToOrdinary_range_quotient_odd
+  presented_card_mul_range_quotient_card_eq_class_card_mul_ker_card
+  presentedToOrdinary_ker_and_range_quotient_odd

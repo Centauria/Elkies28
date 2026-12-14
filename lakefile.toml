@@ -6633,6 +6633,7 @@ globs = [
   "K28AB17UpperBoundEndpoint",
   "K28AB18KernelAndEquiv",
   "K28AB19ConditionalEquiv",
+  "K28AB20OddCokernel",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",
