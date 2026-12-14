@@ -6675,6 +6675,7 @@ globs = [
   "K28QuadraticFixedField",
   "K28QuadraticFactorization",
   "K28QuadraticFrobenius",
+  "K28QuadraticIdealCorrection",
   "K28QuadraticInfinity",
   "K28QuadraticLocalSquare",
   "K28QuadraticPositivity",

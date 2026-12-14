@@ -53,8 +53,10 @@ flowchart TD
   TwentySevenCases["已证：二十七个真certified选行局部化关系（仅有限例）"]:::done
   OrdGen["未证：真实ordinaryPiModTwo ordinaryPrime满射"]:::todo
   KummerBridge["已证：普通类特征 ↔ 显式Kummer根与整个Galois特征等式"]:::done
-  KummerSupport["未证：Kummer根的单位/类修正；不能偷降为S-unit"]:::conditional
+  KummerSupport["未证：半理想主性与单位修正；不能偷降为S-unit"]:::conditional
   KummerAllPlace["已证：ordinary Kummer根在所有有限位的log valuation均为偶数；不蕴含半理想主性"]:::done
+  IdealCorrection["已证：(a)=真实分式理想J²且[J]²=1（普通类二阶）；未证J主理想"]:::done
+  KummerAllPlace --> IdealCorrection --> KummerSupport
   KummerBridge --> KummerAllPlace --> KummerSupport -. "尚未得到全局生成" .-> OrdGen
   KummerBridge --> KummerSupport
   KummerTriviality["已证：ker Phi=底 ↔ 指定支持根式在小位/retained局部平方蕴含全局平方"]:::done

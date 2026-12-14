@@ -847,6 +847,28 @@ generation hypothesis. Positivity and all-place parity do not themselves
 construct a principal correction, solve ordinary generation, or prove the final
 rank theorem.
 
+### Genuine half-ideal and two-torsion correction
+
+The newly verified
+[proof/K28QuadraticIdealCorrection.lean](../proof/K28QuadraticIdealCorrection.lean)
+completes the next algebraic step. For an ordinary quadratic class character
+and its Kummer radical, including the dyadic places, the theorem
+`Elkies28.K28QuadraticIdealCorrection.exists_twoTorsion_correction_of_classCharacter`
+constructs an actual invertible fractional ideal `J` with
+`(a) = J²` and `(ClassGroup.mk K J)² = 1`. It uses the real
+`FractionalIdeal.factorization` equivalence, including its
+`Multiplicative (HeightOneSpectrum R →₀ ℤ)` codomain, rather than merely
+looking at a principal-ideal relation or a signed exponent vector.
+
+This does **not** assert that `J` is principal. The existing
+`K28ClassTwoTorsionBridge.principal_iff_unitTimesFieldSquare_of_spanSingleton_eq_sq`
+is the separate bridge to a unit times a field square when that arithmetic
+condition is actually supplied. The module was checked both directly and by
+the registered `K28QuadraticIdealCorrection:leanArts` build; all three strict
+axiom assertions contain only `propext`, `Classical.choice`, and `Quot.sound`.
+The remaining ordinary class/unit representatives and generation problem are
+unchanged, as is the incomplete certified non-scalar row family.
+
 ### Ordinary prime triviality implies local squareness
 
 [proof/K28QuadraticLocalSquare.lean](../proof/K28QuadraticLocalSquare.lean)
