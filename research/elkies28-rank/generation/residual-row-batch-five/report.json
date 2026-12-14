@@ -1,0 +1,442 @@
+{
+  "schema": "elkies28.localized-residual-row-batch-five.result.v1",
+  "status": "compiled-and-audited",
+  "scope": "four nonscalar local-relation components only; not an Elkies28 rank or generation theorem",
+  "sourceMatchesLatestSuccessfulReceipt": true,
+  "all twelve results exactly axiom-audited": true,
+  "requestedResults": [
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source125816.localizedResidualRow125816",
+      "residualSlot": 37,
+      "sourceRow": 125816,
+      "certifiedPosition": 83455,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source125816.certifiedRow_83455",
+      "residualSlot": 37,
+      "sourceRow": 125816,
+      "certifiedPosition": 83455,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source125816.localizedResidualRow125816_at_certifiedIndex",
+      "residualSlot": 37,
+      "sourceRow": 125816,
+      "certifiedPosition": 83455,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source31132.localizedResidualRow31132",
+      "residualSlot": 38,
+      "sourceRow": 31132,
+      "certifiedPosition": 83456,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source31132.certifiedRow_83456",
+      "residualSlot": 38,
+      "sourceRow": 31132,
+      "certifiedPosition": 83456,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source31132.localizedResidualRow31132_at_certifiedIndex",
+      "residualSlot": 38,
+      "sourceRow": 31132,
+      "certifiedPosition": 83456,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source94637.localizedResidualRow94637",
+      "residualSlot": 39,
+      "sourceRow": 94637,
+      "certifiedPosition": 83457,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source94637.certifiedRow_83457",
+      "residualSlot": 39,
+      "sourceRow": 94637,
+      "certifiedPosition": 83457,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source94637.localizedResidualRow94637_at_certifiedIndex",
+      "residualSlot": 39,
+      "sourceRow": 94637,
+      "certifiedPosition": 83457,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source111209.localizedResidualRow111209",
+      "residualSlot": 40,
+      "sourceRow": 111209,
+      "certifiedPosition": 83458,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source111209.certifiedRow_83458",
+      "residualSlot": 40,
+      "sourceRow": 111209,
+      "certifiedPosition": 83458,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    },
+    {
+      "name": "Elkies28.K28ResidualRowBatchFive.Source111209.localizedResidualRow111209_at_certifiedIndex",
+      "residualSlot": 40,
+      "sourceRow": 111209,
+      "certifiedPosition": 83458,
+      "sourceDeclarationPresent": true,
+      "assertAxiomsOnlyPresent": true,
+      "expectedExactAxioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "compilerAxiomCheckExact": true,
+      "printAxiomsExact": true,
+      "compilerSignatureFound": true
+    }
+  ],
+  "attempts": [
+    {
+      "schema": "elkies28.localized-residual-row-batch-five.compiler-attempt.v1",
+      "attempt": 1,
+      "command": [
+        "C:\\Users\\centa\\.elan\\bin\\lake.EXE",
+        "env",
+        "lean",
+        "-j1",
+        "-o",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\K28ResidualRowBatchFive.olean",
+        "-i",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\K28ResidualRowBatchFive.ilean",
+        "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchFive.lean"
+      ],
+      "displayCommand": "lake env lean -j1 -o research/elkies28-rank/generation/residual-row-batch-five/K28ResidualRowBatchFive.olean -i research/elkies28-rank/generation/residual-row-batch-five/K28ResidualRowBatchFive.ilean proof/K28ResidualRowBatchFive.lean",
+      "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+      "startedUtc": "2026-12-14T00:53:41.473969+00:00",
+      "endedUtc": "2026-12-14T00:57:55.322414+00:00",
+      "elapsedSeconds": 253.84757230000105,
+      "wallLimitSeconds": 720,
+      "timedOut": false,
+      "returnCode": 0,
+      "source": "D:\\Spaces\\Lean\\Elkies28-line1\\proof\\K28ResidualRowBatchFive.lean",
+      "sourceSha256Before": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+      "sourceSha256After": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+      "sourceUnchangedDuringAttempt": true,
+      "stdout": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\attempt1.stdout.log",
+      "stdoutSha256": "338c8d4232b68dd31c204e8245d01b35b5b4b1dab815fc15ad9cd992e6ef9a91",
+      "stderr": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\attempt1.stderr.log",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\K28ResidualRowBatchFive.olean",
+      "oleanExists": true,
+      "oleanSha256": "8774d434f0b127f6c88d7ad79c8cb40a6edcd23f4fae64012e6798c342455470",
+      "oleanBytes": 13234552,
+      "ilean": "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\K28ResidualRowBatchFive.ilean",
+      "ileanExists": true,
+      "ileanSha256": "669058edbb1996c69b6ae403c4c601be05a5e8f5e37169c3bcb541d8ec15f4d6",
+      "ileanBytes": 351109,
+      "singleThreadOption": "-j1",
+      "wholeFileAttemptLimit": 2,
+      "noConcurrentSourceEditByRunner": true
+    }
+  ],
+  "wholeFileAttemptLimit": 2,
+  "wholeFileAttemptsConsumed": 1,
+  "recordsValidation": [
+    {
+      "sourceRow": 125816,
+      "residualIndex": 37,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 11,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 31132,
+      "residualIndex": 38,
+      "accepted": true,
+      "rawEntries": 20,
+      "selectedDatumArithmeticChecks": 12,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 94637,
+      "residualIndex": 39,
+      "accepted": true,
+      "rawEntries": 23,
+      "selectedDatumArithmeticChecks": 14,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    },
+    {
+      "sourceRow": 111209,
+      "residualIndex": 40,
+      "accepted": true,
+      "rawEntries": 21,
+      "selectedDatumArithmeticChecks": 11,
+      "allNormFactorsPrime": true,
+      "signedNormEqualsSignTimesProductTimesCofactor": true,
+      "rawCsrDatumAndSmallLiteralReplay": true
+    }
+  ],
+  "allAlgebraicNormSigns": {
+    "125816": -1,
+    "31132": 1,
+    "94637": -1,
+    "111209": -1
+  },
+  "externalDataSource": "research/elkies28-rank/generation/residual-row-batch-five/accepted.json",
+  "externalDataDistinctFromLeanProof": true,
+  "finiteExponentsAggregateRequired": true,
+  "nonInjectiveSelectedFibrePresent": false,
+  "generationReplay": {
+    "schema": "elkies28.localized-residual-row-batch-five.generate-replay.v1",
+    "command": [
+      "C:\\Users\\centa\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+      "-B",
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\generate.py",
+      "--check"
+    ],
+    "displayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-five/generate.py --check",
+    "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+    "startedUtc": "2026-12-14T00:58:14.086929+00:00",
+    "endedUtc": "2026-12-14T00:58:14.349712+00:00",
+    "elapsedSeconds": 0.26307249999808846,
+    "wallLimitSeconds": 120,
+    "timedOut": false,
+    "returnCode": 0,
+    "sourceSha256Before": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+    "sourceSha256After": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+    "sourceUnchangedDuringReplay": true,
+    "stdoutSha256": "ff15e89ff44e09003770fb325896941afec00067d03aeab3797749b765fb5cfa",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "passed": true
+  },
+  "discoveryReplay": {
+    "schema": "elkies28.localized-residual-row-batch-five.discover-replay.v1",
+    "command": [
+      "C:\\Users\\centa\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+      "-B",
+      "D:\\Spaces\\Lean\\Elkies28-line1\\research\\elkies28-rank\\generation\\residual-row-batch-five\\discover.py",
+      "--check"
+    ],
+    "displayCommand": "python -B research/elkies28-rank/generation/residual-row-batch-five/discover.py --check",
+    "workingDirectory": "D:\\Spaces\\Lean\\Elkies28-line1",
+    "startedUtc": "2026-12-14T00:58:14.353712+00:00",
+    "endedUtc": "2026-12-14T00:58:14.647828+00:00",
+    "elapsedSeconds": 0.29418870000517927,
+    "wallLimitSeconds": 120,
+    "timedOut": false,
+    "returnCode": 0,
+    "sourceSha256Before": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+    "sourceSha256After": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+    "sourceUnchangedDuringReplay": true,
+    "stdoutSha256": "9f5b77a2a80e58064113275a49fa00911278e19afee2e14bdf72acdfd96a4e64",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "passed": true
+  },
+  "preflightAttempt1": {
+    "recordedLocal": "2026-12-14T08:53:41.3413665+08:00",
+    "activeProverCount": 0,
+    "activeProvers": [],
+    "freePhysicalMiB": 73578.2,
+    "totalPhysicalMiB": 95848.4,
+    "freeVirtualMiB": 295465.0,
+    "totalVirtualMiB": 329320.4
+  },
+  "hashes": {
+    "proof/K28ResidualRowBatchFive.lean": {
+      "sha256": "94989621df4ce15b43781e87ba9a28a023e524bae799819aa1a45fd9e41fd4f6",
+      "bytes": 71791
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/summarize.py": {
+      "sha256": "f3459d9a814a73d430e25c8157bff3777ff950fbaa874da63336e8f93854c06b",
+      "bytes": 12191
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/discover.py": {
+      "sha256": "46c48f1198a9960fd976cb661572018a4cbc1ef2d639af6eb106353adc5f1707",
+      "bytes": 8172
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/generate.py": {
+      "sha256": "0f8417cd6b1c2edbd6d9d037137fa176e512593815b5726e3d10a86f9c2a4677",
+      "bytes": 13489
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/run_lean.py": {
+      "sha256": "ce03eab74902e9db9bb6ada1f4c57593b8795af0b20d1721df97d310f86ac92a",
+      "bytes": 4245
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/targets.json": {
+      "sha256": "e91e0076d1dcbabae6db4c224e5b6c442905248ec3831b4e978b6d3b03095679",
+      "bytes": 55487
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/validation.json": {
+      "sha256": "ec8d2665ae7e11431621ee18e88ff901bcabca81a9f0fe566cbb1437698c041e",
+      "bytes": 14786
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/discovery.json": {
+      "sha256": "62fd523e0660363a97598752121ad2d32ce384c56e5ee40064bda6832d313d48",
+      "bytes": 27133
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/accepted.json": {
+      "sha256": "b5b8c9f1764364b813b9aacd82d717e14a9aa42987985b9258ff766a7ba549ff",
+      "bytes": 286357
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/preflight-attempt1.json": {
+      "sha256": "58b589902915e88b581bb38525a7e734159d270ca69473d65ae350a4f8bf6731",
+      "bytes": 239
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/K28ResidualRowBatchFive.olean": {
+      "sha256": "8774d434f0b127f6c88d7ad79c8cb40a6edcd23f4fae64012e6798c342455470",
+      "bytes": 13234552
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/K28ResidualRowBatchFive.ilean": {
+      "sha256": "669058edbb1996c69b6ae403c4c601be05a5e8f5e37169c3bcb541d8ec15f4d6",
+      "bytes": 351109
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/generate.replay.stdout.log": {
+      "sha256": "ff15e89ff44e09003770fb325896941afec00067d03aeab3797749b765fb5cfa",
+      "bytes": 836
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/generate.replay.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/generate.replay.result.json": {
+      "sha256": "6cd0d3197a6cf57f4b7082a7ba3087095cbb4d62672ad2ca6499d95db244c07e",
+      "bytes": 1152
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/discover.replay.stdout.log": {
+      "sha256": "9f5b77a2a80e58064113275a49fa00911278e19afee2e14bdf72acdfd96a4e64",
+      "bytes": 520
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/discover.replay.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/discover.replay.result.json": {
+      "sha256": "ff2504e535e26cc7dec5d309ff3b9b45bd4c4c78a9cc88f8629aabc0637bd805",
+      "bytes": 1152
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/attempt1.result.json": {
+      "sha256": "dc46d2d60310347b1403805d7d1067ce38678573cdb23e7ea8c7e6d666817768",
+      "bytes": 2517
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/attempt1.stdout.log": {
+      "sha256": "338c8d4232b68dd31c204e8245d01b35b5b4b1dab815fc15ad9cd992e6ef9a91",
+      "bytes": 4870
+    },
+    "research/elkies28-rank/generation/residual-row-batch-five/attempt1.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  },
+  "replayCommands": [
+    "python -B research/elkies28-rank/generation/residual-row-batch-five/generate.py --check",
+    "python -B research/elkies28-rank/generation/residual-row-batch-five/discover.py --check"
+  ],
+  "compilerCommand": "lake env lean -j1 -o research/elkies28-rank/generation/residual-row-batch-five/K28ResidualRowBatchFive.olean -i research/elkies28-rank/generation/residual-row-batch-five/K28ResidualRowBatchFive.ilean proof/K28ResidualRowBatchFive.lean",
+  "remainingMathematicalFailure": null
+}

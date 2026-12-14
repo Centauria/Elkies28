@@ -581,6 +581,49 @@ replay returned 0 in 27063 ms with source SHA-256
 All three wrapper assertions passed. This is twenty-three specific positions,
 not completion of the certified family and not a modulo-square generation proof.
 
+## Batch five and twenty-seven explicitly proved positions
+
+Four additional genuine localized equations are found in
+[proof/K28ResidualRowBatchFive.lean](../proof/K28ResidualRowBatchFive.lean):
+`125816 ↦ 83455` from residual slot 37, `31132 ↦ 83456` from slot 38,
+`94637 ↦ 83457` from slot 39, and `111209 ↦ 83458` from slot 40.
+The source-to-certificate identities are checked by the Lean kernel from the
+literal packed residual data. Every source is explicitly proved to be below
+the non-scalar cutoff 133640.
+
+The respective CSR-entry / selected-root / small-prime-entry counts are
+21/11/10, 20/12/8, 23/14/9 and 21/11/10. Algebraic norm signs are −, +, − and
+−. Each raw source entry is covered: every selected entry has a genuine
+`rawData`/`ofDatum` identity, and every remaining nonzero coordinate has an
+actual rational prime below certificate in `SmallNine`. This includes
+non-scalar coordinates outside the retained projection; their localized
+vanishing is not inferred by deleting a column or asserting principal ideals
+to have trivial classes.
+
+Each row's finite family of selected prime ideals is proved injective using
+distinct rational absolute norms. The aggregate parity uses `finiteExponents`
+with `Finsupp.mapDomain` before reduction modulo two, not an assumption of
+global `rawPrime` injectivity. The complete signed norms, positive absolute
+ideal norms, root congruences, norm factorizations and actual selected
+raw-prime identities are certified in Lean. The external
+`generate.py --check` independently rebuilt identical source bytes with
+Python 3.12.14, but is not used as a mathematical proof.
+
+The lead's independent whole-file compilation returned 0 in 249585.523 ms,
+with unchanged source SHA-256
+`94989621DF4CE15B43781E87BA9A28A023E524BAE799819AA1A45FD9E41FD4F6`.
+All twelve exported direct/bridge/transported results passed their explicit
+axiom assertions. Direct and transported relation statements use
+`[propext, Classical.choice, Quot.sound]`; literal numerical bridges use
+`[propext, Quot.sound]`.
+
+[proof/K28PilotTwentySevenRows.lean](../proof/K28PilotTwentySevenRows.lean)
+restricts its conclusions to exactly the 23 earlier certified positions
+followed by these four. This is genuine arithmetic progress for B4, but not
+the full certified non-scalar family, ordinary modulo-square generation, or a
+vanishing evaluation kernel. The remaining global arithmetic inputs are
+unchanged.
+
 ## Root-certificate structural transport and a bounded raw lookup
 
 The new module [proof/K28RootDatumAdapter.lean](../proof/K28RootDatumAdapter.lean)
