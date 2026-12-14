@@ -1,0 +1,24 @@
+import K28AB16PresentationValuation
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB16PresentationValuation
+
+#print sig presented_card_factorization_two
+#print axioms presented_card_factorization_two
+assert_axioms_only presented_card_factorization_two
+
+#print sig presented_card_two_pow_dvd
+#print axioms presented_card_two_pow_dvd
+assert_axioms_only presented_card_two_pow_dvd
+
+#print sig presented_card_not_two_pow_succ_dvd
+#print axioms presented_card_not_two_pow_succ_dvd
+assert_axioms_only presented_card_not_two_pow_succ_dvd
+
+#print sig presented_card_eq_two_pow_twenty_of_lt_two_pow_succ
+#print axioms presented_card_eq_two_pow_twenty_of_lt_two_pow_succ
+assert_axioms_only presented_card_eq_two_pow_twenty_of_lt_two_pow_succ
+
+#print sig presented_card_lt_two_pow_succ_iff
+#print axioms presented_card_lt_two_pow_succ_iff
+assert_axioms_only presented_card_lt_two_pow_succ_iff
