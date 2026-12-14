@@ -1,6 +1,6 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `0a375812`.
+HEAD during this record: `6bcc429e` (latest code commits include AB14 `b09ebcf1`, AB15 `e8edbe4e`, AB16 `0a375812`).
 
 ## Completed Lean components
 
@@ -140,6 +140,22 @@ Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
 
+## Coordination update (2026-12-15)
+
+- B (read-only) is at HEAD `52319183`; its `.lake` contained 322
+  `NonScalar/GeneratedShards` oleans and no
+  `NonScalar/GeneratedAggregates` olean, so the A5 terminal AB9 still cannot
+  be elaborated.  B is still building the shard closure; do not duplicate it.
+- E (read-only) is at HEAD `94d1bd37` and reports an unconditional mod-two
+  generation theorem `Elkies28.RouteE.OAIERH.hgen_routeE_unconditional`
+  (all six declarations reported standard-axiom audited in E's tree).  This
+  result is not merged into A and no E source was modified or imported by
+  committed A modules.  If public integration later supplies it, then
+  `K28HiddenDimension.hiddenDim_eq_zero_of_surjective` makes `hiddenDim = 0`
+  unconditional and removes the `hgen` premises from AB5/AB10/AB13/AB15.
+  It does **not** supply A5's `hrows` or A7's numerical
+  `classNumber < 2^21` (or `hcard`/`hpi`), so A6/A7 remain open.
+
 ## Remaining global gaps
 
 1. A5 terminal: verify AB9 after the accepted aggregate olean and its closure
@@ -147,8 +163,8 @@ Every listed terminal declaration was checked with `#print sig`,
 2. A6: produce a kernel-checkable global-index certificate (or equivalent
    right-inverse/selected-minor bound) proving
    `Nat.card Presented = 2^20`.
-3. A7: obtain `hgen` (or `hpi` and `hcard`) and the class-number upper bound
-   `classNumber < 2^21` from the parallel analytic/generation work; only then
+3. A7: obtain the class-number upper bound `classNumber < 2^21` (or `hpi` and
+   `hcard`) and the still-unmerged `hgen`/`hrows` public integration; only then
    do AB14/AB15 turn them into unconditional ordinary class number and
    structure.
 
