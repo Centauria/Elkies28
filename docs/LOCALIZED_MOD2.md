@@ -1326,3 +1326,42 @@ of the literal residue detection matrix is still external discovery, not a
 Lean class-group theorem. Positivity does not supply finite-place support, a
 principal correction ideal, all twenty retained local-square rows, or the
 ordinary mod-two generation needed by the original rank=28 target.
+
+### Pending-work checkpoint before the revised three-direction plan
+
+The short-unit positivity component is committed at `9b7b277c`, with its
+complete real-sign classifier, named build, and strict axiom checks. No running
+background job or delegated calculation remains from the transition review.
+
+The non-scalar aggregate source has been merged into upstream main, but that
+source presence and the external acceptance report are not an independent
+aggregate build in this worktree. The bounded replay and its resource evidence
+are recorded in
+`research/elkies28-rank/generation/ordinary-nonscalar-acceptance/README.md`.
+No interval `[0,100)`, `[0,1000)`, or `[0,133640)` was accepted in that replay.
+In particular, the stops were a probe timeout, a missing Batch Olean, and a
+Lake invocation that did not forward the intended `-M 8192` and `-j1` options;
+they are not mathematical counterexamples to the source relations.
+
+Thus `K28OrdinaryAggregateBridge` still has an actual aggregate input to
+consume before its defect-form upper bound becomes unconditional. The A-side
+source
+`D:/Spaces/Lean/Elkies28/proof/K28AB1Final.lean`
+contains an appropriate conditional theorem
+`ordinary_range_finrank_eq_twenty_of_raw_relations`; its dependencies and
+axioms must be checked here rather than assuming that the whole ordinary
+class group is generated or that its class number is 2^20.
+
+The revised plan routes localized work primarily to E3: certified coverage of
+the real degree-one prime ideals needed at the proposed cutoff 501264. The
+cutoff and proposed analytic generation bound are not yet unconditional
+generation statements. The ERH migration, the completed-xi zero
+representation, the constant bound, and the actual prime-ideal coverage all
+remain separately payable obligations. Full ordinary rows will be consumed at
+a dedicated terminal integration point rather than imported by every small
+mathematical pilot.
+
+No complete generated NonScalar source tree, Oleans, diagnostic transcripts,
+or replay TXT files are included in this checkpoint. Existing local research
+files and the three earlier batch-replay JSON modifications are preserved;
+this is not a blanket ignore or deletion of unfinished work.
