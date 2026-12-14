@@ -1260,3 +1260,36 @@ characters need a genuine root identity, positivity and finite-support data.
 The square-root ideal identities by themselves do not prove these conditions.
 No ordinary modulo-square generation, zero evaluation kernel, full non-scalar
 row completion, or original rank=28 conclusion is asserted by this component.
+
+### First retained local-square row
+
+`proof/K28RetainedResidueSemantics.lean` now connects the first of the selected
+primes to the actual short elements. Its `primeIdentity` uses
+`K28RootDatumAdapter.toDatum` and the existing root/prime transport to equate
+`ordinaryPrime (retainedCoordinate j)` with the chosen real datum prime; no
+global raw-index or numeric-label shortcut is introduced.
+
+At `retainedCoordinate 0`, the chosen datum has rational prime 41. The module
+proves the ideal has inertia degree 1, supplies the odd-place condition, and
+verifies all 22 short-integral-triple residues and quadratic-character values.
+The main theorem is
+
+```text
+∀ i : Fin 22,
+  IsSquare (algebraMap K (New.LocField
+    (ordinaryPrime (retainedCoordinate 0))) (shortUnit i : K28Cubic.K)) ↔
+  residueDetectionMatrix 0 i = 0
+```
+
+The registered `lake build K28RetainedResidueSemantics:leanArts` returned 0 in
+30840.6864 ms, for source SHA256
+`3D5C93D7D1976EA4016E30F57917106D636475A0B02E76F06E2069B886C58D48`.
+The complete signature and all eleven strict standard-three-axiom checks are
+visible in the retained local `registered.stdout.log`. No replay `.txt` file
+is included in the component commit.
+
+This proves only one of the twenty selected rows. It does not yet construct an
+ordinary quadratic character associated to a short unit. Nor does
+`shortUnit : Kˣ` automatically supply algebraic-ring unit positivity, support,
+principal half-ideal, ordinary generation, or δ=0. The remaining 19 rows and
+those class-character inputs remain open alongside the original rank goal.

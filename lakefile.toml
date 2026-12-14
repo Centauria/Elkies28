@@ -6878,6 +6878,7 @@ globs = [
   "K28RootDatumAdapter",
   "K28RetainedResidueCertificate",
   "K28RetainedResidueLocalSquare",
+  "K28RetainedResidueSemantics",
   "K28Row16ValuationAtom",
   "K28RowOKJoin",
   "K28RowSixteen",
