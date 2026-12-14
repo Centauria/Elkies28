@@ -7,12 +7,13 @@ The existing exact base character checker is run for primes <=29 and the
 caller supplies its already obtained full certificate. This verifies finite
 arithmetic receipts, not arbitrary unit-lattice generators.
 
-Coverage through 151 is a bounded character result. R_U=I*R and hR<HR give
-N*s*L<HR*I, NOT I<=151. No I=1 or exact regulator/class number follows.
-coverage; a --public or --short-output path alone cannot print it. Even then
-it is an external implication about genuine short units that have passed the
-external finite valuation checker, not a new global-unit object, class number,
-ordinary regulator, hrows argument, or new Lean theorem.
+Coverage through 151 is a bounded character result. The exact direction is
+R_U=I*R, so hR<HR gives N*s*L<HR*I, NOT I<=151. No I=1 or exact
+regulator/class number follows. The --public/--short-output base is checked
+against its GP principal-ideal valuations, canonical block weights and rank-two
+receipts; it is not an arbitrary lattice-generating assumption. This is an
+external, reproducible GP computation, not a new Lean object. No exact-unit
+upper index, ordinary regulator, hrows argument or new Lean theorem follows.
 """
 from __future__ import annotations
 

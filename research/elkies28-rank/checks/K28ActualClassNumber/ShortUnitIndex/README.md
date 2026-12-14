@@ -86,7 +86,51 @@ and a nonzero return code. The scripts never create fictitious missing files.
 ## Commands
 
 Run from the Elkies28 workspace. Use different NEW directory names from these
-examples (the rehearsal directories already exist).
+examples (the rehearsal directories already exist). `replay.sh` resolves the
+workspace from its own **five** physical `cd ../` ascents, matching
+`HERE.parents[4]`; it accepts any starting shell working directory. A Bash
+invocation is supported, even on Windows (Git Bash or WSL with the workspace
+`.venv/Scripts/python.exe`; WSL needs the standard `wslpath` converter for
+absolute `/mnt/...` arguments). The actual default `.venv` interpreter is used
+unless `K28_PYTHON312` explicitly names another CPython 3.12 executable.
+
+### Shell self-test: ordinary .venv CPython, no GP
+
+```sh
+bash research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitIndex/replay.sh --self-test
+```
+
+Latest shell and direct self-tests returned **0**. The full following shell
+route independently enumerates the complete base ten and independently creates
+new 26-prime searches; it does not reuse a committed search log.
+
+### Shell fresh-base mode (optional native GP is needed only here)
+
+```sh
+mkdir -p PRIVATE_EMPTY_OUTPUT
+K28_GP=/actual/native/gp-2.18.1 bash research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitIndex/replay.sh --output PRIVATE_EMPTY_OUTPUT --gp /actual/native/gp-2.18.1
+```
+
+Choose an actually new, empty private directory. The default shell form
+requires it to be empty and lets `ShortUnitCertificate/replay.py` create its new
+base; the search/report receipt directories are also new. Omit `--gp` only if
+`K28_GP` already names the native executable. `--gp` or its environment value is
+for this fresh valuation replay, not optional hidden Windows-registered GP.
+Missing Python, GP or base is a named error and nonzero return.
+
+### Shell explicit pre-existing full base, no GP needed
+
+```sh
+bash research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitIndex/replay.sh --public PUBLIC_BASE_DIR --output PRIVATE_NEW_OUTPUT
+```
+
+In this optional form, `PRIVATE_NEW_OUTPUT` itself must not exist but its parent
+must already exist; `PUBLIC_BASE_DIR` must be an explicit actual full base
+(caller chooses it, never a shell default). A Windows example replaces the
+former with `D:/Spaces/Lean/Elkies28/.scratch/short-unit-index-base-fresh`.
+The shell then composes the same `run_game.py` source with fresh q searches and
+independent replay. It never replaces existing results or fakes a piped exit
+code. Direct PowerShell/Python commands below remain equally supported.
 
 ### Small source/layout rehearsal
 

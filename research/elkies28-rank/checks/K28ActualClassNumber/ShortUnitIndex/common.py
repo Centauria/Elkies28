@@ -107,10 +107,16 @@ def input_bytes() -> dict[str, bytes]:
 
 def resolve_base(short_output: Path, expanded: Path | None = None) -> tuple[Path, Path]:
     """Use an already obtained base replay; nothing in this package silently creates it."""
-    base = short_output.resolve(strict=True)
+    try:
+        base = short_output.resolve(strict=True)
+    except (FileNotFoundError, OSError) as error:
+        raise FileNotFoundError(f"required --short-output/--public base does not exist: {short_output}") from error
     if not base.is_dir():
         raise RuntimeError(f"--short-output/--public is not an existing directory: {base}")
-    expanded_path = (expanded.resolve(strict=True) if expanded is not None else base / "expanded.hex").resolve(strict=True)
+    try:
+        expanded_path = (expanded.resolve(strict=True) if expanded is not None else base / "expanded.hex").resolve(strict=True)
+    except FileNotFoundError as error:
+        raise FileNotFoundError(f"required expanded short-unit weights are missing in the requested base: {base / 'expanded.hex'}") from error
     if not expanded_path.is_file():
         raise RuntimeError(f"missing expanded short-unit weights: {expanded_path}")
     return base, expanded_path
@@ -216,12 +222,12 @@ def replay_base_full(short_output: Path, gp: Path | None = None) -> int:
     gp_argument = gp if gp is not None else os.environ.get("K28_GP")
     if gp_argument is None:
         raise RuntimeError("full base replay needs --gp PATH or K28_GP=native PARI/GP 2.18.1")
-    gp_path = Path(gp_argument)
-    if gp_path is None:
-        raise RuntimeError("full base replay needs --gp PATH or K28_GP=native PARI/GP 2.18.1")
-    gp_path = gp_path.resolve(strict=True)
+    gp_path = Path(gp_argument).resolve(strict=True)
     if not gp_path.is_file():
         raise RuntimeError(f"PARI/GP is not a file: {gp_path}")
+    # BASE (HERE.parents[0]) is K28ActualClassNumber, so SHORT is the sibling
+    # ShortUnitCertificate. Resolve that actual public driver; do not assume a
+    # nonexistent driver inside this package or an implicit cached base answer.
     short_replay = SHORT / "replay.py"
     if not short_replay.is_file():
         raise FileNotFoundError(short_replay)
@@ -233,4 +239,3 @@ def replay_base_full(short_output: Path, gp: Path | None = None) -> int:
     if rc != 0:
         raise RuntimeError(f"full base ShortUnitCertificate replay failed with return code {rc}; no unit/class conclusion")
     return rc
-
