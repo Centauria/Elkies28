@@ -1,0 +1,22 @@
+import K28AB11ExponentTwo
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB11ExponentTwo
+
+#print sig two_nsmul_mem_fullMatrixRelations_of_presented_card
+#print sig presented_card_of_two_nsmul_mem
+#print sig presented_card_eq_two_pow_twenty_iff_two_nsmul
+#print sig two_nsmul_mem_fullMatrixRelations_of_rightInverse
+#print sig presented_card_eq_two_pow_twenty_of_rightInverse
+
+#print axioms two_nsmul_mem_fullMatrixRelations_of_presented_card
+#print axioms presented_card_of_two_nsmul_mem
+#print axioms presented_card_eq_two_pow_twenty_iff_two_nsmul
+#print axioms two_nsmul_mem_fullMatrixRelations_of_rightInverse
+#print axioms presented_card_eq_two_pow_twenty_of_rightInverse
+
+assert_axioms_only two_nsmul_mem_fullMatrixRelations_of_presented_card
+  presented_card_of_two_nsmul_mem
+  presented_card_eq_two_pow_twenty_iff_two_nsmul
+  two_nsmul_mem_fullMatrixRelations_of_rightInverse
+  presented_card_eq_two_pow_twenty_of_rightInverse
