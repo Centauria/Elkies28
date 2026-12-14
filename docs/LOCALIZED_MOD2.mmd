@@ -101,3 +101,10 @@ flowchart TD
   Corrected -. "弱短类平方覆盖并不自动提供Q²主性见证" .-> KummerSupport
   RawCompatibility["已证：保留RawRootAll及其命名空间，与新的NonScalar导入和既有valuation消费者共同通过"]:::done
   RawCompatibility --> ImportPilot
+  ResidueBridge["已证：奇degree-one datum处非零剩余平方 iff 真completion局部平方"]:::done
+  TwentyPrimes["已证：20个真实retained素理想与实际RootCert逐一相等"]:::done
+  TwentyRank["已证：所选20×22字面剩余矩阵在F2上秩恰为20"]:::done
+  ResidueBridge -. "奇位局部判据；尚需滤零与短元素支持" .-> KummerSupport
+  ResidueBridge -. "尚需440坐标真实短根数值与局部平方语义" .-> KummerSupport
+  TwentyPrimes -. "prime datum的保持仍须喂给真正的ordinary character" .-> KummerSupport
+  TwentyRank -. "不是类群秩；必须给出支持特征及覆盖" .-> KummerSupport

@@ -1220,3 +1220,43 @@ The final combined registered build of `K28OrdinaryAggregateBridge`,
 consumer, retained 20-row source closure, short-class correction and old
 valuation consumer were checked together after this repair. This does not
 promote the pending aggregate completion to a local receipt.
+
+### Retained degree-one residue bridge and a twenty-row detection certificate
+
+`proof/K28RetainedResidueLocalSquare.lean` establishes an explicit ring
+equivalence between the actual completion residue field of a datum prime and
+`ZMod d.rationalPrime`. For a nonzero residue at an explicitly odd datum
+prime, `Datum.isSquare_residue_iff_isSquare_algebraMap` proves that squareness
+of the residue is equivalent to squareness in `New.LocField d.primeIdeal`.
+The proof uses the true quotient/residue-field transport and existing local
+Hensel lemmas. It does not cover zero residues without an extra argument and
+does not silently extend to dyadic places.
+
+`proof/K28RetainedResidueCertificate.lean` proves twenty genuine
+`ordinaryPrime_at_retainedCoordinate` identities. The selected coordinates are
+`18, 19, 29, 40, 47, 52, 57, 94, 153, 156, 188, 225, 419, 1057, 3617, 4476,
+5932, 17088, 23984, 64964`. Each one is linked to an explicit root certificate
+using the audited keep/raw-tree source block. In the last case the actual raw
+coordinate is 65015 while the retained coordinate is 64964; no global
+raw=retained or raw-prime injectivity assumption is made.
+
+The same file proves exact GF(2) rank 20 for the selected literal
+`residueDetectionMatrix : Matrix (Fin 20) (Fin 22) (ZMod 2)`. A selected
+20 by 20 minor has an explicitly asserted two-sided inverse, checked by
+`decide+kernel`, and has rank 20. This is a genuine finite-matrix certificate,
+not an ordinary class-group rank or a claim that the table is already an
+ordinary character evaluation.
+
+All main assertions in both production modules passed registered builds with
+only `[propext, Classical.choice, Quot.sound]`. The final certificate source
+SHA256 is
+`23AA2D557F50554BC93A19D8174DB122575E407EC1842FE2C3F1F292706C2664`.
+Detailed scope, source provenance and receipts are in
+`research/elkies28-rank/generation/retained-character-verification/README.md`.
+
+The remaining input is substantive: the literal bits must still be connected
+to actual short roots at these primes, and supported ordinary quadratic
+characters need a genuine root identity, positivity and finite-support data.
+The square-root ideal identities by themselves do not prove these conditions.
+No ordinary modulo-square generation, zero evaluation kernel, full non-scalar
+row completion, or original rank=28 conclusion is asserted by this component.
