@@ -6616,6 +6616,7 @@ globs = [
   "K28AB1Final",
   "K28FiniteTwoPrimarySurjection",
   "K28AB2TwoPrimary",
+  "K28AB3ModTwoExact",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",
