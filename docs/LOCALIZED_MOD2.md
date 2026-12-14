@@ -624,6 +624,47 @@ the full certified non-scalar family, ordinary modulo-square generation, or a
 vanishing evaluation kernel. The remaining global arithmetic inputs are
 unchanged.
 
+## Batch six and thirty-one exact positions: completed pilot checkpoint
+
+[proof/K28ResidualRowBatchSix.lean](../proof/K28ResidualRowBatchSix.lean)
+verifies three new non-scalar localized relations and one existing scalar-tail
+case, together with their literal selected-position transports:
+
+- source 47998 at position 83459 (residual slot 41);
+- source 32431 at position 83460 (slot 42);
+- source 138691 at position 83461 (slot 43, a genuine scalar-tail row);
+- source 70985 at position 83462 (slot 44).
+
+The non-scalar proofs use the actual `rawData`, `RootCert`, norm, outside
+SmallNine and fibre-aggregate semantics of the preceding batches.  Slot 43
+must not be forced into a non-scalar `/hr` interface: it instead consumes
+`K28ScalarFactorization.ordinaryPi_A_allScalarRows 138691` and the genuine
+single-row character-evaluation bridge.
+
+The source SHA-256 is
+`42B83F5D8010DA210C9EF6B06D3988CADF745115A8332F233C0FC2607A484B37`.
+The lead's direct whole-file replay returned 0 in 197121.2632 ms, and the
+registered build of this batch and the following wrapper returned 0 in
+180302.334 ms.  All twelve direct/literal/transported assertions passed:
+direct and transported relations use only
+`[propext, Classical.choice, Quot.sound]`; literal indices use only
+`[propext, Quot.sound]`.
+
+[proof/K28PilotThirtyOneRows.lean](../proof/K28PilotThirtyOneRows.lean)
+proves its two range-restricted statements for exactly these four positions
+appended to the earlier 27, using `Fin.append` and `Fin.addCases`.  It does not
+assert that every one of the 31 source rows is non-scalar.  This checkpoint
+preserves 30 explicit non-scalar cases and the independently classified scalar
+case; it is not the whole selected family, modulo-square generation, a zero
+localized kernel, or the original rank theorem.
+
+The small row batches are retained as independently verified semantics and
+cross-checks.  Before expanding this batch-and-wrapper process further, the
+next integration will evaluate the independently available full non-scalar
+ordinary-relation source and its audited aggregate.  Any stronger full-row
+statement remains pending until that source and its import have actually been
+verified in this project.
+
 ## Root-certificate structural transport and a bounded raw lookup
 
 The new module [proof/K28RootDatumAdapter.lean](../proof/K28RootDatumAdapter.lean)
