@@ -80,7 +80,37 @@ The independently audited portion needed 39.578 seconds after base production;
 all 36 projective covers and the wrong-character negative control passed again.
 Neither repeat treats the fixed-number 2^k log proof as a proof about `I`.
 Its verifier independently needed 40.625 s after fresh base/search replay;
-this is not a frozen cached-output acceptance. Its receipt explicitly states
+this is not a frozen cached-output acceptance. A later full-root dispatch on
+2026-12-14 started at `2026-12-14T00:34:08.543149+00:00`, completed its fresh
+base at `2026-12-14T00:38:23.759879+00:00`, and its first fresh bounded verifier
+in 23.937 s. That outer driver correctly ended RC1: a concurrent repaired
+`ShortUnitIndex/RESULT.md` changed the source hash from `f7675e4b...` to
+`2571acf4...` between producer and outer ratio check. (The next proper public
+use was freshly regenerated, so its rejected receipt was never reused.) No receipt was weakened
+or edited after that rejection. After revision `fbc0e68`, a new q search and
+independent verification of that same freshly produced base returned RC0,
+with `source_unchanged=True` and 23.937/24.047 s verifiers recorded at the
+respective attempts. The new source-bound ratio block was independently run
+read-only. This establishes the bounded result, not a claim that the cancelled
+outer invocation itself returned RC0 or that its rejected receipt was accepted.
+Its complete current replay always re-creates the exact valuation base and all
+character receipts in caller-supplied new private directories. A final whole
+`FullUnitIndex/replay.py` invocation was then allowed to run with no intervening
+shared-source edits, and returned **RC0**. Its UTC span was
+**2026-12-14T00:45:43.791052Z–00:48:40.938229Z** and its private transcript is
+`.scratch/pari-live-checkpoint-fullunit-final-18.stdout.txt`. The actual
+`ShortUnitCertificate/replay.py` exact principal-valuation base ended at
+`00:47:41.185254Z`; its GP child had peak RSS **103.25390625 MiB**. The fresh
+independent verifier took **24.032 seconds**. All ten old primes and all 26 new
+projective covers, including `p=19`, passed; the deliberate wrong character was
+rejected at `verify_new:228`. The outer wrapper then asserted the new current
+source hash and printed the exact-ratio and non-saturation markers. Earlier
+private tests supplied a cut-down alternate call/arithmetical-helper for diagnosis:
+they did not run the whole wrapper, are not receipts, and were never merged. The public `ShortUnitIndex` missing-base
+producer reference was repaired separately in `fbc0e68`, not by an invented
+change of this file's correct `parents[5]` index.
+
+Its receipt explicitly states
 `GENUINE_UNIT_INDEX_PRIME_EXCLUSIONS_COMPLETE_ALL_P_LE_151`,
 `CORRECT_RATIO_ONLY ... NO_I_OR_H_CORRIDOR`, and
 `NO_FULL_SATURATION_NO_EXACT_REGULATOR_NO_CLASS_NUMBER`. It also reports

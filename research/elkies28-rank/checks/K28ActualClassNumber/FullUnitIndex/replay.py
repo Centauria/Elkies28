@@ -16,6 +16,11 @@ import json
 
 ROOT = Path(__file__).resolve().parents[5]
 PARENT = ROOT / "research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitIndex"
+# A file Path is not a directory Path: FullUnitIndex is parents[0], and
+# repository root is parents[5]. Do not confuse this with sibling HERE.parents[4].
+if (Path(__file__).resolve().relative_to(ROOT).as_posix()
+        != "research/elkies28-rank/checks/K28ActualClassNumber/FullUnitIndex/replay.py"):
+    raise RuntimeError("full-unit replay is missing from its documented public path")
 
 
 

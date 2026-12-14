@@ -16,9 +16,10 @@ Fresh base and private output directories are mandatory. The driver executes
 native PARI 2.18.1's exact finite-place valuation code, generates fresh short
 units/log bounds and old characters, performs new finite-field projective
 certificate searches for p=31…151, and independently verifies all 36 cases.
-Its last rational calculations preserve the correct direction of the
-regulator quotient inequality; they never label `floor(HR/(2^20 L))=151`
-an upper bound on `I`.
+Its exact last calculations verify `151 < HR/(2^20 L) < 152`, rounding
+down to integer quotient 151. All 36 checks exclude index primes `p<=151`;
+index 152 is irrelevant because it is not prime. The expression is an upper
+bound on the ratio `(h/2^20)/I`, not on `I` itself.
 
 The replay is only an **external** exact-arithmetic certificate of the bounded
 conclusions; it does not construct concrete unit objects in Lean. No BNF class
