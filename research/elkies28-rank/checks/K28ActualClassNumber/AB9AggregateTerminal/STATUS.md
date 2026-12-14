@@ -23,6 +23,21 @@ closure.
 The independent audit source is `Audit.lean` in this directory.  It imports
 `K28AB9AggregateTerminal` and prints/audits all 23 declarations.
 
+## Parameterized plumbing check (not terminal verification)
+
+The terminal file's aliases were typechecked with the aggregate theorem
+replaced by an explicit variable
+`(hfull : Elkies28.NonScalar.OrdinaryPiOn 0 133640)` in the scratch file
+`.scratch/k28-ab9-plumbing-01/ScratchAB9b.lean`.  This checked the 21 alias
+declarations other than `ordinaryPiOn_0_133640` and `ordinaryRows_all`
+(those two are direct wrappers of the import/AB8 application).  The fresh
+scratch elaboration is recorded in
+`.scratch/k28-ab9-plumbing-01/build3.log`: return code 0, peak job memory
+`22,526,672,896` bytes, elapsed `26.444 s`; all audited aliases reported only
+`[propext, Classical.choice, Quot.sound]`.  This confirms the alias plumbing
+under an explicit parameter, but it is **not** a verification of the actual
+AB9 import and must not be reported as such.
+
 ## Required verification once the aggregate olean exists
 
 1. Confirm the real `NonScalar.GeneratedAggregates.R000000R133640.olean` and
