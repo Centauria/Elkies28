@@ -6681,6 +6681,7 @@ globs = [
   "K28UnitSquareRank",
   "K28ZModBinaryPower",
   "K28ActualTwoTorsionShort",
+  "K28RetainedQuadratic",
   "K28ActualPresentedCard",
   "K28ActualClassNumberStrictBound",
   "K28PackedEntryAt",
