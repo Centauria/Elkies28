@@ -1,0 +1,11 @@
+import K28SelectedMinorCard
+import K28Audit.AxiomCheck
+
+open Elkies28.K28SelectedMinorCard
+
+#print sig presented_card_of_selected_minor_lt_two_pow_21
+#print sig presented_card_of_selected_minor_eq_two_pow_twenty
+#print axioms presented_card_of_selected_minor_lt_two_pow_21
+#print axioms presented_card_of_selected_minor_eq_two_pow_twenty
+assert_axioms_only presented_card_of_selected_minor_lt_two_pow_21
+  presented_card_of_selected_minor_eq_two_pow_twenty
