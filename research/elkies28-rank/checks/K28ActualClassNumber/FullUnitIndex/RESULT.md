@@ -128,6 +128,37 @@ Earlier external `h≤158610869`, `h=N*m` with `1≤m≤151` or `131≤m≤151`,
 full `I=1` claims are **withdrawn**, not upgraded to trusted theorems. No
 new class-number or presentation theorem was committed under those claims.
 
+## Root follow-up after the full fresh replay
+
+After the full replay above, the root independently ran `ShortUnitIndex/run_game.py`
+from `D:\Spaces\Lean\Elkies28`, with the explicit public entry
+`research/elkies28-rank/checks/K28ActualClassNumber/ShortUnitIndex/run_game.py`,
+the selected already authenticated base
+`.scratch/k28-short-unit-certificate-public-10`, twenty-six **new** bounded
+character searches, and a new independent verifier. The child returned **RC 0**.
+
+The literal output directories were
+`.scratch/lead-final-short-index-characters` and
+`.scratch/lead-final-short-index-verification`. Production began at
+**2026-12-14T01:03:57.895569+00:00**, with source unchanged; independent
+verification began at **01:04:59.606508+00:00** and took **23.984 seconds**.
+Its actual `source_sha256` was
+`017568efa64896e984b0700be943021eb3dba371daf6d01150e570ff57f01260`,
+as independently read from the resulting verifier record. All 36 primes through
+151 and the negative control matched. The actual subprocess therefore did
+complete, even though a subsequent, unneeded PowerShell reporting expression
+accidentally embedded `Get-Item` in a Python string and printed a syntax error;
+that debugging expression is not counted as an arithmetic check.
+
+This was a bounded-character replay with a named authenticated base, not a
+fresh replay of that base's valuations. The preceding whole fresh-base replay
+is separately recorded above. A different run that edited `common.py` during
+character production correctly failed its source-immutability guard and was
+not upgraded. Commit `3ccee84` only clarifies file/directory parent indexing;
+it does not alter an arithmetic routine. **None of these runs determines I,
+R, or h or closes saturation.** There is no implication that the old large
+unit pair is the current short pair. This distinction is deliberate.
+
 ## Lean, task, and dependency boundaries
 
 `proof/K28RawPrincipalUnit.lean` and
