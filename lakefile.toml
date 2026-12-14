@@ -35,6 +35,8 @@ globs = [
   "RouteE.TreeMembership",
   "RouteE.CoveragePilot",
   "RouteE.GenerationWiring",
+  "RouteE.GenerationSurjectivity",
+  "RouteE.FinalRank",
   "RouteE.ZeroPositivity",
   "RouteE.HadamardTruncation",
   "RouteE.ZeroSumDivisor",

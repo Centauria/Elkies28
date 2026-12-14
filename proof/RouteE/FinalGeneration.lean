@@ -1,16 +1,19 @@
 import RouteE.Coverage.AllSmallPrimes
-import RouteE.GenerationWiring
+import RouteE.GenerationSurjectivity
 import RouteE.GenerationTheorem
 import RouteE.DirichletBridge
 import K28Audit.AxiomCheck
 
-/-!
-# Final Route E generation assembly
+/-! # Final Route E generation assembly
 
 This file combines the proved retained-prime coverage theorem with the analytic
 quadratic-obstruction alternative.  The scalar analytic input, or the three
 completed-xi ERH hypotheses used to construct it, remains explicit.  In
-particular, none of these theorems asserts ERH unconditionally.
+particular, none of these theorems asserts ERH unconditionally; the ERH
+hypotheses are discharged in `RouteE.OAIERH` by the ported OpenAI proof.
+
+It does not import `K28OrdinaryRankGeneration`; the rank endpoint is in
+`RouteE.FinalRank`.
 -/
 
 open NumberField IsDedekindDomain
@@ -20,6 +23,9 @@ namespace Elkies28.RouteE
 
 noncomputable section
 
+local instance finalGenerationAlgebraKΩ : Algebra K28Cubic.K New.Ω :=
+  (New.Ω.fieldEmb K28Cubic.K).toAlgebra
+
 /-- Proved retained-prime coverage turns BDF generation at `501264` into
 surjectivity of the produced ordinary mod-two map. -/
 theorem hgen_of_allSmallPrimeCover_and_twoSpan
@@ -28,7 +34,7 @@ theorem hgen_of_allSmallPrimeCover_and_twoSpan
     Function.Surjective
       (K28OrdinarySemanticCompat.ordinaryPiModTwo
         K28OrdinaryPresentation.ordinaryPrime) :=
-  hgen_of_cover_and_analytic Coverage.allSmallPrimeCover hanalytic
+  hgen_of_cover_and_analytic _root_.RouteE.Coverage.allSmallPrimeCover hanalytic
 
 /-- The scalar analytic core and the proved coverage theorem give ordinary
 mod-two surjectivity; no separate coverage hypothesis remains. -/
@@ -68,40 +74,15 @@ theorem hgen_of_ERH
   hgen_of_allSmallPrimeCover_and_twoSpan
     (twoSpan_smallPrimeClasses_501264_of_ERH hK hQ hH)
 
-/-- Rank endpoint with the complete ordinary row relations and scalar analytic
-core as its only explicit inputs. -/
-theorem rank_elkies28_of_routeE_analytic
-    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A.row i) = 0)
-    (hcore : ∀ O : QuadraticObstruction 501264, K28GenerationAnalyticInput O) :
-    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
-  K28OrdinaryRankGeneration.rank_elkies28_of_rows_and_ordinaryModTwo_surjective
-    hrows (hgen_of_analytic hcore)
-
-/-- Rank endpoint parameterized by the completed-xi ERH hypotheses and the
-complete ordinary row relations. -/
-theorem rank_elkies28_of_routeE_ERH
-    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A.row i) = 0)
-    (hK : CompletedXiERH K28Cubic.K)
-    (hQ : CompletedXiERH ℚ)
-    (hH : ∀ O : QuadraticObstruction 501264,
-      CompletedXiERH (K28Backward.classQuadraticH O.κ)) :
-    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
-  K28OrdinaryRankGeneration.rank_elkies28_of_rows_and_ordinaryModTwo_surjective
-    hrows (hgen_of_ERH hK hQ hH)
-
 #print sig hgen_of_allSmallPrimeCover_and_twoSpan
 #print sig hgen_of_analytic
 #print sig twoSpan_smallPrimeClasses_501264_of_ERH
 #print sig hgen_of_ERH
-#print sig rank_elkies28_of_routeE_analytic
-#print sig rank_elkies28_of_routeE_ERH
 
 assert_axioms_only hgen_of_allSmallPrimeCover_and_twoSpan
 assert_axioms_only hgen_of_analytic
 assert_axioms_only twoSpan_smallPrimeClasses_501264_of_ERH
 assert_axioms_only hgen_of_ERH
-assert_axioms_only rank_elkies28_of_routeE_analytic
-assert_axioms_only rank_elkies28_of_routeE_ERH
 
 end
 end Elkies28.RouteE

@@ -481,3 +481,89 @@ unproved conclusion is accepted as a deliverable.
   started.
 - Commits: see `git log` after this wrap-up. The branch remains
   `local/k28-erh-generation`; no push and no merge into main.
+
+## Phase 2 checkpoint (2026-12-15, after commits `ee17e6dc` and `e97fb43c`)
+
+### Completed and kernel-checked
+
+- **E2 finite-zero-sum route is now proved (no paired-zero hypothesis, no
+  canonical product).** `proof/RouteE/ZeroSumDivisor.lean`,
+  `ZeroSumEstimates.lean`, `ZeroSumLimit.lean` prove the center-at-1/2
+  finite truncation `truncatedXi F R`, the disk-log/log-derivative bounds, and
+  the limit
+  `tendsto_xiZeroPartialSum : CompletedXiERH F → 1/2 < s.re →
+    Tendsto (fun R => xiZeroPartialSum F R s) atTop (𝓝 (xiLogDeriv F s))`.
+  Consequences (all 3-axiom audited):
+  `xiLogDeriv_re_nonneg_of_ERH`, `xiLogDeriv_sub_re_nonneg_of_P_of_ERH'`
+  (no `B ≠ 0` assumption, uses zero-multiplicity comparison
+  `analyticOrderNatAt_completedXi_le_of_differentiable`),
+  `threePoint_xiLogDerivReal_of_ERH`.
+- **E2 entire quotient.** `proof/RouteE/EntireQuotient.lean` constructs the
+  reflection-symmetric entire function `entireQuotient K H L` with
+  `completedXi_eq_mul_entireQuotient_of_pos` and
+  `differentiable_entireQuotient`, `entireQuotient_ne_zero_of_ERH`.
+- **E2 Dirichlet bridge and final constructor.**
+  `proof/RouteE/DirichletBridge.lean` proves
+  `xiLogDerivReal_eq_dirichlet`, `xiLogDerivReal_eq_S`,
+  `rational_xiLogDerivReal_eq`, `diffContOnCl_qCayley_xi_of_ERH`,
+  `k28_isBoundedUnder_exp_mul_qCayley_ray`, and the canonical constructor
+  `k28GenerationAnalyticInput_of_entireQuotient (O) (hT) (hERHK) (hERHH)
+  (hERHQ) (hreal) : K28GenerationAnalyticInput O`.  Together with
+  `QuadraticObstruction.real_chi` (from new field `prime_eq_class`) every
+  non-ERH analytic input is discharged.
+- **E2 error bridge.** `proof/RouteE/ERHCompletedBridge.lean` proves
+  `completedXi_ne_zero_of_P_ne_zero`, `CompletedXiERH_of_entireWitness`, and
+  witness specialisations for `K28Cubic.K`, `ℚ`, and
+  `classQuadraticH O.κ`.
+- **E3 full coverage (commit `ee17e6dc`).** 508 generated certificate modules
+  (82.79 MiB) prove
+  `RouteE.Coverage.allSmallPrimeCover : ∀ v : HeightOneSpectrum (𝓞 K28Cubic.K),
+    v.asIdeal.absNorm < 501264 → Nat.Prime v.asIdeal.absNorm →
+      ∃ j : Fin 92638, ordinaryClass j = ordinaryClassOfPrime v`
+  and `primeCover_of_prime_lt`.  Deterministic regeneration via
+  `gen_lean_certs.py` (508/508 SHA-256 match); independent audit
+  `E3_audit_check.lean` 3-axiom clean.  Formal `lake build
+  RouteE.Coverage.AllSmallPrimes` validation still pending (root build running).
+- **E2 audit sheet.** `E2_audit_check.lean` compiles and audits 12 key E2/E0
+  bridge theorems (3-axiom clean).
+- **E4 assembly compiled (except root-ranked endpoints).**
+  `proof/RouteE/GenerationSurjectivity.lean` (new, no import of
+  `K28OrdinaryRankGeneration`) proves the coverage plus two-span transport to
+  `hgen_of_cover_and_analytic`; compiled single-file, 4/4 declarations
+  3-axiom clean.  `proof/RouteE/FinalGeneration.lean` was rewritten to assemble
+  `hgen_of_allSmallPrimeCover_and_twoSpan`, `hgen_of_analytic`,
+  `twoSpan_smallPrimeClasses_501264_of_ERH` and `hgen_of_ERH`; compiled
+  single-file, 4/4 declarations 3-axiom clean.  The only remaining external
+  inputs of `hgen_of_ERH` are
+  `CompletedXiERH K28Cubic.K`, `CompletedXiERH ℚ`, and
+  `∀ O, CompletedXiERH (classQuadraticH O.κ)`.
+  `proof/RouteE/GenerationWiring.lean` was rewritten to import
+  `K28OrdinaryRankGeneration`, and `proof/RouteE/FinalRank.lean` (new) wires
+  the rank theorem; both wait for the root `K28OrdinaryRankGeneration.olean`.
+  `proof/RouteE/OAIERH.lean` (new, untracked) states the E0 bridge from
+  `OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine` to
+  unconditional `hgen_routeE_unconditional` and
+  `twoSpan_smallPrimeClasses_501264_unconditional`; it compiles once the OAI
+  sources are copied into `proof/OAI/` and registered in `lakefile.toml`
+  (`"OAI.+"`, `RouteE.OAIERH`).
+
+### Still open
+
+1. **Root scalar/row build**: `lake build K28OrdinaryRankGeneration` in
+   background (`k28rank-resume4.log`, 4 threads) — closure 3184 modules; at
+   02:40 about 726 still missing (FullData 282, EvenShards 187, RowOKShards 150,
+   SupportShards 93, ~14 singles).  Running alongside another session's line1
+   non-scalar build (~30-48 GB), so memory stays tight (free RAM 30-38 GB);
+   EvenShards take ~55 s / ~6 GB each.  After it finishes: compile
+   `GenerationWiring` and `FinalRank`, and run formal
+   `lake build RouteE.Coverage.AllSmallPrimes`.
+2. **E0**: scratch OAI port at 1057/1080 oleans (`Main.olean` not yet; build7
+   failed only on `BcfEvalRingHom` 4.36 deprecation, fixed, build8 running);
+   4 Artin modules restored from pinned upstream commit; then copy `OAI/` into
+   root `proof/OAI/`, register `OAI.+`, build in root, construct
+   `EntireERHWitness F` from `dedekindZeta_criticalLine` in
+   `proof/RouteE/OAIERH.lean`.
+3. **E4 hrows**: `proof/NonScalar` and `K28OrdinaryAggregateBridge.lean` are not
+   on this branch; another session is building the non-scalar aggregate in the
+   read-only line1 repo (from `local/k28-ab-localized-mod2`).  The
+   `hrows` hypothesis stays separate from the `hgen` proof by construction.
