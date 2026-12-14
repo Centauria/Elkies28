@@ -6614,6 +6614,8 @@ globs = [
   "K28HiddenProduct",
   "K28HiddenDimension",
   "K28AB1Final",
+  "K28FiniteTwoPrimarySurjection",
+  "K28AB2TwoPrimary",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",

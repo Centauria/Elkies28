@@ -1,7 +1,8 @@
 import K28HiddenDimension
 import K28JointIndependence
-import K28OddPrimaryFiniteIndex
 import K28Audit.AxiomCheck
+
+set_option maxRecDepth 1000000
 
 /-!
 # AB1 rank consequences
@@ -18,7 +19,7 @@ open NumberField
 namespace Elkies28.K28AB1Final
 
 open K28HiddenCharacterBasis K28JointIndependence
-open K28OddPrimaryFiniteIndex K28OrdinarySemanticCompat
+open K28OrdinarySemanticCompat
 
 noncomputable section
 
@@ -42,7 +43,21 @@ theorem ordinary_twoRank_eq_twenty_of_raw_relations_and_surjective
     (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
     (hpi : Function.Surjective K28OrdinaryPresentation.ordinaryPi) :
     ClassCount.twoRank K28OrdinarySemanticCompat.OrdinaryClassGroup = 20 := by
-  have hgen := surjective_ordinaryPiModTwo_of_surjective_ordinaryPi hpi
+  have hgen : Function.Surjective (ordinaryPiModTwo
+      K28OrdinaryPresentation.ordinaryPrime) := by
+    intro y
+    obtain ⟨x, rfl⟩ := QuotientAddGroup.mk'_surjective
+      (TwoRankQuotient.twoMap K28OrdinarySemanticCompat.OrdinaryClassGroup).range y
+    obtain ⟨v, rfl⟩ := hpi x
+    refine ⟨K28OrdinarySemanticCompat.rawRowModTwoHom v, ?_⟩
+    rw [← K28OrdinarySemanticCompat.produced_ordinaryPi_eq_rankBridgePi]
+    change K28OrdinarySemanticCompat.ordinaryPiModTwo
+        K28OrdinaryPresentation.ordinaryPrime
+          (K28OrdinarySemanticCompat.rawRowModTwo v) =
+      ClassRankMatrix.modTwoQuot K28OrdinarySemanticCompat.OrdinaryClassGroup
+        (K28OrdinarySemanticCompat.ordinaryPi K28OrdinaryPresentation.ordinaryPrime v)
+    exact K28OrdinarySemanticCompat.ordinaryPiModTwo_rawRow
+      K28OrdinaryPresentation.ordinaryPrime v
   have hdim := K28HiddenDimension.hiddenDim_add_range_finrank
   have hr : Module.finrank (ZMod 2) (LinearMap.range (ordinaryPiModTwo
       K28OrdinaryPresentation.ordinaryPrime)) =
@@ -53,7 +68,9 @@ theorem ordinary_twoRank_eq_twenty_of_raw_relations_and_surjective
   change 20 + hiddenDim ≤ ClassCount.twoRank K28OrdinarySemanticCompat.OrdinaryClassGroup at hab
   have hlow : 20 ≤ ClassCount.twoRank K28OrdinarySemanticCompat.OrdinaryClassGroup := by
     omega
-  exact ordinary_twoRank_eq_twenty_of_lower_bound hrows hgen hlow
+  have hu := produced_finrank_range_le_twenty_of_raw_relations hrows
+  rw [hr] at hu
+  omega
 
 end
 
