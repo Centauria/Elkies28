@@ -1,0 +1,235 @@
+[
+  {
+    "p": 2,
+    "columns": [
+      {
+        "raw": 0,
+        "name": "column000",
+        "factor": "theta+1",
+        "role": "unramified",
+        "retained_index": 0,
+        "inertia_degree": 1,
+        "absNorm": 2
+      },
+      {
+        "raw": 1,
+        "name": "column001",
+        "factor": "theta",
+        "role": "ramified",
+        "retained_index": 1,
+        "inertia_degree": 1,
+        "absNorm": 2
+      }
+    ],
+    "cardinality": "Elkies28.K28PrimeTwo.card_primesOver_two",
+    "exhaustion": "Elkies28.K28ScalarFactorization.Dyadic.primesOver_two_eq_dyadic_pair",
+    "distinctness": "Elkies28.K28ScalarFactorization.Dyadic.dyadicThetaIdeal_ne_thetaAddOneIdeal"
+  },
+  {
+    "p": 3,
+    "columns": [
+      {
+        "raw": 2,
+        "name": "column002",
+        "factor": "X-C2",
+        "t": 2,
+        "role": "simple",
+        "retained_index": 2,
+        "inertia_degree": 1,
+        "absNorm": 3
+      },
+      {
+        "raw": 3,
+        "name": "column003",
+        "factor": "X-C1",
+        "t": 1,
+        "role": "simple",
+        "retained_index": 3,
+        "inertia_degree": 1,
+        "absNorm": 3
+      },
+      {
+        "raw": 4,
+        "name": "column004",
+        "factor": "X",
+        "t": 0,
+        "role": "simple",
+        "retained_index": 4,
+        "inertia_degree": 1,
+        "absNorm": 3
+      }
+    ],
+    "cardinality": "Elkies28.K28PrimeThree.card_primesOver_three",
+    "exhaustion": "Elkies28.K28KummerThree.eq_root_of_liesOver_three",
+    "distinctness": "K28ThreeFibreExhaustion.roots_ne (private), instantiated for roots 0,1,2"
+  },
+  {
+    "p": 5,
+    "columns": [
+      {
+        "raw": 5,
+        "name": "column005",
+        "factor": "Qadd4",
+        "role": "simple",
+        "retained_index": 5,
+        "inertia_degree": 1,
+        "absNorm": 5
+      },
+      {
+        "raw": 6,
+        "name": "column006",
+        "factor": "Qadd2",
+        "role": "simple",
+        "retained_index": 6,
+        "inertia_degree": 1,
+        "absNorm": 5
+      },
+      {
+        "raw": 7,
+        "name": "column007",
+        "factor": "Qadd3",
+        "role": "simple",
+        "retained_index": 7,
+        "inertia_degree": 1,
+        "absNorm": 5
+      }
+    ],
+    "cardinality": "Elkies28.K28PrimeFive.card_primesOver_five",
+    "exhaustion": "Elkies28.K28SmallRamifiedScout.PrimeFive.primesOverFive_eq_triple; Elkies28.K28ScalarFactorization.SpecialThreeFive.span_five_factorization",
+    "distinctness": "Elkies28.K28ScalarFactorization.SpecialThreeFive.primeQ_ne_of_map_ne applied to Qadd4/Qadd2/Qadd3"
+  },
+  {
+    "p": 7,
+    "columns": [
+      {
+        "raw": 8,
+        "name": "column008",
+        "factor": "Qadd4",
+        "role": "linear",
+        "retained_index": 8,
+        "inertia_degree": 1,
+        "absNorm": 7
+      }
+    ],
+    "other_factors": "sevenQuadratic=X^2+C4*X+C1, irreducible, inertia 2, absNorm 49",
+    "cardinality": "Elkies28.K28PrimeSeven.card_primesOver_seven",
+    "exhaustion": "Elkies28.K28SmallResidueTwo.Seven.primesOverSeven_eq_pair",
+    "distinctness": "Elkies28.K28SmallResidueTwo.Seven.primeOne_ne_primeTwo (inertia 1 versus 2)"
+  },
+  {
+    "p": 11,
+    "columns": [
+      {
+        "raw": 9,
+        "name": "column009",
+        "factor": "Qadd3",
+        "role": "linear",
+        "retained_index": 9,
+        "inertia_degree": 1,
+        "absNorm": 11
+      }
+    ],
+    "other_factors": "quadratic=X^2+C9*X+C2, irreducible, inertia 2, absNorm 121",
+    "cardinality": "Elkies28.K28PrimeElevenThirteen.Eleven.card_primesOver",
+    "exhaustion": "Elkies28.K28SmallResidueTwo.Eleven.primesOverEleven_eq_pair",
+    "distinctness": "Elkies28.K28SmallResidueTwo.Eleven.primeOne_ne_primeTwo (inertia 1 versus 2)"
+  },
+  {
+    "p": 13,
+    "columns": [
+      {
+        "raw": 10,
+        "name": "column010",
+        "factor": "Qadd9",
+        "role": "linear",
+        "retained_index": 10,
+        "inertia_degree": 1,
+        "absNorm": 13
+      }
+    ],
+    "other_factors": "quadratic=X^2+C5*X+C5, irreducible, inertia 2, absNorm 169",
+    "cardinality": "Elkies28.K28PrimeElevenThirteen.Thirteen.card_primesOver",
+    "exhaustion": "Elkies28.K28SmallResidueTwo.Thirteen.primesOverThirteen_eq_pair",
+    "distinctness": "Elkies28.K28SmallResidueTwo.Thirteen.primeOne_ne_primeTwo (inertia 1 versus 2)"
+  },
+  {
+    "p": 17,
+    "columns": [
+      {
+        "raw": 11,
+        "name": "column011",
+        "factor": "Qadd4",
+        "role": "repeated, ramification 2",
+        "retained_index": 11,
+        "inertia_degree": 1,
+        "absNorm": 17
+      },
+      {
+        "raw": 12,
+        "name": "column012",
+        "factor": "Qadd9",
+        "role": "simple",
+        "retained_index": 12,
+        "inertia_degree": 1,
+        "absNorm": 17
+      }
+    ],
+    "cardinality": "Elkies28.IntermediatePrimes.card_primesOver_seventeen",
+    "exhaustion": "Elkies28.SeventeenFibre.primesOver_eq_pair",
+    "distinctness": "Elkies28.SeventeenFibre.w_ne_u (ramification 2 versus 1)"
+  },
+  {
+    "p": 19,
+    "columns": [
+      {
+        "raw": 13,
+        "name": "column013",
+        "factor": "Qadd4",
+        "role": "simple",
+        "retained_index": 13,
+        "inertia_degree": 1,
+        "absNorm": 19
+      },
+      {
+        "raw": 14,
+        "name": "column014",
+        "factor": "Qadd18",
+        "role": "repeated, ramification 2",
+        "retained_index": 14,
+        "inertia_degree": 1,
+        "absNorm": 19
+      }
+    ],
+    "cardinality": "Elkies28.IntermediatePrimes.card_primesOver_nineteen",
+    "exhaustion": "Elkies28.K28SpecialRow19.primesOver_eq_pair",
+    "distinctness": "Elkies28.K28SpecialRow19.w_ne_u (ramification 2 versus 1)"
+  },
+  {
+    "p": 48463,
+    "columns": [
+      {
+        "raw": 4899,
+        "name": "column4899",
+        "factor": "X-C5956",
+        "t": 5956,
+        "role": "repeated, ramification 2",
+        "retained_index": 4899,
+        "inertia_degree": 1,
+        "absNorm": 48463
+      },
+      {
+        "raw": 4900,
+        "name": "column4900",
+        "factor": "X-C36551",
+        "t": 36551,
+        "role": "simple",
+        "retained_index": 4900,
+        "inertia_degree": 1,
+        "absNorm": 48463
+      }
+    ],
+    "cardinality": "Elkies28.K28RepeatedRoots.Big48463.card_primesOver",
+    "exhaustion": "Elkies28.K28Small48463.All48463.primesOver_eq_pair",
+    "distinctness": "Elkies28.K28Small48463.All48463.ramified_ne_simple"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "Dfield_prime_divisors_below_cutoff": [
+    2,
+    17,
+    19,
+    48463
+  ],
+  "c1_prime_divisors_below_cutoff": [
+    2,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19
+  ],
+  "constants": {
+    "Dfield": 306857685279835483763547906751169295699723521438004940739313592138718590279183628405386093894635252000652937961768347407095588228329388184,
+    "c1": 64023127168000,
+    "cubA": -35676022072134269484503481261046298223875964999429256003,
+    "cubC": -81734190921553911625559669772737848345984148653181341176726216553622238508296306498,
+    "k": 3436517841995946837496929249
+  },
+  "cutoff_exclusive": 501264,
+  "eligibility": "prime p < cutoff, c1 % p != 0, p not in {3,48463}",
+  "eligible_prime_count": 41634,
+  "excluded_special_theta_root_counts": {
+    "3": 3,
+    "48463": 2
+  },
+  "generator_sha256": "edab54d31d1cddee1e39ee3e8066c9e46040c60046d1ffcc8481650699a54961",
+  "identity_verified_externally": "h | rootProduct - U*(X^p-X) in (ZMod p)[X] for every ordinary record",
+  "largest_certified_prime": 501257,
+  "lean_root_exhaustion_plan": "split: R=h; one: Euler discriminant; zero: deterministic Frobenius chain and U*S=1",
+  "one_root_euler_fallback_count": 0,
+  "one_root_euler_fallback_primes": [],
+  "one_root_euler_success_count": 20678,
+  "ordinary_datum_count": 92928,
+  "parsed_input_file_count": 743,
+  "prime_completeness": {
+    "classified_integer_count": 501262,
+    "composite_count": 459619,
+    "first_pratt_missing": 19697,
+    "pratt_missing_count": 10050,
+    "pratt_prime_theorems_below_cutoff": 31593,
+    "prime_composites_bytes": 1002528,
+    "prime_composites_encoding": "501264 little-endian UInt16 entries indexed by n; zero for n<2 and primes, least prime divisor for composites",
+    "prime_count": 41643
+  },
+  "raw_count": 92945,
+  "retained_count": 92638,
+  "root_count_histogram": {
+    "0": 14011,
+    "1": 20678,
+    "3": 6945
+  },
+  "root_product_encoding": "product over distinct listed t mod p of (X-Ct); empty product is 1",
+  "smallest_certified_prime": 23,
+  "special_retained_column_count": 17,
+  "status": "external exact arithmetic certificate; not a Lean proof",
+  "total_retained_root_incidences": 41513,
+  "u_encoding": "u0,u1,u2, low degree first, canonical residues modulo p",
+  "zero_root_frobenius": {
+    "avoided_packed_intermediate_triple_bytes": 4313004,
+    "deterministic_chain_storage_bytes": 0,
+    "max_chain_steps": 34,
+    "note": "Each avoided intermediate is three little-endian UInt32 coefficients; operation kinds are determined by p.",
+    "prime_count": 14011,
+    "total_chain_steps": 359417,
+    "total_squarings": 235660,
+    "total_x_multiplications": 123757
+  }
+}

@@ -213,3 +213,82 @@ explicit inputs, not proved properties of the number-theoretic Q.
 
 No `sorry`, new axiom, `native_decide`, external oracle result, or Prop-wrapped
 unproved conclusion is accepted as a deliverable.
+
+## Round 4 status (December 14, 23:50)
+
+### Newly compiled and audited in this round
+
+- `proof/RouteE/CompletedXi.lean`: genuine pole-removed completed xi
+  `completedXi F` (entire, equals `(s-1) ζ_F` on `Re > 1`, nonzero at `0,1`,
+  reflection and totally-real identities, order-one growth, real-valuedness on
+  the real axis). Compiled; `assert_axioms_only` passes.
+- `proof/RouteE/ExplicitConstants.lean`: `P0`, real digamma `g`,
+  `g_eleven_tenths_lt_neg_one`, `S_one_lt_350`, `sqrt_lt_708`. Compiled and
+  audited by math-audit.
+- `proof/RouteE/ERHZeroFreeBridge.lean`: identity-theorem bridge from an entire
+  ERH witness `g` to `P_F(s) ≠ 0` for `Re s > 1/2`. Compiled.
+- `proof/RouteE/FiniteFieldCoverage.lean`: finite-field root certificates
+  (`root_unique_of_euler`, `mem_threeRoots_of_roots`,
+  `no_root_of_frobenius`); compiled and audited.
+- `proof/RouteE/QuadraticObstruction.lean`: `QuadraticObstruction T` and
+  `k28_twoSpan_or_quadraticObstruction`.
+- `proof/RouteE/RootProductCoverage.lean`: root-product certificate alternative.
+
+### E3 retained coverage state
+
+- `coverage_probe.py` and `cert_gen.py` have generated
+  `cert/certificates.jsonl` for all 41643 primes below 501264:
+  14011 zero-root, 20678 one-root, 6945 split; every `F_p` root of the true
+  cubic `h` mod `p` is a retained translated root except the special primes
+  handled separately. Total retained root incidences below cutoff: 41513.
+- Known structural facts: raw columns 92945; retained 92638; `keepCode` is the
+  identity on `[0, 41782)`; all p<501264 roots have raw/retained index ≤ 41529;
+  all 17 special columns (raw 0..14, 4899, 4900) lie in the identity prefix.
+- `FiniteFieldCoverage.lean` is the finite-field soundness layer. The generic
+  prime-ideal bridge (`exists_primeOfRoot_of_absNorm_prime`,
+  `primeOfRoot_eq_datum`), retained-prefix scan, tree membership, pilot and
+  certificate generator are under active implementation by coverage-audit and
+  cert-eng (tasks 8 and 9).
+
+### E2 analytic state and open core
+
+- `CayleyHalfPlane.lean`, `ExponentialGapQ.lean`,
+  `PhragmenLindelofExponentialGap.lean` reduce the analytic gap to explicit
+  hypotheses on the logarithmic derivative. `ThreePointConcavity.lean` proves
+  only the one-zero rational contribution.
+- The unpaid analytic core is the finite zero-truncation/positive-real-part
+  theorem for the actual completed xi of `K28Cubic.K` and the quadratic class
+  field `H`: `Re X ≥ 0`, `Re Y ≥ 0` (using `P_H = P_K L_χ` and zero
+  multiplicities), real-valuedness at real σ>1/2, and the three-point inequality
+  at u = 1/4, 9/25, 1. Task-12 (pl-audit + xi-audit) is dedicated to this; task-10
+  (math-audit) assembles the generation theorem with explicit hypotheses.
+- Independent audit of E2.2 remains required before the truncated-product route
+  is accepted; the audit must check the uniform `H_R'/H_R` bound and the passage
+  to the limit without gaps.
+
+### E0 OpenAI ERH migration state
+
+- Verified reference commit `0a7d702ba75db81ba09de7600adeefcd637588c1`; OpenAI
+  project pins Lean 4.34.1 and Mathlib
+  `d13f23b723b8a846827a245b89c10fc7d3f11612` (Sep 24 2026). Our project is Lean
+  4.36.0 and Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (Nov 16 2026).
+- Minimal proof-term closure: 1016 OAI modules, 190421 Lean lines; closure
+  imports only OAI.* and Mathlib.* (no external package imports inside the
+  closure; external lake-manifest dependencies belong to other OAI papers).
+- Target theorem: `OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine`
+  via `critical_line_of_comparison Primes.primeTarget hasDigitPrimes arithmeticBound gainLowerBound`.
+- Current task-13 (erh-port-eng) measures the mechanical port feasibility on our
+  toolchain/Mathlib; task-4 (erh-audit) owns closure/port analysis. No ERH is
+  axiomatized and no ported theorem is claimed yet.
+
+### Team assignments (round 4)
+
+- task-8 / coverage-audit + task-9 / cert-eng: E3 generic bridge, retained prefix,
+  pilot and certificate generator/completeness checker.
+- task-10 / math-audit: assemble E2 generation theorem in
+  `proof/RouteE/GenerationTheorem.lean` with explicit analytic hypotheses.
+- task-11 / quadratic-audit: E4 wiring in `proof/RouteE/GenerationWiring.lean`
+  (cover + twoSpan -> `ordinaryPiModTwo` surjectivity -> rank theorem).
+- task-12 / pl-audit + xi-audit: actual xi zero representation / positivity /
+  three-point concavity (`ZeroPositivity.lean`, `HadamardTruncation.lean`).
+- task-13 / erh-port-eng + task-4 / erh-audit: E0 port.
