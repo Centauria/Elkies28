@@ -162,6 +162,65 @@ theorem presented_card_eq_two_pow_twenty_iff_exists_two_pow_nsmul :
   · rintro ⟨K, hpow⟩
     exact presented_card_of_two_pow_nsmul_mem K hpow
 
+/-- Conversely, a power-of-two annihilator of the presented quotient produces
+an explicit matrix certificate `C * FullData.A = 2^K • 1`. -/
+theorem exists_rightInverse_pow_of_two_pow_nsmul_mem
+    (K : ℕ)
+    (hpow : ∀ x : OrdinaryCoordinates,
+      (2 ^ K : ℕ) • x ∈ fullMatrixRelations) :
+    ∃ C : Matrix (Fin 92638) (Fin 149155) ℤ,
+      C * FullData.A =
+        ((2 ^ K : ℕ) : ℤ) •
+          (1 : Matrix (Fin 92638) (Fin 92638) ℤ) := by
+  classical
+  have hex : ∀ j : Fin 92638, ∃ c : Fin 149155 → ℤ,
+      ∑ i, c i • FullData.A i =
+        ((2 ^ K : ℕ) : ℤ) • (Pi.single j (1 : ℤ)) := by
+    intro j
+    have hmem : ((2 ^ K : ℕ) : ℤ) • (Pi.single j (1 : ℤ)) ∈
+        fullMatrixRelations := by
+      rw [natCast_zsmul]
+      exact hpow (Pi.single j (1 : ℤ))
+    rw [fullMatrixRelations] at hmem
+    exact (Submodule.mem_span_range_iff_exists_fun ℤ).mp hmem
+  let C : Matrix (Fin 92638) (Fin 149155) ℤ :=
+    fun j i => Classical.choose (hex j) i
+  refine ⟨C, ?_⟩
+  have hrow : ∀ j : Fin 92638,
+      C j ᵥ* FullData.A =
+        ((2 ^ K : ℕ) : ℤ) • (Pi.single j (1 : ℤ)) := by
+    intro j
+    have hc := Classical.choose_spec (hex j)
+    ext k
+    have hk := congrArg (fun v : Fin 92638 → ℤ => v k) hc
+    simpa [C, Matrix.vecMul_eq_sum, Finset.sum_apply, Pi.smul_apply,
+      smul_eq_mul] using hk
+  apply Matrix.ext
+  intro j k
+  rw [Matrix.mul_apply]
+  change (C j ᵥ* FullData.A) k =
+    (((2 ^ K : ℕ) : ℤ) •
+      (1 : Matrix (Fin 92638) (Fin 92638) ℤ)) j k
+  rw [hrow j]
+  simp [Pi.single_apply, Matrix.one_apply, eq_comm]
+
+/-- The exact presented cardinality is equivalent to the existence of an
+explicit matrix right inverse for some power of two. -/
+theorem presented_card_eq_two_pow_twenty_iff_exists_rightInverse_pow :
+    Nat.card Presented = 2 ^ 20 ↔
+      ∃ (K : ℕ) (C : Matrix (Fin 92638) (Fin 149155) ℤ),
+        C * FullData.A =
+          ((2 ^ K : ℕ) : ℤ) •
+            (1 : Matrix (Fin 92638) (Fin 92638) ℤ) := by
+  constructor
+  · intro hcard
+    have h2 :=
+      K28AB11ExponentTwo.two_nsmul_mem_fullMatrixRelations_of_presented_card hcard
+    refine ⟨1, ?_⟩
+    exact exists_rightInverse_pow_of_two_pow_nsmul_mem 1 (by simpa using h2)
+  · rintro ⟨K, C, hC⟩
+    exact presented_card_eq_two_pow_twenty_of_rightInverse_pow K C hC
+
 /-- Surjectivity of the actual presented map is equivalent to surjectivity of
 the ordinary presentation map. -/
 theorem ordinaryPi_surjective_of_presentedToOrdinary_surjective
@@ -225,6 +284,8 @@ theorem ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_
 #print sig two_pow_nsmul_mem_fullMatrixRelations_of_rightInverse
 #print sig presented_card_eq_two_pow_twenty_of_rightInverse_pow
 #print sig presented_card_eq_two_pow_twenty_iff_exists_two_pow_nsmul
+#print sig exists_rightInverse_pow_of_two_pow_nsmul_mem
+#print sig presented_card_eq_two_pow_twenty_iff_exists_rightInverse_pow
 #print sig ordinaryPi_surjective_of_presentedToOrdinary_surjective
 #print sig presentedToOrdinary_surjective_iff_ordinaryPi_surjective
 #print sig ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_relations_presented_card
@@ -234,6 +295,8 @@ theorem ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_
 #print axioms two_pow_nsmul_mem_fullMatrixRelations_of_rightInverse
 #print axioms presented_card_eq_two_pow_twenty_of_rightInverse_pow
 #print axioms presented_card_eq_two_pow_twenty_iff_exists_two_pow_nsmul
+#print axioms exists_rightInverse_pow_of_two_pow_nsmul_mem
+#print axioms presented_card_eq_two_pow_twenty_iff_exists_rightInverse_pow
 #print axioms ordinaryPi_surjective_of_presentedToOrdinary_surjective
 #print axioms presentedToOrdinary_surjective_iff_ordinaryPi_surjective
 #print axioms ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_relations_presented_card
@@ -244,6 +307,8 @@ assert_axioms_only
   two_pow_nsmul_mem_fullMatrixRelations_of_rightInverse
   presented_card_eq_two_pow_twenty_of_rightInverse_pow
   presented_card_eq_two_pow_twenty_iff_exists_two_pow_nsmul
+  exists_rightInverse_pow_of_two_pow_nsmul_mem
+  presented_card_eq_two_pow_twenty_iff_exists_rightInverse_pow
   ordinaryPi_surjective_of_presentedToOrdinary_surjective
   presentedToOrdinary_surjective_iff_ordinaryPi_surjective
   ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_relations_presented_card

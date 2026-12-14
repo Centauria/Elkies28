@@ -32,6 +32,21 @@ theorem presented_card_eq_two_pow_twenty_iff_exists_two_pow_nsmul :
     Nat.card Presented = 2 ^ 20 ↔
       ∃ K : ℕ, ∀ x : OrdinaryCoordinates,
         (2 ^ K : ℕ) • x ∈ fullMatrixRelations
+
+theorem exists_rightInverse_pow_of_two_pow_nsmul_mem (K : ℕ)
+    (hpow : ∀ x : OrdinaryCoordinates,
+      (2 ^ K : ℕ) • x ∈ fullMatrixRelations) :
+    ∃ C : Matrix (Fin 92638) (Fin 149155) ℤ,
+      C * FullData.A =
+        ((2 ^ K : ℕ) : ℤ) •
+          (1 : Matrix (Fin 92638) (Fin 92638) ℤ)
+
+theorem presented_card_eq_two_pow_twenty_iff_exists_rightInverse_pow :
+    Nat.card Presented = 2 ^ 20 ↔
+      ∃ (K : ℕ) (C : Matrix (Fin 92638) (Fin 149155) ℤ),
+        C * FullData.A =
+          ((2 ^ K : ℕ) : ℤ) •
+            (1 : Matrix (Fin 92638) (Fin 92638) ℤ)
 ```
 
 Under the actual all-row relations it also proves:
@@ -66,6 +81,9 @@ theorem ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_
   cardinality `2^20`.
 - The right-inverse theorem again uses the actual row coefficients `x ᵥ* C` and
   `Matrix.vecMul_vecMul`, now with an arbitrary power of two.
+- Conversely, choosing row coefficient vectors for the powers of two applied to
+  each standard basis vector produces an explicit matrix `C` satisfying
+  `C * FullData.A = 2^K • 1`.
 - The class-number equivalence follows because, under `hrows` and `hcard`,
   `presentedToOrdinary` is injective (AB10/AB6); equality of cardinalities makes
   it surjective, and surjectivity of the presented map is equivalent to
@@ -74,13 +92,13 @@ theorem ordinary_classNumber_eq_two_pow_twenty_iff_ordinaryPi_surjective_of_raw_
 ## Verification
 
 - Fresh source elaboration of `proof/K28AB12PowerAnnihilator.lean`:
-  `.scratch/k28-ab12-build-02`, return code 0, peak job bytes
-  `14,987,833,344`, elapsed `25.525 s`.
+  `.scratch/k28-ab12-build-04`, return code 0, peak job bytes
+  `14,987,542,528`, elapsed `38.413 s`.
 - Independent audit:
   `research/elkies28-rank/checks/K28ActualClassNumber/AB12PowerAnnihilator/Audit.lean`,
-  compiled against the fresh AB12 olean in `.scratch/k28-ab12-audit-01`,
-  return code 0, peak `14,706,343,936` bytes, elapsed `23.129 s`.
-- Raw `#print axioms` and `assert_axioms_only` for all eight public
+  compiled against the fresh AB12 olean in `.scratch/k28-ab12-audit-02`,
+  return code 0, peak `14,706,278,400` bytes, elapsed `31.155 s`.
+- Raw `#print axioms` and `assert_axioms_only` for all ten public
   declarations show only `propext`, `Classical.choice`, `Quot.sound`.
 
 ## Cache boundary
