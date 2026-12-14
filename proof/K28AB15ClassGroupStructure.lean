@@ -55,6 +55,26 @@ noncomputable def ordinaryClassGroup_equiv_twoPow_of_raw_relations_classNumber
     hf.bijective_of_nat_card_le (by rw [hcardF, hcardC])
   exact (AddEquiv.ofBijective f hbij).symm
 
+/-- Under hrows and a class-number upper bound below `2^21`, the ordinary
+class group is `(Fin 20 -> ZMod 2)`.  No mod-two generation hypothesis is
+needed: AB14 turns the upper bound into the exact class number. -/
+noncomputable def ordinaryClassGroup_equiv_twoPow_of_raw_relations_lt_two_pow_succ
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
+    (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
+    OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2) :=
+  ordinaryClassGroup_equiv_twoPow_of_raw_relations_classNumber hrows
+    (K28AB14ClassNumberUpper.ordinary_classNumber_eq_two_pow_twenty_of_lt_two_pow_succ
+      hlt)
+
+/-- Cardinal form of the preceding statement. -/
+theorem ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_lt_two_pow_succ
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
+    (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
+    Nat.card OrdinaryClassGroup28 = 2 ^ 20 :=
+  ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_classNumber hrows
+    (K28AB14ClassNumberUpper.ordinary_classNumber_eq_two_pow_twenty_of_lt_two_pow_succ
+      hlt)
+
 /-- Under hrows, mod-two generation, and a class-number upper bound below
 `2^21`, the ordinary class group is `(Fin 20 -> ZMod 2)`. -/
 noncomputable def ordinaryClassGroup_equiv_twoPow_of_raw_relations_modTwo_surjective_lt_two_pow_succ
@@ -70,14 +90,20 @@ noncomputable def ordinaryClassGroup_equiv_twoPow_of_raw_relations_modTwo_surjec
 
 #print sig ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_classNumber
 #print sig ordinaryClassGroup_equiv_twoPow_of_raw_relations_classNumber
+#print sig ordinaryClassGroup_equiv_twoPow_of_raw_relations_lt_two_pow_succ
+#print sig ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_lt_two_pow_succ
 #print sig ordinaryClassGroup_equiv_twoPow_of_raw_relations_modTwo_surjective_lt_two_pow_succ
 
 #print axioms ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_classNumber
 #print axioms ordinaryClassGroup_equiv_twoPow_of_raw_relations_classNumber
+#print axioms ordinaryClassGroup_equiv_twoPow_of_raw_relations_lt_two_pow_succ
+#print axioms ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_lt_two_pow_succ
 #print axioms ordinaryClassGroup_equiv_twoPow_of_raw_relations_modTwo_surjective_lt_two_pow_succ
 assert_axioms_only
   ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_classNumber
   ordinaryClassGroup_equiv_twoPow_of_raw_relations_classNumber
+  ordinaryClassGroup_equiv_twoPow_of_raw_relations_lt_two_pow_succ
+  ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_lt_two_pow_succ
   ordinaryClassGroup_equiv_twoPow_of_raw_relations_modTwo_surjective_lt_two_pow_succ
 
 end

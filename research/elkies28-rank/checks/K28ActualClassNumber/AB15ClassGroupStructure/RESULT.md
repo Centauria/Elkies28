@@ -22,6 +22,16 @@ noncomputable def ordinaryClassGroup_equiv_twoPow_of_raw_relations_modTwo_surjec
         K28OrdinaryPresentation.ordinaryPrime))
     (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
     OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2)
+
+noncomputable def ordinaryClassGroup_equiv_twoPow_of_raw_relations_lt_two_pow_succ
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
+    (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
+    OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2)
+
+theorem ordinaryClassGroup_card_eq_two_pow_twenty_of_raw_relations_lt_two_pow_succ
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
+    (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
+    Nat.card OrdinaryClassGroup28 = 2 ^ 20
 ```
 
 ## Mechanism
@@ -57,3 +67,8 @@ AB15 removes `hcard` and `hpi` from the conditional class-group structure
 statement once the class number is known.  It does not prove the class
 number, `hgen`, or the upper bound in AB14; A6 and the unconditional ordinary
 class number remain open.
+
+The `..._lt_two_pow_succ` corollaries remove the unused `hgen` hypothesis from
+the class-number-upper-bound route by applying AB14 directly.  The original
+`..._modTwo_surjective_lt_two_pow_succ` declaration is retained for
+compatibility even though its `hgen` argument is not needed.
