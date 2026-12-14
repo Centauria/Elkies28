@@ -1045,23 +1045,32 @@ def gen_cover_chunk(chunk, data, roots_by_p):
     return path, time.time() - t0
 
 
-def gen_block_covers(plan, data):
-    """Generate `proof/RouteE/Cert/BlockCoverNN.lean` for all 59 blocks."""
+def gen_block_covers(plan, data, blocks=None):
+    """Generate `proof/RouteE/Cert/BlockCoverNN.lean` for the selected blocks.
+
+    Each `BlockCoverNN` proves
+    `covered_ps_NN : Covered RouteE.Coverage.PrimeBlockNN.ps_NN`
+    by concatenating the `covered` lemmas of the chunks of block `NN`
+    (including a `CoverSpecialNN` chunk when the block contains special primes).
+    """
     t0 = time.time()
     ps_by_block = parse_prime_block_ps()
     by_block = defaultdict(list)
     for ch in plan:
         by_block[ch["block"]].append(ch)
+    if blocks is None:
+        blocks = range(NBLOCKS)
     paths = []
-    for b in range(NBLOCKS):
+    for b in blocks:
         chs = by_block[b]
         assert chs, f"no chunks for block {b}"
         concat_ps = [p for ch in chs for p in ch["primes"]]
         assert concat_ps == ps_by_block[b], f"chunk partition mismatch in block {b}"
         names = [ch["name"] for ch in chs]
         q = lambda n: f"Elkies28.RouteE.Cert.{n}"
+        pb = b // PRIME_CHUNK_BLOCKS  # block b lives in PrimeBlock{pb:02d}.ps_{b:02d}
         lines = []
-        lines.append(f"import RouteE.Coverage.PrimeBlock{b:02d}")
+        lines.append(f"import RouteE.Coverage.PrimeBlock{pb:02d}")
         lines.append("import RouteE.Cert.CoverBase")
         for n in names:
             lines.append(f"import RouteE.Cert.{n}")
@@ -1080,23 +1089,10 @@ def gen_block_covers(plan, data):
         lines.append("open Elkies28.RouteE.Cert")
         lines.append("")
         ps_expr = _concat_expr(names, lambda n: f"{q(n)}.chunkPrimes")
-        lines.append(f"theorem covered_ps_{b:02d} : Covered RouteE.Coverage.PrimeBlock{b:02d}.ps_{b:02d} := by")
-        lines.append(f"  have h : RouteE.Coverage.PrimeBlock{b:02d}.ps_{b:02d} = {ps_expr} := rfl")
+        lines.append(f"theorem covered_ps_{b:02d} : Covered RouteE.Coverage.PrimeBlock{pb:02d}.ps_{b:02d} := by")
+        lines.append(f"  have h : RouteE.Coverage.PrimeBlock{pb:02d}.ps_{b:02d} = {ps_expr} := rfl")
         lines.append("  rw [h]")
         lines.append(f"  exact {_append_term(names, lambda n: q(n))}")
-        lines.append("")
-        c = b // PRIME_CHUNK_BLOCKS
-        bl = PRIME_CHUNKS[c][0]
-        bh = PRIME_CHUNKS[c][1]
-        pnames = [f"covered_ps_{bb:02d}" for bb in range(bl, bh)]
-        lines.append(f"theorem covered_primes_{c:02d} : Covered RouteE.Coverage.PrimeBlock{c:02d}.primes := by")
-        prim_expr = _concat_expr([f"RouteE.Coverage.PrimeBlock{c:02d}.ps_{bb:02d}" for bb in range(bl, bh)])
-        lines.append(f"  have h : RouteE.Coverage.PrimeBlock{c:02d}.primes = {prim_expr} := rfl")
-        lines.append("  rw [h]")
-        term = pnames[-1]
-        for x in reversed(pnames[:-1]):
-            term = f"covered_append {x} ({term})"
-        lines.append(f"  exact {term}")
         lines.append("")
         lines.append(f"end Elkies28.RouteE.Cert.BlockCover{b:02d}")
         lines.append("")
@@ -1107,10 +1103,34 @@ def gen_block_covers(plan, data):
     return paths
 
 
+def _covered_ps_dispatch():
+    """Proof body for `covered_allPrimes` by splitting the 8 chunk lists and
+    their 59 block lists with `List.mem_append` (no large `rfl` list equality).
+    Returns a list of source lines (indented)."""
+    out = []
+    out.append("  intro p hp")
+    out.append("  simp only [RouteE.Coverage.allPrimes, List.append_assoc, List.mem_append] at hp")
+    out.append("  rcases hp with " + " | ".join(f"h{c}" for c in range(NCHUNKS)))
+    for c in range(NCHUNKS):
+        bl, bh = PRIME_CHUNKS[c]
+        n = bh - bl
+        out.append(f"  · simp only [RouteE.Coverage.PrimeBlock{c:02d}.primes, List.append_assoc,")
+        out.append(f"      List.mem_append] at h{c}")
+        out.append(f"    rcases h{c} with " + " | ".join(f"h{bb:02d}" for bb in range(bl, bh)))
+        for bb in range(bl, bh):
+            out.append(f"    · exact Elkies28.RouteE.Cert.BlockCover{bb:02d}.covered_ps_{bb:02d} p h{bb:02d}")
+    return out
+
+
 def gen_all_small_primes():
-    """Assemble `proof/RouteE/Coverage/AllSmallPrimes.lean` (requires Specials)."""
-    print("  NOTE: AllSmallPrimes assembly requires proof/RouteE/Cert/Specials.lean "
-          "(special-fibre proofs) to be present; generating assembler anyway.")
+    """Assemble `proof/RouteE/Coverage/AllSmallPrimes.lean` from the block covers."""
+    needed = [CERT_DIR / f"BlockCover{b:02d}.lean" for b in range(NBLOCKS)]
+    needed += [CERT_DIR / "CoverSpecial00.lean", CERT_DIR / "CoverSpecial01.lean"]
+    missing = [p.name for p in needed if not p.exists()]
+    if missing:
+        raise SystemExit(
+            "gen_all_small_primes: missing generated modules "
+            f"{sorted(set(missing))}; generate special chunks / block covers first")
     lines = []
     lines.append("import RouteE.Coverage.PrimeCompleteness")
     for b in range(NBLOCKS):
@@ -1121,31 +1141,24 @@ def gen_all_small_primes():
     lines.append("# E3 coverage for all prime-norm height-one primes below 501264")
     lines.append("")
     lines.append("Generated by `research/elkies28-rank/generation/route-e/gen_lean_certs.py`.")
-    lines.append("Combines the kernel-verified prime enumeration with the per-block coverage")
-    lines.append("chunks (ordinary root certificates plus the special-fibre certificates).")
+    lines.append("Combines the kernel-verified prime enumeration with the 59 per-block")
+    lines.append("coverage modules (ordinary root certificates plus the special-fibre")
+    lines.append("certificates `CoverSpecial00`, `CoverSpecial01`).")
     lines.append("-/")
     lines.append("")
     lines.append("set_option maxRecDepth 100000")
     lines.append("set_option maxHeartbeats 10000000")
     lines.append("")
-    lines.append("namespace Elkies28.RouteE.Coverage")
+    lines.append("namespace RouteE.Coverage")
     lines.append("")
     lines.append("open NumberField IsDedekindDomain")
     lines.append("open Elkies28.RouteE")
     lines.append("open Elkies28.RouteE.Cert")
     lines.append("open Elkies28.K28OrdinaryPresentation")
     lines.append("")
-    bn = [f"Elkies28.RouteE.Cert.BlockCover{b:02d}.covered_primes_{b // PRIME_CHUNK_BLOCKS:02d}"
-          for b in range(NBLOCKS)]
-    prim_expr = _concat_expr([f"RouteE.Coverage.PrimeBlock{b:02d}.primes" for b in range(NBLOCKS)])
-    term = bn[-1]
-    for x in reversed(bn[:-1]):
-        term = f"covered_append {x} ({term})"
     lines.append("/-- Every prime below 501264 is covered by the retained ordinary classes. -/")
     lines.append("theorem covered_allPrimes : Covered RouteE.Coverage.allPrimes := by")
-    lines.append(f"  have h : RouteE.Coverage.allPrimes = {prim_expr} := rfl")
-    lines.append("  rw [h]")
-    lines.append(f"  exact {term}")
+    lines.extend(_covered_ps_dispatch())
     lines.append("")
     lines.append("theorem primeCover_of_prime_lt (p : ℕ) (hp : p < 501264) (hprime : p.Prime) :")
     lines.append("    PrimeCover p :=")
@@ -1165,13 +1178,40 @@ def gen_all_small_primes():
     lines.append("assert_axioms_only primeCover_of_prime_lt")
     lines.append("assert_axioms_only allSmallPrimeCover")
     lines.append("")
-    lines.append("end Elkies28.RouteE.Coverage")
+    lines.append("end RouteE.Coverage")
     lines.append("")
     COVERAGE_DIR.mkdir(parents=True, exist_ok=True)
     path = COVERAGE_DIR / "AllSmallPrimes.lean"
     path.write_text("\n".join(lines), encoding="utf-8")
     print(f"  wrote {path.name}: {path.stat().st_size} bytes")
     return path
+
+
+def gen_root_range(a, b):
+    """Generate root chunks `Cover{a:03d}` .. `Cover{b:03d}` inclusive."""
+    t0 = time.time()
+    plan, data, roots_by_p = cover_plan(pilot=False)
+    root_chunks = [c for c in plan if c["kind"] == "roots"]
+    assert 0 <= a <= b < len(root_chunks), (a, b, len(root_chunks))
+    total = 0
+    for ch in root_chunks[a:b + 1]:
+        path, dt = gen_cover_chunk(ch, data, roots_by_p)
+        total += path.stat().st_size
+    print(f"  wrote root chunks {a:03d}..{b:03d} ({b - a + 1} files, {total} bytes) "
+          f"in {time.time() - t0:.1f}s")
+    return [CERT_DIR / f"Cover{i:03d}.lean" for i in range(a, b + 1)]
+
+
+def gen_special_chunks():
+    """Generate `CoverSpecial00` and `CoverSpecial01` (needs `RouteE.Cert.Specials`)."""
+    t0 = time.time()
+    plan, data, roots_by_p = cover_plan(pilot=False)
+    chs = [c for c in plan if c["kind"] == "special"]
+    assert [c["name"] for c in chs] == ["CoverSpecial00", "CoverSpecial01"], chs
+    for ch in chs:
+        path, dt = gen_cover_chunk(ch, data, roots_by_p)
+        print(f"  wrote {path.name}: primes={ch['primes']}, {path.stat().st_size} bytes")
+    print(f"  wrote {len(chs)} special chunks in {time.time() - t0:.1f}s")
 
 
 def gen_cover(pilot=False):
@@ -1208,6 +1248,14 @@ def main():
     parser.add_argument("command", nargs="?", default="extract",
                         choices=["extract", "gen", "primes", "tree", "cover", "all"])
     parser.add_argument("--pilot", action="store_true", help="only generate the pilot chunk")
+    parser.add_argument("--roots", nargs=2, type=int, metavar=("A", "B"),
+                        help="generate root chunks CoverA..CoverB (inclusive)")
+    parser.add_argument("--special", action="store_true",
+                        help="generate the two special-fibre chunk modules")
+    parser.add_argument("--blocks", nargs=2, type=int, metavar=("A", "B"),
+                        help="generate BlockCoverA..BlockCoverB (inclusive)")
+    parser.add_argument("--assemble", action="store_true",
+                        help="generate AllSmallPrimes.lean from block covers")
     args = parser.parse_args()
     if args.command in ("extract", "all"):
         extract()
@@ -1216,7 +1264,20 @@ def main():
     if args.command in ("tree", "all"):
         gen_tree_lift()
     if args.command in ("cover", "all"):
-        gen_cover(pilot=args.pilot)
+        if args.pilot:
+            gen_cover(pilot=True)
+        elif args.roots or args.special or args.blocks or args.assemble:
+            plan, data, roots_by_p = cover_plan(pilot=False)
+            if args.roots:
+                gen_root_range(*args.roots)
+            if args.special:
+                gen_special_chunks()
+            if args.blocks:
+                gen_block_covers(plan, data, blocks=range(args.blocks[0], args.blocks[1] + 1))
+            if args.assemble:
+                gen_all_small_primes()
+        else:
+            gen_cover(pilot=False)
     if args.command in ("gen", "all"):
         raise SystemExit("use `cover` (with --pilot for the 100-root pilot chunk)")
 

@@ -1,114 +1,64 @@
-# Route E3 cover pipeline checkpoint (cert-eng, task-9)
+# Route E3 cover pipeline checkpoint (cert-eng, task-23)
 
-Status: checkpoint after lead m00935 scope narrowing. `Cover000` pilot generated,
-compiled, and axiom-checked. No full 400+ chunk generation run yet.
+Status (2026-12-15 02:08): **Phase-2 full retained coverage complete**
+(508 generated Lean modules compiled and axiom-audited; full-set deterministic
+regeneration re-verified). Final artifact table, timings, signatures and audit
+details are in `MANIFEST_cover.md` and `E3_FULL_COVERAGE.md`; this file records
+the closing checkpoint and the one remaining integration item (owned by lead).
 
-## Generated/verified in this step
+## Final state
 
-- `proof/RouteE/Cert/Cover000.lean` (194,942 bytes; 4,286 lines; 97 primes
-  `23..571`, 98 root certificates, block 0).
-- `research/elkies28-rank/generation/route-e/gen_lean_certs.py` now contains the
-  cover-generation functions (`cover_plan`, `gen_cover_chunk`,
-  `gen_block_covers`, `gen_all_small_primes`, `gen_cover`; CLI commands
-  `cover [--pilot]`, `all`).
-- Scratch only: `cert/scratch/CheckCover000.lean`, `cert/scratch/cover000_build.log`,
-  `cert/scratch/check_cover000.log`.
-- No other source files changed in this step (besides this checkpoint and
-  scratch; `lakefile.toml`, `PROGRESS.md`, `proof/RouteE/*.lean` untouched).
+- Generator: `research/elkies28-rank/generation/route-e/gen_lean_certs.py`
+  (`cover` command). Full no-flag run regenerates all **508** generated files in
+  **3.8 s** (`448 chunks`, 41,643 primes, 41,513 roots; 59 BlockCovers;
+  AllSmallPrimes). Re-run at 02:07 rewrote all 508 files; every SHA-256 matched
+  `cert/SHA256SUMS` (0 mismatches).
+- Root chunks: `proof/RouteE/Cert/Cover000..Cover445.lean` (446 files;
+  86,710,772 B; 41,634 non-special prime cover theorems). `Cover000` is
+  already tracked in git; the other 445 are untracked, 86,515,830 B.
+- Special chunks: `CoverSpecial00.lean` `[2,3,5,7,11,13,17,19]`,
+  `CoverSpecial01.lean` `[48463]` (2 files, 1,978 B); dispatch to
+  `Elkies28.RouteE.Cert.Specials.cover_{p}` (coverage-audit).
+- Block covers: `proof/RouteE/Cert/BlockCover00..58.lean` (59 files, 89,955 B);
+  block `b` proves `covered_ps_{b:02d} : Covered PrimeBlock{b//8:02d}.ps_{b:02d}`.
+- Assembly: `proof/RouteE/Coverage/AllSmallPrimes.lean` (9,052 B): namespace
+  `RouteE.Coverage`; `covered_allPrimes : Covered allPrimes`,
+  `primeCover_of_prime_lt : ∀ p < 501264, Nat.Prime p → PrimeCover p`,
+  `allSmallPrimeCover : ∀ v, Ideal.absNorm v.asIdeal < 501264 → Nat.Prime
+  (Ideal.absNorm v.asIdeal) → ∃ j : Fin 92638, ordinaryClass j =
+  ordinaryClassOfPrime v`. All three: axioms `[propext, Classical.choice,
+  Quot.sound]` only (`assert_axioms_only` in-file and independent import
+  `cert/scratch/CheckImportAllSmallPrimes.lean`, exit 0, 18.13 s).
+- Oleans present under `.lake/build/lib/lean/RouteE/...`: 446 root (2,127.9 MB),
+  2 special (141,840 B), 59 BlockCover (658,624 B), AllSmallPrimes (219,920 B).
+  Produced with `LEAN_NUM_THREADS=2 lake env lean <file> -o <olean>` (drivers
+  `cert/compile_root_chunks.ps1`, `cert/compile_modules.ps1`); `Cover000` was
+  refreshed with `-o` at 01:37:35.
+- `lakefile.toml` (lead) has globs `"RouteE.Cert.+"`, `"RouteE.Coverage.+"`;
+  `proof/RouteE/Cert/Shared.lean` and `Specials.lean` (coverage-audit,
+  untracked) are imported by the special chunks.
+- Audit: 508 generated sources contain no `sorry`/`admit`/`native_decide`/
+  `axiom`; all 41,634 root `cover_<p>` and 9 special `cover_p` use the
+  `intro hp v habs; letI : Fact (Nat.Prime p) := ⟨hp⟩` shape; no missing
+  `Fact` path. `cert/SHA256SUMS` has 508 entries and matches current files
+  byte-for-byte (total 86,811,757 B = 82.79 MiB).
 
-## Commands
+## Remaining item (lead)
 
-Python (no `python` in PATH):
+Oleans were written directly with `lake env lean -o` and have no `.trace`
+(only `Core`, `Cover000`, `CoverBase`, `TreeLift` carry traces), so a formal
+`lake build` will rebuild the 500+ modules. Lead will run
+`lake build -j 12 RouteE.Coverage.AllSmallPrimes` after the root
+`lake build K28OrdinaryRankGeneration` finishes; sources are deterministic and
+current, so that rebuild should reproduce these oleans. Do not start a
+competing lake build.
 
-```
-C:\Users\centa\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe -B research/elkies28-rank/generation/route-e/gen_lean_certs.py cover --pilot
-```
+## Earlier checkpoints (superseded)
 
-(From repo root `D:\Spaces\Lean\Elkies28-line2`.)
-
-Compile pilot:
-
-```
-$env:LEAN_NUM_THREADS='2'; lake env lean proof/RouteE/Cert/Cover000.lean
-```
-
-Axiom/signature check (same content + `#print sig`/`assert_axioms_only` appended;
-direct `lake env lean` writes no olean, so import check waits for lakefile
-registration of `RouteE.Cert.Cover000`):
-
-```
-$env:LEAN_NUM_THREADS='2'; lake env lean research/elkies28-rank/generation/route-e/cert/scratch/CheckCover000.lean
-```
-
-## Pilot measurements
-
-- Generation: 0.2 s (97 primes, 98 roots, 194,942 bytes).
-- Compilation: **exit 0, 15.09 s wall** (`LEAN_NUM_THREADS=2`), clean output
-  (empty log). Check-copy compile: exit 0, 15.02 s wall.
-- Axioms: `Elkies28.RouteE.Cert.Cover000.covered` depends on
-  `[propext, Classical.choice, Quot.sound]` only.
-- Imports of the chunk: `RouteE.Cert.CoverBase`, `RouteE.Cert.TreeLift`,
-  `RouteE.RetainedPrefix`, `roots.K28R000`, `Mathlib.Tactic.ReduceModChar`.
-  Root-module oleans are already present in `.lake/build/lib/lean/roots` (208
-  oleans), so importing them is cheap; the 15 s is mostly elaboration of the
-  certificate proofs (98 roots + 97 primes).
-- Exact public signatures:
-  - `def Elkies28.RouteE.Cert.Cover000.chunkPrimes : List ℕ`
-  - `theorem Elkies28.RouteE.Cert.Cover000.covered : Elkies28.RouteE.Cert.Covered Elkies28.RouteE.Cert.Cover000.chunkPrimes`
-  (private helper `getCover : (i : Fin chunkPrimes.length) → PrimeCover (chunkPrimes.get i)`,
-  plus `cover_<p> : PrimeCover p` for each prime and
-  `theorem chunkPrimes_length : chunkPrimes.length = 97 := rfl`.)
-
-## Full pipeline plan (not run yet)
-
-`gen_lean_certs.py cover` (no `--pilot`) writes:
-
-- 446 ordinary root chunks `proof/RouteE/Cert/Cover000..Cover445.lean`
-  (446 chunks; 41,513 roots; each chunk ≤ 100 roots except a handful of
-  block-end chunks with fewer roots: root counts 1..100; 1..120 primes/chunk;
-  total ~85 MB estimated at ~195 KB per ~100-root chunk).
-- 2 special-fibre chunks `CoverSpecial00.lean` (block 0: 2,3,5,7,11,13,17,19)
-  and `CoverSpecial01.lean` (block 5: 48463); these import
-  `RouteE.Cert.Specials` (not generated yet) and dispatch to
-  `Specials.cover_<p>`.
-- 59 block covers `proof/RouteE/Cert/BlockCover00..58.lean`: each exposes
-  - `covered_ps_<bb> : Covered RouteE.Coverage.PrimeBlock<bb>.ps_<bb>`
-  - `covered_primes_<cc> : Covered RouteE.Coverage.PrimeBlock<cc>.primes`
-  assembled from the chunk `.covered` lemmas with `covered_append` (ordering
-  matches `ps_<bb>` via `rfl`).
-- `proof/RouteE/Coverage/AllSmallPrimes.lean` (requires `Specials.lean` to
-  exist first): namespace `Elkies28.RouteE.Coverage`:
-  - `theorem covered_allPrimes : Covered RouteE.Coverage.allPrimes`
-  - `theorem primeCover_of_prime_lt (p : ℕ) (hp : p < 501264) (hprime : p.Prime) : PrimeCover p`
-  - `theorem allSmallPrimeCover (v : HeightOneSpectrum (𝓞 K28Cubic.K)) (hlt : v.asIdeal.absNorm < 501264) (hprime : v.asIdeal.absNorm.Prime) : ∃ j : Fin 92638, ordinaryClass j = ordinaryClassOfPrime v`
-  - `#print sig` + `assert_axioms_only` for all three.
-
-Expected full-run cost: 448 chunks; pilot suggests ~15 s/chunk with 2 threads
-(wall may rise for chunks importing several root modules, but root oleans are
-prebuilt). Serial ≈ 110 min; 8-way parallel ≈ 15–20 min. Each chunk is
-independent; `BlockCover*`/`AllSmallPrimes` are tiny. Kernel memory per chunk
-not separately measured (process finished within 15 s, no OOM; host 93 GB).
-
-## Specials design (for next stage; not written)
-
-- Special columns: `K28Special.column000..column014` (leaf C000 k=0..14) and
-  `column4899`, `column4900` (leaf C024 k=99,100); retained indices all
-  `< 41782` (raw < 41782), so `keep_eq_self` applies.
-- Link: `K28RawPrimeLookup.rawPrime_of_mem` + `ordinaryClass` /
-  `ordinaryClassOfPrime` (or existing `rawClass_ofDatum_of_mem` for Datums);
-  for 48463 the two roots have Datums; for the 15 low specials the columns are
-  literal `Column` entries in `K28Special.specialData`.
-- Exhaustion: use `special_coverage.json` set-equality/pair/triple theorems
-  plus showing `v.asIdeal ∈ (Ideal.span {(p:ℤ)}).primesOver`; for p=7,11,13
-  the pair contains one degree-1 and one degree-2 ideal, so norm p selects the
-  degree-1 branch (needs inertia-degree/absNorm argument); for p=2,5,17,19,48463
-  the degree-1 ideals are the pair/triple members.
-
-## Remaining work
-
-1. Lead registers `RouteE.Cert.Cover000` in `lakefile.toml`; then
-   `lake build RouteE.Cert.Cover000` and an import-based `assert_axioms_only`
-   check can be run without the scratch copy.
-2. Write `proof/RouteE/Cert/Specials.lean` (special-prime coverage).
-3. Full generation + parallel compile of 446+2 chunks, BlockCovers, and
-   `AllSmallPrimes.lean`; final `assert_axioms_only`.
+- 01:17: root chunks mid-compile, BlockCover 01..04 compiled, Specials pending.
+- 01:35: 446 root oleans + specials + 59 BlockCovers + AllSmallPrimes compiled;
+  axioms audited; sample determinism checks passed (Cover000/034/100/250/445,
+  BlockCover01).
+- 01:38: `cert/SHA256SUMS`, `MANIFEST_cover.md`, `E3_FULL_COVERAGE.md` written.
+- 01:37:35: `Cover000.olean` refreshed after source regeneration.
+- 02:07: full 508-file deterministic regeneration verified against SHA256SUMS.

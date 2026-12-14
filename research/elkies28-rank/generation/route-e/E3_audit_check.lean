@@ -1,0 +1,8 @@
+import RouteE.Coverage.AllSmallPrimes
+import K28Audit.AxiomCheck
+#print sig RouteE.Coverage.covered_allPrimes
+#print sig RouteE.Coverage.primeCover_of_prime_lt
+#print sig RouteE.Coverage.allSmallPrimeCover
+assert_axioms_only RouteE.Coverage.covered_allPrimes
+assert_axioms_only RouteE.Coverage.primeCover_of_prime_lt
+assert_axioms_only RouteE.Coverage.allSmallPrimeCover
