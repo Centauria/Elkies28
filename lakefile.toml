@@ -6623,6 +6623,7 @@ globs = [
   "K28AB7AggregateRows",
   "K28AB8AggregateConsumer",
   "K28AB9AggregateTerminal",
+  "K28AB10ClassNumber",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",
