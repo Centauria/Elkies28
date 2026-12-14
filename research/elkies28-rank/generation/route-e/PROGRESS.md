@@ -292,3 +292,192 @@ unproved conclusion is accepted as a deliverable.
 - task-12 / pl-audit + xi-audit: actual xi zero representation / positivity /
   three-point concavity (`ZeroPositivity.lean`, `HadamardTruncation.lean`).
 - task-13 / erh-port-eng + task-4 / erh-audit: E0 port.
+
+## Round 5 status (December 15, 00:22)
+
+### Conditional E2 generation assembly compiled
+
+- New module: `proof/RouteE/GenerationTheorem.lean`.
+- Focused check:
+  `LEAN_NUM_THREADS=2 lake env lean proof/RouteE/GenerationTheorem.lean`.
+- Result: success. Every declaration in its `assert_axioms_only` block uses
+  exactly `[propext, Classical.choice, Quot.sound]`; grep finds no `sorry`,
+  `admit`, or `native_decide` in the module.
+- The final arithmetic theorem is
+  `GenerationAnalyticInput.sqrt_lt_708 : logD < 317 → √T < 708`.
+  `no_quadraticObstruction_501264` specializes `T=708²=501264` and derives a
+  contradiction. `twoSpan_smallPrimeClasses_501264_of_analytic` then gives the
+  BDF two-span, and `twoSpan_primeNormSmallPrimeClasses_501264_of_analytic`
+  uses the already-proved BDF/prime-norm two-span equality.
+- The ERH-witness theorem `twoSpan_smallPrimeClasses_501264` still takes
+  `hK`, `hQ`, `hH`, and an analytic-core constructor as hypotheses. It is not an
+  unconditional ERH/E0 or generation theorem.
+
+### Newly checked analytic/arithmetic bridges
+
+- `abs_dirichletQ_le_shift` proves the general tail
+  `|dirichletQ a σ| ≤ T^(2-σ) * dirichletQ A 2` from coefficient cancellation,
+  `|a n| ≤ A n`, and summability of the majorant at `2`.
+- `k28_abs_rayDifferenceQ_le` uses
+  `|Λ_K(n)-Re Λ_χ(n)| ≤ 2 Λ_K(n) ≤ 6 Λ(n)`, not the invalid `q_H` majorant.
+- `k28_norm_qCayley_ray_tail_le` gives
+  `‖Q(σ)‖ ≤ 6*rationalQ 2*T^(2-σ)/a²`, conditional on the cleared numerator
+  identity. `isBoundedUnder_exp_mul_of_tail_two` turns this decay into the
+  weighted real-axis PL hypothesis.
+- `norm_qCayley_zero_real` evaluates `Q(1)` directly at `B=0`.
+  `exp_mul_norm_qCayley_at_one` specializes PL to `z=1-b`;
+  `sqrt_mul_le_of_forall_b` and `sqrt_inverse_mul_le_of_exp_bounds` take
+  `b ↓ 1/2`; `pl_at_one_of_halfPlane` returns exactly the scalar inequality
+  consumed by `ExplicitConstants.sqrt_lt_708`.
+- `S_eleven_tenths_lt` and `S_three_halves_lower` prove the two Dirichlet-region
+  estimates. The latter uses nonnegativity of the rational completed-xi value,
+  rather than an unproved numerical lower bound for the full rational series.
+
+### Remaining explicit analytic debt
+
+- `GenerationAnalyticInput.S_one` is a separate regular value. The earlier
+  draft expression `S logD qH 1` was removed because `P0` and `qH` cannot be
+  evaluated separately at their cancelling pole.
+- `ZeroPositivity.lean` now provides generic paired-zero positivity and
+  `threePoint_S_of_pairedZero`, but retains
+  `hS : ∀ {σ}, 1 < σ → xiLogDerivReal F σ = S logD q σ`.
+  The `fieldQ → -ζ'_F/ζ_F` Dirichlet-region proof and summability remain open;
+  they are not consequences of the numerical constants module or ERH alone.
+- Still unpaid for the actual obstruction: the paired-zero representations for
+  `K,H` and the entire quotient used for `Y`, the completed-xi factorization,
+  analyticity/cleared numerator identity for `Q`, character unit-modulus input,
+  and the ERH witnesses themselves.
+- `fieldQ_le_finrank_rationalQ` and `fieldQ_le_six_rationalQ` are checked with
+  an explicit absolute-degree hypothesis. A proposed concrete degree-six tower
+  specialization inherited `sorryAx` from the existing class-field construction
+  and was deliberately not retained in the clean assembly.
+
+### Center-at-one zero-sum revision (interface assessment)
+
+- The revised finite-zero-sum route can leave `GenerationAnalyticInput`
+  unchanged. It would directly construct `X_nonneg`, `Y_nonneg`, and
+  `threePoint`; the existing paired-zero representation is then only one
+  possible sufficient interface, not a requirement of the final arithmetic.
+- The outer-circle factor bound is `|(1-ρ)/(s-ρ)| ≤ 1` for
+  `|ρ-1| ≤ R` and `|s-1|=2R` (the earlier `≥1` in this Round-5 note was a
+  typo; the `≤1` direction is what gives the upper bound on `H_R` and hence,
+  via maximum modulus, on `Re log H_R` in the inner disk). Central-zero factors
+  and symmetry of the selected zero set are essential for `H_R(1/2) ≠ 0` and
+  `(H_R'/H_R)(1/2)=0`.
+- To obtain `O_s(A_R/R²)`, the proof must append Schwarz's lemma on a disk
+  centered at `1/2` to the `O(A_R/R)` BC+Cauchy estimate. This extra Schwarz
+  step is the scaling repair; it has not yet been compiled in Lean.
+- The revised zero sum does not solve `hS`, Dirichlet summability, the `Q`
+  numerator/regularity bridge, or ERH. Those remain separate inputs.
+
+## Round 6 wrap-up (December 15, 00:42)
+
+### Purposes and user instruction
+
+- The user forwarded Astra's latest evaluation and asked the lead to describe
+  the adjusted target plan, to wait for background tasks to finish before
+  switching route, and to wrap up unfinished work first.
+- The adjusted plan is recorded in `PLAN_PHASE2.md`. In short: unconditional
+  `rank_elkies28 = 28` is the first target; on this branch the only independent
+  Route E input still missing is `hgen` (ordinary `mod 2` surjectivity), while
+  `hrows` comes from main's scalar + non-scalar aggregate. The three parallel
+  workstreams are E0 (real ERH migration), E2 (analytic 708 bound) and E3
+  (real retained coverage); full integer generation / class number are second
+  priority.
+
+### Actually compiled and audited by Round 6
+
+- E2 conditional assembly: `proof/RouteE/GenerationTheorem.lean` compiles
+  (`LEAN_NUM_THREADS=2 lake env lean`) and all retained declarations pass
+  `assert_axioms_only` with `[propext, Classical.choice, Quot.sound]`; no
+  `sorry`/`admit`/`native_decide`. Main theorems:
+  `twoSpan_smallPrimeClasses_501264_of_analytic`,
+  `twoSpan_primeNormSmallPrimeClasses_501264_of_analytic`,
+  `no_quadraticObstruction_501264`, and
+  `twoSpan_smallPrimeClasses_501264` (ERH-witness form). The single unpaid
+  input is `hcore : ∀ O : QuadraticObstruction 501264, K28GenerationAnalyticInput O`
+  (or the ERH witnesses plus that constructor).
+- E2 paired-zero conditional layer: `ZeroPositivity.lean` (25 public
+  declarations) and `HadamardTruncation.lean` (14 public declarations) compile
+  and pass axiom audit. They still explicitly assume
+  `PairedZeroLogDerivRepresentation`; therefore they are intermediate interface
+  results, not the final analytic theorem.
+- E4 wiring: `proof/RouteE/GenerationWiring.lean` and `E4_WIRING.md` are
+  written; the first compile attempt fails only with
+  `unknown module prefix 'K28OrdinaryRankGeneration'`, because the background
+  `lake build K28OrdinaryRankGeneration` was still compiling
+  `DirectChecks/Pivot` at wrap-up. The 5 `assert_axioms_only` checks are in the
+  source but not yet executed; this is not claimed as compiled.
+- E3 arithmetic: `RouteE.Coverage.PrimeSieve`, `PrimeBlock00..07`,
+  `PrimeCompleteness` compile and pass axiom audit. `allPrimes : List ℕ` has
+  41643 primes; `mem_allPrimes_of_prime_lt : ∀ p < 501264, Nat.Prime p →
+  p ∈ allPrimes` is unconditional.
+- E3 bridge/pilot: `PrimeIdealRootBridge`, `RetainedPrefix`, `TreeMembership`,
+  `CoveragePilot` compile (`lake build RouteE.PrimeIdealRootBridge
+  RouteE.RetainedPrefix RouteE.TreeMembership RouteE.CoveragePilot` completed
+  successfully, 19969 jobs). Pilot theorems cover p=23 (no root), p=29
+  (one root, retained index 15), p=41 (three roots, retained 17/18/19) and
+  p=19681 (one root, retained index 2239), with clean axiom audit.
+- E3 certificate core/pilot: `RouteE.Cert.Core`, `TreeLift` (208 leaf membership
+  lemmas), `CoverBase`, `Cover000` (97 primes, 98 roots) compile; `Cover000`
+  built via `lake build RouteE.Cert.Cover000` (13 s) and its axiom-check copy
+  reports only the three standard axioms.
+- E0 scratch port: 24/24 smallest leaf modules compile unmodified; the
+  40-module `Comparison.CriticalLine` closure compiles 40/40 with 3 patched
+  files / 11 hunks (`erh-port/patches.diff`). The full `Main` closure build is
+  running; no ERH theorem has been imported into the root repository yet.
+- Documentation: `AUDIT_E22.md`, `AUDIT_708.md`, `E4_WIRING.md`,
+  `pilot/HANDOFF.md`, `cert/CHECKPOINT_cover.md`, `erh-port/PORT_STATUS.md`,
+  and `PLAN_PHASE2.md`; plus the `route-e/cert` scripts and small manifests.
+
+### Corrected E2 proof route (for the next phase)
+
+- pl-audit identified errors in Astra's original center-at-1 formula: on
+  `|s-1|=2R` the factors are `≤1` (not `≥3`), `H_R'/H_R(1) ≠ 0` in general, and
+  a log cannot be taken on the whole `|s-1|<2R` disk when zeros remain in the
+  annulus `R<|ρ-1|<2R`.
+- The repaired route (verified mathematically by pl-audit, see `AUDIT_E22.md`
+  and `PLAN_PHASE2.md` §2 E2) keeps the center at 1, uses the zero-free disk
+  `|s-1|<R` for `log H_R`, the outer circle `|s-1|=2R` (factors `≤1`) plus
+  maximum modulus for `Re log H_R ≤ log M`, the reflection symmetry
+  `H_R(1-s)=H_R(s)` to get `(H_R'/H_R)(1/2)=0`, and BC+Cauchy+Schwarz to get
+  `(H_R'/H_R)(s)=O_s(A_R/R²) → 0`. The resulting representation is
+  `X_F(s)=lim_R Σ_{|ρ-1|≤R} m_ρ/(s-ρ)`; under ERH each zero has `Re ρ=1/2`,
+  so every summand has positive real part for `Re s>1/2`. `Y` follows from the
+  same radius and `m_K≤m_H`; three-point follows from the per-zero rational
+  inequality and passing to the limit. This route avoids canonical products,
+  absolute convergence and minimum-modulus estimates; it is not yet compiled.
+
+### Remaining unpaid assumptions at wrap-up (do not report as done)
+
+1. E0: `dedekindZeta_criticalLine` not yet ported into root `proof/`; `Main`
+   closure build in progress (4 missing Artin modules to restore from pinned
+   upstream).
+2. E2: finite-zero-sum limit theorem for actual `completedXi` not yet in Lean;
+   `PairedZeroLogDerivRepresentation` and `GenerationAnalyticInput`'s `hcore`
+   remain explicit hypotheses. `hS` (Dirichlet identity for `xiLogDerivReal` on
+   `σ>1`), summability, the cleared `Q` numerator analyticity, unit-modulus
+   character input and `B(1)=0`/regular-value identifications remain open.
+3. E3: only the `Cover000` 97-prime pilot is generated; full `p<501264`
+   coverage, the 9 special-prime wrappers and `AllSmallPrimes` are not yet
+   formalized. `Specials.lean`/`AllSmallPrimes.lean` are not generated.
+4. E4: `GenerationWiring` not yet compiled (waiting for
+   `K28OrdinaryRankGeneration.olean`); `hrows` is not on this branch; the
+   unconditional rank theorem is not yet proved here.
+
+### Wrap-up actions performed
+
+- Registered all new Route E modules in `lakefile.toml` (including
+  `RouteE.Cert.Core/TreeLift/CoverBase/Cover000`) and verified
+  `lake build RouteE.Cert.Cover000` and the E3 pilot narrow build.
+- Froze `proof/RouteE` files from all agents except the still-running E0 port
+  (which writes only `erh-port/`), and removed disposable lead benchmark/scratch
+  files; added `.gitignore` entries for large regenerable artifacts
+  (`erh-port/port`, `erh-port/openai-math`, `cert/lean_data.json`,
+  `cert/certificates.jsonl`, etc.).
+- The background `lake build K28OrdinaryRankGeneration` was still compiling
+  `DirectChecks` at wrap-up; it is left running so `GenerationWiring` can be
+  compiled and committed as a follow-up. No new full coverage generation was
+  started.
+- Commits: see `git log` after this wrap-up. The branch remains
+  `local/k28-erh-generation`; no push and no merge into main.

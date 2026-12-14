@@ -1,0 +1,19 @@
+{
+  "modules": 1016,
+  "leafModules": 99,
+  "directExternalImports": 419,
+  "externalPackages": {
+    "Lean": 3,
+    "Mathlib": 416
+  },
+  "unexpectedExternalPackages": [],
+  "modulesImportingAllMathlib": 37,
+  "rootHeights": {
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Comparison.CriticalLine": 10,
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.Digit.Exists": 16,
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.Theorem": 17,
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Activation.Theorem": 23,
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Comparison.UnboundedGain": 29
+  },
+  "maximumHeight": 29
+}

@@ -1,6 +1,8 @@
 # Independent mathematical audit of Route E2 and the proposed `708` bound
 
-Date: 2026-12-14. Scope: independent mathematics only; no Lean edits and no builds.
+Date: 2026-12-14. Initial scope: independent mathematics only; no Lean edits
+and no builds. Section 9 records the subsequent, separately compiled Lean
+assembly on 2026-12-15.
 
 ## Executive verdict
 
@@ -654,3 +656,107 @@ global zero-product theorem is not presently a proof. Formalization should
 therefore isolate the zero-sum/logarithmic-derivative representation as an
 explicit unpaid analytic theorem rather than treating the proposed finite
 truncation estimate as established.
+
+## 9. Formalization update (2026-12-15)
+
+`proof/RouteE/GenerationTheorem.lean` now compiles with two Lean threads. Its
+checked endpoint is conditional:
+
+```lean
+theorem twoSpan_smallPrimeClasses_501264_of_analytic
+    (hcore : ∀ O : QuadraticObstruction 501264, K28GenerationAnalyticInput O) :
+    F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+      (Additive.ofMul '' BDFExact.smallPrimeClasses K28Cubic.K 501264) = ⊤
+```
+
+The prime-norm version rewrites with the existing theorem
+`OrdinaryGeneration.k28_twoSpan_smallPrimeClasses_eq_primeNorm`; it does not
+apply the analytic argument to the wrong class set.
+
+The module proves the following previously informal steps:
+
+- `abs_dirichletQ_le_shift`: the general `T^(2-σ)` majorant for a Dirichlet
+  series whose coefficients vanish below `T`;
+- `abs_rayDifferenceCoeff_le_two` and `k28_abs_rayDifferenceQ_le`: the correct
+  `2 Λ_K ≤ 6 Λ` majorant and the constant `6*rationalQ 2`;
+- `k28_norm_qCayley_ray_tail_le`: the displayed bound for `Q`, conditional on
+  its cleared numerator representation;
+- `isBoundedUnder_exp_mul_of_tail_two`: the weighted positive-real-axis
+  hypothesis needed by PL;
+- `norm_qCayley_zero_real`: the direct value
+  `‖Q(1)‖ = 1/((a+X)*(a+Y))` when `B(1)=0`;
+- `exp_mul_norm_qCayley_at_one`, `sqrt_inverse_mul_le_of_exp_bounds`, and
+  `pl_at_one_of_halfPlane`: evaluation at `z=1-b`, the limit `b ↓ 1/2`, and the
+  exact `pl_at_one` inequality;
+- `GenerationAnalyticInput.S_one_lt_350` and `.sqrt_lt_708`, followed by
+  contradiction at `T=501264`.
+
+One interface error was caught and corrected during assembly: `S_one` must be
+the regular completed-xi logarithmic derivative at `1`. It must **not** be
+defined by separately evaluating `P0` and `qH` at `1`, since both summands have
+poles there (and Lean's unconvergent `tsum` is zero). The three-point interface
+now keeps `S_one` separate and uses the Dirichlet expression only for
+`σ=11/10,3/2`.
+
+All retained declarations listed in the module's `assert_axioms_only` block,
+including the PL/tail bridges and both conditional generation endpoints, use
+exactly `[propext, Classical.choice, Quot.sound]`. There is no `sorry`, `admit`,
+or `native_decide` in the new module. This is not an unconditional ERH or E0
+result.
+
+The remaining analytic inputs are explicit: paired-zero logarithmic-derivative
+representations (including the quotient for `Y`), the Dirichlet-region identity
+`xiLogDerivReal F σ = S logD (fieldQ F) σ` for `σ>1`, the required summability,
+the completed-xi factorization and regularity of `Q`, and the three ERH witness
+inputs. In particular, the generic `threePoint_S_of_pairedZero` in
+`ZeroPositivity.lean` deliberately retains the Dirichlet-region identity as an
+hypothesis; ERH alone does not prove it.
+
+## 10. Center-at-one finite-zero-sum repair
+
+The revised truncation proposal is compatible with the scalar interface above.
+For
+\[
+P_R(s)=\prod_{|\rho-1|\le R}
+ \left(1-\frac{s-1}{\rho-1}\right)^{m_\rho},
+\qquad H_R=\xi_F/P_R,
+\]
+on the outer circle `|s-1|=2R`, reverse triangle gives
+\[
+\left|1-\frac{s-1}{\rho-1}\right|\ge
+\frac{2R}{R}-1=1.
+\]
+Thus the reciprocal finite product has modulus at most one, and maximum modulus
+controls `H_R` by the completed-xi growth. Central zeros must be included in
+`P_R`; once `R>1/2`, `H_R` is nonzero at the base point `s=1/2`. Under ERH the
+selected zero set is symmetric about `1/2`, so `H_R(1/2+z)` is even and
+`(H_R'/H_R)(1/2)=0`. Without ERH one must explicitly symmetrize the selected
+zero set before asserting this evenness.
+
+There is an important precision in the claimed remainder estimate. BC+Cauchy
+first gives a bound `O(A_R/R)` for the logarithmic-derivative remainder on a
+large disk. The extra factor `1/R` comes from applying the Schwarz lemma on a
+disk centered at `1/2`, using the zero of the remainder there:
+\[
+|g_R(s)|=O_s(A_R/R^2).
+\]
+This second step must be written explicitly; BC+Cauchy alone would not repair
+the original scaling criticism. With `A_R=O(R^α)`, `α<2` (in particular the
+known `O(R^(3/2))` growth), the remainder tends to zero.
+
+Consequently the proposed limiting representation
+\[
+X_F(s)=\lim_R\sum_{|\rho-1|\le R}\frac{m_\rho}{s-\rho}
+\]
+is sufficient. Under ERH, `Re (s-ρ)>0` and every summand has nonnegative real
+part. The factorization `ζ_H=ζ_K L_χ` gives `m_H(ρ)≥m_K(ρ)`, so the same limit
+argument applied to the difference proves `Re Y≥0`; finite zero sums also prove
+the three-point inequality before taking the limit.
+
+This revision does **not** require any change to `GenerationAnalyticInput`.
+`PairedZeroLogDerivRepresentation` may remain one sufficient implementation,
+but a center-at-one limiting-zero-sum theorem can instead directly discharge
+`X_nonneg`, `Y_nonneg`, and `threePoint`. It does not discharge the independent
+Dirichlet-region identity `hS`, summability, the analytic properties of `Q`, or
+the ERH witnesses. The revised truncation itself is a mathematical repair under
+review here, not a new compiled Lean result.

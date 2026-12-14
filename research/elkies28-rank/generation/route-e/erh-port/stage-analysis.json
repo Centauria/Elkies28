@@ -1,0 +1,47 @@
+[
+  {
+    "root": "OAI.NumberTheory.ExtendedRiemannHypothesis.Comparison.CriticalLine",
+    "standaloneModules": 40,
+    "standaloneLines": 5734,
+    "incrementalModules": 40,
+    "incrementalLines": 5734,
+    "cumulativeModules": 40,
+    "cumulativeLines": 5734
+  },
+  {
+    "root": "OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.Digit.Exists",
+    "standaloneModules": 61,
+    "standaloneLines": 15742,
+    "incrementalModules": 55,
+    "incrementalLines": 14038,
+    "cumulativeModules": 95,
+    "cumulativeLines": 19772
+  },
+  {
+    "root": "OAI.NumberTheory.ExtendedRiemannHypothesis.Primes.Theorem",
+    "standaloneModules": 168,
+    "standaloneLines": 34437,
+    "incrementalModules": 106,
+    "incrementalLines": 18818,
+    "cumulativeModules": 201,
+    "cumulativeLines": 38590
+  },
+  {
+    "root": "OAI.NumberTheory.ExtendedRiemannHypothesis.Activation.Theorem",
+    "standaloneModules": 487,
+    "standaloneLines": 100401,
+    "incrementalModules": 442,
+    "incrementalLines": 92541,
+    "cumulativeModules": 643,
+    "cumulativeLines": 131131
+  },
+  {
+    "root": "OAI.NumberTheory.ExtendedRiemannHypothesis.Comparison.UnboundedGain",
+    "standaloneModules": 557,
+    "standaloneLines": 94387,
+    "incrementalModules": 373,
+    "incrementalLines": 59290,
+    "cumulativeModules": 1016,
+    "cumulativeLines": 190421
+  }
+]

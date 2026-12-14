@@ -27,3 +27,16 @@
 .skill/
 .ultramath/
 *.server
+
+# Route E large/scratch research artifacts (regenerable via scripts)
+research/elkies28-rank/generation/route-e/erh-port/port/
+research/elkies28-rank/generation/route-e/erh-port/openai-math/
+research/elkies28-rank/generation/route-e/erh-port/build-logs/
+research/elkies28-rank/generation/route-e/cert/lean_data.json
+research/elkies28-rank/generation/route-e/cert/certificates.jsonl
+research/elkies28-rank/generation/route-e/cert/certificates.txt
+research/elkies28-rank/generation/route-e/cert/scratch/
+research/elkies28-rank/generation/route-e/cert/prime_composites.u16le
+research/elkies28-rank/generation/route-e/bench*.lean
+research/elkies28-rank/generation/route-e/scratch_*.py
+research/elkies28-rank/generation/route-e/scratch_*.lean

@@ -1,0 +1,47 @@
+[
+  {
+    "module": "OAI.NumberTheory.Transcendence.Basic",
+    "exitCode": 0,
+    "milliseconds": 9468,
+    "sourceSha256": "e1d70e4a03dd7ca175bcb3aa833f975352f5f0aebb7fc5b83f6a2e9f591117e3",
+    "portedSha256": "e1d70e4a03dd7ca175bcb3aa833f975352f5f0aebb7fc5b83f6a2e9f591117e3",
+    "command": "LEAN_NUM_THREADS=2 lake env lean D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\port\\OAI\\NumberTheory\\Transcendence\\Basic.lean",
+    "log": "D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\build-logs\\OAI_NumberTheory_Transcendence_Basic.log"
+  },
+  {
+    "module": "OAI.NumberTheory.Transcendence.Arith.RingOfIntegers",
+    "exitCode": 0,
+    "milliseconds": 9142,
+    "sourceSha256": "64a42b1c88babfef12e7ac177d7982c6c888e5cfec043d18262ea600176b85eb",
+    "portedSha256": "64a42b1c88babfef12e7ac177d7982c6c888e5cfec043d18262ea600176b85eb",
+    "command": "LEAN_NUM_THREADS=2 lake env lean D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\port\\OAI\\NumberTheory\\Transcendence\\Arith\\RingOfIntegers.lean",
+    "log": "D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\build-logs\\OAI_NumberTheory_Transcendence_Arith_RingOfIntegers.log"
+  },
+  {
+    "module": "OAI.NumberTheory.ExtendedRiemannHypothesis.Zeta.PrincipalDefs",
+    "exitCode": 0,
+    "milliseconds": 9953,
+    "sourceSha256": "d7462057ed630f8b080325eadc5eb439e459cb9369ec160034a00a19ee30bef1",
+    "portedSha256": "d7462057ed630f8b080325eadc5eb439e459cb9369ec160034a00a19ee30bef1",
+    "command": "LEAN_NUM_THREADS=2 lake env lean D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\port\\OAI\\NumberTheory\\ExtendedRiemannHypothesis\\Zeta\\PrincipalDefs.lean",
+    "log": "D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\build-logs\\OAI_NumberTheory_ExtendedRiemannHypothesis_Zeta_PrincipalDefs.log"
+  },
+  {
+    "module": "OAI.NumberTheory.ExtendedRiemannHypothesis.TensorRate.Width",
+    "exitCode": 0,
+    "milliseconds": 10337,
+    "sourceSha256": "cee78fdc8c2c6bcb6a2237838834ee792a9f3854f274c2d1de32ff9471078af6",
+    "portedSha256": "cee78fdc8c2c6bcb6a2237838834ee792a9f3854f274c2d1de32ff9471078af6",
+    "command": "LEAN_NUM_THREADS=2 lake env lean D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\port\\OAI\\NumberTheory\\ExtendedRiemannHypothesis\\TensorRate\\Width.lean",
+    "log": "D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\build-logs\\OAI_NumberTheory_ExtendedRiemannHypothesis_TensorRate_Width.log"
+  },
+  {
+    "module": "OAI.NumberTheory.ExtendedRiemannHypothesis.DedekindZeta",
+    "exitCode": 0,
+    "milliseconds": 11022,
+    "sourceSha256": "33f57ade7123b5d11231f074d23d934639f287f78e0f25854f35176f09f8efa8",
+    "portedSha256": "33f57ade7123b5d11231f074d23d934639f287f78e0f25854f35176f09f8efa8",
+    "command": "LEAN_NUM_THREADS=2 lake env lean D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\port\\OAI\\NumberTheory\\ExtendedRiemannHypothesis\\DedekindZeta.lean",
+    "log": "D:\\Spaces\\Lean\\Elkies28-line2\\research\\elkies28-rank\\generation\\route-e\\erh-port\\build-logs\\OAI_NumberTheory_ExtendedRiemannHypothesis_DedekindZeta.log"
+  }
+]
