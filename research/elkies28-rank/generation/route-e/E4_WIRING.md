@@ -127,6 +127,9 @@ lake env lean proof/RouteE/GenerationWiring.lean
 ```
 
 Every new theorem has an `assert_axioms_only` assertion in its Lean module.
-`RouteE.GenerationWiring` is already present in the `K28Proof.globs` list.
-`RouteE.FinalGeneration` likewise requires lakefile registration by the lakefile
-owner before it can be built as a named Lake module.
+`RouteE.GenerationSurjectivity`, `RouteE.FinalGeneration`, `RouteE.FinalRank`,
+`RouteE.OAIERH` and `OAI.+` are registered in `K28Proof.globs` in
+`lakefile.toml`.  `GenerationSurjectivity`, `FinalGeneration` and `OAIERH`
+already have compiled `.olean`s (all declarations three-axiom clean);
+`GenerationWiring` and `FinalRank` wait only for the root
+`K28OrdinaryRankGeneration.olean`.

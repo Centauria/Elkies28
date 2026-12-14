@@ -567,3 +567,42 @@ unproved conclusion is accepted as a deliverable.
    on this branch; another session is building the non-scalar aggregate in the
    read-only line1 repo (from `local/k28-ab-localized-mod2`).  The
    `hrows` hypothesis stays separate from the `hgen` proof by construction.
+
+### Round 4 (2026-12-15 03:12): E0 landed, unconditional `hgen`
+
+- **E0 OpenAI ERH port complete.**  Port project
+  `research/.../erh-port/port` (Lean 4.36.0, Mathlib
+  `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, same Mathlib checkout as root)
+  built the full `OAI.NumberTheory.ExtendedRiemannHypothesis.Main` closure:
+  1080/1080 modules in the Main closure, 1082 source files total (closure 1080
+  + `MinimalMain` + unbuilt `FormalConjectures`), 77 files/105 hunks adapted
+  (`patches.diff` sha256 `4cadd87e…`), 4 Artin modules restored from pinned
+  upstream commit `0a7d702ba75db81ba09de7600adeefcd637588c1`.
+  `checkmain.out`: theorem's proof term is exactly
+  `critical_line_of_comparison Primes.primeTarget hasDigitPrimes arithmeticBound gainLowerBound`;
+  axioms exactly `[propext, Classical.choice, Quot.sound]`.
+- **Root landing.**  `proof/OAI/` (1082 `.lean` + `LICENSE-OpenAI`,
+  byte-identical to the port) registered via `"OAI.+"` in `lakefile.toml`;
+  `RouteE.OAIERH` registered and compiled in root (`lake env lean -o`,
+  exit 0, 23.7 s).  `proof/RouteE/OAIERH.lean` proves, with all six
+  declarations three-axiom audited:
+  - `entireERHWitness_of_oai`, `completedXiERH_K28_of_oai`,
+    `completedXiERH_rat_of_oai`, `completedXiERH_classQuadraticH_of_oai`;
+  - `twoSpan_smallPrimeClasses_501264_unconditional`:
+    `F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K))) (Additive.ofMul '' BDFExact.smallPrimeClasses K28Cubic.K 501264) = ⊤`;
+  - `hgen_routeE_unconditional`:
+    `Function.Surjective (K28OrdinarySemanticCompat.ordinaryPiModTwo K28OrdinaryPresentation.ordinaryPrime)`.
+  A native root `lake build OAI.NumberTheory.ExtendedRiemannHypothesis.Main`
+  is running to make in-root reproducibility explicit
+  (`erh-port/root_oai_build.log`); the temporary scratch oleans let OAIERH
+  compile before that rebuild finishes.
+- **E2 audit.**  `E2_FINAL_AUDIT.md` (independent review, 138 lines): the
+  analytic chain is closed as claimed; no factor-of-2/logD/sign, cutoff or
+  hypothesis mismatch; only three residual items: E0 witness (now landed),
+  root `K28OrdinaryRankGeneration.olean`, and main/line1's non-scalar
+  `OrdinaryPiOn 0 133640` for `hrows`.
+- **Still open.**  Root `lake build K28OrdinaryRankGeneration` (EvenShards
+  S237 at 03:11; then FullData/RowOK/Support + singles) followed by
+  `RouteE.GenerationWiring` and `RouteE.FinalRank`; line1 non-scalar aggregate
+  (batch `R0129–R0137` at 03:05, ~hours); `hrows` integration for the rank 28
+  endpoint remains separate from `hgen`.

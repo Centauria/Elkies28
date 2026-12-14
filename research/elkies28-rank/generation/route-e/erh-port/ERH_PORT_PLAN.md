@@ -209,3 +209,35 @@ after the five smoke files**, and most of the DAG has not been elaborated on fc4
 The next actionable step is the `DedekindZeta.olean` → `Rational.lean` vertical
 slice, followed by stage 1 in dependency-first order.  Any claim beyond the five
 compiled files must be supported by a new entry in `PORT_STATUS.md` and its logs.
+
+## 8. Final E0 result (2026-12-15 03:00) — completed
+
+The scale blocker in §7 is resolved.  The full `Main` closure compiles on Lean
+4.36.0 / Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`:
+
+- **1,080/1,080** `Main`-closure oleans built in the scratch project
+  `erh-port/port` (1,081 of 1,082 port `.lean` modules; only `FormalConjectures`,
+  outside the closure, is unbuilt).
+- Final build: `lake build OAI.NumberTheory.ExtendedRiemannHypothesis.Main`
+  (`LEAN_NUM_THREADS=2`), exit 0, wall 261.6 s, log
+  `port/analysis/main_build11.log`; 1,081 oleans.
+- `OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine` is
+  kernel-accepted; `#print axioms` = `[propext, Classical.choice, Quot.sound]`
+  and `#print` shows proof term
+  `critical_line_of_comparison Primes.primeTarget hasDigitPrimes arithmeticBound gainLowerBound`
+  (transcript `port/analysis/checkmain.out`).
+- Source drift fixes: **77 files / 105 hunks**, recorded in `patches.diff` and
+  `provenance.json`; 53 restored upstream modules are listed in `provenance.json`.
+  The categorised API-mismatch list is in `PORT_STATUS.md`.
+- Port tree `erh-port/port/OAI` (1,082 `.lean` files + `LICENSE-OpenAI`) was
+  copied byte-identically by the lead to root `proof/OAI`, and `"OAI.+"` was
+  added to the root `K28Proof` globs.  `proof/RouteE/OAIERH.lean` is the
+  landing module that turns the ported theorem into `EntireERHWitness`,
+  `CompletedXiERH` for `K28Cubic.K`, `ℚ`, and `classQuadraticH O.κ`, and the
+  unconditional generation/surjectivity statements.
+- `MinimalMain.lean` imports only the five proof roots (1,016-module closure,
+  same theorem statement) if the root build wants to skip the 64 restored
+  Artin/CFT and `LFunction` modules.
+
+See `PORT_STATUS.md` for the full measurement table, build commands, artifact
+list, and bridge plan.  This supersedes §7 as the current status.
