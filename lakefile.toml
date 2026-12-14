@@ -6671,6 +6671,7 @@ globs = [
   "K28CyclicIndex",
   "K28PrimitiveRowIndex",
   "K28PrimitiveIntSupport",
+  "K28PresentedIntegerCard",
   "K28CompactColumnIncidence",
   "K28ActualSupportCount",
   "K28SelectedColumnRelation",

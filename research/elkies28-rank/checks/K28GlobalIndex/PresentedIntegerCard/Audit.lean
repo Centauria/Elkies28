@@ -1,0 +1,25 @@
+import K28PresentedIntegerCard
+import K28Audit.AxiomCheck
+
+open Elkies28.K28PresentedIntegerCard
+
+#print sig presented_card_of_integerColumnEvidence
+#print sig presented_card_of_determinant_mul_eq
+#print sig selected_vecMul_of_sparse_complete
+#print sig selected_vecMul_of_sparse_count
+#print sig sumPage_check_sound
+#print sig sumPage_check_sum
+
+#print axioms presented_card_of_integerColumnEvidence
+#print axioms presented_card_of_determinant_mul_eq
+#print axioms selected_vecMul_of_sparse_complete
+#print axioms selected_vecMul_of_sparse_count
+#print axioms sumPage_check_sound
+#print axioms sumPage_check_sum
+
+assert_axioms_only presented_card_of_integerColumnEvidence
+  presented_card_of_determinant_mul_eq
+  selected_vecMul_of_sparse_complete
+  selected_vecMul_of_sparse_count
+  sumPage_check_sound
+  sumPage_check_sum
