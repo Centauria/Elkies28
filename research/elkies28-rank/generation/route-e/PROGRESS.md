@@ -662,3 +662,56 @@ unproved conclusion is accepted as a deliverable.
   Full integer class-group generation therefore requires a different analytic
   bound (or larger retained coverage) and remains deferred; it is not needed
   for the mod-two generation used in the rank 28 endpoint.
+
+## Round 6 (2026-12-15 06:30): all Lake builds green; final assembly staged
+
+- **E0, E2, E3, E4 all green under official Lake builds.**
+  - `lake build OAI.NumberTheory.ExtendedRiemannHypothesis.Main`: exit 0,
+    20409 jobs, log `erh-port/root_oai_build.log`.
+  - `lake build RouteE.OAIERH`: exit 0, 36707 jobs, log
+    `lake_build_routee_oai2.log`; six OAIERH theorems plus the four
+    `FinalGeneration` and three `AllSmallPrimes` theorems audited three-axiom.
+  - `lake build K28OrdinaryRankGeneration`: exit 0, 24677 jobs, log
+    `k28rank-resume5.log`; olean present 06:14:28.  The slowest module was
+    `K28KummerWitnessData` (3.16 MB, 40,292 support factors as list literals;
+    ~49 min and a 221 MB olean; a synthetic 0.9 MB list-literal benchmark took
+    682.8 s, confirming superlinear elaboration cost of generated literals).
+  - `lake build K28ScalarAllIntervals`: exit 0, 21487 jobs, log
+    `lake_scalar_all.log`; olean 05:30:32 (checks, 156 ScalarRows, 16
+    ScalarGroups, final module).
+  - `lake build RouteE.FinalRank`: exit 0, 39993 jobs, 44 s, log
+    `lake_build_finalrank.log`.  Two compile fixes were needed:
+    `GenerationWiring` must spell `FullData.A.row i` (not `FullData.A i`) for
+    the rank endpoint's `hrows`; and `FinalRank` needs
+    `local instance finalRankAlgebraKΩ : Algebra K28Cubic.K New.Ω :=
+    (New.Ω.fieldEmb K28Cubic.K).toAlgebra` to synthesize
+    `New.EmbeddedNumberField K28Cubic.K`.
+- **Committed** `e6c0e4b3` (compiled `GenerationWiring`/`FinalRank` + docs) and
+  `884c4607` (`E4_audit_check.lean`); the audit sheet was then extended with
+  `twoSpan_smallPrimeClasses_501264_unconditional` and the root rank endpoint /
+  scalar-tail signatures and re-run: exit 0, 26 s, all axiom sets
+  `[propext, Classical.choice, Quot.sound]` (log `E4_audit_check.log`).
+- **Final assembly against the read-only line1 non-scalar environment.**
+  `proof/RouteE/FinalAssembly.lean` imports `RouteE.FinalRank`,
+  `NonScalar.OrdinaryPiOn`, `NonScalar.GeneratedAggregates.R000000R133640`, and
+  proves the target
+  `Elkies28.RouteE.rank_elkies28 : Module.finrank ℤ
+  EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28` from
+  `R000000R133640.ordinaryPiOn_0_133640` via `rank_elkies28_of_prefix`.
+  `routee_root_compat.py`: of the 9243 root modules in the import closure of
+  `proof/RouteE`, 9242 sources are identical between line1 and line2; the sole
+  difference is `K28LargeRamifiedFactorCover` (proof-body `rw` only, identical
+  statement).  `routee_root_oleans.py`: 9240 of them have oleans in both
+  repositories, 3 only in line2 (`K28BDFPrimePower`, `K28BDFQuadraticSelector`,
+  `K28BDFQuadraticZeroFree`).  The mixed `LEAN_PATH` is therefore
+  `routee_overlay; line1build; base` where `routee_overlay/RouteE` is a
+  junction to this repository's RouteE olean directory; a probe importing
+  `RouteE.FinalRank` and `NonScalar.OrdinaryPiOn` compiled exit 0 (164 s,
+  three-axiom clean).  `compile_final_assembly.ps1` implements this and reports
+  MISSING until `R000000R133640.olean` exists.
+- **Status of the final input.** The line1 session is building the 1336
+  non-scalar batches (611 shard oleans at 06:31; ~139 batches/h, ETA ~11:45)
+  followed by 149 generated aggregates.  line1 now also contains the terminal
+  chain `K28OrdinaryFinalConsumer` + `K28RouteEUnconditionalRank` (consuming
+  `Elkies28.RouteE.hgen_routeE_unconditional`), registered in its lakefile;
+  the same aggregate olean will unblock both repositories' final theorem.

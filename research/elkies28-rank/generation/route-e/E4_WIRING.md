@@ -169,3 +169,46 @@ The row input in `GenerationWiring`/`FinalRank` is spelled
 `FullData.A.row i`, definitionally the same matrix row as `FullData.A i`; using
 the same spelling as `K28OrdinaryRankGeneration` avoids expensive matrix-row
 unification inside the rank endpoint.
+
+## Cross-repository search path for the final assembly
+
+`proof/RouteE/FinalAssembly.lean` (not yet registered in `lakefile.toml` until
+its olean exists) imports `RouteE.FinalRank`, `NonScalar.OrdinaryPiOn`, and
+`NonScalar.GeneratedAggregates.R000000R133640`, and proves
+
+```lean
+theorem rank_elkies28 :
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+  rank_elkies28_of_prefix
+    (fun i hi => ordinaryPiOn_0_133640 i (Nat.zero_le i.val) hi)
+```
+
+Compatibility audit (`routee_root_compat.py`, `routee_root_oleans.py`):
+
+- 9243 root modules are in the import closure of `proof/RouteE`;
+- 9242 sources are byte-identical (CRLF-normalised) between line1 and line2;
+  the only difference is `K28LargeRamifiedFactorCover` (a proof-body `rw`
+  change; statement unchanged);
+- 9240 of those modules have oleans in both repositories; 3 exist only in
+  line2 (`K28BDFPrimePower`, `K28BDFQuadraticSelector`,
+  `K28BDFQuadraticZeroFree`; sources identical in line1, just not yet built).
+
+Lean resolves a module namespace in the first search root that has its
+directory, so the working mixed search path is
+
+```
+routee_overlay;  <line1>/.lake/build/lib/lean;  <this repo base LEAN_PATH>
+```
+
+where `routee_overlay/RouteE` is a junction to this repository's RouteE olean
+directory.  A probe importing `RouteE.FinalRank` and
+`NonScalar.OrdinaryPiOn` compiled exit 0 (164 s, three-axiom clean).  Note
+`lake env lean` puts the repository base root first and therefore cannot be
+used for the mixed path; `compile_final_assembly.ps1` calls `lean.exe`
+directly with that `LEAN_PATH`, and reports `MISSING` until
+`R000000R133640.olean` exists.
+
+The line1 repository additionally contains the terminal chain
+`K28OrdinaryFinalConsumer` + `K28RouteEUnconditionalRank`, whose theorem
+`rank_elkies28` consumes `Elkies28.RouteE.hgen_routeE_unconditional`; the same
+`R000000R133640.olean` unblocks both repositories' final theorem.

@@ -40,3 +40,5 @@ research/elkies28-rank/generation/route-e/cert/prime_composites.u16le
 research/elkies28-rank/generation/route-e/bench*.lean
 research/elkies28-rank/generation/route-e/scratch_*.py
 research/elkies28-rank/generation/route-e/scratch_*.lean
+research/elkies28-rank/generation/route-e/routee_overlay/
+research/elkies28-rank/generation/route-e/final_closure_missing.txt
