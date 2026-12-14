@@ -1099,7 +1099,8 @@ the localized generation problem.
 
 ## Resource and verification conventions
 
-This branch is `local/k28-localized-mod2` in the independent worktree.
+The earlier finite-pilot branch was `local/k28-localized-mod2`; current A+B
+work is on `local/k28-ab-localized-mod2` in the independent worktree.
 Parallel route A in `D:\Spaces\Lean\Elkies28` remains read-only. Stable cache
 inputs may be copied byte-for-byte but never modified there. Do not concurrently
 write the same Lake oleans from two jobs. Installed Lake uses `lake build`
@@ -1110,3 +1111,112 @@ Every numerical certificate needs a literal indexing semantic transport:
 indices, PARI prime order, or input-list order. Current work on raw relations
 uses `K28RawPrincipalRelations.rawElement` and certified valuations including
 fixed `c1` corrections where relevant.
+
+## A+B switch: bounded ordinary-row import and finite coverage calculations
+
+Work now continues on `local/k28-ab-localized-mod2`. The thirty-one-position
+localized collection above is a completed, finite pilot checkpoint, not the
+start of another sequence of manual row additions. The new A input is a
+selective source import of ordinary integer principal relations from the
+third repository at commit
+`e3fc753abaf6f5f56fb8b2fb8b05f11b57666feb`.
+
+`proof/NonScalar/OrdinaryPiOn.lean` proves, using the imported declarations,
+`Elkies28.NonScalar.ordinaryPiOn_0_20`. Expanding `OrdinaryPiOn`, this says
+exactly that every index `i : Fin 149155` with `i.val < 20` satisfies
+`ordinaryPi (FullData.A.row i) = 0`. It is a real ordinary integer relation,
+not a localized substitute. All 58 source modules in this small dependency
+closure were checked against the source Git blobs; no complete aggregate is
+included. `research/elkies28-rank/generation/non-scalar-import/pilot-axiom-audit.stdout.log`
+records the exact signature and the standard three axioms. The later joint
+registered construction of the two ordinary interval modules and
+`LocalizedCoverageBound` also returned 0 in 9488.5499 ms.
+
+The intended remaining A input is `OrdinaryPiOn 0 133640`, to be joined with
+the separately known scalar-tail relations. The other-machine final aggregate
+is pending a new source commit and an independent signature/axiom verification;
+this plan does not make the pending aggregate an axiom. The two initial local
+large-build attempts hit root-owned resource guards and are not failed
+mathematical proofs. The minimal 20-row construction, by contrast, has actually
+been built and audited here. Its raw/root source compatibility changes are
+restricted to `proof/RawKummer.lean`, `proof/RawLocal.lean`, and
+`proof/K28LargeRamifiedFactorCover.lean`.
+
+On the B side, `proof/LocalizedCoverageBound.lean` proves the general finite
+linear-algebra consequence of the **actual** coverage inclusion
+`ker f ≤ ker detector`:
+
+```text
+finrank (ker f) + finrank (range detector) ≤ finrank U,
+finrank (ker f) ≤ finrank U - finrank (range detector).
+```
+
+All three theorem signatures and standard-three-axiom assertions were checked
+directly and in the joint registered build. This does not supply coverage,
+world-generation, or that a finite residual list detects an entire supported
+class. `research/elkies28-rank/generation/retained-character-verification/`
+contains only bounded external data: after correcting the literal triple
+multiplication and zero-residue handling, the raw window through 4095 yields
+15 independent rows from 2022 eligible candidates. Its read-only replay checks
+15 source-linked retained root records and all their nonzero Euler symbols.
+This is neither a 22-by-22 inverse nor an ordinary class-rank statement. The
+replay now looks up actual retained/keep blocks instead of assuming
+raw = retained; special columns are omitted from this generic Datum search,
+not asserted to have zero ideal classes.
+
+The independently checked `proof/K28ShortClassCorrectedCover.lean` makes the
+remaining class/unit correction precise. If a Kummer half-ideal has
+`[J] = [B_c][Q]²`, it proves the class of `J / (B_c Q²)` is trivial. This alone
+does not give a unit correction of `a / B_c`: retaining the genuine additional
+witness `q : Kˣ` with `toPrincipalIdeal q = Q²` is essential. Under that input,
+the theorem `exists_short_dirichlet_formula_of_principal_sq` gives the actual
+formula expressing `a` as its 22-term binary short product, a binary product
+in the three signed fundamental-system unit directions, and a field square.
+The Dirichlet cover uses no claimed explicit fundamental-unit pair, regulator,
+or unit index. All eight exported theorems passed the whole-file axiom audit,
+using only `[propext, Classical.choice, Quot.sound]`.
+
+Neither a square-cover predicate, this main-principal-square input, a global
+short-class cover, ordinary retained square generation, nor kernel `δ = 0`
+has been supplied here. The original curve and original integer finrank target
+remain unchanged.
+
+### Aggregate consumer and compatibility repair
+
+`proof/K28OrdinaryAggregateBridge.lean` now makes the exact pending A input
+visible in the original-curve endpoint. Its three audited theorems prove:
+
+```text
+OrdinaryPiOn 0 133640 ->
+  ∀ i : Fin 149155, ordinaryPi (FullData.A.row i) = 0
+OrdinaryPiOn 0 133640 -> rank elkies28 ≤ 28 + δ
+OrdinaryPiOn 0 133640 ->
+  Function.Surjective (ordinaryPiModTwo ordinaryPrime) -> rank elkies28 = 28
+```
+
+The first implication combines the provided interval with the existing
+ordinary scalar-tail theorem `ordinaryPi_A_allScalarRows`. The second uses the
+already verified five-real-prime certificate. The third uses the genuine
+ordinary-to-localized square-generation bridge. Neither the full interval nor
+ordinary modulo-square generation is supplied by this module.
+
+All three standard-three-axiom assertions passed in the direct whole-file
+replay. The source SHA256 is
+`2E7FB5A05D9B83ADFBD4A842F861CA8FD5996DD89E90ECB2FAB9281C604D3849`.
+The actual semantic map is
+`Elkies28.K28OrdinarySemanticCompat.ordinaryPiModTwo`; the source uses the
+higher recursion-depth setting needed by the scalar-tail interface.
+
+The selective import originally broke the older valuation API: dropping
+`RawRootAll` removed `Elkies28.K28CompactRoot.RawRoot` from
+`K28ValuationAtoms.lean:13`. The final `proof/RawKummer.lean` retains the older
+import and its open namespace, together with the compact-root compatibility
+import. It does not change the ordinary presentation, prime map or curve.
+
+The final combined registered build of `K28OrdinaryAggregateBridge`,
+`K28ShortClassCorrectedCover`, `K28RootDatumAdapter`,
+`LocalizedCoverageBound`, `NonScalar.GeneratedPilotAssembly` and
+`NonScalar.OrdinaryPiOn` returned 0 in 464896.3854 ms. Thus the new aggregate
+consumer, retained 20-row source closure, short-class correction and old
+valuation consumer were checked together after this repair. This does not
+promote the pending aggregate completion to a local receipt.

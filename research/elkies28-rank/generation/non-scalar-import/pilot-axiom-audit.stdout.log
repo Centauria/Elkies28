@@ -1,0 +1,3 @@
+theorem Elkies28.NonScalar.ordinaryPiOn_0_20 : Elkies28.NonScalar.OrdinaryPiOn 0 20
+'Elkies28.NonScalar.ordinaryPiOn_0_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms ok: Elkies28.NonScalar.ordinaryPiOn_0_20 uses [propext, Classical.choice, Quot.sound]

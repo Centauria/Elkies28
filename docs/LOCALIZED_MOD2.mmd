@@ -85,3 +85,19 @@ flowchart TD
   classDef done fill:#dcfce7,stroke:#15803d,color:#14532d;
   classDef conditional fill:#fef3c7,stroke:#b45309,color:#78350f;
   classDef todo fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d;
+
+  ImportPilot["已证：移植的OrdinaryPiOn 0 20；仅前20个普通整数行"]:::done
+  ImportFull["待收据：另一机器上 OrdinaryPiOn 0 133640 完整聚合"]:::todo
+  ImportPilot -. "有限闭包，不是完整聚合" .-> B2
+  AggregateBridge["已证：给定完整OrdinaryPiOn区间，接scalar尾得全部普通整数行；接原曲线为28+delta；加真实普通mod2满射得rank=28"]:::conditional
+  ImportFull -. "精确A接口，完整聚合仍待收据" .-> AggregateBridge
+  AggregateBridge --> Defect
+  OrdGen --> AggregateBridge
+  AggregateBridge -. "两个算术输入仍然必须实际供给" .-> Target
+  Coverage["已证：候选空间真正的ker覆盖蕴含隐形维数≤w-rank detector"]:::done
+  Coverage -. "候选覆盖与实际检测秩仍须算术给出" .-> Delta
+  Corrected["已证：短理想修正及带平方主理想见证的短根×三项Dirichlet单位×全域平方公式"]:::conditional
+  IdealCorrection --> Corrected
+  Corrected -. "弱短类平方覆盖并不自动提供Q²主性见证" .-> KummerSupport
+  RawCompatibility["已证：保留RawRootAll及其命名空间，与新的NonScalar导入和既有valuation消费者共同通过"]:::done
+  RawCompatibility --> ImportPilot

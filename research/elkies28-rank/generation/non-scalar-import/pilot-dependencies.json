@@ -1,0 +1,543 @@
+{
+  "scope": "bookkeeping-only, source modules needed by the verified 20-row pilot",
+  "sourceCommit": "e3fc753abaf6f5f56fb8b2fb8b05f11b57666feb",
+  "targets": [
+    "NonScalar.GeneratedPilotAssembly",
+    "NonScalar.OrdinaryPiOn"
+  ],
+  "moduleCount": 58,
+  "sourceBytes": 2681007,
+  "modules": [
+    {
+      "module": "NonScalar.ClassRowBridge",
+      "path": "proof/NonScalar/ClassRowBridge.lean",
+      "sha256": "1dc4b929cf401fac2ae5a6904827eea1ce8cc82a2a97d84a831dad4911b9f4a8",
+      "nonScalarImports": [
+        "NonScalar.IdealBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.ClassRowCertificate",
+      "path": "proof/NonScalar/ClassRowCertificate.lean",
+      "sha256": "184440ff59646c257b00b979d0cc73cb4ea1b7c347b0d3ba2eff0f0b8581b157",
+      "nonScalarImports": [
+        "NonScalar.ClassRowBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.ClassRowFinal",
+      "path": "proof/NonScalar/ClassRowFinal.lean",
+      "sha256": "5fe7f91f3d72b5872456aedff1e720cc38751c3ed444373d82267eae27bada49",
+      "nonScalarImports": [
+        "NonScalar.ClassRowBridge",
+        "NonScalar.ScaledClassBridge",
+        "NonScalar.GeneratedLookup.SpecialRows",
+        "NonScalar.MainOrdinaryBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.Factorization",
+      "path": "proof/NonScalar/Factorization.lean",
+      "sha256": "cc280a8ee9fa1871abe1794d3eaf44cb4b2ceb817bf229eea00c78f730338279",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.FiveAllLocal",
+      "path": "proof/NonScalar/FiveAllLocal.lean",
+      "sha256": "49a81bd934c8f0125dc9cb3a366cb1d844b2ea6bb5fbf2ef4db413409c5ee4f1",
+      "nonScalarImports": [
+        "NonScalar.ClassRowFinal",
+        "NonScalar.FiveLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.FiveLocal",
+      "path": "proof/NonScalar/FiveLocal.lean",
+      "sha256": "cc38bba76384f1e2573806571adea6c1907672282254466cc0bbe0d88a6d0a56",
+      "nonScalarImports": [
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedFiveAll",
+      "path": "proof/NonScalar/GeneratedFiveAll.lean",
+      "sha256": "fde925f52ad20f678761e96b5125ea5829f255bd319f11a29974a78b6b595ae2",
+      "nonScalarImports": [
+        "NonScalar.FiveAllLocal",
+        "NonScalar.GeneratedPilotScaled.FiveLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedLookup.Pilot000020",
+      "path": "proof/NonScalar/GeneratedLookup/Pilot000020.lean",
+      "sha256": "3a21e4790e4a063ca639b6f771c8785d46a6de39db5f58ba89bf873f0d423827",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.GeneratedLookup.SpecialRows",
+      "path": "proof/NonScalar/GeneratedLookup/SpecialRows.lean",
+      "sha256": "1f5680dc39ce7373d55055dd5c10a29746a0a5dba16368734bf8f2f47b765a67",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.GeneratedPilotAssembly",
+      "path": "proof/NonScalar/GeneratedPilotAssembly.lean",
+      "sha256": "c8c6580bb3d360c456941d2feeaf86eb1e3bd7da3e71ec75397905d4d90b74a4",
+      "nonScalarImports": [
+        "NonScalar.PilotScaledAssembly",
+        "NonScalar.ClassRowCertificate",
+        "NonScalar.GeneratedSpecial23",
+        "NonScalar.GeneratedPilotValuations",
+        "NonScalar.GeneratedFiveAll",
+        "NonScalar.GeneratedQuadraticScaled",
+        "NonScalar.GeneratedPilotRamifiedLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotRamifiedLocal",
+      "path": "proof/NonScalar/GeneratedPilotRamifiedLocal.lean",
+      "sha256": "e5322157af877e9d815bd8ba7ceb5328e2d7fecdea532a63dbabff6f95b285db",
+      "nonScalarImports": [
+        "NonScalar.GeneratedPilotThetaLocal",
+        "NonScalar.RamifiedScaledLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotScaled.Arithmetic",
+      "path": "proof/NonScalar/GeneratedPilotScaled/Arithmetic.lean",
+      "sha256": "b884072540e5d585d32d5295a7f69b9438f34f3a84ad7ff206d704fa5a82b2d5",
+      "nonScalarImports": [
+        "NonScalar.GeneratedPilotScaled.Data",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotScaled.Data",
+      "path": "proof/NonScalar/GeneratedPilotScaled/Data.lean",
+      "sha256": "150fa93e93eeed74073654a1edde89a329c8d2d4a2237da06cebdb146d8c2f0f",
+      "nonScalarImports": [
+        "NonScalar.SignedRow",
+        "NonScalar.GeneratedLookup.Pilot000020"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotScaled.FiveLocal",
+      "path": "proof/NonScalar/GeneratedPilotScaled/FiveLocal.lean",
+      "sha256": "4e700bf2376e5ea3f37e45159ac97fcf858f7cbd6b22924b0885cedad80ed474",
+      "nonScalarImports": [
+        "NonScalar.GeneratedPilotScaled.Arithmetic",
+        "NonScalar.FiveLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotScaled.Ordinary",
+      "path": "proof/NonScalar/GeneratedPilotScaled/Ordinary.lean",
+      "sha256": "b686d120976c0953ec9c592132becf8e481e1d198eca2c53ce4f8c2e5207929f",
+      "nonScalarImports": [
+        "NonScalar.GeneratedPilotScaled.Data",
+        "NonScalar.PrimeDistinct",
+        "NonScalar.PrimeBridge",
+        "NonScalar.MainOrdinaryBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotThetaLocal",
+      "path": "proof/NonScalar/GeneratedPilotThetaLocal.lean",
+      "sha256": "fb6a1d63311a49cd1e08a27e1f764a2fd3aa7c831bee4a7abd0048b518ad7d73",
+      "nonScalarImports": [
+        "NonScalar.SeparableThetaLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations",
+      "path": "proof/NonScalar/GeneratedPilotValuations.lean",
+      "sha256": "971e76acf4ac494f09891175a028865bc614191e81578bbf4f908b8369f871d3",
+      "nonScalarImports": [
+        "NonScalar.GeneratedPilotValuations.Rows000001",
+        "NonScalar.GeneratedPilotValuations.Rows001002",
+        "NonScalar.GeneratedPilotValuations.Rows002003",
+        "NonScalar.GeneratedPilotValuations.Rows003004",
+        "NonScalar.GeneratedPilotValuations.Rows004005",
+        "NonScalar.GeneratedPilotValuations.Rows005006",
+        "NonScalar.GeneratedPilotValuations.Rows006007",
+        "NonScalar.GeneratedPilotValuations.Rows007008",
+        "NonScalar.GeneratedPilotValuations.Rows008009",
+        "NonScalar.GeneratedPilotValuations.Rows009010",
+        "NonScalar.GeneratedPilotValuations.Rows010011",
+        "NonScalar.GeneratedPilotValuations.Rows011012",
+        "NonScalar.GeneratedPilotValuations.Rows012013",
+        "NonScalar.GeneratedPilotValuations.Rows013014",
+        "NonScalar.GeneratedPilotValuations.Rows014015",
+        "NonScalar.GeneratedPilotValuations.Rows015016",
+        "NonScalar.GeneratedPilotValuations.Rows016017",
+        "NonScalar.GeneratedPilotValuations.Rows017018",
+        "NonScalar.GeneratedPilotValuations.Rows018019",
+        "NonScalar.GeneratedPilotValuations.Rows019020"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows000001",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows000001.lean",
+      "sha256": "f95249639bc7baf9a04aa9814cb3f037c2fb7ee70d312ab9097f5dc96742df5e",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows001002",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows001002.lean",
+      "sha256": "0af9339ebf470493b2c6f4ca971315c21c6803d75f8bd803300fae5ed04a5050",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows002003",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows002003.lean",
+      "sha256": "dda84e031beac501e648746808a1e89a3684050be61203b1dc786ea9329c9d40",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows003004",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows003004.lean",
+      "sha256": "e62713bbb7f1f63d657c58e3ebe186ed1dace85fc221c1eca2814484fe167b51",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows004005",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows004005.lean",
+      "sha256": "d946108744342d5bfb397b50fa21ae3c041a75cc4bbbc7bc19616fe4379bafd2",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows005006",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows005006.lean",
+      "sha256": "2a1a06502424159812f93e954bf4e31fc203a06efde2ff9ebd833055f0461bf5",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows006007",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows006007.lean",
+      "sha256": "3037cc5277608ff1df1c941b828331a35717fb8723b779f660a3baa6f5f5c20c",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows007008",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows007008.lean",
+      "sha256": "33e0df1a03a76f13ac6682a633535d80fd09067b62e3623ce7478e2b33c16839",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows008009",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows008009.lean",
+      "sha256": "db10fb711855acf714962a47b629b6aa962ab80db723c287dc618b6130520ecf",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows009010",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows009010.lean",
+      "sha256": "26a801a21c2c6586e87dbe851c247c8c98d6a92d87678d884aae1e9b7857518c",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows010011",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows010011.lean",
+      "sha256": "1e62938aac5075202e7367c7104dcdac5d76df5e68acb11a4530af2140e0d590",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows011012",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows011012.lean",
+      "sha256": "296cecd495f11a9484e74ff1da10bbba2f8164a4b177e3b9345e633a1810f683",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows012013",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows012013.lean",
+      "sha256": "59a1507eb9d132e900f32a76ddfd2078163625482aebc422cc734ea9154a6346",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows013014",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows013014.lean",
+      "sha256": "ad2bc931f92ba38b164d3341fa952f29a56f76205ea78074371437875684c433",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows014015",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows014015.lean",
+      "sha256": "61e7a48fcb8b338293f7cf57225236b2c5959473fa5f393ca3222d99c6e19c28",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows015016",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows015016.lean",
+      "sha256": "845771e966e2c759ea9138984187b9b707342c1401ccd0787ca8eb704ab713b0",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows016017",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows016017.lean",
+      "sha256": "4e05abe2f0e8160caa8c774b5e8ebeda56a4de7a385e2e68d8258df33d229f3d",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows017018",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows017018.lean",
+      "sha256": "4cae9eec3c2598eff5d59136b1f3cb5a7491c2ed573e0a5454be7faf2c5051b0",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows018019",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows018019.lean",
+      "sha256": "c8d4f06bb537dc14a990559a12808c85c2e71049d50b983752a86b0db6c72891",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedPilotValuations.Rows019020",
+      "path": "proof/NonScalar/GeneratedPilotValuations/Rows019020.lean",
+      "sha256": "1a59f8cf4773275ee3291e889e5cd5bf5207e37999e6eb2ef0d15793744c8505",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.Pilot000020",
+        "NonScalar.PrimeBridge",
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedQuadraticScaled",
+      "path": "proof/NonScalar/GeneratedQuadraticScaled.lean",
+      "sha256": "a929eef4356a4eba9f9cf06edc47d82aeba8d1a4e605dab83ca30609f7c04f13",
+      "nonScalarImports": [
+        "NonScalar.QuadraticScaledLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.GeneratedSpecial23",
+      "path": "proof/NonScalar/GeneratedSpecial23.lean",
+      "sha256": "9c7fa88b174b36a45c7ae361e1a80f0f0e36df98590660ab81f4e605a6da2831",
+      "nonScalarImports": [
+        "NonScalar.Special23Local"
+      ]
+    },
+    {
+      "module": "NonScalar.IdealBridge",
+      "path": "proof/NonScalar/IdealBridge.lean",
+      "sha256": "c5531f6d3acee11fb40879e60a7604f56a84e20bd20e89fafca8937a279282cf",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.LeadingCoefficient",
+      "path": "proof/NonScalar/LeadingCoefficient.lean",
+      "sha256": "1b60b263c57f87e7ea78c5645c8600a8f16825e5adc95c9c08adc5c9c4cb0c1f",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.MainOrdinaryBridge",
+      "path": "proof/NonScalar/MainOrdinaryBridge.lean",
+      "sha256": "8ece7814d6b0e02db8f8665414adbd12103d71821c949c1ee405696dedb64790",
+      "nonScalarImports": [
+        "NonScalar.IdealBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.OrdinaryPiOn",
+      "path": "proof/NonScalar/OrdinaryPiOn.lean",
+      "sha256": "1cc93c4b8144b9d5575cab2ec993e4065d92c15106bd0c5a7b7591061fd625aa",
+      "nonScalarImports": [
+        "NonScalar.GeneratedPilotAssembly"
+      ]
+    },
+    {
+      "module": "NonScalar.PilotPrimeSemantics",
+      "path": "proof/NonScalar/PilotPrimeSemantics.lean",
+      "sha256": "c9d4d05d25d19d8aa126a57a43cb693c9e92020dbf8d1567f9d66244f8cabda7",
+      "nonScalarImports": [
+        "NonScalar.GeneratedLookup.SpecialRows",
+        "NonScalar.PrimeDistinct",
+        "NonScalar.Row16TwoThree"
+      ]
+    },
+    {
+      "module": "NonScalar.PilotScaledAssembly",
+      "path": "proof/NonScalar/PilotScaledAssembly.lean",
+      "sha256": "05094a9f3a939acca00704be1842bc79b7f1d3dcb7b9684e92083f816eb97a78",
+      "nonScalarImports": [
+        "NonScalar.ClassRowFinal",
+        "NonScalar.SmallPlaceDistinct",
+        "NonScalar.ScaledFactorization",
+        "NonScalar.GeneratedPilotScaled.Ordinary"
+      ]
+    },
+    {
+      "module": "NonScalar.PrimeBridge",
+      "path": "proof/NonScalar/PrimeBridge.lean",
+      "sha256": "6fce28cdb0d0709a0035b8b1525d578d40d0473f948db672c31bf966bd080645",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.PrimeDistinct",
+      "path": "proof/NonScalar/PrimeDistinct.lean",
+      "sha256": "2e214b464d441d6ff70cfb1fad1684eb3ee7238c75d6b444fd8889ac46a7fc95",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.QuadraticScaledLocal",
+      "path": "proof/NonScalar/QuadraticScaledLocal.lean",
+      "sha256": "702a46ad618337d6399b63e4f2bd84b7acd39d7bf3e3dad700c4236b89d81b4c",
+      "nonScalarImports": [
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.RamifiedScaledLocal",
+      "path": "proof/NonScalar/RamifiedScaledLocal.lean",
+      "sha256": "875ab3bf67eb686dff7c42bcc73d6ee3e004b64c9fd5b7f0fc83de6f8e63567c",
+      "nonScalarImports": [
+        "NonScalar.SeparableThetaLocal"
+      ]
+    },
+    {
+      "module": "NonScalar.RawArithmetic",
+      "path": "proof/NonScalar/RawArithmetic.lean",
+      "sha256": "6b3228b7ee5a25bffe891d47706b3b117250feeba1157701d53947d1c24cedda",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.Row16TwoThree",
+      "path": "proof/NonScalar/Row16TwoThree.lean",
+      "sha256": "f505748d292cf8d7bc0bb3bf83100a654735ef1bc6e25c8a6c2005cad1e01ac9",
+      "nonScalarImports": []
+    },
+    {
+      "module": "NonScalar.ScaledClassBridge",
+      "path": "proof/NonScalar/ScaledClassBridge.lean",
+      "sha256": "511e7d2adeff92134e7bb30e2d9293d37bcefa34a3a991933b5903bd6df3724c",
+      "nonScalarImports": [
+        "NonScalar.SignedRow",
+        "NonScalar.Factorization",
+        "NonScalar.LeadingCoefficient"
+      ]
+    },
+    {
+      "module": "NonScalar.ScaledFactorization",
+      "path": "proof/NonScalar/ScaledFactorization.lean",
+      "sha256": "59d93dc0d63e4a8fed51b69297e9d9ec09f5a7e30ed95165447b03a078f293e3",
+      "nonScalarImports": [
+        "NonScalar.Factorization",
+        "NonScalar.IdealBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.SeparableThetaLocal",
+      "path": "proof/NonScalar/SeparableThetaLocal.lean",
+      "sha256": "a9cc9864148772375680de3f16a43e9f749876c2123c51c19aa079cead7bf8ba",
+      "nonScalarImports": [
+        "NonScalar.RawArithmetic"
+      ]
+    },
+    {
+      "module": "NonScalar.SignedRow",
+      "path": "proof/NonScalar/SignedRow.lean",
+      "sha256": "995a6df04b62f3c4ec9a42e79cbec9436656e159d00c4ccd1dabd1eb5eaa772e",
+      "nonScalarImports": [
+        "NonScalar.IdealBridge"
+      ]
+    },
+    {
+      "module": "NonScalar.SmallPlaceDistinct",
+      "path": "proof/NonScalar/SmallPlaceDistinct.lean",
+      "sha256": "ef4804ad48ac5636cac821b52dda8fadccb8727d93682f44e355a349c81c0059",
+      "nonScalarImports": [
+        "NonScalar.PilotPrimeSemantics"
+      ]
+    },
+    {
+      "module": "NonScalar.Special23Local",
+      "path": "proof/NonScalar/Special23Local.lean",
+      "sha256": "05cf5a216cc2dff2823e5ada0e144b4d56d34d785b6c76513a779efefd84cbf5",
+      "nonScalarImports": [
+        "NonScalar.LeadingCoefficient",
+        "NonScalar.RawArithmetic",
+        "NonScalar.TwoFibreCount"
+      ]
+    },
+    {
+      "module": "NonScalar.TwoFibreCount",
+      "path": "proof/NonScalar/TwoFibreCount.lean",
+      "sha256": "16acef11768b25e58fc9fcd46a7a065310cca09d9060fa0a453575bb8b8bf2f1",
+      "nonScalarImports": []
+    }
+  ]
+}
