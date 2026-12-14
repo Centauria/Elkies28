@@ -1,8 +1,8 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `bd170189` (latest code commits include AB14
+HEAD during this record: `7c253b88` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
-`ae3f9f41`, and AB18 `bd170189`; documentation commits `44e644a3`,
+`ae3f9f41`, AB18 `bd170189`, and AB19 `7c253b88`; documentation commits `44e644a3`,
 `72156973`, `0b1576ff`, and `3d606ea4` are also present).
 
 ## Completed Lean components
@@ -122,6 +122,11 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   conditional cardinality decomposition
   `Nat.card Presented = 2^20 * Nat.card (ker presentedToOrdinary)`.
   It does not prove that the odd kernel is trivial.
+- `proof/K28AB19ConditionalEquiv.lean` proves, under `hrows` and
+  `classNumber < 2^21`, that the actual presented map is bijective iff
+  `Nat.card Presented = 2^20`, that `Presented ≃+ OrdinaryClassGroup28` when
+  the presented cardinality is `2^20`, and that the actual two-primary
+  retraction has trivial kernel.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -165,7 +170,7 @@ not produce a practical small certificate; do not claim A6.
   Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
   only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB18 are in their respective research directories.
+Audit files for AB10–AB19 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
