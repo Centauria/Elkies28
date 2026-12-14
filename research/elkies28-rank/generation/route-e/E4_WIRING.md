@@ -8,6 +8,20 @@ rank endpoint. It proves neither the analytic input nor the coverage or row-rela
 inputs. It also does not assert integral surjectivity or exactness of the ordinary
 row kernel.
 
+`proof/RouteE/FinalGeneration.lean` then discharges the coverage input with the
+proved theorem `RouteE.Coverage.allSmallPrimeCover`. Its analytic-core endpoints
+still require the scalar input for every quadratic obstruction. Its ERH endpoints
+instead require completed-xi ERH for the base field, the rational field, and every
+selected quadratic field. Neither version proves those analytic hypotheses.
+
+The new field `QuadraticObstruction.prime_eq_class` identifies every finite-prime
+value with the embedded quadratic class character. The theorem
+`QuadraticObstruction.real_chi` uses `κ² = 1` to prove that this value is real.
+Consequently the explicit `hreal` argument of
+`k28GenerationAnalyticInput_of_entireQuotient` is supplied by `O.real_chi`; the
+canonical entire quotient supplies its own entire function, differentiability,
+and gamma identity.
+
 The analytic interface is deliberately the direct proposition
 
 ```lean
@@ -88,6 +102,21 @@ The final theorem has three independent hypotheses:
    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28
    ```
 
+6. In `FinalGeneration.lean`,
+   `hgen_of_allSmallPrimeCover_and_twoSpan` specializes step 4 to the proved E3
+   coverage theorem. `hgen_of_analytic` additionally applies
+   `twoSpan_smallPrimeClasses_501264_of_analytic`.
+
+7. `twoSpan_smallPrimeClasses_501264_of_ERH` constructs the analytic core using
+   `k28GenerationAnalyticInput_of_entireQuotient` and `O.real_chi`. `hgen_of_ERH`
+   composes that result with E3 coverage.
+
+8. `rank_elkies28_of_routeE_analytic` and `rank_elkies28_of_routeE_ERH` use the
+   row spelling `∀ i, ordinaryPi (FullData.A.row i) = 0` expected directly by the
+   existing rank endpoint. Coverage is no longer an input to these final two
+   theorems. The analytic-core version retains `hcore`; the ERH version retains
+   exactly `hrows`, `hK`, `hQ`, and `hH`.
+
 ## Verification
 
 The intended single-module check is
@@ -97,7 +126,7 @@ $env:LEAN_NUM_THREADS = '2'
 lake env lean proof/RouteE/GenerationWiring.lean
 ```
 
-Every new theorem has an `assert_axioms_only` assertion in the Lean module. The
-module must additionally be registered as `RouteE.GenerationWiring` in the
-`K28Proof.globs` list by the lakefile owner before it can be built as a named Lake
-module.
+Every new theorem has an `assert_axioms_only` assertion in its Lean module.
+`RouteE.GenerationWiring` is already present in the `K28Proof.globs` list.
+`RouteE.FinalGeneration` likewise requires lakefile registration by the lakefile
+owner before it can be built as a named Lake module.

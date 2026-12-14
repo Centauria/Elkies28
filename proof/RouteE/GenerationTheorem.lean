@@ -27,7 +27,8 @@ open scoped NumberField BigOperators Topology
 
 namespace Elkies28.RouteE
 
-local instance : Algebra K28Cubic.K New.Ω := (New.Ω.fieldEmb K28Cubic.K).toAlgebra
+local instance generationTheoremAlgebraKΩ : Algebra K28Cubic.K New.Ω :=
+  (New.Ω.fieldEmb K28Cubic.K).toAlgebra
 
 /-- One term of a real Dirichlet series, written with `Real.rpow`. -/
 def dirichletTerm (a : ℕ → ℝ) (σ : ℝ) (n : ℕ) : ℝ :=
