@@ -1,0 +1,46 @@
+import K28AB4TwoPrimarySplit
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB4TwoPrimarySplit
+
+#print sig twoPrimaryToOrdinary
+#print sig twoPrimaryModTwo
+#print sig presentedToOrdinary_mkQ
+#print sig modTwoQuot_presentedToOrdinary_mkQ
+#print sig ordCompl_two_odd
+#print sig modTwoQuot_nsmul_eq_of_odd
+#print sig range_twoPrimaryModTwo_eq_range_ordinaryPiModTwo_of_raw_relations
+#print sig twoPrimaryModTwo_range_card_of_raw_relations
+#print sig twoPrimaryModTwo_injective
+#print sig twoPrimaryToOrdinary_injective
+#print sig ordinaryTwoPrimaryMap_injective
+#print sig exists_leftInverse_twoPrimaryToOrdinary
+#print sig twoPrimaryRetraction
+#print sig twoPrimaryRetraction_leftInverse
+#print sig twoPrimarySplit
+#print sig ordinaryTwoPrimarySplit
+
+#print axioms twoPrimaryToOrdinary
+#print axioms twoPrimaryModTwo
+#print axioms presentedToOrdinary_mkQ
+#print axioms modTwoQuot_presentedToOrdinary_mkQ
+#print axioms ordCompl_two_odd
+#print axioms modTwoQuot_nsmul_eq_of_odd
+#print axioms range_twoPrimaryModTwo_eq_range_ordinaryPiModTwo_of_raw_relations
+#print axioms twoPrimaryModTwo_range_card_of_raw_relations
+#print axioms twoPrimaryModTwo_injective
+#print axioms twoPrimaryToOrdinary_injective
+#print axioms ordinaryTwoPrimaryMap_injective
+#print axioms exists_leftInverse_twoPrimaryToOrdinary
+#print axioms twoPrimaryRetraction
+#print axioms twoPrimaryRetraction_leftInverse
+#print axioms twoPrimarySplit
+#print axioms ordinaryTwoPrimarySplit
+
+assert_axioms_only twoPrimaryToOrdinary twoPrimaryModTwo presentedToOrdinary_mkQ
+  modTwoQuot_presentedToOrdinary_mkQ ordCompl_two_odd modTwoQuot_nsmul_eq_of_odd
+  range_twoPrimaryModTwo_eq_range_ordinaryPiModTwo_of_raw_relations
+  twoPrimaryModTwo_range_card_of_raw_relations twoPrimaryModTwo_injective
+  twoPrimaryToOrdinary_injective ordinaryTwoPrimaryMap_injective
+  exists_leftInverse_twoPrimaryToOrdinary twoPrimaryRetraction
+  twoPrimaryRetraction_leftInverse twoPrimarySplit ordinaryTwoPrimarySplit
