@@ -6627,6 +6627,7 @@ globs = [
   "K28AB11ExponentTwo",
   "K28AB12PowerAnnihilator",
   "K28AB13ClassNumberGeneration",
+  "K28AB14ClassNumberUpper",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",
