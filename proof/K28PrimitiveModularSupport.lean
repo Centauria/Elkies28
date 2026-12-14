@@ -27,7 +27,8 @@ def termOK {p : Nat} (q : Nat → ZMod p) (column : Nat) (t : ModTerm) : Bool :=
     t.position < FullData.rowCode (selectedRow t.slot) % 131072 ∧
     PackedCSR.entryAt (FullData.rowCode (selectedRow t.slot)) t.position =
       (FullData.keepCode column, t.field) ∧
-    q t.slot ≠ 0 ∧ PackedCSR.signed t.field ≠ 0)
+    q t.slot ≠ 0 ∧ PackedCSR.signed t.field ≠ 0 ∧
+    q t.slot * (PackedCSR.signed t.field : ZMod p) ≠ 0)
 
 /-- The small value of one checked incidence in `ZMod p`. -/
 def value {p : Nat} (q : Nat → ZMod p) (t : ModTerm) : ZMod p :=
@@ -61,7 +62,8 @@ private theorem term_parts {p : Nat} {q : Nat → ZMod p} {column : Nat}
     t.position < FullData.rowCode (selectedRow t.slot) % 131072 ∧
     PackedCSR.entryAt (FullData.rowCode (selectedRow t.slot)) t.position =
       (FullData.keepCode column, t.field) ∧
-    q t.slot ≠ 0 ∧ PackedCSR.signed t.field ≠ 0 := by
+    q t.slot ≠ 0 ∧ PackedCSR.signed t.field ≠ 0 ∧
+    q t.slot * (PackedCSR.signed t.field : ZMod p) ≠ 0 := by
   simpa only [termOK, decide_eq_true_eq] using h
 
 private theorem selected_rowOK (slot : Nat) (hs : slot < 92638) :
@@ -70,7 +72,7 @@ private theorem selected_rowOK (slot : Nat) (hs : slot < 92638) :
   change (PackedCSR.rowOK 92945 131072 32 (FullData.rowCode (selectedRow slot)) && _) = true at hc
   exact (Bool.and_eq_true_iff.mp hc).1
 
-private theorem actual_entry {p : Nat} {q : Nat → ZMod p} {column : Nat}
+theorem actual_entry {p : Nat} {q : Nat → ZMod p} {column : Nat}
     {t : ModTerm} (h : termOK q column t = true) (hc : column < 92638) :
     actualA t.slot column = PackedCSR.signed t.field := by
   have hp := term_parts h
@@ -120,12 +122,14 @@ theorem bounded_modular_relation {p : Nat} {q : Nat → ZMod p} {column : Nat}
 #print sig termOK
 #print sig value
 #print sig blockOK
+#print sig actual_entry
 #print sig bounded_modular_relation
 #print axioms ModTerm
 #print axioms termOK
 #print axioms value
 #print axioms blockOK
+#print axioms actual_entry
 #print axioms bounded_modular_relation
-assert_axioms_only ModTerm termOK value blockOK bounded_modular_relation
+assert_axioms_only ModTerm termOK value blockOK actual_entry bounded_modular_relation
 
 end Elkies28.K28PrimitiveModular

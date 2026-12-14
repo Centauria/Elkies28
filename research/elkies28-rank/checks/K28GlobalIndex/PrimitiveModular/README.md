@@ -49,9 +49,12 @@ integer Bézout identity and `gcd(d, all c[i]) = 1`.
 ## Lean versus external scope
 
 The Lean theorem `pilot_modular_relation` is a **bounded two-term sum** over
-actual selected rows. The Python verifier additionally checks pilot-support
-completeness and all modular columns, but those external checks are not
-presented as a full-support Lean theorem. The component does not embed the
+actual selected rows. The newer `K28PrimitiveModP1000000007Complete.lean`
+additionally proves the complete 149154-row modular relation in Lean. Its
+nonzero coefficients are checked in 362 blocks over all 92638 columns; the
+remaining term vanishes because either the actual matrix entry or the modular
+coefficient is zero. This is still only a **modular** relation: the component
+does not embed the
 integer primitive relation, a determinant, an integer/global index, Smith
 factors, odd-primary presentation, ordinary class number, `hrows`, or `hpi`.
 There is no theorem here equating a determinant or class number with `2^20`.
@@ -79,7 +82,9 @@ The replay:
    dependency as well;
 3. directly checks the generated source with `lake env lean -j1`, and likewise
    checks the generic support source;
-4. parses both direct raw axiom outputs against
+4. regenerates and directly checks the complete modular source, including all
+   362 checked blocks and their independent final assembly;
+5. parses every public raw axiom output against
    `{propext, Classical.choice, Quot.sound}`.
 
 Logs, return codes, timestamps and cache boundaries stay in the new private
