@@ -1,40 +1,79 @@
-# AB8: terminal consumption of the accepted ordinary aggregate
+# AB8/AB9: consumption of the accepted ordinary aggregate
 
 ## Status
 
-【已写源码，尚未通过验证】
+- AB7 bridge `K28AB7AggregateRows`: 【Lean 已验证】
+- Parameterized consumer `K28AB8AggregateConsumer`: 【Lean 已验证】
+- Terminal consumer `K28AB9AggregateTerminal`: 【已写源码，尚未通过验证】
+  (blocked only by the missing `NonScalar.GeneratedAggregates.R000000R133640.olean`
+  and its generated closure)
 
-`proof/K28AB8AggregateConsumer.lean` is written and contains the minimal
-terminal consumer for
+`proof/K28AB8AggregateConsumer.lean` has no import of the generated aggregate.
+It takes
 
 ```lean
-Elkies28.NonScalar.GeneratedAggregates.R000000R133640.ordinaryPiOn_0_133640
+(hfull : Elkies28.NonScalar.OrdinaryPiOn 0 133640)
 ```
 
-It cannot be elaborated in the current workspace because no olean for
-`NonScalar.GeneratedAggregates.R000000R133640` (or its aggregate dependency
-closure) exists under `D:\Spaces\Lean`, and building the full non-scalar tree
-cold is outside the current resource budget. No `hrows` is asserted by hand and
-no axiom, `sorry`, or external oracle is used.
-
-The payload calls have been typechecked with `hfull` left as an explicit
-parameter in `.scratch/k28-ab8-test-01/ScratchConsumer.lean`
-(`RETURN_CODE=0`, `PEAK_JOB_BYTES=22526046208`, `ELAPSED_SECONDS=16.660`).
-This checks the AB3--AB6 interface and all terminal theorem statements, but it
-does **not** check the terminal import or replace an independent kernel audit of
-`K28AB8AggregateConsumer.lean`.
-
-## What the terminal module proves once the aggregate olean exists
-
-From the accepted `OrdinaryPiOn 0 133640` and the scalar tail, the file derives
-all 149155 actual rows:
+as an explicit argument and derives all 149155 actual ordinary row relations by
+combining the accepted non-scalar interval with the already proved scalar tail:
 
 ```lean
-theorem ordinaryRows_all (i : Fin 149155) :
+theorem ordinaryRows_all (hfull : Elkies28.NonScalar.OrdinaryPiOn 0 133640)
+    (i : Fin 149155) :
     ordinaryPi (FullData.A i) = 0
 ```
 
-It then instantiates the previously proved conditional modules.
+It then instantiates AB3--AB6 with `ordinaryRows_all hfull`.
+
+`proof/K28AB9AggregateTerminal.lean` is the minimal terminal module.  It contains
+the only import of
+
+```lean
+Elkies28.NonScalar.GeneratedAggregates.R000000R133640.ordinaryPiOn_0_133640 :
+  Elkies28.NonScalar.OrdinaryPiOn 0 133640
+```
+
+and defines the 22 unconditional aliases.  It cannot elaborate until the real
+aggregate olean and its closure exist; no `hrows` is asserted by hand, and no
+axiom, `sorry`, or external oracle is used.
+
+## Lean verification of the parameterized AB8 module
+
+Fresh source elaboration:
+
+```text
+output: .scratch/k28-ab8-build-01
+command: lean -j1 -s65536 -M14000 --root proof
+  -o .../K28AB8AggregateConsumer.olean
+  proof/K28AB8AggregateConsumer.lean
+RETURN_CODE=0
+PEAK_JOB_BYTES=22523904000
+ELAPSED_SECONDS=204.117
+```
+
+The run used the existing AB7/AB3--AB6 replay caches, the private A
+`OrdinaryPiOn` overlay (`.scratch/k28-ab7-deps-04`, built from the fresh A
+`OrdinaryPiOn` source plus B's NonScalar top-level replay links), historical
+literal/four-assembly caches, and the project base path.  It is a fresh
+elaboration of the new AB8 source, not a cold build of its imported proof tree.
+
+Independent audit:
+
+```text
+output: .scratch/k28-ab8-audit-01
+file: research/.../AB8AggregateConsumer/Audit.lean
+RETURN_CODE=0
+PEAK_JOB_BYTES=22525534208
+ELAPSED_SECONDS=27.215
+```
+
+The raw audit log contains `#print sig`, `#print axioms`, and `assert_axioms_only`
+for all 22 declarations.  Every `#print axioms` line shows only
+`[propext, Classical.choice, Quot.sound]`, and all 22 `assert_axioms_only` lines
+report `axioms ok`.
+
+## What becomes available once AB9 compiles
 
 Unconditional in `hrows` (AB3/AB4):
 
@@ -78,7 +117,7 @@ No statement here claims:
 - the full ordinary class number;
 - triviality of the odd-primary part or of the full presented quotient.
 
-## Exact remaining integration condition
+## Exact remaining integration condition for AB9
 
 Obtain or build the real aggregate olean:
 
@@ -88,7 +127,7 @@ NonScalar.GeneratedAggregates.R000000R133640.olean
 
 together with the complete dependency closure
 `NonScalar.GeneratedAggregates.*` and
-`NonScalar.GeneratedShards.*` required by its source. In this repository the
+`NonScalar.GeneratedShards.*` required by its source.  In this repository the
 accepted theorem is already present as source:
 
 ```text
@@ -103,25 +142,15 @@ Elkies28.NonScalar.GeneratedAggregates.R000000R133640.ordinaryPiOn_0_133640 :
 ```
 
 After that olean and its closure are available (or after Lake has built them),
-elaborate the terminal module with the same resource-limited runner used for
-AB7:
+elaborate `proof/K28AB9AggregateTerminal.lean` with the resource-limited runner
+used for AB8.  Then inspect the raw `#print sig`, `#print axioms`, and
+`assert_axioms_only` output already embedded at the bottom of the terminal
+file; it must show only `[propext, Classical.choice, Quot.sound]` for every
+declaration.  A separate independent audit should import
+`K28AB9AggregateTerminal` and repeat the checks.
 
-```text
-lean -j1 -s65536 -M14000 --root proof
-  -o .scratch/k28-ab8-build-01/K28AB8AggregateConsumer.olean
-  proof/K28AB8AggregateConsumer.lean
-```
-
-with `LEAN_PATH` containing the new output directory first, then the AB7/AB6/
-AB5/AB4/AB3/AB2 and historical dependency caches, the aggregate olean root, and
-the project base path. Then inspect the raw `#print sig`, `#print axioms`, and
-`assert_axioms_only` output already embedded at the bottom of
-`proof/K28AB8AggregateConsumer.lean`; it must show only
-`[propext, Classical.choice, Quot.sound]` for every declaration. A separate
-independent audit should import `K28AB8AggregateConsumer` and repeat the checks.
-
-Do not treat the current file as verified until that elaboration and audit have
-actually run and their raw output has been inspected.
+Do not treat AB9 as verified until that elaboration and audit have actually run
+and their raw output has been inspected.
 
 ## Resource/cache notes
 
@@ -131,6 +160,8 @@ actually run and their raw output has been inspected.
 - The bridge `K28AB7AggregateRows` and its local bridge replay are independent of
   the huge aggregate: only `NonScalar.OrdinaryPiOn` and the scalar tail are
   imported there.
+- AB8 peak job memory was 22.52 GB; AB9 will additionally need the full
+  aggregate dependency closure.
 - The known build environment and runner are documented in
   `research/elkies28-rank/checks/K28ActualClassNumber/AB2TwoPrimary/RunLimited.py`;
   previous AB builds used a 24 GiB job memory cap and a 20% CPU hard cap.
