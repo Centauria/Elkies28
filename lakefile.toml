@@ -6886,6 +6886,10 @@ globs = [
   "K28RowOKJoin",
   "K28RowSixteen",
   "K28RowSixteenNorm",
+  # Register the complete namespace, including generated column/row/aggregate
+  # blocks. Lake query/build must expose each exact module's genuine setup
+  # metadata rather than relying on a hand-written import path.
+  "NonScalar.*",
   "K28ScalarAllIntervals",
   "K28ScalarCSR",
   "K28ScalarFibre",
