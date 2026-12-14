@@ -917,6 +917,37 @@ The next global step is to study triviality of these supported Kummer fields;
 the construction itself neither claims them absent nor supplies ordinary
 generation or zero evaluation kernel.
 
+### Exact local--global triviality criterion for supported Kummer fields
+
+`proof/K28LocalizedKummerTriviality.lean`, in namespace
+`Elkies28.K28LocalizedKummerTriviality`, proves the pointwise/global-square
+converse of the previous recovery. In particular,
+`kummerFunctional_eq_zero_iff_isSquare` identifies vanishing of the actual
+supported localized functional with global squareness of its radicand. The
+proof uses the whole ordinary CFT/Kummer recovery, injectivity of the quadratic
+lift, and `New.quadQZChar_eq_zero_iff_isSquare`; it does not put squareness of the
+radicand or generator generation in as a hypothesis.
+
+The resulting theorem `characterEvaluation_ker_eq_bot_iff_kummer_local_global`
+is an exact equivalence. The kernel of `characterEvaluation` is `⊥` if and only
+if every field unit `a : K28Cubic.Kˣ` equipped with total positivity, oddness
+away from `smallKPlaces`, even valuation logarithms there, and local squareness
+at all genuine `smallKPlaces` has the following property: if it is locally a
+square at every actual retained `ordinaryPrime j` (`j : Fin 92638`), then it is a
+global square. These are the existing supported Kummer conditions; the theorem
+does not construct a square witness for unrestricted field elements.
+
+The registered build returned 0; the target itself was built in 16 seconds and
+all five exported theorems passed strict assertions using only
+`[propext, Classical.choice, Quot.sound]`. Reviewed source SHA-256 is
+`5B371ECA6E7DE59963C287E77FF9E900BC2DCAFE693EE174332765BB6AF58932`.
+
+This identifies a precise arithmetic obstruction but does not prove its
+right-hand global local-to-global statement. `a : Kˣ` remains a field unit, not
+automatically an S-unit; the ideal-class correction and unit/class boundary
+remain real. No retained generation, zero defect, complete row family or
+unconditional original rank equality is inferred.
+
 ## Remaining arithmetic inputs
 
 1. A genuine small-localized upper bound `g(smallPlaces) ≤ 15`. After B0/B1

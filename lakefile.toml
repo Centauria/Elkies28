@@ -6404,6 +6404,7 @@ globs = [
   "K28LocalizedObstruction",
   "K28LocalizedKummerFunctional",
   "K28LocalizedKummerObstruction",
+  "K28LocalizedKummerTriviality",
   "K28LocalizedMod2",
   "K28LocalizedMod2Bound",
   "K28LocalizedNextRow",

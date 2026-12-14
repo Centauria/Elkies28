@@ -53,6 +53,9 @@ flowchart TD
   KummerBridge["已证：普通类特征 ↔ 显式Kummer根与整个Galois特征等式"]:::done
   KummerSupport["未证：Kummer根的支集/单位与类部分界线；不能偷降为S-unit"]:::todo
   KummerBridge --> KummerSupport -. "尚未得到全局生成" .-> OrdGen
+  KummerTriviality["已证：ker Phi=底 ↔ 指定支持根式在小位/retained局部平方蕴含全局平方"]:::done
+  KummerBridge --> KummerTriviality
+  KummerTriviality -. "全局局部—整体判据以及单位/类部分仍待实际解决" .-> Delta
   GenTransport["已证：ordinary mod2满射 ⇒ localized evaluation kernel=底"]:::conditional
   OrdGen --> GenTransport --> Delta
   FirstRows --> PilotCases
