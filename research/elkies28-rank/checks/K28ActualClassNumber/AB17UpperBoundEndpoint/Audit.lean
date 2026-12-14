@@ -1,0 +1,42 @@
+import K28AB17UpperBoundEndpoint
+import K28Audit.AxiomCheck
+
+namespace Elkies28.K28AB17UpperBoundEndpoint
+
+#print sig ordinary_classNumber_eq_two_pow_twenty
+#print sig ordinaryPiModTwo_surjective
+#print sig ordinaryPi_surjective
+#print sig ordinaryClassGroup_equiv_twoPow
+#print sig ordinaryClassGroup_card_eq_two_pow_twenty
+#print sig ordinary_twoRank_eq_twenty
+#print sig hiddenDim_eq_zero
+#print sig ordinaryTwoPrimaryMap_surjective
+#print sig ordinary_twoPrimary_exp_two
+#print sig ordinary_twoPrimary_card
+#print sig ordinary_twoPrimary_equiv
+
+#print axioms ordinary_classNumber_eq_two_pow_twenty
+#print axioms ordinaryPiModTwo_surjective
+#print axioms ordinaryPi_surjective
+#print axioms ordinaryClassGroup_equiv_twoPow
+#print axioms ordinaryClassGroup_card_eq_two_pow_twenty
+#print axioms ordinary_twoRank_eq_twenty
+#print axioms hiddenDim_eq_zero
+#print axioms ordinaryTwoPrimaryMap_surjective
+#print axioms ordinary_twoPrimary_exp_two
+#print axioms ordinary_twoPrimary_card
+#print axioms ordinary_twoPrimary_equiv
+
+assert_axioms_only ordinary_classNumber_eq_two_pow_twenty
+assert_axioms_only ordinaryPiModTwo_surjective
+assert_axioms_only ordinaryPi_surjective
+assert_axioms_only ordinaryClassGroup_equiv_twoPow
+assert_axioms_only ordinaryClassGroup_card_eq_two_pow_twenty
+assert_axioms_only ordinary_twoRank_eq_twenty
+assert_axioms_only hiddenDim_eq_zero
+assert_axioms_only ordinaryTwoPrimaryMap_surjective
+assert_axioms_only ordinary_twoPrimary_exp_two
+assert_axioms_only ordinary_twoPrimary_card
+assert_axioms_only ordinary_twoPrimary_equiv
+
+end Elkies28.K28AB17UpperBoundEndpoint

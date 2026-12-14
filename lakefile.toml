@@ -6630,6 +6630,7 @@ globs = [
   "K28AB14ClassNumberUpper",
   "K28AB15ClassGroupStructure",
   "K28AB16PresentationValuation",
+  "K28AB17UpperBoundEndpoint",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",
