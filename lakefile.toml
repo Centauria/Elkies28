@@ -19,6 +19,12 @@ srcDir = "proof"
 # imported certificates; `globs` registers the complete source tree.
 globs = [
   "AnalyticInterface",
+  "RouteE.PhragmenLindelofExponentialGap",
+  "RouteE.CayleyHalfPlane",
+  "RouteE.ExponentialGapQ",
+  "RouteE.QuadraticDiscriminant",
+  "RouteE.RootProductCoverage",
+  "RouteE.ThreePointConcavity",
   "BDFAdapter",
   "BDFTentObstruction",
   "BKClosedSelmer",
