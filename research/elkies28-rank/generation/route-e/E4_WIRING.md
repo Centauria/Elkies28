@@ -194,18 +194,34 @@ Compatibility audit (`routee_root_compat.py`, `routee_root_oleans.py`):
   `K28BDFQuadraticZeroFree`; sources identical in line1, just not yet built).
 
 Lean resolves a module namespace in the first search root that has its
-directory, so the working mixed search path is
+directory, so the working mixed search path puts this repository first and the
+line1 build directory last.  `lake env` sets
+`LEAN_PATH = <this repo build dir>;...;<inherited LEAN_PATH>`, so setting
+`$env:LEAN_PATH` to the line1 build directory gives exactly:
 
 ```
-routee_overlay;  <line1>/.lake/build/lib/lean;  <this repo base LEAN_PATH>
+<this repo base LEAN_PATH>;  <line1>/.lake/build/lib/lean
 ```
 
-where `routee_overlay/RouteE` is a junction to this repository's RouteE olean
-directory.  A probe importing `RouteE.FinalRank` and
-`NonScalar.OrdinaryPiOn` compiled exit 0 (164 s, three-axiom clean).  Note
-`lake env lean` puts the repository base root first and therefore cannot be
-used for the mixed path; `compile_final_assembly.ps1` calls `lean.exe`
-directly with that `LEAN_PATH`, and reports `MISSING` until
+`RouteE.*`, `K28*`, `RawRoot` and the three BDF modules resolve from this
+repository; `NonScalar.*` (absent here) falls through to line1.  The only
+staging needed is copying 314 `RawRoot` oleans (5.3 GB, sources identical in
+both repositories) that this repository's build does not contain;
+`compile_final_assembly.ps1` does that once and then runs
+`lake env lean -M 49152 -j 1 -o ... proof/RouteE/FinalAssembly.lean`.
+
+A probe importing `RouteE.FinalRank` and `NonScalar.OrdinaryPiOn` in this
+environment compiled exit 0 (46 s, three-axiom clean).  The NonScalar closure
+audit (`nonscalar_root_compat.py`) traverses 2980 NonScalar modules and 1250
+root modules; 1248 root sources are identical between the repositories and the
+two differences (`RawKummer`, `RawLocal`) are import lines only, so mixing the
+line1 NonScalar oleans with this repository's root oleans is
+statement-compatible.  Copying the NonScalar build artifacts (70+ GB of oleans
+at completion, on a D: drive with ~45 GB free) into this repository is not
+feasible, so plain `lake env lean` needs the inherited `LEAN_PATH` suffix and
+`lake build RouteE.FinalAssembly` is not available; the compiled olean and the
+audit sheet are produced by `compile_final_assembly.ps1` and
+`FinalAssembly_check.lean`.  The script reports `MISSING` until
 `R000000R133640.olean` exists.
 
 The line1 repository additionally contains the terminal chain

@@ -710,8 +710,26 @@ unproved conclusion is accepted as a deliverable.
   three-axiom clean).  `compile_final_assembly.ps1` implements this and reports
   MISSING until `R000000R133640.olean` exists.
 - **Status of the final input.** The line1 session is building the 1336
-  non-scalar batches (611 shard oleans at 06:31; ~139 batches/h, ETA ~11:45)
-  followed by 149 generated aggregates.  line1 now also contains the terminal
-  chain `K28OrdinaryFinalConsumer` + `K28RouteEUnconditionalRank` (consuming
-  `Elkies28.RouteE.hgen_routeE_unconditional`), registered in its lakefile;
-  the same aggregate olean will unblock both repositories' final theorem.
+  non-scalar batches (611 shard oleans at 06:31; 977 at 08:34; ~160 batches/h,
+  ETA ~10:45) followed by `batchintervals`, `aggregates1`, `aggregates2`,
+  `final` via its `after_batches.ps1` pipeline.  line1 now also contains the
+  terminal chain `K28OrdinaryFinalConsumer` + `K28RouteEUnconditionalRank`
+  (consuming `Elkies28.RouteE.hgen_routeE_unconditional`), registered in its
+  lakefile; the same aggregate olean will unblock both repositories' final
+  theorem.
+- **Mixed search path corrected (base-first).** An earlier probe with
+  `LEAN_PATH = overlay; line1; base` worked but loaded duplicate root oleans
+  (164 s).  Testing showed `lake env` appends the inherited `LEAN_PATH` after
+  the repository roots, so `LEAN_PATH = <this repo>; <line1>` also works:
+  `NonScalar.*` falls through to line1 while `RouteE.*`, `K28*`, `RawRoot` and
+  `OAI.*` resolve locally.  The only missing local oleans were 314 `RawRoot`
+  modules needed by line1's NonScalar closure (sources identical; 5.28 GB);
+  they were copied into this repository's `.lake` build dir (5 s).  A probe
+  importing `RouteE.FinalRank` + `NonScalar.OrdinaryPiOn` then compiled in
+  46 s, three-axiom clean.  `nonscalar_root_compat.py` traversed the NonScalar
+  closure: 2980 NonScalar modules, 1250 root modules, 1248 identical sources,
+  2 differing only in import lines (`RawKummer`, `RawLocal`).
+  `compile_final_assembly.ps1` was updated to this base-first scheme (with
+  `-M 65536 -j 1`); `FinalAssembly_check.lean` is the audit sheet to run after
+  the compile.  A background waiter polls for `R000000R133640.olean`, then for
+  >= 62 GB free RAM, then runs the compile script.
