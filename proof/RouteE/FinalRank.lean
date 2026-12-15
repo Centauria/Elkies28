@@ -1,5 +1,6 @@
 import RouteE.FinalGeneration
 import RouteE.GenerationWiring
+import RouteE.IntegralGeneration
 import RouteE.OAIERH
 import K28ScalarAllIntervals
 import K28Audit.AxiomCheck
@@ -84,17 +85,37 @@ theorem rank_elkies28_of_prefix
     Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
   rank_elkies28_of_routeE_unconditional (ordinaryRows_of_prefix hprefix)
 
+/-- P4 rank endpoint: the rank theorem follows from integral generation of the
+ordinary class group (`surjective_ordinaryPi_routeE`) and the ordinary rows,
+without using the E2 analytic-generation branch. -/
+theorem rank_elkies28_of_routeE_integral
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A.row i) = 0) :
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+  K28OrdinaryRankGeneration.rank_elkies28_of_rows_and_ordinaryModTwo_surjective
+    hrows surjective_ordinaryPiModTwo_routeE
+
+/-- P4 rank endpoint parameterized only by the non-scalar prefix rows. -/
+theorem rank_elkies28_of_prefix_integral
+    (hprefix : ∀ i : Fin 149155, i.val < 133640 →
+      K28OrdinaryPresentation.ordinaryPi (FullData.A.row i) = 0) :
+    Module.finrank ℤ EllipticCurveRank.WeierstrassCurve.elkies28.Point = 28 :=
+  rank_elkies28_of_routeE_integral (ordinaryRows_of_prefix hprefix)
+
 #print sig rank_elkies28_of_routeE_analytic
 #print sig rank_elkies28_of_routeE_ERH
 #print sig ordinaryRows_of_prefix
 #print sig rank_elkies28_of_routeE_unconditional
 #print sig rank_elkies28_of_prefix
+#print sig rank_elkies28_of_routeE_integral
+#print sig rank_elkies28_of_prefix_integral
 
 assert_axioms_only rank_elkies28_of_routeE_analytic
 assert_axioms_only rank_elkies28_of_routeE_ERH
 assert_axioms_only ordinaryRows_of_prefix
 assert_axioms_only rank_elkies28_of_routeE_unconditional
 assert_axioms_only rank_elkies28_of_prefix
+assert_axioms_only rank_elkies28_of_routeE_integral
+assert_axioms_only rank_elkies28_of_prefix_integral
 
 end
 end Elkies28.RouteE

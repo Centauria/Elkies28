@@ -732,4 +732,94 @@ unproved conclusion is accepted as a deliverable.
   `compile_final_assembly.ps1` was updated to this base-first scheme (with
   `-M 65536 -j 1`); `FinalAssembly_check.lean` is the audit sheet to run after
   the compile.  A background waiter polls for `R000000R133640.olean`, then for
-  >= 62 GB free RAM, then runs the compile script.
+  >= 62 GB free RAM, then runs the compile script.  (The waiter was later
+  stopped at the user's request so that the line1 B session owns the final
+  aggregate acceptance; line2 cross-checks only after B's acceptance.)
+
+### Round 7 (2026-12-15 10:58): P4 — unconditional integer generation
+
+- **Target.** `Function.Surjective K28OrdinaryPresentation.ordinaryPi`
+  (integral, not merely mod-two, generation of the genuine ordinary class
+  group by the 92,638 retained primes).
+- **Mathematical scheme (P4).**  Given a non-surjective retained family,
+  class-group duality gives a non-trivial class-group character
+  `κ : Cl(K) →* Multiplicative New.QZ` (finite order `d = Nat.card κ.range ≥ 2`)
+  trivial on all retained classes.  Its fixed field `H = classQuadraticH κ` is
+  the unramified totally real cyclic extension of degree `d` (no quadratic
+  assumption needed).  Set `X = ξ'_K/ξ_K`, `Z = ξ'_H/ξ_H`, `Y = (Z-X)/(d-1)`,
+  `S = X+Y`; then for `σ > 1`
+  `S(σ) = k28LogDiscriminant + 6 g(σ) + P0(σ) - qS(σ)` with
+  `qS = ((d-2) q_K + q_H)/(d-1)`, while
+  `P0 - X + Y = qR := (d q_K - q_H)/(d-1)`.  All primes of norm `< T` split
+  completely in `H/K`, so the Dirichlet coefficients of `qR` vanish below `T`
+  and are bounded by `2 Λ_K(n) ≤ 6 Λ_ℚ(n)`; the tail gives
+  `|qR(σ)| ≤ 6 q_ℚ(2) T^{2-σ}` for `σ ≥ 2`.  Positivity of `X,Y`, the three
+  point inequality inherited as a non-negative linear combination of the
+  `K` and `H` three-point inequalities, and the Phragmen–Lindelof gap then
+  give `√T < 708`, i.e. `T > 501264`, contradiction.  The constants
+  `175, 350, 708, 501264` are unchanged; no larger coverage is needed.
+- **Lean modules (all compiled + three-axiom audited):**
+  - `proof/RouteE/CharacterField.lean` (21 decls): `classCharacterDegree`,
+    `classCharacterDegree_ge_two`, `finrank_classQuadraticH_eq`,
+    `finrank_rat_classQuadraticH`, `natAbs_discr_classQuadraticH_pow`,
+    `isTotallyReal_classQuadraticH`, `fieldLogDiscriminant_classQuadraticH`,
+    `classCharNontrivial`, `classCharacterL`, `classCharacter_P_factorization`,
+    `card_classCharNontrivial`, `classCharRay*`, `classCharRay_nonprincipal`,
+    `norm_classCharRay_le_one`, `artinHeckeL_pullback_eq_entireRayHeckeL`,
+    `classCharRay_apply_of_kappa_eq_one`,
+    `classCharRay_vonMangoldt_eq_of_small`.
+  - `proof/RouteE/CharacterSeries.lean` (21 decls): hreal-free ray Dirichlet
+    series, `fieldQ_eq_add_rayRealQ_of_factorization_{finset,prod}`,
+    `combinedCoeff`, `abs_combinedCoeff_le`, `combinedCoeff_eq_zero_of_lt`,
+    `abs_dirichletQ_combinedCoeff_le` (bound `6 q_ℚ(2) T^{2-σ}`).
+  - `proof/RouteE/CharacterAnalytic.lean` (36 decls):
+    `classCharacterQStarS`, `classCharacterQStarR`, `classCharacterS`,
+    `classCharacterS_eq_S`, `threePoint_classCharacter`,
+    `classCharacterQStarS_nonneg`, `classCharacterQStarS_le_six`,
+    `classCharacterY_re_nonneg`, `classCharacterQStarR_tail`,
+    `classCharGenerationAnalyticInput`, `no_classCharacterObstruction_501264`.
+  - `proof/RouteE/IntegralGeneration.lean` (7 decls):
+    `exists_classChar_of_not_surjective_ordinaryPi`,
+    `surjective_ordinaryPi_of_forall_classChar`,
+    `hsmall_of_allSmallPrimeCover`,
+    `completedXiERH_classQuadraticH_character_of_oai`,
+    **`surjective_ordinaryPi_routeE : Function.Surjective
+    K28OrdinaryPresentation.ordinaryPi`**, and the mod-two bridge
+    `surjective_ordinaryPiModTwo_of_surjective_ordinaryPi` /
+    `surjective_ordinaryPiModTwo_routeE : Function.Surjective
+    (ordinaryPiModTwo ordinaryPrime)` (route-audit recipe, compiled and
+    three-axiom audited).
+  - Formal Lake build: `lake build RouteE.IntegralGeneration` exit 0,
+    `Build completed successfully (36715 jobs)` (logs
+    `lake_build_routee_p4.log`, `lake_build_routee_p4b.log`), i.e. all four
+    P4 modules are built through Lake, not only single-file `-o`.
+- **Independent audit.**  `P4_AUDIT.md` (route-audit) PASS for the final
+  files: scheme valid for all `d ≥ 2`; only external inputs are OAI ERH
+  witnesses for `K28`, `ℚ`, `classQuadraticH κ` and E3
+  `allSmallPrimeCover`; no `QuadraticObstruction` or hidden hypothesis.
+  `P4_AUDIT_XI.md` (xi-audit) PASS on `CharacterField` and
+  `IntegralGeneration`; lead audit sheet
+  `research/.../P4_audit_check.lean` compiled exit 0 (23 s) with the exact
+  target example, the mod-two bridge, and 32 audited declarations all
+  `axioms ok [propext, Classical.choice, Quot.sound]`
+  (log `P4_audit_check.log`).
+- **Corrections to the initial draft** (recorded in `P4_PLAN.md` §4): `qS` vs
+  `qR` must be distinguished; `q_ψ ≥ 0` is false (use convex-combination
+  `classCharacterQStarS`); `ξ'_H/ξ_H = S` only for `d = 2` (use
+  `classCharacterS`); the constructor takes `hsmall`; E3 coverage enters via
+  degree-2/3 prime-class reduction.
+- **P4 in the rank endpoint.**  `proof/RouteE/FinalRank.lean` now also imports
+  `RouteE.IntegralGeneration` and provides
+  `rank_elkies28_of_routeE_integral` and `rank_elkies28_of_prefix_integral`,
+  which feed the P4 mod-two bridge `surjective_ordinaryPiModTwo_routeE` into
+  `K28OrdinaryRankGeneration.rank_elkies28_of_rows_and_ordinaryModTwo_surjective`
+  (so the rank theorem can be obtained from P4 integer generation without the
+  E2 analytic-generation branch).  `lake build RouteE.FinalRank` exit 0,
+  `Build completed successfully (40001 jobs)` (log
+  `lake_build_finalrank_p4.log`); all seven rank/OAI endpoints are
+  three-axiom clean.
+- **Status of other work.**  line1 has completed all 1337 non-scalar batch
+  oleans (10:58) and is building `batchintervals` (8 workers, started 11:06),
+  then `aggregates`; the final rank `rank_elkies28` remains with the B session
+  until `R000000R133640.olean` lands, after which line2 runs `FinalAssembly`
+  as a cross-check.
