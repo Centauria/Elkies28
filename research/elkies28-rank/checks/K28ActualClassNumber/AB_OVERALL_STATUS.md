@@ -1,6 +1,6 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `fbfe2633` (latest code commits include AB14
+HEAD during this record: `fe373a34` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
 `ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, AB20 `e8680a67`, and AB21
 `6fbdddec`, AB22 `2c23b8fd`, AB23 `b590f88d`, AB24 `b1f7345f`, AB25
@@ -239,10 +239,33 @@ not produce a practical small certificate; do not claim A6.
   Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
   only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB25 are in their respective research directories.
+Audit files for AB10–AB26 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
+
+### Cross-branch check AB27: unconditional hiddenDim from E
+
+`research/.../AB27EHiddenDim/Integration.lean` combines E's
+`Elkies28.RouteE.hgen_routeE_unconditional` (E HEAD
+`17065de78a56ba0d20a7b5306f5c1b124f4c0e58`, `RouteE/OAIERH.olean`) with
+the A-side `K28HiddenDimension.hiddenDim_eq_zero_of_surjective` and proves
+
+```lean
+theorem k28_hiddenDim_eq_zero_unconditional :
+    Elkies28.K28HiddenCharacterBasis.hiddenDim = 0
+```
+
+using no `hrows` and no residual `hgen` hypothesis.  The scratch audit
+`.scratch/k28-e-hgen-02/audit2.log` returned RC 0 and both
+`hgen_routeE_unconditional` and `k28_hiddenDim_eq_zero_unconditional` show
+only `[propext, Classical.choice, Quot.sound]`.  The check is deliberately
+not in `lakefile.toml` yet because `RouteE.OAIERH` is not part of A's
+public dependency closure; the four core definitions used by E match A's
+git blobs (`K28OrdinarySemanticCompat`, `K28OrdinaryPresentation`,
+`K28Cubic`, and the audit module).  This gives `hiddenDim = 0`
+unconditionally once E is publicly integrated; it does not solve the
+remaining A5/A6/A7 inputs.
 
 ## Coordination update (2026-12-15)
 
@@ -252,14 +275,14 @@ Every listed terminal declaration was checked with `#print sig`,
   check.  There is still no `NonScalar/GeneratedAggregates` olean, so the A5
   terminal AB9 still cannot be elaborated.  Do not duplicate B's shard closure
   or compete for memory.
-- E (read-only) is at HEAD `94d1bd37` and reports an unconditional mod-two
-  generation theorem `Elkies28.RouteE.OAIERH.hgen_routeE_unconditional`
-  (all six declarations reported standard-axiom audited in E's tree).  This
-  result is not merged into A and no E source was modified or imported by
-  committed A modules.  If public integration later supplies it, then
-  `K28HiddenDimension.hiddenDim_eq_zero_of_surjective` makes `hiddenDim = 0`
-  unconditional and removes the `hgen` premises from AB5/AB10/AB13/AB15.
-  It does **not** supply A5's `hrows` or A7's numerical
+- E (read-only) is at HEAD `17065de78a56ba0d20a7b5306f5c1b124f4c0e58` and
+  reports an unconditional mod-two generation theorem
+  `Elkies28.RouteE.hgen_routeE_unconditional` (all six declarations reported
+  standard-axiom audited in E's tree).  This result is not merged into A and
+  no E source was modified or imported by committed A modules.  The AB27
+  scratch check above verifies `hiddenDim = 0` from it using only the three
+  standard axioms; it is not part of A's normal `lake build` until E is
+  publicly integrated.  It does **not** supply A5's `hrows` or A7's numerical
   `classNumber < 2^21` (or `hcard`/`hpi`), so A6/A7 remain open.
 
 ## Remaining global gaps
