@@ -1,12 +1,13 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `7bd8c002` (latest code commits include AB14
+HEAD during this record: `e83b64f2` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
 `ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, AB20 `e8680a67`, and AB21
-`6fbdddec`, AB22 `2c23b8fd`, AB23 `b590f88d`, and AB25 `7bd8c002`;
+`6fbdddec`, AB22 `2c23b8fd`, AB23 `b590f88d`, AB24 `b1f7345f`, AB25
+`7bd8c002`, AB26 `fff9e396`, and the AB26 extension `e83b64f2`;
 documentation commits `44e644a3`, `72156973`, `0b1576ff`, `3d606ea4`,
-`e988f98b`, `0aa3f7c6`, `b4a53040`, `a77ae161`, and AB24 `b1f7345f` are
-also present).
+`e988f98b`, `0aa3f7c6`, `b4a53040`, `a77ae161`, `94caa989`, and
+`58dc34b4` are also present).
 
 ## Completed Lean components
 
@@ -179,6 +180,16 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   from `classNumber < 2^21` via AB14.  Audit:
   `AB25ClassNumberStructure/Audit.lean`; all twelve declarations use only
   standard axioms.
+- `proof/K28AB26RowCombination.lean` extends the selected-minor interface to
+  arbitrary integral row combinations.  It proves the quotient cardinal
+  `Nat.card (OrdinaryCoordinates ⧸ relationsMatrix H) = H.det.natAbs`, gives
+  row-membership/index criteria for a square matrix `H` and for any submodule
+  `S ≤ fullMatrixRelations` with finite quotient of cardinal below `2^21`, and
+  concludes `Nat.card Presented = 2^20`.  The exact-cardinality version is also
+  proved.  Both commits `fff9e396` and `e83b64f2` have independent audits; all
+  six audited declarations use only standard axioms.  No numerical `U` or `H`
+  is supplied, so this is a target interface for a future unit-tape or
+  Hermite-normal-form certificate, not a solution of A6.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -230,10 +241,11 @@ Every listed terminal declaration was checked with `#print sig`,
 ## Coordination update (2026-12-15)
 
 - B (read-only) is at HEAD `52319183`; its
-  `NonScalar/GeneratedShards` olean count was observed fluctuating
-  (0–578 across checks while shard-build processes run), and there is still no
-  `NonScalar/GeneratedAggregates` olean, so the A5 terminal AB9 still cannot
-  be elaborated.  Do not duplicate B's shard closure or compete for memory.
+  `NonScalar/GeneratedShards` olean count was observed fluctuating during
+  rebuilds and reached 1181 with 8 active shard-build processes at the last
+  check.  There is still no `NonScalar/GeneratedAggregates` olean, so the A5
+  terminal AB9 still cannot be elaborated.  Do not duplicate B's shard closure
+  or compete for memory.
 - E (read-only) is at HEAD `94d1bd37` and reports an unconditional mod-two
   generation theorem `Elkies28.RouteE.OAIERH.hgen_routeE_unconditional`
   (all six declarations reported standard-axiom audited in E's tree).  This
@@ -249,7 +261,7 @@ Every listed terminal declaration was checked with `#print sig`,
 1. A5 terminal: verify AB9 after the accepted aggregate olean and its closure
    exist; do not fake the aggregate theorem.
 2. A6: produce a kernel-checkable global-index certificate (or equivalent
-   right-inverse/selected-minor bound) proving
+   right-inverse/selected-minor/submodule bound) proving
    `Nat.card Presented = 2^20`.
 3. A7: obtain the class-number upper bound `classNumber < 2^21` (or `hpi` and
    `hcard`) and the still-unmerged `hrows` public integration; with the new
