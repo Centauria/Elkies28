@@ -6637,6 +6637,7 @@ globs = [
   "K28AB21ModTwoGenerationIff",
   "K28AB22ClassNumberValuation",
   "K28AB23ModTwoEquivalents",
+  "K28AB24RetractionKernel",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",

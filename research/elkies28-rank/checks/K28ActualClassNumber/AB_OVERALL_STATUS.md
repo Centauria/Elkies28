@@ -159,6 +159,15 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   the existing lower bound `2^20 ∣ classNumber`.  Audit:
   `AB23ModTwoEquivalents/Audit.lean`; all six declarations use only standard
   axioms.
+- `proof/K28AB24RetractionKernel.lean` proves under `hrows` alone that
+  `NumberField.classNumber K28Cubic.K =
+    2^20 * Nat.card (twoPrimaryRetraction hrows).ker`, gives the exact
+  factorization identity
+  `(classNumber).factorization 2 =
+    20 + (Nat.card (twoPrimaryRetraction hrows).ker).factorization 2`, and
+  shows actual mod-two generation is equivalent to oddness of that actual
+  retraction kernel.  Audit: `AB24RetractionKernel/Audit.lean`; all three
+  declarations use only standard axioms.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
