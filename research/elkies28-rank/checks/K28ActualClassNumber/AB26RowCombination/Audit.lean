@@ -1,0 +1,21 @@
+import K28AB26RowCombination
+import K28Audit.AxiomCheck
+
+open Elkies28.K28AB26RowCombination
+
+#print sig relationsMatrix
+#print sig natCard_quotient_relationsMatrix
+#print sig relationsMatrix_le_fullMatrixRelations
+#print sig presented_card_of_rowCombination_lt_two_pow_21
+#print sig presented_card_of_rowCombination_eq_two_pow_twenty
+
+#print axioms natCard_quotient_relationsMatrix
+#print axioms relationsMatrix_le_fullMatrixRelations
+#print axioms presented_card_of_rowCombination_lt_two_pow_21
+#print axioms presented_card_of_rowCombination_eq_two_pow_twenty
+
+assert_axioms_only
+  natCard_quotient_relationsMatrix
+  relationsMatrix_le_fullMatrixRelations
+  presented_card_of_rowCombination_lt_two_pow_21
+  presented_card_of_rowCombination_eq_two_pow_twenty

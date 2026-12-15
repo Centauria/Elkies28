@@ -6639,6 +6639,7 @@ globs = [
   "K28AB23ModTwoEquivalents",
   "K28AB24RetractionKernel",
   "K28AB25ClassNumberStructure",
+  "K28AB26RowCombination",
   "K28JointIdealDimension",
   "K28JointIndependence",
   "K28QuadraticReflectedZeroFree",
