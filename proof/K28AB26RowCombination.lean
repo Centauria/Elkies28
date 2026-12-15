@@ -1,4 +1,6 @@
 import K28ActualOddPrimary
+import K28AB11ExponentTwo
+import K28OddPrimaryClosure
 import K28SelectedRowLattice
 import K28Audit.AxiomCheck
 
@@ -99,6 +101,24 @@ theorem presented_card_of_submodule_le_of_card_lt_two_pow_21
     exact Nat.card_pos
   exact lt_of_le_of_lt (Nat.le_of_dvd hpos hdiv) hupper
 
+/-- The same submodule bound identifies the full presented group with
+`(ZMod 2)^20`. -/
+noncomputable def presented_equiv_twoPow_of_submodule_le_of_card_lt_two_pow_21
+    (S : Submodule ℤ OrdinaryCoordinates)
+    (hS : S ≤ fullMatrixRelations)
+    (hfin : Finite (OrdinaryCoordinates ⧸ S))
+    (hupper : Nat.card (OrdinaryCoordinates ⧸ S) < 2 ^ 21) :
+    Presented ≃+ (Fin 20 → ZMod 2) := by
+  letI : Finite Presented := K28ActualModFourMath.finite_literal
+  have hcard := presented_card_of_submodule_le_of_card_lt_two_pow_21 S hS hfin hupper
+  apply K28OddPrimaryClosure.elementaryAddEquivOfCard (n := 20) ?_ hcard
+  intro y
+  obtain ⟨x, rfl⟩ := fullMatrixRelations.mkQ_surjective y
+  change (2 : ℕ) • (Submodule.Quotient.mk x : Presented) = 0
+  rw [← Submodule.Quotient.mk_smul]
+  exact (Submodule.Quotient.mk_eq_zero fullMatrixRelations).mpr
+    (K28AB11ExponentTwo.two_nsmul_mem_fullMatrixRelations_of_presented_card hcard x)
+
 /-- It is enough that the rows of `H` are known to lie in the actual row lattice. -/
 theorem presented_card_of_rowCombination_mem_lt_two_pow_21
     (H : Matrix (Fin 92638) (Fin 92638) ℤ)
@@ -135,6 +155,25 @@ theorem presented_card_of_rowCombination_lt_two_pow_21
   have hpos : 0 < H.det.natAbs := Int.natAbs_pos.mpr hdet
   exact lt_of_le_of_lt (Nat.le_of_dvd hpos hdiv) hupper
 
+/-- The row-combination bound also yields the full structure of the literal
+presented group. -/
+noncomputable def presented_equiv_twoPow_of_rowCombination_lt_two_pow_21
+    (U : Matrix (Fin 92638) (Fin 149155) ℤ)
+    (H : Matrix (Fin 92638) (Fin 92638) ℤ)
+    (hH : H = U * FullData.A)
+    (hdet : H.det ≠ 0)
+    (hupper : H.det.natAbs < 2 ^ 21) :
+    Presented ≃+ (Fin 20 → ZMod 2) := by
+  letI : Finite Presented := K28ActualModFourMath.finite_literal
+  have hcard := presented_card_of_rowCombination_lt_two_pow_21 U H hH hdet hupper
+  apply K28OddPrimaryClosure.elementaryAddEquivOfCard (n := 20) ?_ hcard
+  intro y
+  obtain ⟨x, rfl⟩ := fullMatrixRelations.mkQ_surjective y
+  change (2 : ℕ) • (Submodule.Quotient.mk x : Presented) = 0
+  rw [← Submodule.Quotient.mk_smul]
+  exact (Submodule.Quotient.mk_eq_zero fullMatrixRelations).mpr
+    (K28AB11ExponentTwo.two_nsmul_mem_fullMatrixRelations_of_presented_card hcard x)
+
 /-- The exact determinant version of the row-combination interface. -/
 theorem presented_card_of_rowCombination_eq_two_pow_twenty
     (U : Matrix (Fin 92638) (Fin 149155) ℤ)
@@ -151,20 +190,26 @@ theorem presented_card_of_rowCombination_eq_two_pow_twenty
 #print sig natCard_quotient_relationsMatrix
 #print sig relationsMatrix_le_fullMatrixRelations
 #print sig presented_card_of_submodule_le_of_card_lt_two_pow_21
+#print sig presented_equiv_twoPow_of_submodule_le_of_card_lt_two_pow_21
 #print sig presented_card_of_rowCombination_mem_lt_two_pow_21
 #print sig presented_card_of_rowCombination_lt_two_pow_21
+#print sig presented_equiv_twoPow_of_rowCombination_lt_two_pow_21
 #print sig presented_card_of_rowCombination_eq_two_pow_twenty
 #print axioms natCard_quotient_relationsMatrix
 #print axioms relationsMatrix_le_fullMatrixRelations
 #print axioms presented_card_of_submodule_le_of_card_lt_two_pow_21
+#print axioms presented_equiv_twoPow_of_submodule_le_of_card_lt_two_pow_21
 #print axioms presented_card_of_rowCombination_mem_lt_two_pow_21
 #print axioms presented_card_of_rowCombination_lt_two_pow_21
+#print axioms presented_equiv_twoPow_of_rowCombination_lt_two_pow_21
 #print axioms presented_card_of_rowCombination_eq_two_pow_twenty
 assert_axioms_only natCard_quotient_relationsMatrix
   relationsMatrix_le_fullMatrixRelations
   presented_card_of_submodule_le_of_card_lt_two_pow_21
+  presented_equiv_twoPow_of_submodule_le_of_card_lt_two_pow_21
   presented_card_of_rowCombination_mem_lt_two_pow_21
   presented_card_of_rowCombination_lt_two_pow_21
+  presented_equiv_twoPow_of_rowCombination_lt_two_pow_21
   presented_card_of_rowCombination_eq_two_pow_twenty
 
 end

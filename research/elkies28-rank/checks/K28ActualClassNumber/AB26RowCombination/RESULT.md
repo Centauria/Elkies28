@@ -26,8 +26,13 @@ The file also proves the underlying facts:
 * `presented_card_of_submodule_le_of_card_lt_two_pow_21`: for any
   `S ≤ fullMatrixRelations` with finite quotient of cardinal below `2 ^ 21`,
   `Nat.card Presented = 2 ^ 20`;
+* `presented_equiv_twoPow_of_submodule_le_of_card_lt_two_pow_21`: the same
+  hypothesis gives a genuine additive equivalence
+  `Presented ≃+ (Fin 20 → ZMod 2)`;
 * `presented_card_of_rowCombination_mem_lt_two_pow_21`: it suffices that every
   row of `H` is known to lie in `fullMatrixRelations`.
+* `presented_equiv_twoPow_of_rowCombination_lt_two_pow_21`: the row-combination
+  bound also yields `Presented ≃+ (Fin 20 → ZMod 2)`.
 
 No numerical `U` or `H` is supplied here.  The module generalizes the
 selected-row minor interface to arbitrary integral row combinations.  It is a
@@ -56,8 +61,10 @@ Public declarations include:
 * `natCard_quotient_relationsMatrix`
 * `relationsMatrix_le_fullMatrixRelations`
 * `presented_card_of_submodule_le_of_card_lt_two_pow_21`
+* `presented_equiv_twoPow_of_submodule_le_of_card_lt_two_pow_21`
 * `presented_card_of_rowCombination_mem_lt_two_pow_21`
 * `presented_card_of_rowCombination_lt_two_pow_21`
+* `presented_equiv_twoPow_of_rowCombination_lt_two_pow_21`
 * `presented_card_of_rowCombination_eq_two_pow_twenty`
 
 All new sources are sorry-free, axiom-free, and use only the standard axioms
@@ -68,20 +75,20 @@ All new sources are sorry-free, axiom-free, and use only the standard axioms
 Fresh source elaboration:
 
 ```text
-.scratch/k28-ab26-build-05/build.log
-RC=0, peak job bytes 10,774,515,712, elapsed 17.156 s
+.scratch/k28-ab26-build-07/build.log
+RC=0, peak job bytes 14,718,050,304, elapsed 19.685 s
 ```
 
 Independent audit:
 
 ```text
-.scratch/k28-ab26-audit-03/audit.log
-RC=0, peak job bytes 10,765,090,816, elapsed 16.375 s
+.scratch/k28-ab26-audit-04/audit.log
+RC=0, peak job bytes 14,703,558,656, elapsed 18.963 s
 ```
 
 The audit imported the freshly produced `K28AB26RowCombination.olean`, printed
 the signatures and raw axiom sets, and ran `assert_axioms_only`.  The raw
-outputs are in the audit log; all six audited claims use only `[propext,
+outputs are in the audit log; all eight audited claims use only `[propext,
 Classical.choice, Quot.sound]`.
 
 ## Cache boundary and resources
