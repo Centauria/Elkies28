@@ -1,9 +1,9 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `b1f7345f` (latest code commits include AB14
+HEAD during this record: `7bd8c002` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
 `ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, AB20 `e8680a67`, and AB21
-`6fbdddec`, AB22 `2c23b8fd`, and AB23 `b590f88d`;
+`6fbdddec`, AB22 `2c23b8fd`, AB23 `b590f88d`, and AB25 `7bd8c002`;
 documentation commits `44e644a3`, `72156973`, `0b1576ff`, `3d606ea4`,
 `e988f98b`, `0aa3f7c6`, `b4a53040`, `a77ae161`, and AB24 `b1f7345f` are
 also present).
@@ -169,6 +169,16 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   shows actual mod-two generation is equivalent to oddness of that actual
   retraction kernel.  Audit: `AB24RetractionKernel/Audit.lean`; all three
   declarations use only standard axioms.
+- `proof/K28AB25ClassNumberStructure.lean` proves with **no**
+  `hrows`/`hgen`/`hpi`/`hcard` hypothesis that
+  `NumberField.classNumber K28Cubic.K = 2^20` alone forces `hiddenDim = 0`,
+  `ClassCount.twoRank OrdinaryClassGroup28 = 20`, surjectivity of the actual
+  `ordinaryPiModTwo`, exponent two in the actual ordinary class group,
+  `OrdinaryClassGroup28 ≃+ (Fin 20 → ZMod 2)`, and
+  `Nat.card OrdinaryClassGroup28 = 2^20`.  The same six conclusions follow
+  from `classNumber < 2^21` via AB14.  Audit:
+  `AB25ClassNumberStructure/Audit.lean`; all twelve declarations use only
+  standard axioms.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -212,7 +222,7 @@ not produce a practical small certificate; do not claim A6.
   Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
   only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB23 are in their respective research directories.
+Audit files for AB10–AB25 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
@@ -246,6 +256,9 @@ Every listed terminal declaration was checked with `#print sig`,
    AB15 theorems `hgen` is derived from `classNumber < 2^21`, and AB14/AB15
    turn `hrows + classNumber < 2^21` into the ordinary class number and
    structure.
+   AB25 additionally shows that `classNumber < 2^21` alone, without `hrows`,
+   determines `hiddenDim`, the two-rank, mod-two generation, exponent two,
+   and the actual ordinary class group as `(Fin 20 → ZMod 2)`.
 
 All source updates from this work are local commits on
 `local/k28-odd-primary-index`; no remote push was made.
