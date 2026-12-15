@@ -1,62 +1,110 @@
-# Building and auditing the K28 proof project
+# Building and auditing the rank-28 release
 
-This branch turns the K28 large-ramified independence work into a single Lake
-project rooted at this repository.  Every audited proposition is a separate
-module under `proof/K28Audit/`, so it can be built and checked on its own.
+This is a single Lake project rooted at the repository. The public acceptance
+target is `K28Audit.Rank28`, which imports the final theorem and the three
+principal ordinary/Route E inputs and checks their axioms.
 
 ## Requirements
 
-- Lean 4.36.0 (`lean-toolchain` pins `leanprover/lean4:v4.36.0`, commit
-  `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
-- mathlib at `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (see
-  `lake-manifest.json`)
-- No Python, shell wrappers or external project installations are needed to
-  check the theorem.  `lake` fetches the pinned dependencies itself.
+- Lean 4.36.0, pinned by `lean-toolchain` as
+  `leanprover/lean4:v4.36.0` (commit
+  `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`).
+- Mathlib at `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`, pinned by
+  `lake-manifest.json` and fetched from
+  `https://github.com/leanprover-community/mathlib4.git`.
+- A filesystem with enough free space for the build directory. The complete
+  dependency closure is **14,266 Lean modules**. In the delivery environment a
+  comparable build produced about 152 GiB of `.lake` data, of which roughly
+  82 GiB were project `.olean` files, 52 GiB Lake compiler setup JSON, 6 GiB C
+  output, and the rest private data, ileans, and the Mathlib cache. Reserve at
+  least 170 GiB free (200 GiB recommended) for a full default Lake build.
+  Source files themselves are about 5.2 GiB for the generated NonScalar tree.
+- For the final aggregate and consumer, B's observed per-process memory caps
+  were 49–64 GiB; the Batch stage used eight workers with 49 GiB caps on a
+  93.6 GiB machine. A machine with at least 64 GiB RAM is recommended for the
+  terminal modules; do not run the build concurrently with another high-memory
+  Lean build.
 
-## Commands
+The official Mathlib cache is allowed and is the only external build artifact
+used:
 
 ```bash
-lake exe cache get          # once per machine: fetch mathlib olean cache
-lake build K28Audit.All     # default target: build everything and assert axioms
+lake exe cache get
 ```
 
-Individual propositions can be checked in isolation:
+Do not run `lake update`, edit `lake-manifest.json`, or substitute a different
+Mathlib revision. The repository's Lean sources must all come from the
+candidate checkout; no Olean or source from another working tree may be used.
+
+## Public acceptance command
 
 ```bash
-lake build K28Audit.Core             # genuine objects, upper bound dim W <= 2
-lake build K28Audit.CharacterInputs  # witnesses, positivity, evenness, small squares
-lake build K28Audit.Frobenius        # actual Frobenius bits 110 / 101
-lake build K28Audit.Independence     # new dim W >= 2 argument through the two functionals
-lake build K28Audit.DimTwo           # the exact equality dim W = 2
+lake build K28Audit.Rank28
 ```
 
-`lake build K28FinalDimTwo` builds only the final theorem, without the audit
-modules.
+This is the formal public target. It builds the complete source dependency
+closure of `proof/K28Audit/Rank28.lean` from the project tree (using the pinned
+Mathlib cache) and elaborates the audit module. `K28Audit.Rank28` is also the
+`defaultTargets` entry, so a bare `lake build` selects the same target.
 
-## What each audit module pins
+To print a fresh signature and axiom report from an already-built tree:
 
-| Module | Content |
-| --- | --- |
-| `K28Audit.AxiomCheck` | `assert_axioms_only` elaborator: whitelist {propext, Classical.choice, Quot.sound} and fail otherwise |
-| `K28Audit.Core` | `ModTwoClassGroup`, `largeRamifiedClass`, `largeRamifiedW`, `largeRamifiedW_eq_span`, `finrank_largeRamifiedW_le_two` |
-| `K28Audit.CharacterInputs` | `chi110_integral_ne_zero`, total positivity, `chi110_even_off_small`, `chi101_even_off_small`, `chi110_allSmallSquares`, `chi101_allSmallSquares`, and the `∀ v ∈ smallKPlaces` square conditions `chi110_hsq`/`chi101_hsq` |
-| `K28Audit.Frobenius` | `largeRamifiedFrobeniusBits_chi110 = ![1,0,1]`, `..._chi101 = ![1,1,0]` |
-| `K28Audit.Independence` | the two genuine additive functionals restricted to `W`, the 2×2 pairing matrix with determinants `0`/`1` on `(class 1, class 2)`, surjectivity, hence `2 ≤ finrank W` |
-| `K28Audit.DimTwo` | `dimW_eq_two := le_antisymm finrank_largeRamifiedW_le_two two_le_finrank` plus the evaluation patterns |
-| `K28Audit.All` | imports the above and runs `assert_axioms_only` on every published declaration |
-
-`#print sig` and `#print axioms` commands are included in the audit sources, so
-the fully expanded signatures and the axiom report are printed by the build
-itself.
-
-## Layout
-
-```
-lakefile.toml, lake-manifest.json, lean-toolchain   pinned build definition
-proof/                       all proof sources (474 modules) + K28Audit/
-docs/                        this documentation
-research/                    removed; historical material is not needed for this target
+```bash
+lake env lean -M 65536 -j 1 proof/K28Audit/Rank28.lean
 ```
 
-`proof/` is the `K28Proof` library (`srcDir = "proof"`), with the historical
-module names kept as roots so that `lake build <Module>` continues to work.
+This second command re-elaborates the audit source without replacing the
+built Olean; it is useful for saving the `#print sig` / `#print axioms` text.
+It does not replace the public `lake build` acceptance step.
+
+`proof/K28Audit/All.lean` remains the historical audit of the `dim W = 2`
+result and is not the final rank audit.
+
+## What the audit checks
+
+The whitelist elaborator is `assert_axioms_only` from
+`K28Audit.AxiomCheck`. Its allowed set is exactly
+
+```text
+propext, Classical.choice, Quot.sound
+```
+
+`K28Audit.Rank28` checks:
+
+- the exact type of `rank_elkies28` against the original curve and rational
+  point group;
+- `#print sig rank_elkies28` and `#print axioms rank_elkies28`;
+- the same reports and `assert_axioms_only` for
+  `ordinaryPiOn_0_133640`, `ordinaryRows_all`,
+  `ordinaryRange_finrank_eq_twenty`, and
+  `Elkies28.RouteE.hgen_routeE_unconditional`.
+
+Axiom whitelisting is a command-time Lean check, not a source-text search. It
+fails when an audited declaration depends on anything outside the allowed set,
+including `sorryAx` or a new axiom.
+
+## Resource control
+
+Lake 5.0.0 has no `-j`/`--threads` option, and setting `LEAN_NUM_THREADS` does
+not limit the number of independent Lake jobs. A normal `lake build` may start
+many Lean worker processes. On a shared machine, limit concurrent Lean
+processes with an external scheduler or wrapper, or use the delivery machine's
+resource policy, rather than assuming a Lake flag limits jobs. Each Lean
+process also accepts its usual `-j` and `-M` flags when invoked directly, but
+those flags are not exposed by this Lake version for the whole build.
+
+The generated tree was built by the delivery team in stages, with the Batch
+stage alone taking about 8.5 hours wall time at eight workers and four threads
+per job. A conservative serial or low-worker rebuild can therefore take tens
+of hours. Build time is dominated by the 1,337 Batch and 1,337 BatchInterval
+modules; the final route/target modules take about two minutes at low
+parallelism once their dependencies are available. Plan the acceptance run as
+a multi-hour job and do not interrupt it for partial results.
+
+## Build products
+
+`.lake/` is untracked and must not be committed. A full default Lake build
+creates the historical task's IR/setup artifacts in addition to `.olean` and
+`.ilean`. If the checkout disk cannot hold the peak, the untracked `.lake`
+directory may be placed on a larger local drive before running Lake; never
+commit it. No build product, log, or cache is part of the candidate commit.
