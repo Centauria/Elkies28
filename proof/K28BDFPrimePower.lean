@@ -6,9 +6,10 @@ import New.Reduction.Zeros.PrimeError
 
 The prime sum in BDF's Theorem 2.1, grouped by the integer `n = N𝔭^m`,
 uses `New.vonMangoldtK`.  Its character twist uses `New.vonMangoldtRay`.
-This file proves their coincidence below the actual cutoff `200440` for a
-quadratic obstruction character of the genuine K28 cubic field.  It proves no
-class generation and assumes no analytic zero-free input.
+The general statements prove their coincidence below an arbitrary cutoff `T`;
+the old `200440` declarations remain as specializations.  The setting is a
+quadratic obstruction character of the genuine K28 cubic field.  No class
+generation or analytic zero-free input is assumed.
 -/
 
 open scoped NumberField
@@ -51,17 +52,43 @@ theorem vonMangoldtRay_eq_vonMangoldtK_of_small
 
 /-- Literal K28/`200440` instantiation, using the prime evaluations supplied
 by the existing quadratic BDF obstruction branch. -/
+theorem k28_vonMangoldtRay_eq_of_small (T : ℕ) {m : Ideal (𝓞 K28Cubic.K)}
+    (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m)
+    (hχ : ∀ v : New.FinPlace K28Cubic.K,
+      v.asIdeal.absNorm < T → χ v.asIdeal = 1)
+    {n : ℕ} (hn : n < T) :
+    New.vonMangoldtRay K28Cubic.K χ n = (New.vonMangoldtK K28Cubic.K n : ℂ) :=
+  vonMangoldtRay_eq_vonMangoldtK_of_small K28Cubic.K χ T n hχ hn
+
 theorem k28_vonMangoldtRay_eq_200440 {m : Ideal (𝓞 K28Cubic.K)}
     (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m)
     (hχ : ∀ v : New.FinPlace K28Cubic.K,
       v.asIdeal.absNorm < 200440 → χ v.asIdeal = 1)
     {n : ℕ} (hn : n < 200440) :
     New.vonMangoldtRay K28Cubic.K χ n = (New.vonMangoldtK K28Cubic.K n : ℂ) :=
-  vonMangoldtRay_eq_vonMangoldtK_of_small K28Cubic.K χ 200440 n hχ hn
+  k28_vonMangoldtRay_eq_of_small 200440 χ hχ hn
 
 /-- From an actual nontrivial quadratic K28 ideal-class obstructor, construct
 its genuine ray character and prove the complete prime-power coincidence below
 the BDF threshold.  No `Re > 1/2` assertion is made. -/
+theorem k28_vonMangoldtRay_of_quadraticClassObstructor (T : ℕ)
+    {κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ}
+    (hκ2 : κ ^ (2 : ℕ) = 1) (hκ : κ ≠ 1)
+    (hκsmall : ∀ v : New.FinPlace K28Cubic.K,
+      v.asIdeal.absNorm < T → κ v.classGroupMk = 1) :
+    ∃ (m : Ideal (𝓞 K28Cubic.K)) (_ : m ≠ ⊥)
+      (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
+      m = ⊤ ∧ ¬ χ.IsPrincipal ∧
+      ∀ n : ℕ, n < T →
+        New.vonMangoldtRay K28Cubic.K χ n = (New.vonMangoldtK K28Cubic.K n : ℂ) := by
+  obtain ⟨m, hm, χ, hmtop, hχnon, hprime, -⟩ :=
+    K28Backward.k28_ray_class_dictionary hκ2 hκ
+  refine ⟨m, hm, χ, hmtop, hχnon, fun n hn ↦ ?_⟩
+  apply k28_vonMangoldtRay_eq_of_small T χ ?_ hn
+  intro v hv
+  rw [hprime v, hκsmall v hv]
+  simp
+
 theorem k28_200440_vonMangoldtRay_of_quadraticClassObstructor
     {κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ}
     (hκ2 : κ ^ (2 : ℕ) = 1) (hκ : κ ≠ 1)
@@ -71,14 +98,9 @@ theorem k28_200440_vonMangoldtRay_of_quadraticClassObstructor
       (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
       m = ⊤ ∧ ¬ χ.IsPrincipal ∧
       ∀ n : ℕ, n < 200440 →
-        New.vonMangoldtRay K28Cubic.K χ n = (New.vonMangoldtK K28Cubic.K n : ℂ) := by
-  obtain ⟨m, hm, χ, hmtop, hχnon, hprime, -, -⟩ :=
-    K28Backward.k28_ray_class_nonvanishing_of_re_gt hκ2 hκ
-  refine ⟨m, hm, χ, hmtop, hχnon, fun n hn ↦ ?_⟩
-  apply k28_vonMangoldtRay_eq_200440 χ ?_ hn
-  intro v hv
-  rw [hprime v, hκsmall v hv]
-  simp
+        New.vonMangoldtRay K28Cubic.K χ n = (New.vonMangoldtK K28Cubic.K n : ℂ) :=
+  k28_vonMangoldtRay_of_quadraticClassObstructor 200440
+    hκ2 hκ hκsmall
 
 /-- The prime-power part of `S(T)` in BDF equation (14), grouped by the
 integer norm `n = N𝔭^m`.  The factor two is included. -/
@@ -110,16 +132,42 @@ theorem bdfRayPrimePowerSum_eq_of_small
   ring
 
 /-- The literal equation-(14) prime-power part for the actual K28 cutoff. -/
+theorem k28_bdfRayPrimePowerSum_eq_of_small (T : ℕ) {m : Ideal (𝓞 K28Cubic.K)}
+    (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m)
+    (hχ : ∀ v : New.FinPlace K28Cubic.K,
+      v.asIdeal.absNorm < T → χ v.asIdeal = 1) :
+    bdfRayPrimePowerSum K28Cubic.K χ T =
+      (bdfPrimePowerSum K28Cubic.K T : ℂ) :=
+  bdfRayPrimePowerSum_eq_of_small K28Cubic.K χ T hχ
+
 theorem k28_bdfRayPrimePowerSum_eq_200440 {m : Ideal (𝓞 K28Cubic.K)}
     (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m)
     (hχ : ∀ v : New.FinPlace K28Cubic.K,
       v.asIdeal.absNorm < 200440 → χ v.asIdeal = 1) :
     bdfRayPrimePowerSum K28Cubic.K χ 200440 =
       (bdfPrimePowerSum K28Cubic.K 200440 : ℂ) :=
-  bdfRayPrimePowerSum_eq_of_small K28Cubic.K χ 200440 hχ
+  k28_bdfRayPrimePowerSum_eq_of_small 200440 χ hχ
 
 /-- A directly consumable obstruction-branch producer for the complete finite
 BDF prime-power sum, including its factor two, tent weights and norm roots. -/
+theorem k28_bdfPrimePowerSum_of_quadraticClassObstructor (T : ℕ)
+    {κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ}
+    (hκ2 : κ ^ (2 : ℕ) = 1) (hκ : κ ≠ 1)
+    (hκsmall : ∀ v : New.FinPlace K28Cubic.K,
+      v.asIdeal.absNorm < T → κ v.classGroupMk = 1) :
+    ∃ (m : Ideal (𝓞 K28Cubic.K)) (_ : m ≠ ⊥)
+      (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
+      m = ⊤ ∧ ¬ χ.IsPrincipal ∧
+      bdfRayPrimePowerSum K28Cubic.K χ T =
+        (bdfPrimePowerSum K28Cubic.K T : ℂ) := by
+  obtain ⟨m, hm, χ, hmtop, hχnon, hprime, -⟩ :=
+    K28Backward.k28_ray_class_dictionary hκ2 hκ
+  refine ⟨m, hm, χ, hmtop, hχnon, ?_⟩
+  apply k28_bdfRayPrimePowerSum_eq_of_small T χ
+  intro v hv
+  rw [hprime v, hκsmall v hv]
+  simp
+
 theorem k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor
     {κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ}
     (hκ2 : κ ^ (2 : ℕ) = 1) (hκ : κ ≠ 1)
@@ -129,14 +177,9 @@ theorem k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor
       (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
       m = ⊤ ∧ ¬ χ.IsPrincipal ∧
       bdfRayPrimePowerSum K28Cubic.K χ 200440 =
-        (bdfPrimePowerSum K28Cubic.K 200440 : ℂ) := by
-  obtain ⟨m, hm, χ, hmtop, hχnon, hprime, -, -⟩ :=
-    K28Backward.k28_ray_class_nonvanishing_of_re_gt hκ2 hκ
-  refine ⟨m, hm, χ, hmtop, hχnon, ?_⟩
-  apply k28_bdfRayPrimePowerSum_eq_200440 χ
-  intro v hv
-  rw [hprime v, hκsmall v hv]
-  simp
+        (bdfPrimePowerSum K28Cubic.K 200440 : ℂ) :=
+  k28_bdfPrimePowerSum_of_quadraticClassObstructor 200440
+    hκ2 hκ hκsmall
 
 #print sig vonMangoldtRay_eq_vonMangoldtK_of_small
 #print sig k28_vonMangoldtRay_eq_200440
@@ -151,6 +194,11 @@ theorem k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor
 #print axioms bdfRayPrimePowerSum_eq_of_small
 #print axioms k28_bdfRayPrimePowerSum_eq_200440
 #print axioms k28_200440_bdfPrimePowerSum_of_quadraticClassObstructor
+
+assert_axioms_only k28_vonMangoldtRay_eq_of_small
+assert_axioms_only k28_vonMangoldtRay_of_quadraticClassObstructor
+assert_axioms_only k28_bdfRayPrimePowerSum_eq_of_small
+assert_axioms_only k28_bdfPrimePowerSum_of_quadraticClassObstructor
 
 end
 end Elkies28.BDFExact

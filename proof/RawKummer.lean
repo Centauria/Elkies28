@@ -1,5 +1,5 @@
 import RawLocal
-import K28CompactRoot
+import RawRootAll
 import K28CompactRoot
 
 set_option maxRecDepth 1000000
@@ -11,6 +11,7 @@ open scoped nonZeroDivisors
 namespace Elkies28.K28RawKummer
 
 open Elkies28.K28PrimeThree Elkies28.K28CompactRoot
+open Elkies28.K28CompactRoot.RawRoot
 open Elkies28.K28RawPrincipalRelations
 open Elkies28.K28RawLocal
 
