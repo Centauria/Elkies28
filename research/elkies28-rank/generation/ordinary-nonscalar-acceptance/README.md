@@ -1,5 +1,11 @@
 # ordinaryPi 小范围验收（受限、未完成）
 
+> Historical status report (2026-12-14): the restricted replays recorded here
+> failed because of missing oleans and resource limits, not a mathematical
+> counterexample. The complete aggregate and the original rank-28 theorem were
+> subsequently built and audited; see `FINAL_ACCEPTANCE.md` and
+> `DELIVERY_MANIFEST.md`.
+
 日期：2026-12-14（Asia/Shanghai）。工作副本：`D:\Spaces\Lean\Elkies28-line1`。
 
 **结论：本次没有验收 `[0,100)`、`[0,1000)` 或 `[0,133640)`；没有目标的 `#print sig` 或 `assert_axioms_only` 完成。以下是缺失 Olean、时间/资源中止的证据，不是数学证明失败。普通行关系不是生成关系，更不是 rank=28 的结论。没有启动大范围计算。**
