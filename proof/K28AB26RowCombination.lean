@@ -80,6 +80,42 @@ theorem relationsMatrix_le_fullMatrixRelations
       (Submodule.subset_span (Set.mem_range_self k))
   exact hrow
 
+/-- A full-rank submodule of the actual row lattice whose quotient has cardinal
+below `2 ^ 21` determines the actual presented cardinal. -/
+theorem presented_card_of_submodule_le_of_card_lt_two_pow_21
+    (S : Submodule ℤ OrdinaryCoordinates)
+    (hS : S ≤ fullMatrixRelations)
+    (hfin : Finite (OrdinaryCoordinates ⧸ S))
+    (hupper : Nat.card (OrdinaryCoordinates ⧸ S) < 2 ^ 21) :
+    Nat.card Presented = 2 ^ 20 := by
+  apply K28ActualOddPrimary.literal_presented_card_of_lt_two_pow_21
+  have hdiv : Nat.card Presented ∣ Nat.card (OrdinaryCoordinates ⧸ S) := by
+    change Nat.card (OrdinaryCoordinates ⧸ fullMatrixRelations) ∣
+      Nat.card (OrdinaryCoordinates ⧸ S)
+    exact AddSubgroup.index_dvd_of_le
+      (show S.toAddSubgroup ≤ fullMatrixRelations.toAddSubgroup from hS)
+  have hpos : 0 < Nat.card (OrdinaryCoordinates ⧸ S) := by
+    haveI : Finite (OrdinaryCoordinates ⧸ S) := hfin
+    exact Nat.card_pos
+  exact lt_of_le_of_lt (Nat.le_of_dvd hpos hdiv) hupper
+
+/-- It is enough that the rows of `H` are known to lie in the actual row lattice. -/
+theorem presented_card_of_rowCombination_mem_lt_two_pow_21
+    (H : Matrix (Fin 92638) (Fin 92638) ℤ)
+    (hHrow : ∀ i, H i ∈ fullMatrixRelations)
+    (hdet : H.det ≠ 0)
+    (hupper : H.det.natAbs < 2 ^ 21) :
+    Nat.card Presented = 2 ^ 20 := by
+  apply presented_card_of_submodule_le_of_card_lt_two_pow_21 (relationsMatrix H)
+  · apply Submodule.span_le.mpr
+    rintro x ⟨i, rfl⟩
+    exact hHrow i
+  · apply Nat.finite_of_card_ne_zero
+    rw [natCard_quotient_relationsMatrix H hdet]
+    exact Int.natAbs_ne_zero.mpr hdet
+  · rw [natCard_quotient_relationsMatrix H hdet]
+    exact hupper
+
 /-- A full-rank integer combination of actual rows with small determinant
 forces the actual presented cardinal to be `2 ^ 20`. -/
 theorem presented_card_of_rowCombination_lt_two_pow_21
@@ -114,14 +150,20 @@ theorem presented_card_of_rowCombination_eq_two_pow_twenty
 #print sig relationsMatrix
 #print sig natCard_quotient_relationsMatrix
 #print sig relationsMatrix_le_fullMatrixRelations
+#print sig presented_card_of_submodule_le_of_card_lt_two_pow_21
+#print sig presented_card_of_rowCombination_mem_lt_two_pow_21
 #print sig presented_card_of_rowCombination_lt_two_pow_21
 #print sig presented_card_of_rowCombination_eq_two_pow_twenty
 #print axioms natCard_quotient_relationsMatrix
 #print axioms relationsMatrix_le_fullMatrixRelations
+#print axioms presented_card_of_submodule_le_of_card_lt_two_pow_21
+#print axioms presented_card_of_rowCombination_mem_lt_two_pow_21
 #print axioms presented_card_of_rowCombination_lt_two_pow_21
 #print axioms presented_card_of_rowCombination_eq_two_pow_twenty
 assert_axioms_only natCard_quotient_relationsMatrix
   relationsMatrix_le_fullMatrixRelations
+  presented_card_of_submodule_le_of_card_lt_two_pow_21
+  presented_card_of_rowCombination_mem_lt_two_pow_21
   presented_card_of_rowCombination_lt_two_pow_21
   presented_card_of_rowCombination_eq_two_pow_twenty
 

@@ -23,6 +23,11 @@ The file also proves the underlying facts:
   when `H.det ≠ 0`;
 * `relationsMatrix_le_fullMatrixRelations`: if `H = U * FullData.A`,
   then `relationsMatrix H ≤ fullMatrixRelations`.
+* `presented_card_of_submodule_le_of_card_lt_two_pow_21`: for any
+  `S ≤ fullMatrixRelations` with finite quotient of cardinal below `2 ^ 21`,
+  `Nat.card Presented = 2 ^ 20`;
+* `presented_card_of_rowCombination_mem_lt_two_pow_21`: it suffices that every
+  row of `H` is known to lie in `fullMatrixRelations`.
 
 No numerical `U` or `H` is supplied here.  The module generalizes the
 selected-row minor interface to arbitrary integral row combinations.  It is a
@@ -50,6 +55,8 @@ Public declarations include:
 * `relationsMatrix`
 * `natCard_quotient_relationsMatrix`
 * `relationsMatrix_le_fullMatrixRelations`
+* `presented_card_of_submodule_le_of_card_lt_two_pow_21`
+* `presented_card_of_rowCombination_mem_lt_two_pow_21`
 * `presented_card_of_rowCombination_lt_two_pow_21`
 * `presented_card_of_rowCombination_eq_two_pow_twenty`
 
@@ -61,20 +68,20 @@ All new sources are sorry-free, axiom-free, and use only the standard axioms
 Fresh source elaboration:
 
 ```text
-.scratch/k28-ab26-build-03/build.log
-RC=0, peak job bytes 10,773,512,192, elapsed 16.409 s
+.scratch/k28-ab26-build-05/build.log
+RC=0, peak job bytes 10,774,515,712, elapsed 17.156 s
 ```
 
 Independent audit:
 
 ```text
-.scratch/k28-ab26-audit-01/audit.log
-RC=0, peak job bytes 10,764,713,984, elapsed 15.154 s
+.scratch/k28-ab26-audit-03/audit.log
+RC=0, peak job bytes 10,765,090,816, elapsed 16.375 s
 ```
 
 The audit imported the freshly produced `K28AB26RowCombination.olean`, printed
 the signatures and raw axiom sets, and ran `assert_axioms_only`.  The raw
-outputs are in the audit log; all four audited claims use only `[propext,
+outputs are in the audit log; all six audited claims use only `[propext,
 Classical.choice, Quot.sound]`.
 
 ## Cache boundary and resources
