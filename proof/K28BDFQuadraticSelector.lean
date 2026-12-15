@@ -1,5 +1,6 @@
 import K28QuadraticFrobenius
 import BDFAdapter
+import K28Audit.AxiomCheck
 
 /-!
 # The quadratic BDF obstruction character
@@ -91,25 +92,58 @@ theorem twoSpan_eq_top_or_exists_quadraticClassCharacter
   · exact Or.inl h
   · exact Or.inr (exists_quadraticClassCharacter_of_not_twoSpan B h)
 
-/-- Literal K28 finite quadratic BDF dichotomy at cutoff `200440`. -/
+/-- K28 finite quadratic BDF dichotomy at an arbitrary cutoff. -/
+theorem k28_twoSpan_or_quadraticClassCharacter (T : ℕ) :
+    F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+        (Additive.ofMul '' smallPrimeClasses K28Cubic.K T) = ⊤ ∨
+      ∃ κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ,
+        κ ^ (2 : ℕ) = 1 ∧ κ ≠ 1 ∧
+          ∀ v : HeightOneSpectrum (𝓞 K28Cubic.K),
+            v.asIdeal.absNorm < T → κ v.classGroupMk = 1 := by
+  rcases twoSpan_eq_top_or_exists_quadraticClassCharacter
+      (ClassGroup (𝓞 K28Cubic.K)) (smallPrimeClasses K28Cubic.K T) with h | h
+  · exact Or.inl h
+  · obtain ⟨κ, hκ2, hκ, hκsmall⟩ := h
+    refine Or.inr ⟨κ, hκ2, hκ, fun v hv ↦ hκsmall v.classGroupMk ?_⟩
+    exact ⟨v, hv, rfl⟩
+
+/-- The original literal-cutoff statement, retained as a specialization. -/
 theorem k28_200440_twoSpan_or_quadraticClassCharacter :
     F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
         (Additive.ofMul '' smallPrimeClasses K28Cubic.K 200440) = ⊤ ∨
       ∃ κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ,
         κ ^ (2 : ℕ) = 1 ∧ κ ≠ 1 ∧
           ∀ v : HeightOneSpectrum (𝓞 K28Cubic.K),
-            v.asIdeal.absNorm < 200440 → κ v.classGroupMk = 1 := by
-  rcases twoSpan_eq_top_or_exists_quadraticClassCharacter
-      (ClassGroup (𝓞 K28Cubic.K)) (smallPrimeClasses K28Cubic.K 200440) with h | h
-  · exact Or.inl h
-  · obtain ⟨κ, hκ2, hκ, hκsmall⟩ := h
-    refine Or.inr ⟨κ, hκ2, hκ, fun v hv ↦ hκsmall v.classGroupMk ?_⟩
-    exact ⟨v, hv, rfl⟩
+            v.asIdeal.absNorm < 200440 → κ v.classGroupMk = 1 :=
+  k28_twoSpan_or_quadraticClassCharacter 200440
 
 local instance : Algebra K28Cubic.K New.Ω := (New.Ω.fieldEmb K28Cubic.K).toAlgebra
 
 /-- Literal K28 quadratic BDF dichotomy, with the obstruction transported through
 the independently verified backward class-field/ray-class dictionary. -/
+theorem k28_twoSpan_or_rayClassObstructor (T : ℕ) :
+    F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
+        (Additive.ofMul '' smallPrimeClasses K28Cubic.K T) = ⊤ ∨
+      ∃ (κ : ClassGroup (𝓞 K28Cubic.K) →* Multiplicative New.QZ)
+        (m : Ideal (𝓞 K28Cubic.K)) (_ : m ≠ ⊥)
+        (χ : DedekindZetaZeroFree.RayClassCharacter K28Cubic.K m),
+        κ ^ (2 : ℕ) = 1 ∧ κ ≠ 1 ∧ m = ⊤ ∧ ¬ χ.IsPrincipal ∧
+        (∀ v : New.FinPlace K28Cubic.K,
+          v.asIdeal.absNorm < T → χ v.asIdeal = 1) ∧
+        New.entireRayHeckeL K28Cubic.K χ =
+          New.QZChar.artinHeckeL (K28Backward.galoisQZOfClassCharacter κ) := by
+  rcases k28_twoSpan_or_quadraticClassCharacter T with h | h
+  · exact Or.inl h
+  · obtain ⟨κ, hκ2, hκ, hκsmall⟩ := h
+    obtain ⟨m, hm, χ, hmtop, hχnon, hprime, hL⟩ :=
+      K28Backward.k28_ray_class_dictionary hκ2 hκ
+    refine Or.inr ⟨κ, m, hm, χ, hκ2, hκ, hmtop, hχnon, ?_, hL⟩
+    intro v hv
+    rw [hprime v, hκsmall v hv]
+    simp
+
+/-- The original literal-cutoff ray-class obstruction, retained as a
+specialization of the arbitrary-cutoff theorem. -/
 theorem k28_200440_twoSpan_or_rayClassObstructor :
     F2Duality.twoSpan (Additive (ClassGroup (𝓞 K28Cubic.K)))
         (Additive.ofMul '' smallPrimeClasses K28Cubic.K 200440) = ⊤ ∨
@@ -120,20 +154,14 @@ theorem k28_200440_twoSpan_or_rayClassObstructor :
         (∀ v : New.FinPlace K28Cubic.K,
           v.asIdeal.absNorm < 200440 → χ v.asIdeal = 1) ∧
         New.entireRayHeckeL K28Cubic.K χ =
-          New.QZChar.artinHeckeL (K28Backward.galoisQZOfClassCharacter κ) := by
-  rcases k28_200440_twoSpan_or_quadraticClassCharacter with h | h
-  · exact Or.inl h
-  · obtain ⟨κ, hκ2, hκ, hκsmall⟩ := h
-    obtain ⟨m, hm, χ, hmtop, hχnon, hprime, hL⟩ :=
-      K28Backward.k28_ray_class_dictionary hκ2 hκ
-    refine Or.inr ⟨κ, m, hm, χ, hκ2, hκ, hmtop, hχnon, ?_, hL⟩
-    intro v hv
-    rw [hprime v, hκsmall v hv]
-    simp
+          New.QZChar.artinHeckeL (K28Backward.galoisQZOfClassCharacter κ) :=
+  k28_twoSpan_or_rayClassObstructor 200440
 
 #print sig quadraticClassCharacter
 #print sig exists_quadraticClassCharacter_of_not_twoSpan
 #print sig twoSpan_eq_top_or_exists_quadraticClassCharacter
+#print sig k28_twoSpan_or_quadraticClassCharacter
+#print sig k28_twoSpan_or_rayClassObstructor
 #print sig k28_200440_twoSpan_or_quadraticClassCharacter
 #print sig k28_200440_twoSpan_or_rayClassObstructor
 
@@ -143,6 +171,9 @@ theorem k28_200440_twoSpan_or_rayClassObstructor :
 #print axioms twoSpan_eq_top_or_exists_quadraticClassCharacter
 #print axioms k28_200440_twoSpan_or_quadraticClassCharacter
 #print axioms k28_200440_twoSpan_or_rayClassObstructor
+
+assert_axioms_only k28_twoSpan_or_quadraticClassCharacter
+assert_axioms_only k28_twoSpan_or_rayClassObstructor
 
 end
 end Elkies28.BDFExact
