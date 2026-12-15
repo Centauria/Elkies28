@@ -1,11 +1,12 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `b590f88d` (latest code commits include AB14
+HEAD during this record: `b1f7345f` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
 `ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, AB20 `e8680a67`, and AB21
 `6fbdddec`, AB22 `2c23b8fd`, and AB23 `b590f88d`;
 documentation commits `44e644a3`, `72156973`, `0b1576ff`, `3d606ea4`,
-`e988f98b`, `0aa3f7c6`, `b4a53040`, and `a77ae161` are also present).
+`e988f98b`, `0aa3f7c6`, `b4a53040`, `a77ae161`, and AB24 `b1f7345f` are
+also present).
 
 ## Completed Lean components
 
