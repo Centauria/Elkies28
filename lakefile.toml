@@ -6506,6 +6506,8 @@ globs = [
   "K28HiddenProduct",
   "K28JointIndependence",
   "K28OrdinaryRangeTwenty",
+  "K28OrdinaryFinalConsumer",
+  "K28RouteEUnconditionalRank",
   "K28ResidueLocalBridge",
   "K28RetainedLocalRank",
   "K28RetainedQuadratic",
