@@ -18,7 +18,15 @@ Let `hrows` be the actual all-row relation
 
    `Presented ≃+ OrdinaryClassGroup28`, where `hcard : Nat.card Presented = 2 ^ 20`.
 
-3. `twoPrimaryRetraction_ker_eq_bot_of_raw_relations_lt_two_pow_succ (hrows) (hlt)`
+3. `presentedToOrdinary_injective_iff_presented_card_of_raw_relations_lt_two_pow_succ (hrows) (hlt)`
+
+   `Function.Injective (K28AB2TwoPrimary.presentedToOrdinary hrows) ↔ Nat.card Presented = 2 ^ 20`.
+
+4. `presentedToOrdinary_ker_eq_bot_iff_presented_card_of_raw_relations_lt_two_pow_succ (hrows) (hlt)`
+
+   `(K28AB2TwoPrimary.presentedToOrdinary hrows).ker = ⊥ ↔ Nat.card Presented = 2 ^ 20`.
+
+5. `twoPrimaryRetraction_ker_eq_bot_of_raw_relations_lt_two_pow_succ (hrows) (hlt)`
 
    `(K28AB4TwoPrimarySplit.twoPrimaryRetraction hrows).ker = ⊥`.
 
@@ -31,17 +39,20 @@ Let `hrows` be the actual all-row relation
   `2^20` plus AB6 kernel exactness); surjectivity from AB18 under the
   class-number upper bound.
 - (2) is `AddEquiv.ofBijective` applied to (1).
-- For (3), AB18 gives surjectivity of the actual two-primary map
+- (3) combines (1) with AB18 surjectivity: injectivity implies bijectivity,
+  and bijectivity implies injectivity; the cardinal direction is immediate
+  from (1).  (4) is the kernel-triviality form of injectivity.
+- For (5), AB18 gives surjectivity of the actual two-primary map
   `twoPrimaryToOrdinary`.  If a class `c` lies in the retraction kernel,
   write `c = twoPrimaryToOrdinary hrows x`; applying the retraction and its
   left-inverse property yields `x = 0`, hence `c = 0`.
 
 ## Verification
 
-- Fresh source build: `.scratch/k28-ab19-build-01/build.log`, return code `0`,
-  `PEAK_JOB_BYTES=15332581376`, `ELAPSED_SECONDS=27.392`.
-- Independent audit: `.scratch/k28-ab19-audit-01/audit.log`, return code `0`,
-  `PEAK_JOB_BYTES=14706589696`, `ELAPSED_SECONDS=20.943`; all three
+- Fresh source build: `.scratch/k28-ab19-build-03/build.log`, return code `0`,
+  `PEAK_JOB_BYTES=15335297024`, `ELAPSED_SECONDS=25.884`.
+- Independent audit: `.scratch/k28-ab19-audit-02/audit.log`, return code `0`,
+  `PEAK_JOB_BYTES=14706667520`, `ELAPSED_SECONDS=18.895`; all five
   declarations show only `[propext, Classical.choice, Quot.sound]` in both
   `#print axioms` and `assert_axioms_only`.
 - Added `K28AB19ConditionalEquiv` to `lakefile.toml`.
@@ -52,7 +63,7 @@ literal-fresh/split caches, and `.lake`; this is not a cold build.
 
 ## Limits
 
-- All three theorems depend on the unproved class-number upper bound
+- All five theorems depend on the unproved class-number upper bound
   `classNumber < 2^21` (or on `hcard` where stated).
 - No global-index certificate, odd-primary triviality, or removal of `hrows`
   is proved here.

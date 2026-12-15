@@ -47,6 +47,37 @@ theorem presentedToOrdinary_bijective_iff_presented_card_of_raw_relations_lt_two
       K28AB18KernelAndEquiv.presentedToOrdinary_surjective_of_raw_relations_lt_two_pow_succ
         hrows hlt⟩
 
+/-- Under all-row relations and the class-number upper bound, injectivity of
+the actual presented map is equivalent to the presented cardinality being
+`2^20`. -/
+theorem presentedToOrdinary_injective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
+    (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
+    Function.Injective (K28AB2TwoPrimary.presentedToOrdinary hrows) ↔
+      Nat.card Presented = 2 ^ 20 := by
+  constructor
+  · intro hinj
+    exact (presentedToOrdinary_bijective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+      hrows hlt).mp
+      ⟨hinj,
+        K28AB18KernelAndEquiv.presentedToOrdinary_surjective_of_raw_relations_lt_two_pow_succ
+          hrows hlt⟩
+  · intro hcard
+    exact ((presentedToOrdinary_bijective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+      hrows hlt).mpr hcard).1
+
+/-- The kernel of the actual presented map is trivial exactly when the
+presented cardinality is `2^20`, under all-row relations and the
+class-number upper bound. -/
+theorem presentedToOrdinary_ker_eq_bot_iff_presented_card_of_raw_relations_lt_two_pow_succ
+    (hrows : ∀ i, K28OrdinaryPresentation.ordinaryPi (FullData.A i) = 0)
+    (hlt : NumberField.classNumber K28Cubic.K < 2 ^ 21) :
+    (K28AB2TwoPrimary.presentedToOrdinary hrows).ker = ⊥ ↔
+      Nat.card Presented = 2 ^ 20 :=
+  (AddMonoidHom.ker_eq_bot_iff (K28AB2TwoPrimary.presentedToOrdinary hrows)).trans
+    (presentedToOrdinary_injective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+      hrows hlt)
+
 /-- Under all-row relations, presented cardinality `2^20`, and the
 class-number upper bound, the actual presentation is isomorphic to the real
 ordinary class group. -/
@@ -80,12 +111,18 @@ theorem twoPrimaryRetraction_ker_eq_bot_of_raw_relations_lt_two_pow_succ
   rw [← hx, hrc, map_zero]
 
 #print sig presentedToOrdinary_bijective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+#print sig presentedToOrdinary_injective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+#print sig presentedToOrdinary_ker_eq_bot_iff_presented_card_of_raw_relations_lt_two_pow_succ
 #print sig presentedEquivOrdinary_of_raw_relations_card_lt_two_pow_succ
 #print sig twoPrimaryRetraction_ker_eq_bot_of_raw_relations_lt_two_pow_succ
 #print axioms presentedToOrdinary_bijective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+#print axioms presentedToOrdinary_injective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+#print axioms presentedToOrdinary_ker_eq_bot_iff_presented_card_of_raw_relations_lt_two_pow_succ
 #print axioms presentedEquivOrdinary_of_raw_relations_card_lt_two_pow_succ
 #print axioms twoPrimaryRetraction_ker_eq_bot_of_raw_relations_lt_two_pow_succ
 assert_axioms_only presentedToOrdinary_bijective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+  presentedToOrdinary_injective_iff_presented_card_of_raw_relations_lt_two_pow_succ
+  presentedToOrdinary_ker_eq_bot_iff_presented_card_of_raw_relations_lt_two_pow_succ
   presentedEquivOrdinary_of_raw_relations_card_lt_two_pow_succ
   twoPrimaryRetraction_ker_eq_bot_of_raw_relations_lt_two_pow_succ
 
