@@ -1,9 +1,9 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `6fbdddec` (latest code commits include AB14
+HEAD during this record: `b590f88d` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
 `ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, AB20 `e8680a67`, and AB21
-`6fbdddec`;
+`6fbdddec`, AB22 `2c23b8fd`, and AB23 `b590f88d`;
 documentation commits `44e644a3`, `72156973`, `0b1576ff`, `3d606ea4`,
 `e988f98b`, `0aa3f7c6`, `b4a53040`, and `a77ae161` are also present).
 
@@ -143,6 +143,22 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   map's range quotient having odd cardinality.  Audit:
   `AB21ModTwoGenerationIff/Audit.lean`; the public declaration uses only
   `propext`, `Classical.choice`, `Quot.sound`.
+- `proof/K28AB22ClassNumberValuation.lean` proves under `hrows` alone the
+  exact valuation identity
+  `(Nat.card OrdinaryClassGroup28).factorization 2 =
+    20 + (Nat.card (C ⧸ range presentedToOrdinary)).factorization 2`, and
+  shows actual mod-two generation is equivalent to the real ordinary class
+  number having exact `2`-adic valuation twenty.  Audit:
+  `AB22ClassNumberValuation/Audit.lean`; all three declarations use only
+  standard axioms.
+- `proof/K28AB23ModTwoEquivalents.lean` proves under `hrows` alone that actual
+  mod-two generation, `ClassCount.twoRank OrdinaryClassGroup28 = 20`,
+  `hiddenDim = 0`, class-number valuation `20`, and
+  `¬ 2^21 ∣ classNumber` are all equivalent; the
+  `factorization 2 = 20 ↔ ¬ 2^21 ∣ classNumber` step is unconditional using
+  the existing lower bound `2^20 ∣ classNumber`.  Audit:
+  `AB23ModTwoEquivalents/Audit.lean`; all six declarations use only standard
+  axioms.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -186,7 +202,7 @@ not produce a practical small certificate; do not claim A6.
   Audit: `AB17UpperBoundEndpoint/Audit.lean`; all eleven declarations use
   only `propext`, `Classical.choice`, `Quot.sound`.
 
-Audit files for AB10–AB21 are in their respective research directories.
+Audit files for AB10–AB23 are in their respective research directories.
 Every listed terminal declaration was checked with `#print sig`,
 `#print axioms`, and `assert_axioms_only`; all show only
 `propext`, `Classical.choice`, `Quot.sound`.
