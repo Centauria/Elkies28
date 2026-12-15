@@ -6476,6 +6476,7 @@ globs = [
   "K28HiddenKummerData",
   "K28HiddenProduct",
   "K28JointIndependence",
+  "K28OrdinaryRangeTwenty",
   "K28ResidueLocalBridge",
   "K28RetainedLocalRank",
   "K28RetainedQuadratic",
