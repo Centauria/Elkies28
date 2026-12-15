@@ -1,10 +1,11 @@
 # Direction A status (local/k28-odd-primary-index)
 
-HEAD during this record: `e83b64f2` (latest code commits include AB14
+HEAD during this record: `fbfe2633` (latest code commits include AB14
 `b09ebcf1`, AB15 `a88749a2`, `0273321d`, AB16 `0a375812`, AB17
 `ae3f9f41`, AB18 `bd170189`, AB19 `7c253b88`, AB20 `e8680a67`, and AB21
 `6fbdddec`, AB22 `2c23b8fd`, AB23 `b590f88d`, AB24 `b1f7345f`, AB25
-`7bd8c002`, AB26 `fff9e396`, and the AB26 extension `e83b64f2`;
+`7bd8c002`, AB26 `fff9e396`, and extensions `e83b64f2`, `eaf3cf0e`,
+`fbfe2633`;
 documentation commits `44e644a3`, `72156973`, `0b1576ff`, `3d606ea4`,
 `e988f98b`, `0aa3f7c6`, `b4a53040`, `a77ae161`, `94caa989`, and
 `58dc34b4` are also present).
@@ -130,7 +131,9 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
 - `proof/K28AB19ConditionalEquiv.lean` proves, under `hrows` and
   `classNumber < 2^21`, that the actual presented map is bijective iff
   `Nat.card Presented = 2^20`, that `Presented ≃+ OrdinaryClassGroup28` when
-  the presented cardinality is `2^20`, and that the actual two-primary
+  the presented cardinality is `2^20`, that injectivity of the actual
+  presented map is equivalent to `Nat.card Presented = 2^20`, that its kernel
+  is trivial under the same condition, and that the actual two-primary
   retraction has trivial kernel.
 - `proof/K28AB20OddCokernel.lean` proves, under `hrows` and `hgen`, that the
   quotient of `OrdinaryClassGroup28` by the range of the actual presented map
@@ -186,10 +189,13 @@ No `hpi`, `hgen`, or class-number equality is used.  Audit:
   row-membership/index criteria for a square matrix `H` and for any submodule
   `S ≤ fullMatrixRelations` with finite quotient of cardinal below `2^21`, and
   concludes `Nat.card Presented = 2^20`.  The exact-cardinality version is also
-  proved.  Both commits `fff9e396` and `e83b64f2` have independent audits; all
-  six audited declarations use only standard axioms.  No numerical `U` or `H`
-  is supplied, so this is a target interface for a future unit-tape or
-  Hermite-normal-form certificate, not a solution of A6.
+  proved.  The later extensions also produce the actual equivalence
+  `Presented ≃+ (Fin 20 → ZMod 2)` from the same submodule or row-combination
+  hypotheses.  All commits `fff9e396`, `e83b64f2`, `eaf3cf0e`, `fbfe2633`
+  have independent audits; all audited declarations use only standard
+  axioms.  No numerical `U` or `H` is supplied, so this is a target interface
+  for a future unit-tape or Hermite-normal-form certificate, not a solution
+  of A6.
 
 Remaining A6 gap: a Lean-checkable integer certificate for the odd factor,
 equivalently `Nat.card Presented < 2^21` (or an actual primitive relation plus
@@ -242,7 +248,7 @@ Every listed terminal declaration was checked with `#print sig`,
 
 - B (read-only) is at HEAD `52319183`; its
   `NonScalar/GeneratedShards` olean count was observed fluctuating during
-  rebuilds and reached 1181 with 8 active shard-build processes at the last
+  rebuilds and reached 1202 with 8 active shard-build processes at the last
   check.  There is still no `NonScalar/GeneratedAggregates` olean, so the A5
   terminal AB9 still cannot be elaborated.  Do not duplicate B's shard closure
   or compete for memory.
