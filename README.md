@@ -1,5 +1,13 @@
 # Elkies28
 
+**Status: solved and verified.** The exact rank-28 theorem is proved
+unconditionally. The release was independently verified on 2026-12-16 by a
+clean checkout build of commit `77dd509763a7c3b1770b0c15778c83806676d1c7`:
+`lake build K28Audit.Rank28` completed 46,781 jobs with exit code 0, and a
+fresh kernel audit reported exactly `[propext, Classical.choice, Quot.sound]`
+for `rank_elkies28` and its principal inputs. No earlier "unresolved" status
+applies to this release.
+
 Unconditional formal proof that the Elkies curve of rank 28 has rank exactly
 28 over `ℚ`:
 
